@@ -109,7 +109,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ポポティ,58,Popoti,0.62,,0,0.0,Popoty,Lani + torikushiii agree
 ブルーシィグナ,58,Blue,1.0,,0,0.0,Blue Signa,keep (ours consistent)
 ブラウディ,58,Brawdy,0.59,,0,0.0,Blaudie,CPDD (user approved list)
-ニャアホ,56,Nyaaho's,0.54,,0,0.0,Nyaaho,make ours consistent
+ニャアホ,56,Nyaaho's,0.54,,0,0.0,Owlnighter,official (Manjuu promo card / site)
 クローネック,55,Kroneck's,0.33,Kronek,3,1.0,Kronek,theirs (reviewed lines)
 ティナナ,55,Tinana,0.84,Tinana,12,1.0,Tinana,theirs (reviewed/official)
 アルマロ,54,Almaro's,0.5,Almaro,3,1.0,Almaro,make ours consistent
@@ -132,7 +132,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 フレイムラーガ,49,Flame,0.59,,0,0.0,Flameraga,CPDD (user approved list)
 源千代,48,Minamoto,1.0,,0,0.0,Minamoto Chiyo,keep (ours consistent)
 ポニーロ,48,Poniro's,0.46,,0,0.0,Poniro,make ours consistent
-スキャーク,48,Skyark's,0.54,,0,0.0,Squeak,CPDD (user approved list)
+スキャーク,48,Skyark's,0.54,,0,0.0,Scareclaw,official (Manjuu promo card / site)
 ツリィフ,48,Tsurifu's,0.38,,1,0.0,Tsurifu,make ours consistent
 観光客,47,Tourist,0.34,,0,0.0,Tourist,make ours consistent
 ファウンディ,47,Faundi's,0.47,,0,0.0,Foundie,Lani + torikushiii agree
@@ -195,7 +195,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ピアッド,34,Piad's,0.62,,0,0.0,Piad,make ours consistent
 フラムール,34,Flamour,0.74,Flamur,6,1.0,Flamur,theirs (reviewed/official)
 ララッポ,34,Larrapo's,0.41,,0,0.0,Larappo,Lani + torikushiii agree
-ニャバット,33,Nyabat's,0.55,,0,0.0,Titterbat,fan wiki (user pick)
+ニャバット,33,Nyabat's,0.55,,0,0.0,Titterbat,official (Manjuu promo card)
 キンサカボチャ,33,Kinsa Pumpkin,0.97,,0,0.0,Kinsa Pumpkin,keep (ours consistent)
 メラリード,33,Melareed's,0.36,,0,0.0,Melareed,make ours consistent
 エレキリー,33,Eleki,0.39,,0,0.0,Elekiry,fixed: was a mined fragment/truncation (theirs spelling)
@@ -497,9 +497,9 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 厄位,,,,,,,Curse Class,theirs (reviewed lines)
 天道の塔,,,,,,,Tower of the Heavenly Path,theirs (reviewed lines)
 角曲がりの一族,,,,,,,Curved Horn Clan,theirs (reviewed lines)
-鱗形族,,,,,,,Scale Family,official site (playpark SEA)
-獣形族,,,,,,,Beast Family,official site (playpark SEA)
-翼形族,,,,,,,Feather Family,official site (playpark SEA)
+鱗形族,,,,,,,Scale Family,official (Manjuu promo card / site)
+獣形族,,,,,,,Beast Family,official (Manjuu promo card / site)
+翼形族,,,,,,,Feather Family,official (Manjuu promo card / site)
 霧幻の幽境,,,,,,,Mist-Veiled Hollow,official site (playpark SEA)
 星彩,,,,,,,Starlight,"ours (most used), user asked for consistency"
 異彩,,,,,,,Prismatic,"ours (most used), user asked for consistency"
@@ -591,3 +591,12 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 友好度,,,,,,,Affinity,user pick
 星識,,,,,,,Star Insight,most used (user asked consistency)
 星識レベル,,,,,,,Star Insight Level,most used (user asked consistency)
+異生類,,,,,,,Unique Class,official (Manjuu promo card / site) or its pattern
+幻生類,,,,,,,Fantasy Class,official (Manjuu promo card / site) or its pattern
+汎生類,,,,,,,Common Class,official (Manjuu promo card / site) or its pattern
+精鬼族,,,,,,,Spirit Family,official (Manjuu promo card / site) or its pattern
+蛻形族,,,,,,,Molt Family,official (Manjuu promo card / site) or its pattern
+元素族,,,,,,,Elemental Family,official (Manjuu promo card / site) or its pattern
+機巧族,,,,,,,Automaton Family,official (Manjuu promo card / site) or its pattern
+木霊族,,,,,,,Treant Family,official (Manjuu promo card / site) or its pattern
+カルノン療養院,,,,,,,Carnon Sanatorium,official (SEA site)
