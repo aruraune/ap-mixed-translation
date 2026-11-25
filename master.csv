@@ -305,7 +305,7 @@ OFF,60,OFF
 ",50,"【Not for implementation／【P3】Sprout Valley_Long Side Quest_Who Is It? Split Iteration.xlsx】
 "
 フィル,50,Phil
-星識レベル25で解放,49,Unlocked at Star Knowledge Lv. 25
+星識レベル25で解放,49,Unlocked at Star Insight Lv. 25
 星識レベルが{0}になると解放,49,Unlocks at Star Insight Level {0}
 騎乗スキル,49,Riding Skill
 リヤ,49,Riya
@@ -391,7 +391,7 @@ The pure life born in the Star Vein inherits its parents' power, waiting for the
 ウォリス,39,Wallis
 フラミー,38,Flammy
 アヒ,38,Ahi
-星識レベル40で解放,38,Unlocked at Star Sense Lv. 40
+星識レベル40で解放,38,Unlocked at Star Insight Lv. 40
 OFF|ON,38,OFF|ON
 "【実装対象外／【P3】弗利斯_中支线_不要在花园里占卜（待审核）.xlsx】
 ",38,"【Not Implemented / 【P3】Flis_Mid Subquest_Do Not Divine in the Garden (Pending Review).xlsx】
@@ -527,7 +527,7 @@ EX会心率,30,EX Crit Rate
 回復効果アップ,26,Healing Effect Up
 モフンガ,26,Mohunga
 調律,26,Attunement
-星識レベル20で解放,26,Unlocked at Star Knowledge Lv. 20
+星識レベル20で解放,26,Unlocked at Star Insight Lv. 20
 カイエ,26,Kaie
 ノーマ,26,Norma
 協力攻撃スキル,26,Co-op Attack Skill
@@ -812,7 +812,7 @@ VI,22,VI
 名無し,18,Nameless
 キボファイト,18,Kibo Fight
 今月の購入制限：{0}/{1},18,Monthly purchase limit: {0}/{1}
-星識レベル1で解放,18,Unlocked at Star Knowledge Lv. 1
+星識レベル1で解放,18,Unlocked at Star Insight Lv. 1
 シール,18,Seal
 ベテランファイター,18,Veteran Fighter
 低|中|高,18,Low|Medium|High
@@ -1133,7 +1133,7 @@ During this time, each hit on an enemy additionally deals 1 instance of <color=#
 ウッダ,12,Udda
 農園-共鳴の石台,12,Farm - Resonance Stone Pedestal
 加工,12,Processing
-指定の星識レベルに到達すると解放,12,Unlocked upon reaching the specified Stellar Insight level
+指定の星識レベルに到達すると解放,12,Unlocked upon reaching the specified Star Insight level
 すべて,12,All
 キボ図鑑,12,Kibo Encyclopedia
 キャラクター,12,Characters
@@ -1142,7 +1142,7 @@ During this time, each hit on an enemy additionally deals 1 instance of <color=#
 推奨：Lv.80,12,Recommended: Lv.80
 探索チャレンジ,12,Exploration Challenge
 エンディング「万物を剣とする」達成後に解放,12,"Unlocked after achieving the ending ""All Things as Swords""."
-星識レベル15で解放,12,Unlocked at Star Knowledge Lv.15
+星識レベル15で解放,12,Unlocked at Star Insight Lv.15
 星輝鉱,12,Starshine Ore
 パイオニア,12,Pioneer
 小食の頼れる味方,12,A Reliable Friend with a Small Appetite
@@ -2648,7 +2648,7 @@ TINY HERO,10,TINY HERO
 リズ,9,Liz
 カレン,9,Karen
 出征日,9,Expedition Date
-星識レベル10で解放,9,Unlocked at Star Knowledge Lv. 10
+星識レベル10で解放,9,Unlocked at Star Insight Lv. 10
 時間到達で解放,9,Unlocked after a set time
 取引所,9,Exchange
 種まき,9,Sowing
@@ -5005,7 +5005,7 @@ HPが継続的に減少する。,4,HP continuously decreases.
 建築工具,4,Construction Tools
 パジャマ,4,Pajamas
 孵化,4,Hatch
-星識レベル45で解放,4,Unlocked at Star Knowledge Level 45
+星識レベル45で解放,4,Unlocked at Star Insight Level 45
 農園に調理場がありません。,4,There is no cooking station in the Farm.
 フレンド追加,4,Add Friend
 装飾,4,Decoration
@@ -5109,7 +5109,7 @@ Improves the dummy used in Subjugation training."
 最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>30000</color></cspace>ユニの返済が必要。,4,"After the first expedition, you must repay a base debt of <cspace=-0.06em><color=#5d7bb0>30000</color></cspace> Uni."
 二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>60000</color></cspace>ユニの返済が必要。,4,"After the second expedition, you must repay a base debt of <cspace=-0.06em><color=#5d7bb0>60000</color></cspace> Uni."
 最後の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>80000</color></cspace>ユニの返済が必要。,4,"After the final expedition, a base debt of <cspace=-0.06em><color=#5d7bb0>80000</color></cspace> Uni must be repaid."
-星識レベル6で解放,4,Unlocked at Star Knowledge Level 6
+星識レベル6で解放,4,Unlocked at Star Insight Level 6
 結晶化した霊精。装備強化に使用できる。,4,A crystallized spirit essence. Can be used for equipment enhancement.
 普通の霊精。装備強化に使用できる。,4,An ordinary spirit essence. Can be used for equipment enhancement.
 "ユニ×1,000",4,"Uni ×1,000"
@@ -5120,7 +5120,7 @@ Improves the dummy used in Subjugation training."
 綺麗な星脈結晶10個,4,10 Beautiful Star Vein Crystals
 今月残り：{0},4,Remaining this month: {0}
 リリカが見つけたタマゴ。より優れた才能を持つキボが孵化する。,4,An egg found by Lilica. A Kibo with greater talent will hatch.
-星識レベル50で解放,4,Unlocked at Star Knowledge Level 50
+星識レベル50で解放,4,Unlocked at Star Insight Level 50
 3,4,3
 4,4,4
 6,4,6
@@ -6462,7 +6462,7 @@ Using Stella Cards of different qualities, reducing Kibo's HP, and increasing yo
 Challenge Starlink to your heart's content."
 "リンク力が不足している場合、スターリンクした高レベルのキボのレベルは一時的にダウンします。リンク力が向上すると、本来のレベルに戻ります。
 リンク力は、星識レベルの上昇や農園の心得などで上げることができます。",3,"If your Link Power is insufficient, the level of a high-level Kibo you Star Link with will be temporarily lowered. Once your Link Power improves, it will return to its original level.
-Link Power can be raised by increasing your Star Knowledge Level, through Farm insights, and so on."
+Link Power can be raised by increasing your Star Insight Level, through Farm insights, and so on."
 一部の敵は強力なスキルを使用してきます。<color={highlight}>黄色の光のリング</color>が見えたら要注意です。,3,Some enemies will use powerful Skills. Be on guard when you see a <color={highlight}>yellow light ring</color>.
 フィールドでは、まれに通常とは異なる色のキボが現れることがあります。それはとてもレアなキボです。,3,"In the field, you may rarely encounter a Kibo with a different color than usual. That is a very rare Kibo."
 "異彩キボに近づくと、<color={highlight}>特別なヒント</color>が表示されます。
@@ -6693,7 +6693,7 @@ While fixed, the Kibo will be displayed as locked on the management panel."
 "一部の敵は複数の部位を持ち、部位によって防御性能が異なります。
 脆い部位を攻撃すると、大ダメージを与えられます。",3,"Some enemies have multiple parts, and their defense differs by part.
 Attacking a fragile part deals heavy damage."
-星識レベルを上げると、一定数の<color={highlight}>心得ポイント</color>を獲得できます。,3,Increasing your Stellar Insight level will reward you with a certain amount of <color={highlight}>Knowledge Points</color>.
+星識レベルを上げると、一定数の<color={highlight}>心得ポイント</color>を獲得できます。,3,Increasing your Star Insight level will reward you with a certain amount of <color={highlight}>Knowledge Points</color>.
 心得ポイントを消費することで、<color={highlight}>心得</color>を習得できます。心得により各種作業能力が強化され、農園での作業効率が大幅に上昇します。,3,"By consuming Knowledge Points, you can learn <color={highlight}>Insights</color>. Insights strengthen various work abilities and greatly boost work efficiency on the Farm."
 各主要都市には<color={highlight}>エリアクエストセンター</color>があり、各地の<color={highlight}>エリアクエスト</color>が記録されています。,3,"Each major city has an <color={highlight}>Area Quest Center</color>, where the <color={highlight}>Area Quests</color> of each region are recorded."
 エリアクエストを完了すると<color={highlight}>豪華な報酬</color>を獲得でき、キャラクターやキボの成長をより効率的に進められます。,3,"Completing Area Quests grants <color={highlight}>lavish rewards</color>, letting you grow your Characters and Kibo more efficiently."
@@ -8537,7 +8537,7 @@ you solve the problem for her."
 ゲーム終了,3,Exit Game
 クイック編成,3,Quick Formation
 キボ餌やり,3,Feed Kibo
-星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocked upon reaching Stellar Insight Level 15 and completing the ""Star Journey Record"" Quest ""Getting Used to the Farm""."
+星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocked upon reaching Star Insight Level 15 and completing the ""Star Journey Record"" Quest ""Getting Used to the Farm""."
 怪しい者にはキツネのしっぽが生えていた。塗山小玉の変装だ！逃がすわけにはいかない、追いかけよう。,3,The suspicious figure had a fox tail growing from them. It's Tushan Xiaoyu in disguise! We can't let her get away—let's chase her.
 目を覚ますと、すっかり朝になったようだ。みんなの様子を見に行こう。,3,"By the time I woke up, it was already fully morning. Let's go see how everyone is doing."
 ライカウモからはスーニヤの気が感じられる。これ以上の被害を出さないよう、なんとかして阻止しよう。,3,I can sense Suniya's presence from Raikaumo. Let's stop it somehow before it causes any more harm.
@@ -8692,7 +8692,7 @@ The sealed Karma flows into the hourglass, activating the Energy Core."
 集会所,3,Gathering Hall
 ガヤックはおとなしくて力持ち。大陸で最も頼りになる貨物輸送キボの一種――ただし、おなかがいっぱいのときに限ります。,3,Gayak is docile and powerful. It is one of the most dependable cargo-transport Kibos on the continent—but only when it has a full stomach.
 探索で集めたさまざまな資源は、農園の建設に役立ちます！,3,The various resources you collect through exploration are useful for building the Farm!
-『星旅の記録』クエストをクリアしたり、依頼ダンジョンをクリアしたり、より多くのキボとスターリンクすることで星識レベルを上げられます。星臨者様、さっそく試してみましょう！,3,"You can raise your Star Knowledge Level by completing ""Star Journey Record"" Quests, clearing Request dungeons, and Starlinking with more Kibos. Starborn, let's give it a try right away!"
+『星旅の記録』クエストをクリアしたり、依頼ダンジョンをクリアしたり、より多くのキボとスターリンクすることで星識レベルを上げられます。星臨者様、さっそく試してみましょう！,3,"You can raise your Star Insight Level by completing ""Star Journey Record"" Quests, clearing Request dungeons, and Starlinking with more Kibos. Starborn, let's give it a try right away!"
 強敵と戦う際は、まずは体勢ゲージをブレイクするのが得策です。,3,"When fighting tough enemies, it is a sound strategy to break their Stance Gauge first."
 牧場,3,Ranch
 全選択,3,Select All
@@ -12040,13 +12040,13 @@ A tale Pammy tells of the Furrians' hunt."
 試験の日,2,Exam Day
 星煌ファイトリーグ,2,Starlight Fight League
 公式Xアカウントをフォロー,2,Follow our official X account
-星識レベル22で解放,2,Unlocks at Star Knowledge Lv. 22
+星識レベル22で解放,2,Unlocks at Star Insight Lv. 22
 最終評価がSSのエンディングをいずれか1つ達成する,2,Achieve any one ending with a final evaluation of SS
 "「試練」モードで、最高スコアが20,000を超える",2,"Exceed a high score of 20,000 in 'Trial' mode"
 導きの道,2,Path of Guidance
 修行試験,2,Training Exam
 修行の旅跡,2,Traces of the Training Journey
-星識レベル,2,Star Knowledge Level
+星識レベル,2,Star Insight Level
 火属性のキボが孵化するタマゴ。青華の幼狐の気配を帯びているようだ。,2,An egg that hatches a Fire-attribute Kibo. It seems to carry the presence of an Azure Flower Kit.
 火属性のキボが孵化するタマゴ。ドラフィの気配を帯びているようだ。,2,An Egg that hatches a Fire-attribute Kibo. It seems to carry the aura of Draffy.
 水属性のキボが孵化するタマゴ。ラズリンの気配を帯びているようだ。,2,An egg that hatches a Water-attribute Kibo. It seems to carry the presence of Lazrin.
@@ -12083,7 +12083,7 @@ A tale Pammy tells of the Furrians' hunt."
 "金麦の種。農地で育てると金麦を収穫できる。
 成熟時間は15分。",2,"Golden Wheat seeds. Grown in farmland, they yield Golden Wheat.
 Maturation time: 15 minutes."
-星識レベル5で解放,2,Unlocked at Star Knowledge Lv. 5
+星識レベル5で解放,2,Unlocked at Star Insight Lv. 5
 "星満の果樹の種。
 成熟した果実を繰り返し収穫できる。1x1の沃土でのみ栽培可能。
 初回の成熟まで24時間。その後は12時間ごとに再収穫できる。",2,"Star-Filled Fruit Tree Seed.
@@ -12097,7 +12097,7 @@ Takes 48 hours to bear fruit the first time, and after that it can be harvested 
 Takes 48 hours to mature the first time. After that, it can be reharvested every 24 hours."
 清澄な星脈結晶10個,2,Pure Starvein Crystal x10
 爽やかな星満の果実10個,2,Refreshing Star-Filled Fruit x10
-星識レベル55で解放,2,Unlocks at Star Knowledge Lv. 55
+星識レベル55で解放,2,Unlocks at Star Insight Lv. 55
 軽やかな遭遇,2,Light Encounter
 リリカに渡すと、農園拡張に使用できる。,2,"When given to Lilica, it can be used to expand the Farm."
 熾烈のトーテム,2,Fervor Totem
@@ -30440,7 +30440,7 @@ Once the girl lets her guard down, surely even the wind will linger for this fle
 The life force slumbering in the fertile soil breathes life into the seeds."
 メインストーリー第一章クリア後に解放,1,Unlocked after clearing Main Story Chapter 1
 レベル40で解放,1,Unlocked at Level 40
-星識レベル10で、リリカの購買店にて対応するアイテムが購入可能になります。,1,"At Stellar Insight level 10, corresponding items can be purchased at Lilica's Shop."
+星識レベル10で、リリカの購買店にて対応するアイテムが購入可能になります。,1,"At Star Insight level 10, corresponding items can be purchased at Lilica's Shop."
 星識レベル15で、リリカの購買店にて対応するアイテムが購入可能になります。,1,"At Star Insight Level 15, the corresponding item becomes purchasable at Lilica's Shop."
 星識レベル20で、リリカの購買店にて対応するアイテムが購入可能になります。,1,"At Star Insight Level 20, the corresponding item becomes purchasable at Lilica's Shop."
 星識レベル25で、リリカの購買店にて対応するアイテムが購入可能になります。,1,"At Star Insight Level 25, the corresponding item becomes purchasable at Lilica's Shop."
@@ -31897,7 +31897,7 @@ IDによる注文キー取得に失敗しました。,1,Failed to retrieve the o
 相手はすでに招待を受けています。,1,The other party has already received an invitation.
 生産するにはキボが必要です。,1,Kibo is required to produce.
 パーティ申請の方法に制限が設けられています。,1,Party request methods are restricted.
-パーティへの参加申請には、星識レベルの制限があります。,1,There is a Stellar Insight level requirement to apply to join the party.
+パーティへの参加申請には、星識レベルの制限があります。,1,There is a Star Insight level requirement to apply to join the party.
 パーティ申請のダンジョン難易度に制限が設けられています。,1,Party requests have a dungeon difficulty restriction.
 今回の操作を完了できませんでした。,1,This operation could not be completed.
 現在のレベルは上限に達しています。,1,The current level has reached its maximum.
@@ -36247,9 +36247,9 @@ DAY6,1,DAY6
 DAY7,1,DAY7
 メインストーリー[第一章Ⅲ]を完了する,1,Complete the Main Story [Chapter 1-III]
 [第一章Ⅶ]を完了し、エンカクと話すと解放,1,Unlocked by completing [Chapter 1-VII] and talking to Enkaku
-星識レベル18で解放,1,Unlocked at Star Knowledge Lv. 18.
-星識レベル27で解放,1,Unlocked at Star Knowledge Lv. 27.
-星識レベル29で解放,1,Unlocked at Star Knowledge Lv. 29.
+星識レベル18で解放,1,Unlocked at Star Insight Lv. 18.
+星識レベル27で解放,1,Unlocked at Star Insight Lv. 27.
+星識レベル29で解放,1,Unlocked at Star Insight Lv. 29.
 「天道の余塵」創流の円環VIIを★3でクリアすると、★4キャラクター「寒悠悠」を獲得できます。,1,"Clear Ring of Creation VII in ""Remnants of the Heavenly Way"" with ★3 to obtain the ★4 character ""Han Youyou""."
 メインクエスト「あなたに星の輝きを」をクリアする,1,"Complete the Main Quest ""May the Stars Shine Upon You"""
 メインストーリー「暗雲の嵐の下で」を完了する,1,Complete the main story 'Beneath the Dark Storm Clouds'
@@ -36310,7 +36310,7 @@ DAY7,1,DAY7
 ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。,1,"By claiming your login bonus, you can obtain rewards such as the <color=#ef903d>4-star character ""Nono""</color>, <color=#ef903d>Pristine Trace × 10</color>, and the <color=#ef903d>mount ""Pogo Adventurer""</color>."
 成長クエスト,1,Growth Quest
 クエストを完了すると、<color=#ef903d>★5キャラクター「ペイペイ」</color>、<color=#ef903d>★5アニマ「修行中」</color>、<color=#ef903d>ペイペイ専用の寮「ペイペイ・聴竹の庵」</color>などの報酬を獲得できます。,1,"Complete the quest to earn rewards such as <color=#ef903d>the 5-star character 'Peipei'</color>, <color=#ef903d>the 5-star Anima 'In Training'</color>, and <color=#ef903d>Peipei's exclusive dorm 'Peipei - Bamboo-Listening Hermitage'</color>."
-星識レベルを上げると、<color=#ef903d>無垢な痕跡×50</color>、<color=#ef903d>析光の痕跡×20</color>の報酬を獲得できます。,1,Raising your Star Sense Level lets you obtain rewards of <color=#ef903d>Pristine Trace ×50</color> and <color=#ef903d>Light-Refracting Trace ×20</color>.
+星識レベルを上げると、<color=#ef903d>無垢な痕跡×50</color>、<color=#ef903d>析光の痕跡×20</color>の報酬を獲得できます。,1,Raising your Star Insight Level lets you obtain rewards of <color=#ef903d>Pristine Trace ×50</color> and <color=#ef903d>Light-Refracting Trace ×20</color>.
 旅録クエストを完了すると、報酬として<color=#ef903d>選べる★5アニマ</color>、<color=#ef903d>無垢な痕跡×40</color>、<color=#ef903d>秘虹晶×700</color>を獲得できます。,1,"By completing Journey Record Quests, you can obtain <color=#ef903d>Selectable ★5 Anima</color>, <color=#ef903d>Pristine Trace ×40</color>, and <color=#ef903d>Secret Rainbow Crystal ×700</color> as rewards."
 日渡チャレンジ,1,Hinowatari Challenge
 "「天道の余塵」に挑戦すると、<color=#ef903d>★4キャラクター「寒悠悠」</color>や<color=#ef903d>秘虹晶×1,050</color>を報酬として獲得できます。",1,"By challenging ""Remnants of the Heavenly Path"", you can obtain <color=#ef903d>★4 Character ""Han Youyou""</color> and <color=#ef903d>Secret Rainbow Crystal ×1,050</color> as rewards."
@@ -42360,7 +42360,7 @@ O descended stars, please accept these gifts celebrating this new life.</size>
 <size=24>Clear ""Move Onward"" in the quest ""First Time in Budding Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>Raise your Star Knowledge level to receive the corresponding rewards.</size>"
+<size=24>Raise your Star Insight level to receive the corresponding rewards.</size>"
 「小さな侠客育成」イベント説明,1,"""Little Knight-Errant Training"" Event Description"
 "<size=26><b>◆開催期間◆</b></size>
 <size=24>長期開催</size>
@@ -42831,7 +42831,7 @@ After the ""Starlight Exchange"" Event ends, any ""Flowing Light Fragments"" you
 <size=26><b>◆Event Maps◆</b></size>
 <size=24>Starting Early Access temporarily unlocks maps related to the event, including maps not yet unlocked through normal story progress. In the temporary maps of <size=26><b>◆Early Access◆</b></size>, you can only experience the content required for the current event. </size>
 "
-星識レベルを上げる,1,Raise Star Knowledge Level
+星識レベルを上げる,1,Raise Star Insight Level
 キャラクターの能力を強化する,1,Strengthen character abilities
 キボと星絆を結ぶ,1,Form a Star Bond with Kibo
 農園を建設する,1,Build the Farm
@@ -51550,7 +51550,7 @@ Unlocked upon obtaining ""Ranko"""
 共鳴の石台で特殊なステラカードを10枚製作する,1,Craft 10 special Stella Cards at the Resonance Stone Platform
 サブクエスト「キボファイトをはじめよう！」をクリアする,1,"Clear the side quest ""Let's Start Kibo Fighting!"""
 星旅の記録のポイントを100獲得する,1,Earn 100 Star Journey Record points
-星識レベルを19にする,1,Reach Star Knowledge Level 19
+星識レベルを19にする,1,Reach Star Insight Level 19
 10種類の異なるキボとスターリンクする,1,Starlink with 10 different types of Kibo
 キボファイトのいずれかのモードで3回勝利する,1,Win 3 times in any Kibo Fight mode
 野外の採集施設を2か所修復する,1,Repair 2 gathering facilities in the field
@@ -51561,7 +51561,7 @@ Unlocked upon obtaining ""Ranko"""
 農園に星満の果樹を1本植える,1,Plant 1 Star-Filled Fruit Tree in the Farm
 共鳴の石台で精緻なステラカードを10枚製作する,1,Craft 10 exquisite Stella Cards at the Resonance Stone Platform
 星旅の記録のポイントを180獲得する,1,Earn 180 Star Journey Record points
-星識レベルを25にする,1,Reach Star Knowledge Level 25
+星識レベルを25にする,1,Reach Star Insight Level 25
 20種類の異なるキボとスターリンクする,1,Starlink with 20 different types of Kibo
 キボファイトのチュートリアルをすべてクリアする,1,Clear all Kibo Fight tutorials
 ボスまたは特殊個体のキボを4体、倒すかスターリンクする,1,Defeat or Star Link with 4 boss or special Kibo
@@ -51571,7 +51571,7 @@ Unlocked upon obtaining ""Ranko"""
 天道の余塵「創流の円環III」を完了する,1,"Complete Remnant Dust of the Heavenly Path ""Ring of Genesis Flow III"""
 ボスまたは特殊個体のキボを6体、倒すかスターリンクする,1,Defeat or Star Link with 6 boss or special Kibo
 星旅の記録のポイントを240獲得する,1,Earn 240 Star Journey Record points
-星識レベル30に達する,1,Reach Star Knowledge Level 30
+星識レベル30に達する,1,Reach Star Insight Level 30
 40種類の異なるキボとスターリンクする,1,Star Link with 40 different kinds of Kibo
 芽吹の谷のキボファイトエリアレベルを3にする,1,Raise the Sprout Valley Kibo Fight area level to 3
 メインストーリー依頼「2-7 受け継がれた誓い」を★3でクリアする,1,"Clear the main story commission ""2-7 The Inherited Vow"" with ★3"
@@ -99757,7 +99757,7 @@ Lv.MAX未満,1,Below Lv.MAX
 秀才,1,Talented
 逸才,1,Gifted
 天賦の才,1,Natural Genius
-異彩,1,Unique
+異彩,1,Prismatic
 星彩,1,Stellar
 輝く,1,Radiant
 相乗り可能,1,Can ride along
@@ -99822,7 +99822,7 @@ Lv.MAX未満,1,Below Lv.MAX
 プロフィールカード-アイコン／アイコンフレーム,1,Profile Card - Icon / Icon Frame
 小屋を選択,1,Select Cabin
 星識レベル13に達し、クエスト「村民の願い」を達成すると解放されます。,1,"Unlocks upon reaching Star Insight Level 13 and completing the quest ""The Villagers' Wish."""
-星識レベル13に達し、クエスト「大金持ちへの第一歩！」を達成すると解放されます。,1,"Unlocked upon reaching Stellar Insight Level 13 and completing the Quest ""The First Step to Becoming Wealthy!"""
+星識レベル13に達し、クエスト「大金持ちへの第一歩！」を達成すると解放されます。,1,"Unlocked upon reaching Star Insight Level 13 and completing the Quest ""The First Step to Becoming Wealthy!"""
 寮の入力欄,1,Dorm Input Field
 星の律動収集,1,Star Rhythm Collection
 サブクエスト「「キボファイトをはじめよう！」」をクリアする,1,"Clear Side Quest ""Start Your Kibo Fight!"""
@@ -102149,7 +102149,7 @@ Wait for the Dragon King-era artifact to wake from its long slumber."
 アビィを待つ,1,Wait for Abby
 悪い子の記録,1,Record of a Bad Child
 いい子の秘訣,1,The Secret of a Good Child
-星識レベル25でフリスのマップが解放される,1,The map for Fleece will be unlocked at Stellar Insight level 25.
+星識レベル25でフリスのマップが解放される,1,The map for Fleece will be unlocked at Star Insight level 25.
 解放条件を満たす必要があります,1,You must meet the unlock requirements
 シャインキャンディショップへ買い出しに向かう,1,Head to the Shine Candy Shop to stock up.
 キャンディを購入する,1,Buy candy
@@ -103466,7 +103466,7 @@ Uid:%s,1,Uid:%s
 ワールドに参加,1,Join World
 どうやらうまくいかないみたい。別の方法を試してみよう。,1,It seems that didn't work. Let's try another way.
 この種類の騎乗キボは所持していません。,1,You do not own a mount Kibo of this type.
-星識レベル影響,1,Star Sense Level Effect
+星識レベル影響,1,Star Insight Level Effect
 変更を保存,1,Save Changes
 ボタンの位置が重なっています,1,Button positions overlap
 落としたトーテムを3個以下に抑える,1,Limit dropped totems to 3 or fewer.
@@ -103488,7 +103488,7 @@ Uid:%s,1,Uid:%s
 調理鍋Lv.{0}で解放,1,Unlocked at Cooking Pot Lv. {0}
 すぐに獲得,1,Claim Now
 アニマ・{0},1,Anima・{0}
-星識レベル{0}以上,1,Star Sense Level {0} or higher
+星識レベル{0}以上,1,Star Insight Level {0} or higher
 農園本部がいっぱいのため、キボを派遣できません。,1,"The Farm HQ is full, so Kibos cannot be dispatched."
 メモ用の名前を変更,1,Rename Memo
 マウントがいません。【T】を長押しで編集してください。,1,No mount available. Hold [T] to edit.
@@ -104099,7 +104099,7 @@ ENTERを押して入力する,1,Press ENTER to input
 2. The Star Linked Kibo enters the <color=#27ae89>""Link Disorder""</color> state (stats reduced)
  
 Link Power can be raised in the following ways:
-1. Raise your <color=#27ae89>Star Knowledge Level</color>
+1. Raise your <color=#27ae89>Star Insight Level</color>
 2. Light up <color=#27ae89>""Link Power""</color> nodes in Farm insights"
 メールはありません。,1,No mail.
 外見変更の確認,1,Confirm appearance change
@@ -104393,7 +104393,7 @@ Would you like to go to the level-up screen?"
 装備製作台レベル{0}で解放,1,Unlocked at Equipment Crafting Station Lv. {0}
 相手のチャットをミュートしますか？,1,Mute this player's chat?
 前の難易度をクリアすると解放されます。,1,Unlocked by clearing the previous difficulty.
-推奨星識レベル：{0}（現在：{1}）,1,Recommended Stellar Insight level: {0} (Current: {1})
+推奨星識レベル：{0}（現在：{1}）,1,Recommended Star Insight level: {0} (Current: {1})
 契約の残り日数（累計）：<color=#f29425>{0}</color>日,1,Contract days remaining (total): <color=#f29425>{0}</color> days
 フレンド招待,1,Invite Friend
 境界{0},1,Boundary {0}
@@ -105518,7 +105518,7 @@ QUEST,1,QUEST
 整理範囲,1,Organize Range
 高画質写真は{0}に保存されました。,1,High-quality photo saved to {0}.
 信徒,1,Believer
-目標ダンジョンは未解放です。星識レベルを上げるか、ステージを進めてください,1,Target dungeon is not unlocked. Please increase your Stellar Insight level or progress through the stages.
+目標ダンジョンは未解放です。星識レベルを上げるか、ステージを進めてください,1,Target dungeon is not unlocked. Please increase your Star Insight level or progress through the stages.
 特殊ストーリー中は追跡を解除できません。,1,You cannot cancel tracking during a special story.
 キボが大量発生中,1,Kibo Outbreak in Progress
 通貨が不足しているため交換できません。,1,Not enough currency to exchange.
@@ -106075,7 +106075,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 メール切り替え,1,Switch Mail
 まだ装備を装着していません。,1,You have not equipped any Equipment yet.
 これ以上因子の実を与えることはできません。,1,No more Factor Fruits can be fed.
-星識レベルを{0}にするとレベルアップ可能,1,Can level up once Stellar Insight reaches level {0}
+星識レベルを{0}にするとレベルアップ可能,1,Can level up once Star Insight reaches level {0}
 使用するステラカードを選択,1,Select Stella Card to use
 跳ね橋を開ける,1,Open the drawbridge
 スキル属性,1,Skill Attribute
@@ -110631,7 +110631,7 @@ Only after the Starborn <color={highlight}>increases their Link Power</color> ca
 Using Stella Cards of different qualities, reducing the Kibo's HP, and increasing your own Link Power are all effective ways to raise the success rate of a Starlink."
 "リンクの力が不足している場合、スターリンクした高レベルのキボのレベルは一時的にダウンします。リンクの力が向上すると、本来のレベルに戻ります。
 リンクの力は、星識レベルの上昇や農園の心得などで上げることができます。",1,"If your Link Power is insufficient, the level of a high-level Kibo you Starlink with will temporarily decrease. When your Link Power improves, it will return to its original level.
-Link Power can be increased by raising your Star Knowledge level, through Farm insights, and other means."
+Link Power can be increased by raising your Star Insight level, through Farm insights, and other means."
 "特定のスキルを使用すると<color=#96f9ff>崩壊</color>効果が発動し、対応する刻印を消費します
 崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全元素ダメージが少し増加</color>します",1,"Using certain Skills triggers the <color=#96f9ff>Collapse</color> effect and consumes the corresponding Sigil.
 The Collapse effect deals <color=#96f9ff>Dark EX Damage</color> to the target once, and at the same time <color=#96f9ff>slightly increases all Elemental Damage the target receives</color> for a certain duration."
@@ -111153,7 +111153,7 @@ Stars who have descended, please accept this gift celebrating the Rebirth.</size
 <size=24>Clear ""Proceed"" in the ""Encounter with Sprout Valley"" Quest</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>Raise your Star Knowledge level to receive the corresponding rewards.</size>"
+<size=24>Raise your Star Insight level to receive the corresponding rewards.</size>"
 "<size=26><b>◆開催期間◆</b></size>
 <size=24>長期開催</size>
 
@@ -118713,7 +118713,7 @@ What Rubina brought me wasn't just peace of mind. She gave me new hope as well."
 因子の果実レアリティ,1,Factor Fruit Rarity
 キラキラ珍品,1,Sparkling Curio
 クエスト「村民の願い」を達成すると解放されます。,1,Unlocked by completing the Quest 【Villager's Wish】.
-星識レベル13に達し、クエスト「金持ちへの第一歩！」を達成すると解放されます。,1,Unlocked by reaching Star Knowledge Level 13 and completing the Quest 【First Step to Riches!】.
+星識レベル13に達し、クエスト「金持ちへの第一歩！」を達成すると解放されます。,1,Unlocked by reaching Star Insight Level 13 and completing the Quest 【First Step to Riches!】.
 同盟を結んだの喜びもつかの間、風隠れ岩からまたしても悪い知らせが届いた……,1,"The joy of forming the alliance was short-lived, as yet more bad news arrived from Windbreak Weir..."
 昼に出かけたクロディーメの数と、夜に戻ってきたクロディーメの数が違うなんて！？一体何が起きているんだ……,1,The number of Cloudys that went out during the day and the number that came back at night are different!? What on earth is happening...
 夜の農場に、奇妙な「笑顔」が現れた。近所に住むリサ婆さんは、その光景にひどく驚かされたという。調査を進める中で出会った少女イザベルもまた、これらの「笑顔」の動向を追いかけているようだ。,1,"Strange ""smiles"" have appeared on the farm at night. Old Lisa from the neighborhood was said to be terribly startled by the sight. Isabel, a girl encountered during the investigation, also seems to be tracking the movements of these ""smiles."""
@@ -118931,7 +118931,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Ranko waiting in f
 リリカに美食を味わってもらう,1,Let Lilica savor some gourmet food
 セロロ,1,Seroro
 竈娘を探す,1,Search for the Stove Girl
-「星旅の記録」クエストをクリアしたり、依頼ダンジョンをクリアしたり、より多くのキボとスターリンクすることで星識レベルを上げられます。星臨者様、さっそく試してみましょう！,1,"Clear the ""Record of the Star Journey"" Quest, clear Request dungeons, and Starlink with more Kibos to raise your Star Knowledge level. Starborn, give it a try right away!"
+「星旅の記録」クエストをクリアしたり、依頼ダンジョンをクリアしたり、より多くのキボとスターリンクすることで星識レベルを上げられます。星臨者様、さっそく試してみましょう！,1,"Clear the ""Record of the Star Journey"" Quest, clear Request dungeons, and Starlink with more Kibos to raise your Star Insight level. Starborn, give it a try right away!"
 アマルテイアやセレーシャなどの特別な存在は自然には輝く姿になりません。星臨者さん、気をつけてくださいね。,1,"Special beings like Amaltheia and Seresha do not naturally take on a shining form. Starborn, please be careful."
 広く善縁を結べば、修行も捗るはず！小玉は信じてるの。いつかきっと、ものすごく凄い必殺技を習得できるって！,1,"If you forge many good connections far and wide, your training should go smoothly too! Xiaoyu believes it. Someday, for sure, you'll learn an incredibly amazing Ultimate Skill!"
 ヒント,1,Hint
@@ -119002,7 +119002,7 @@ An important mail has arrived. Please check it soon!"
 2. The Starlinked Kibo enters the <color=#27ae89>""Link Disturbance""</color> state (main attributes are reduced)
  
 Link Power can be increased by the following methods:
-1. Raise your <color=#27ae89>Star Sense level</color>
+1. Raise your <color=#27ae89>Star Insight level</color>
 2. Light up the <color=#27ae89>""Link Power""</color> node in Farm Insights"
 キボは連結の乱れ状態です。リンクの力を上げると操作できるようになります。,1,This Kibo is in the Link Disturbance state. It can be controlled once your Link Power is increased.
 旅行へ向かうキボを少なくとも1匹選択してください。,1,Please select at least 1 Kibo to set off on the journey.
