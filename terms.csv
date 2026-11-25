@@ -1,0 +1,590 @@
+jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
+星臨者,2147,Stargazer,0.88,Starborn,332,0.93,Starborn,theirs (reviewed/official)
+シャルル,645,Sharl Village,0.71,Charlulu,198,0.9,Charlulu,theirs (reviewed/official)
+ルルカ,632,Luluca,0.81,Luruka,190,0.86,Luruka,theirs (reviewed/official)
+テララ,573,Terara,0.92,Terara,89,0.93,Terara,theirs (reviewed/official)
+シャルル村,522,Sharl Village,0.87,Charlulu Village,139,0.88,Charlulu Village,theirs (reviewed/official)
+凶獣,517,,0.0,,136,0.0,Fiendbeast,user pick
+アビィ,486,Avi,0.89,Abby,27,0.85,Abby,theirs (reviewed/official)
+翼人,446,,0.0,Wingfolk,118,0.92,Wingfolk,user pick
+ルミィ,410,Lumy,0.88,Lumie-sama,90,0.4,Lumie,theirs (reviewed lines)
+星臨者さま,381,Stargazer,0.9,Starborn,111,0.99,Starborn,theirs (reviewed/official)
+チャージ,371,Charged Attack,0.68,charge attack,4,0.75,,make ours consistent
+ミィティ,371,Myti,0.89,Mitty,242,0.88,Mitty,theirs (reviewed/official)
+芽吹の谷,338,Sprout Valley,0.88,Sprout Valley,29,0.9,Sprout Valley,theirs (reviewed/official)
+キボファイト,319,Kibo Fight,0.99,,2,0.0,Kibo Fight,keep (ours consistent)
+シンフォーリア,319,Symphoria,0.89,Symphoria,57,0.67,Symphoria,theirs (reviewed/official)
+メーツァ,307,Meza,0.85,Metsa,61,0.62,Metsa,theirs (reviewed/official)
+ウル,291,Uru,0.76,Uru,42,0.88,Uru,theirs (reviewed/official)
+獣人,235,,0.0,Furrians,45,0.67,Furrian,user pick (official per their notes)
+クエスト,222,Quest,0.72,,2,0.0,Quest,make ours consistent
+メイプル,215,Maple,0.85,,1,0.0,Maple,standalone (English-word name)
+タナ,204,Tana,0.76,Tana,60,0.62,Tana,theirs (reviewed/official)
+シャル,200,Shal,0.81,,0,0.0,Shal,make ours consistent
+ノノ,191,Nono,0.87,Nono,8,0.62,Nono,theirs (reviewed/official)
+ペイペイ,187,Peipei,0.88,,1,0.0,Peipei,keep (ours consistent)
+進化教団,173,Evolution,1.0,Evolutionary Order,60,0.93,Evolutionary Order,theirs (reviewed/official)
+パミー,167,Pami,0.48,Pammy,8,0.5,Pammy,theirs (reviewed lines)
+コムギ,167,Komugi,0.92,,0,0.0,Komugi,keep (ours consistent)
+キャバード,166,Cabard,0.68,,0,0.0,Cabbird,official (Lani patch official list = SEA site)
+ファランタ,166,Falanta,0.86,Faridah,42,1.0,Faridah,theirs (reviewed/official)
+トランゴ,154,Trango,0.77,,2,0.0,Trango,make ours consistent
+アイオリアン,153,,0.0,,1,0.0,Aeolian,hand-corrected
+リリカ,145,Ririka,0.79,Lilica,8,1.0,Lilica,theirs (reviewed/official)
+風隠れ岩,144,Rock,0.98,Windbreak Weir,44,0.98,Windbreak Weir,user pick
+スカイホーク,144,Skyhawk,0.72,Sky Hawks,5,0.8,Skyhawk,Lani + torikushiii agree (user)
+ルダリス,142,Ludaris,0.87,Rudalis,70,0.89,Rudalis,theirs (reviewed/official)
+エイプル,135,Aipuru,0.99,Aple,57,0.63,Aple,theirs (reviewed/official)
+カタル,135,Katal,0.82,Katalua,97,0.78,Katalua,theirs (reviewed/official)
+ルビーナ,130,Rubina,0.78,,0,0.0,Rubina,make ours consistent
+アマルテイア,129,Amaltheia,0.82,,0,0.0,Amaltheia,make ours consistent
+ロイレー,128,Royray,0.72,,0,0.0,Roirey,CPDD (user approved list)
+寒悠悠,125,Han Youyou,0.85,,2,0.0,Han Youyou,keep (ours consistent)
+モーレン,119,Moren,0.82,,1,0.0,Moren,make ours consistent
+採鉱場,119,Mining Site,0.92,,0,0.0,Mining Site,keep (ours consistent)
+クロディーメ,118,Kurodime,0.74,,0,0.0,Cloudy,CPDD (user pick)
+ポンポン,114,Pompon,0.72,Pengpeng,5,0.4,Pompon,make ours consistent
+ホークガル,113,Hawkgal,0.98,Hawkguard,72,1.0,Hawkguard,theirs (reviewed/official)
+塗山小玉,111,Tushan Xiaoyu,0.83,,2,0.0,Tushan Xiaoyu,make ours consistent
+鏡花州,108,Jinghua,0.61,,0,0.0,Jinghua Cape,official site (playpark SEA)
+ガヤック,107,Gayak,0.62,Gayak,4,1.0,Gayak,make ours consistent
+エルフ,106,,0.0,,15,0.0,Elf,hand-corrected
+ドゥル,106,Duru,0.71,,2,0.0,Dur,theirs (reviewed lines)
+ブルーダ,106,Bruda,0.74,,0,0.0,Bluda,official site (playpark SEA)
+リリィ,104,Lily,0.83,,1,0.0,Lily,make ours consistent
+蘭香子,104,Ranko,0.8,,0,0.0,Ranko,make ours consistent
+グルル,104,Gururu,0.68,,1,0.0,Gururu,make ours consistent
+キャスベル,103,Casbell,0.89,,0,0.0,Cathbelle,official site (playpark SEA)
+モーモ,100,Momo,0.67,Momo's Aple,5,0.6,Momo,make ours consistent
+ロージア帝国,100,Empire,0.93,,0,0.0,Rosia Empire,keep (ours consistent)
+メルトレイク,99,Meltlake,0.48,,0,0.0,Meltlake,make ours consistent
+キャベッコ,98,Cabecco,0.66,Cabbird,4,0.75,Cabecco,official (Lani patch official list = SEA site)
+シロロ,98,Shiroro,0.95,,1,0.0,Shiroro,keep (ours consistent)
+辰王朝,97,Chen Dynasty,0.82,Dynasty,3,1.0,Chen Dynasty,make ours consistent
+リーフォ,97,Leefo,0.74,,1,0.0,Leafho,CPDD (user approved list)
+モルフォーレ,95,Morphore,0.78,Morphore,6,0.83,Morphore,theirs (reviewed/official)
+フログーレ,95,Flogure,0.74,,0,0.0,Frogure,Lani + torikushiii agree
+ゲージ,91,Stance Gauge,0.92,,0,0.0,Gauge,keep (ours consistent)
+アニス,89,Anis,0.8,,0,0.0,Anais,official site (playpark SEA)
+スパイトホーン,89,Spitehorn,0.89,Spithorn,32,0.94,Spithorn,theirs (reviewed/official)
+ボアラーガ,88,Boaraga,0.48,Boaraga,8,0.75,Boaraga,theirs (reviewed/official)
+スターミィ,85,Starmy,0.4,,0,0.0,Starmy,make ours consistent
+パモーラ,84,Pamola,0.71,Pamora,13,0.92,Pamora,theirs (reviewed/official)
+ボマーク,83,Bomark,0.46,,0,0.0,Bomark,make ours consistent
+キングラーガ,82,Kingraaga,0.74,King,34,1.0,King Raga,hand-corrected
+オータミット,80,Oatmit,0.66,,0,0.0,Autummit,CPDD (user approved list)
+モフリーネ,80,Mofrine,0.66,,0,0.0,Downybrinny,official (Lani patch official list = SEA site)
+チルル,78,Chiruru,0.9,Chilul,15,0.73,Chilul,theirs (reviewed/official)
+ビリバー,77,Biriba,0.69,,0,0.0,Biriba,make ours consistent
+ライカウモ,76,Raikaumo,0.68,,0,0.0,Raikaumo,make ours consistent
+ラル,75,Ral,0.92,Ral,8,0.75,Ral,theirs (reviewed/official)
+モーキュン,74,Mokyun,0.68,,0,0.0,Mokyun,make ours consistent
+フィンヴォルフ,74,Finnwolf,0.61,Finwolves,14,0.57,Finwolf,theirs (reviewed lines)
+ティティ,74,Titi,0.89,Titi's Special,5,0.8,Titi,keep (ours consistent)
+ルビッツ,73,Rubitz,0.59,,0,0.0,Lubitz,Lani + torikushiii agree
+フラミー,72,Flamy,0.5,Flammy,7,0.86,Flammy,theirs (reviewed/official)
+プレイヤー,72,Player,0.46,,0,0.0,Player,make ours consistent
+プレゼント,71,,0.0,,1,0.0,,not a name (no pin)
+シンゲツイモ,71,Shingetsu,0.93,,1,0.0,Shingetsu Potato,keep (ours consistent)
+グランザロス,70,Granzaros,0.64,,0,0.0,Granzaros,make ours consistent
+パン,69,Pan,0.45,,0,0.0,,short loanword (no pin)
+モフンガ,69,Mofunga,0.62,Mohunga's,4,0.5,Mohunga,theirs (reviewed lines)
+ワオッキー,69,Wowky,0.68,,0,0.0,Waockey,Lani + torikushiii agree
+ナナチャ,67,Nanacha,0.88,,0,0.0,Nanacha,keep (ours consistent)
+コロコロ,67,Korokoro,0.88,,0,0.0,Korokoro,keep (ours consistent)
+レッチルフ,66,,0.0,Retchilf,7,0.86,Retchilf,theirs (reviewed/official)
+恩恵石,66,Blessing,1.0,,2,0.0,Blessing Stone,keep (ours consistent)
+郭小宝,63,Guo Xiaobao,0.95,,0,0.0,Guo Xiaobao,keep (ours consistent)
+ハルシヨン,62,Hallusion,0.6,,0,0.0,Halcyon,CPDD (user approved list)
+エンカク,62,Enkaku,0.84,Enkaku,9,0.78,Enkaku,theirs (reviewed/official)
+カルマドレイナー,62,Karma,1.0,Karma Drainers,23,0.74,Karma Drainer,hand-corrected
+カラフルパレード団,62,Colorful Parade Troupe,0.9,,1,0.0,Colorful Parade Troupe,keep (ours consistent)
+ロースランサ,61,,0.0,Lors Lains,12,1.0,Lors Lains,theirs (reviewed/official)
+エレキカッター,61,Eleki,1.0,,0,0.0,Elecutter,CPDD (user approved list)
+マスティーバ,61,Mastiva,0.57,Mustiva,4,1.0,Mustiva,theirs (reviewed lines)
+ハルシィ,61,Halsy,0.66,,0,0.0,Harcy,CPDD (user approved list)
+アヴァリアン,60,Avalian,0.43,,1,0.0,Avalian,make ours consistent
+マスター,59,Master,0.61,,0,0.0,Master,make ours consistent
+ナイトフォール,58,Nightfall,0.59,,1,0.0,Vespervamp,official (Lani patch official list = SEA site)
+ポポティ,58,Popoti,0.62,,0,0.0,Popoty,Lani + torikushiii agree
+ブルーシィグナ,58,Blue,1.0,,0,0.0,Blue Signa,keep (ours consistent)
+ブラウディ,58,Brawdy,0.59,,0,0.0,Blaudie,CPDD (user approved list)
+ニャアホ,56,Nyaaho's,0.54,,0,0.0,Nyaaho,make ours consistent
+クローネック,55,Kroneck's,0.33,Kronek,3,1.0,Kronek,theirs (reviewed lines)
+ティナナ,55,Tinana,0.84,Tinana,12,1.0,Tinana,theirs (reviewed/official)
+アルマロ,54,Almaro's,0.5,Almaro,3,1.0,Almaro,make ours consistent
+セレーシャ,54,Selesha,0.59,,0,0.0,Seresha,Lani + torikushiii agree
+星脈ノード,54,Starvein Node,0.87,,0,0.0,Starvein Node,keep (ours consistent)
+ユースベリー,54,Youth,0.63,Youth,7,1.0,Youth Berry,hand-corrected
+カラベッコ,53,Karabekko,0.58,,0,0.0,Carabecco,Lani + torikushiii agree
+ピーチィ,53,Peachy's,0.55,Peachy,3,1.0,Peachy,make ours consistent
+フログレーミ,53,,0.0,,0,0.0,,needs a decision
+メロウミー,52,Mellowmy,0.63,,0,0.0,Mellowmee,CPDD (user approved list)
+メーフィ,52,Mefy,0.58,,0,0.0,Mefy,make ours consistent
+チシキ,52,Chishiki,0.88,,2,0.0,Chishiki,keep (ours consistent)
+シュネルフ,52,Shunelf's,0.56,,2,0.0,Schnelf,Lani + torikushiii agree
+レオバーンド,51,Leoburn's,0.53,,0,0.0,Leoburn,make ours consistent
+メテオール,51,Meteor,0.65,,0,0.0,Staray,official site (playpark SEA)
+ティーガ,50,Teega,0.56,,0,0.0,Teega,make ours consistent
+タウリック,50,Tauric's,0.48,Taurick,3,1.0,Taurick,theirs (reviewed lines)
+ポポクッキー,49,Popo,0.98,Cookies,3,1.0,Popo Cookie,keep (ours consistent)
+カーク,49,Kirk,0.84,Kirk,10,0.9,Kirk,theirs (reviewed/official)
+フレイムラーガ,49,Flame,0.59,,0,0.0,Flameraga,CPDD (user approved list)
+源千代,48,Minamoto,1.0,,0,0.0,Minamoto Chiyo,keep (ours consistent)
+ポニーロ,48,Poniro's,0.46,,0,0.0,Poniro,make ours consistent
+スキャーク,48,Skyark's,0.54,,0,0.0,Squeak,CPDD (user approved list)
+ツリィフ,48,Tsurifu's,0.38,,1,0.0,Tsurifu,make ours consistent
+観光客,47,Tourist,0.34,,0,0.0,Tourist,make ours consistent
+ファウンディ,47,Faundi's,0.47,,0,0.0,Foundie,Lani + torikushiii agree
+ガドリ,47,Gadri's,0.43,,2,0.0,Gadori,theirs (reviewed lines)
+カメレウス,46,Chameleus,0.33,,0,0.0,Chameleus,make ours consistent
+ハーチャ,46,Hacha's,0.46,,0,0.0,Harcha,Lani + torikushiii agree
+アヴィーナ,45,Aveena,0.87,,0,0.0,Aveena,keep (ours consistent)
+ブルル,45,Bururu's,0.47,,2,0.0,Bururu,make ours consistent
+ギガンシャウラ,45,Giganshaura,0.69,,0,0.0,Giganshaura,make ours consistent
+ハイディ,45,Heidi's,0.56,,0,0.0,Heidi,make ours consistent
+エヴァーガーデン,44,Evergarden,0.98,Garden of Evergreen,12,1.0,Garden of Evergreen,theirs (reviewed/official)
+迷跡の森,43,Lost,0.88,,0,0.0,Lost Forest,keep (ours consistent)
+ロック,43,Kibo,0.35,,0,0.0,,"ambiguous (Rock/Lock), no pin"
+グレナード,43,Grenard,0.3,,0,0.0,Grenard,make ours consistent
+ヘヴィーロ,43,Heviro's,0.47,,0,0.0,Heviro,make ours consistent
+カラバード,42,Raise,0.31,,0,0.0,Calabard,CPDD (user approved list)
+グラゴ,42,Grago,0.64,,0,0.0,Grago,make ours consistent
+密猟者,42,,0.0,,1,0.0,,not a name (no pin)
+メーウルフ,42,Meuolf's,0.43,,0,0.0,Meowolf,CPDD (user approved list)
+ルマ,42,Luma,0.88,,1,0.0,,short loanword (no pin)
+スカーレック,42,Skarreck's,0.43,,0,0.0,Scareck,CPDD (user approved list)
+グルマンク,41,Gurumanku's,0.37,,0,0.0,Gourmank,Lani + torikushiii agree
+ガイド,41,Guide,0.37,you,3,0.67,,make ours consistent
+元素祭壇,41,Elemental,0.98,,0,0.0,Elemental Altar,keep (ours consistent)
+メイルジャーク,41,,0.0,,0,0.0,,needs a decision
+霧隠れの森,41,Mistveil Forest,0.76,,1,0.0,Mist-Veiled Forest,theirs (reviewed lines)
+ゴンドーロ,41,Gondoro,0.85,,0,0.0,Gondoro,keep (ours consistent)
+ニィバット,40,Niibat's,0.5,,0,0.0,Niibat,make ours consistent
+モーニャ,40,Monya's,0.55,,0,0.0,Monya,make ours consistent
+グリファ,40,Grifa's,0.53,,0,0.0,Grypha,CPDD (user approved list)
+アズドラーン,40,Azdran,0.33,,0,0.0,Azdran,make ours consistent
+グレイニー,40,Grainy's,0.47,,0,0.0,Grainy,make ours consistent
+チェシャバット,39,Cheshabat's,0.36,,0,0.0,Cheshabat,make ours consistent
+ホーミィ,39,Homie's,0.49,,0,0.0,Homie,make ours consistent
+ネビュリオン,39,Nebulion,0.59,,0,0.0,Nebulion,make ours consistent
+タイダレスト,38,Tidalest,0.61,,0,0.0,Tidalest,make ours consistent
+ウミィ,38,Umi,0.84,,2,0.0,Umi,make ours consistent
+パリリ,37,Pariri,0.7,,0,0.0,Pariri,make ours consistent
+ペニー,37,Penny,0.78,,0,0.0,Penny,make ours consistent
+リビー,37,Libby,1.0,,2,0.0,Libby,keep (ours consistent)
+星輝鉱,37,Starshine Ore,0.95,,0,0.0,Starshine Ore,keep (ours consistent)
+薄金鬼,37,Oni's,0.7,,0,0.0,Pale Gold Oni,make ours consistent
+サピッツ,37,Sapitz's,0.59,,0,0.0,Sapitz,make ours consistent
+ツーモ,37,Tsumo's,0.59,,0,0.0,Tsumo,make ours consistent
+イグニープ,36,Ignip's,0.61,,1,0.0,Igneep,CPDD (user approved list)
+ポリー,36,Polly,0.89,,0,0.0,Polly,keep (ours consistent)
+レイジャーク,36,Reijark's,0.5,,0,0.0,Reijark,make ours consistent
+ウィンデル,36,Windel's,0.56,,0,0.0,Windel,make ours consistent
+ホークル,35,Hawkle's,0.37,,0,0.0,Hawkle,make ours consistent
+ガルティガー,35,Gartiger's,0.63,,0,0.0,Galtigar,Lani + torikushiii agree
+サラマンド,35,Salamand's,0.63,,1,0.0,Salamand,make ours consistent
+フラーメ,35,Flamme's,0.63,,0,0.0,Flamme,make ours consistent
+バッティ,35,Batti's,0.6,,0,0.0,Batty,Lani + torikushiii agree
+メーフォン,35,Mehfon,0.34,,0,0.0,Meophon,CPDD (user approved list)
+マグマロス,35,Magmaros's,0.46,,0,0.0,Magmaros,make ours consistent
+フーモ,34,Fumo's,0.35,,0,0.0,Fumo,make ours consistent
+スタンシア,34,Stancia,0.82,Stancia,6,1.0,Stancia,theirs (reviewed/official)
+フェデリカ,34,Federica,0.94,,0,0.0,Federica,keep (ours consistent)
+ロミミ,34,Romimi,0.76,,0,0.0,Romimi,make ours consistent
+ピアッド,34,Piad's,0.62,,0,0.0,Piad,make ours consistent
+フラムール,34,Flamour,0.74,Flamur,6,1.0,Flamur,theirs (reviewed/official)
+ララッポ,34,Larrapo's,0.41,,0,0.0,Larappo,Lani + torikushiii agree
+ニャバット,33,Nyabat's,0.55,,0,0.0,Titterbat,fan wiki (user pick)
+キンサカボチャ,33,Kinsa Pumpkin,0.97,,0,0.0,Kinsa Pumpkin,keep (ours consistent)
+メラリード,33,Melareed's,0.36,,0,0.0,Melareed,make ours consistent
+エレキリー,33,Eleki,0.39,,0,0.0,Elekiry,fixed: was a mined fragment/truncation (theirs spelling)
+ブレイオス,33,Braios's,0.61,,0,0.0,Braios,make ours consistent
+フィーロック,33,Fielock's,0.55,,0,0.0,Feelock,Lani + torikushiii agree
+スノボウ,33,Snowbow,0.58,,0,0.0,Snowbow,make ours consistent
+ミミック,33,Mimic's,0.67,,0,0.0,Mimic,make ours consistent
+キラミィ,33,Kiramy's,0.73,,0,0.0,Kiramy,make ours consistent
+キクギ,33,Kikugi's,0.7,,1,0.0,Kikugi,make ours consistent
+ウィングリフ,33,Wingrif's,0.55,,0,0.0,Wingriff,make ours consistent
+グレイターグ,33,Greitarg's,0.45,,0,0.0,Greaterg,CPDD (user approved list)
+チョノコ,33,Chonoko,0.61,,0,0.0,Chonoko,make ours consistent
+モモ,33,Momo,0.91,Momo,4,1.0,,short loanword (no pin)
+ライト,32,Light,0.94,Light,4,1.0,Light,keep (ours consistent)
+シェディーバ,32,Raise,0.41,,0,0.0,Shediva,make ours consistent
+アイロ,32,Airo's,0.69,,0,0.0,Airo,make ours consistent
+ホワッポ,32,Whappo,0.59,,0,0.0,Howapo,CPDD (user approved list)
+リンディ,32,Lindy's,0.72,,0,0.0,Lindy,make ours consistent
+チョフコ,31,Chofko's,0.45,,0,0.0,Chofuko,Lani + torikushiii agree
+フィアラーガ,31,Fialarga's,0.61,,0,0.0,Fiaraga,Lani + torikushiii agree
+ファイエル,31,Faiyel's,0.42,,0,0.0,Fiyel,CPDD (user approved list)
+ララティ,31,Larrati's,0.39,,0,0.0,Laratty,CPDD (user approved list)
+ハルウ,31,Haruu's,0.35,,0,0.0,Haru,CPDD (user approved list)
+フラテール,31,Fratelle's,0.58,,0,0.0,Flater,Lani + torikushiii agree
+レインエル,31,Rainel's,0.61,,0,0.0,Rainel,make ours consistent
+ウーチ,31,Uchi,0.94,Uchi,13,0.92,Uchi,theirs (reviewed/official)
+ザンク,31,Zank,0.97,Zank,15,1.0,Zank,theirs (reviewed/official)
+トリマンダ,31,Trimanda,0.52,,0,0.0,Trimanda,make ours consistent
+採集設備,31,Gathering,0.81,,0,0.0,,make ours consistent
+ラディーバ,31,Radiba's,0.32,,0,0.0,Ladeeva,CPDD (user approved list)
+シャドウブレイズ,31,Shadow Blaze,0.9,,1,0.0,Shadow Blaze,keep (ours consistent)
+ピョンルー,31,Pyonru's,0.45,,0,0.0,Pyonru,make ours consistent
+ウェイバー,31,,0.0,,0,0.0,,needs a decision
+フレイモ,30,Freimo's,0.67,,0,0.0,Freimo,make ours consistent
+フォローグ,30,Forog's,0.57,,0,0.0,Followg,CPDD (user approved list)
+ウッダ,30,Udda's,0.63,,0,0.0,Udda,make ours consistent
+ラズリン,30,Razlin's,0.6,,0,0.0,Lazrin,CPDD (user approved list)
+ラファウ,30,Rafau's,0.7,,0,0.0,Rafau,make ours consistent
+クックルク,30,Cookluck's,0.33,,0,0.0,Cookluck,make ours consistent
+ランプブラック,29,Lampblack,0.93,,0,0.0,Lampblack,keep (ours consistent)
+スイミツカ,29,Suimitsuka,1.0,,0,0.0,Suimitsuka,keep (ours consistent)
+ピカリン,29,Pikarin's,0.83,,0,0.0,Pikarin,make ours consistent
+ソフィア,29,Sophia,1.0,,0,0.0,Sophia,keep (ours consistent)
+ニィトール,29,Niitooru's,0.66,,0,0.0,Nithor,CPDD (user approved list)
+クリムゾル,29,Crimson's,0.66,,0,0.0,Crimzol,CPDD (user approved list)
+シードロ,29,Seedro's,0.38,,0,0.0,Seedro,make ours consistent
+ドロゲコ,29,Dorogeko's,0.69,,0,0.0,Dorogeko,make ours consistent
+ドラフィ,29,Drafi's,0.72,,0,0.0,Draffy,CPDD (user approved list)
+都市国家フリス,29,City-State of Frith,0.93,,0,0.0,Fleece City,official (Lani patch official list = SEA site)
+ライドン,29,Raidon's,0.41,,0,0.0,Rydon,Lani + torikushiii agree
+カエア,28,Kaea's,0.68,,0,0.0,Kaea,make ours consistent
+メルッポ,28,Mellpo's,0.64,,0,0.0,Merppo,CPDD (user approved list)
+ニートミット,28,Neatmit's,0.68,,0,0.0,Neetmit,Lani + torikushiii agree
+フラウ,28,Frau's,0.61,,0,0.0,Frau,make ours consistent
+クック,28,Cook's,0.68,,0,0.0,Cook,standalone (English-word name)
+リーモ,28,Limo's,0.68,,0,0.0,Leemo,CPDD (user approved list)
+サンディ,28,Sandy's,0.61,,0,0.0,Sandy,make ours consistent
+フィドロ,28,Fidro's,0.79,,0,0.0,Fidro,make ours consistent
+フォーリー,28,Folly's,0.71,,0,0.0,Folly,make ours consistent
+青華郷,28,Qinghua Township,0.89,,0,0.0,Qinghua Township,keep (ours consistent)
+ウィンディ,28,Windy's,0.64,,0,0.0,Windy,make ours consistent
+ホーミーロウ,28,Hommyrow's,0.36,,0,0.0,Homylou,CPDD (user approved list)
+イエローダ,28,Yellowda's,0.79,,0,0.0,Yellowda,make ours consistent
+イグネスト,28,Ignest's,0.43,,0,0.0,Ignest,make ours consistent
+コボルターグ,27,Koboltarg's,0.37,,0,0.0,Coboltarg,CPDD (user approved list)
+ジェイディオン,27,Jaidion's,0.78,,0,0.0,Jaidion,make ours consistent
+ソール,27,Sol,0.89,Sol,5,1.0,Sol,theirs (reviewed/official)
+アイシエル,27,Aishiel's,0.41,,0,0.0,Iciel,Lani + torikushiii agree
+ロッコロ,27,Rokkoro's,0.74,,0,0.0,Rockoro,CPDD (user approved list)
+キノカ,27,Kinoka's,0.52,,0,0.0,Kinoka,make ours consistent
+フィアール,27,Fiaru's,0.44,,0,0.0,Fiarl,Lani + torikushiii agree
+ウッデル,27,Wuddel's,0.63,,0,0.0,Wuddel,make ours consistent
+ドラグブレイズ,27,Dragblaze's,0.52,,0,0.0,Dragblaze,make ours consistent
+ウッディ,27,Woody's,0.85,,0,0.0,Woody,standalone (English-word name)
+ルルネフィ,27,Ruruneffi's,0.56,,0,0.0,Lulunefi,CPDD (user approved list)
+サピーラス,27,Sapyras's,0.63,,0,0.0,Sapirus,Lani + torikushiii agree
+チーキィ,27,Cheeky's,0.78,,0,0.0,Cheeky,make ours consistent
+レイニィ,27,Rainy's,0.81,,0,0.0,Rainy,make ours consistent
+アイシィ,27,Aishy's,0.67,,0,0.0,Icy,Lani + torikushiii agree
+スピークル,26,Speekle's,0.69,,0,0.0,Speekle,make ours consistent
+スクレイン,26,Skrein,0.42,,0,0.0,Skrein,make ours consistent
+エリーナ,26,Elina,0.96,,0,0.0,Elina,keep (ours consistent)
+ネコヒゲ草,26,Grass,0.81,,0,0.0,Catwhisker Grass,make ours consistent
+ブロン,26,Bron's,0.77,,0,0.0,Bron,make ours consistent
+ターシャ,26,Tasha,0.88,,0,0.0,Tasha,keep (ours consistent)
+シーロック,26,Shelock's,0.58,,0,0.0,Sealock,Lani + torikushiii agree
+スウィーガ,26,Sweega's,0.81,,0,0.0,Sweega,make ours consistent
+小黒小白,26,Kokuro Shiro's,0.69,,0,0.0,Xiao Hei and Xiao Bai,CPDD (user approved list)
+ルビートル,26,Rubitle's,0.73,,0,0.0,Lubittle,CPDD (user approved list)
+ベルベット,26,Velvet's,0.81,,1,0.0,Velvet,make ours consistent
+センザロ,26,Senzaro's,0.5,,0,0.0,Senzaro,make ours consistent
+フィフィ,26,Fifi's,0.85,,0,0.0,Fifi,keep (ours consistent)
+ツルネフィ,26,Tsurunefi's,0.77,,0,0.0,Tsurunefi,make ours consistent
+ブローモル,25,Bromol's,0.36,,0,0.0,Bromol,make ours consistent
+マンドラゴン,25,Mandragora,0.52,,0,0.0,Mandragon,Lani + torikushiii agree
+イエローアルビ,25,Yellowalbi's,0.72,,0,0.0,Yellow Albi,Lani + torikushiii agree
+フリィフ,25,Frif's,0.6,,0,0.0,Friff,CPDD (user approved list)
+フルネフィ,24,Furunefi's,0.46,,0,0.0,Fullnefi,CPDD (user approved list)
+アザレイ,24,Azalei's,0.46,,0,0.0,Azalei,make ours consistent
+フルーフォウス,24,Floofos's,0.33,,0,0.0,Froofous,CPDD (user approved list)
+チーコ,24,Chiko's,0.79,,0,0.0,Chiko,make ours consistent
+獄鬼面,24,Gokimen's,0.46,,0,0.0,Fiend Mask,CPDD (user approved list)
+ツイーチ,24,Tweechie's,0.46,,0,0.0,Tweech,Lani + torikushiii agree
+リュドミラ,24,Lyudmila,0.83,,0,0.0,Lyudmila,make ours consistent
+フローゼスト,24,Floshest's,0.46,,0,0.0,Frozest,Lani + torikushiii agree
+笑般若,24,Warai Hannya's,0.58,,0,0.0,Laughing Hannya,CPDD (user approved list)
+ロジニア連邦,24,Federation,0.92,,1,0.0,Roginia Federation,keep (ours consistent)
+フライリー,24,Raise,0.54,,0,0.0,Flyly,fixed: was a mined fragment/truncation (theirs spelling)
+レイドス,24,Raidos's,0.75,,0,0.0,Raidos,make ours consistent
+ラニ,24,Rani,0.88,,1,0.0,,short loanword (no pin)
+フィアーク,24,Fiaak's,0.75,,0,0.0,Fiark,CPDD (user approved list)
+シャルビット,24,Shalbit's,0.46,,0,0.0,Shalbit,make ours consistent
+イースガル,24,Isgal's,0.75,,0,0.0,Isgal,make ours consistent
+ボールモウ,23,Ballmow's,0.52,,0,0.0,Ballmow,make ours consistent
+ヴォルテスト,23,Voltest's,0.78,,0,0.0,Voltest,make ours consistent
+黒白無安,23,Kokuhakuan's,0.57,,0,0.0,Black-and-White Muan,CPDD (user approved list)
+大狼ウル,23,Great Wolf Uru's,0.91,,0,0.0,Great Wolf Uru,keep (ours consistent)
+ルリィフ,23,Rurif's,0.83,,0,0.0,Rurif,make ours consistent
+バインデスト,23,Bindest's,0.83,,0,0.0,Bindest,make ours consistent
+ローザ,23,Rosa,0.7,,0,0.0,Rosa,make ours consistent
+憤怨坊,23,Fungonbō's,0.78,,0,0.0,Resentment Imp,CPDD (user approved list)
+バレット,23,Bullet,0.96,,0,0.0,Bullet,keep (ours consistent)
+大白大黒,23,Daibai Daikoku's,0.78,,0,0.0,Dabai Dahei,CPDD (user approved list)
+ラザドゥーナ,23,Razaduna,0.48,,0,0.0,Lazadoona,Lani + torikushiii agree
+ドラフォルグ,23,Dorafolg's,0.35,,0,0.0,Draforg,Lani + torikushiii agree
+テンペスト,23,Tempest's,0.52,,0,0.0,Tempest,make ours consistent
+グリフォン,23,Gryphon's,0.39,,0,0.0,Gryphon,make ours consistent
+月光麻,22,Moonlight,0.91,,0,0.0,Moonlight Hemp,keep (ours consistent)
+シュラーク,22,Shuraak's,0.5,,0,0.0,Schlack,CPDD (user approved list)
+リッチモモ,22,Rich,1.0,,1,0.0,Rich Momo,Lani + torikushiii agree
+クモノワタ,22,Cotton,0.77,,1,0.0,Kumonowata,make ours consistent
+クックル,22,Cookle's,0.73,,0,0.0,Cookle,Lani + torikushiii agree
+スノウミー,22,Snowmy's,0.59,,0,0.0,Snowmy,make ours consistent
+サンデル,22,Sandel's,0.82,,0,0.0,Sandel,make ours consistent
+ポポ,22,Popo,0.73,,0,0.0,,short loanword (no pin)
+エインズ,22,Ainz,0.91,,0,0.0,Ainz,keep (ours consistent)
+片塵石,22,Duststone,1.0,,0,0.0,Dust Stone,CPDD (user approved list)
+フェザーリーフ,22,Featherleaf,0.82,Featherleaf,6,1.0,Featherleaf,theirs (reviewed/official)
+大教官,21,Grand Instructor,0.81,,1,0.0,Grand Instructor,make ours consistent
+シーリリィ,21,Sea Lily,0.71,,0,0.0,Sea Lily,make ours consistent
+風銅鉱,21,Wind Copper Ore,0.9,,0,0.0,Wind Copper Ore,keep (ours consistent)
+レックス,21,Rex,0.86,,0,0.0,Rex,keep (ours consistent)
+壬陽関,20,Renyang Pass,0.5,,0,0.0,Renyang Pass,make ours consistent
+ザッハ,20,Elder Zaha,0.85,Elder Zaha,6,0.83,Zaha,fixed: was a mined fragment/truncation (theirs spelling)
+フィル,19,Phil,0.89,,0,0.0,Phil,keep (ours consistent)
+クエンティン,19,Quentin,0.89,,0,0.0,Quentin,keep (ours consistent)
+シークリッド,19,Sigrid,0.84,Seaclid,6,0.83,Seaclid,theirs (reviewed/official)
+ベリー,19,,0.0,berry juice,6,0.33,,not a name (no pin)
+カイキンギョ,19,Kaikingyo,0.42,,0,0.0,Kaikingyo,make ours consistent
+シャイン,18,Shine,0.94,,1,0.0,Shine,keep (ours consistent)
+ムーンベリー,18,Moonberry,0.56,,0,0.0,Moonberry,make ours consistent
+掲示板,18,Bulletin Board,0.89,,0,0.0,Bulletin Board,keep (ours consistent)
+ウォルフ,18,Wolf,1.0,,0,0.0,Wolf,keep (ours consistent)
+エリート,17,Elite,0.88,,0,0.0,Elite,keep (ours consistent)
+風導の森,17,Forest,1.0,,1,0.0,Windguide Forest,CPDD (user approved list)
+ハーベストバレー,17,Harvest Valley,0.94,,0,0.0,Harvest Valley,keep (ours consistent)
+ジルス,17,Jils,1.0,,0,0.0,Jils,keep (ours consistent)
+ミステルフ,16,Mistelf,0.62,,0,0.0,Mistelf,make ours consistent
+エキスパート,16,Expert,1.0,,0,0.0,Expert,keep (ours consistent)
+ペガサスノヴァ,16,Pegasus Nova,0.94,,0,0.0,Pegasus Nova,keep (ours consistent)
+マムベリー,16,,0.0,Mumberries,7,0.71,Mumberry,hand-corrected
+ジュリリ,16,Julili,0.94,,1,0.0,Julili,keep (ours consistent)
+メイメイ,15,Meimei,0.87,,0,0.0,Meimei,keep (ours consistent)
+リサ,15,Lisa,0.8,,0,0.0,,short loanword (no pin)
+キアラ,15,Kiara,0.93,,0,0.0,Kiara,keep (ours consistent)
+ルーキー,14,Rookie,1.0,,0,0.0,Rookie,keep (ours consistent)
+キリ,14,Kiri,0.43,Kiri,3,0.67,,short loanword (no pin)
+ルル,14,Lulu,0.93,,1,0.0,,short loanword (no pin)
+ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mishroom,Lani + torikushiii agree
+ポカポカポトフ,14,Pot-au-Feu,1.0,,0,0.0,Warm Pot-au-Feu,keep (ours consistent)
+イザベル,14,Isabel,0.86,,0,0.0,Isabel,keep (ours consistent)
+レイナ,14,Reina,1.0,,0,0.0,Reina,keep (ours consistent)
+ロスク,13,Rosk,1.0,,1,0.0,Rosk,keep (ours consistent)
+アエルータ,13,Aeruta,0.69,,0,0.0,Aeruta,make ours consistent
+キボファイトセンター,13,Kibo Fight Center,0.92,,0,0.0,Kibo Fight Center,keep (ours consistent)
+コリン,13,Corin,1.0,,0,0.0,Corin,keep (ours consistent)
+サトゥル,13,Satur,0.92,Saturn,3,1.0,Saturn,theirs (reviewed lines)
+レジェンド,13,Legend,0.54,,0,0.0,Legend,make ours consistent
+ルタ,13,Luta,0.85,,2,0.0,Ruta,theirs (reviewed lines)
+ポーヤ,13,Poya,0.92,,2,0.0,Poya,keep (ours consistent)
+望郷沢,13,Marsh,0.92,,0,0.0,Homesong Marsh,CPDD (user approved list)
+ラリン,12,Rarin,0.83,,0,0.0,Rarin,make ours consistent
+クレア,12,Claire,0.75,,0,0.0,Claire,standalone (English-word name)
+ウィスパーリーフ,12,Whisperleaf,1.0,Whisper Leaf,3,1.0,Whisper Leaf,theirs (reviewed lines)
+はじめての芽吹の谷,12,First Time,0.75,,0,0.0,First Time,make ours consistent
+ブセラ,11,Busela,1.0,,0,0.0,Busela,keep (ours consistent)
+リオ,11,Rio,1.0,,0,0.0,,short loanword (no pin)
+ジョイ,11,Joy,1.0,,0,0.0,Joy,keep (ours consistent)
+フレイム,11,Flame,1.0,,0,0.0,Flame,keep (ours consistent)
+マーカー,11,,0.0,,0,0.0,,not a name (no pin)
+園芸展,11,gardening exhibition,0.64,,0,0.0,gardening exhibition,make ours consistent
+レーブ,11,Rave,0.82,,0,0.0,Lebe,official (Lani patch official list = SEA site)
+冒険家,10,Adventurer,0.3,,2,0.0,Adventurer,make ours consistent
+オージー,10,Augie,0.9,,0,0.0,Augie,standalone (English-word name)
+ダロマグラス,10,Daroma Grass,1.0,,0,0.0,Daroma Grass,keep (ours consistent)
+フロストカヤ,10,Frost,0.9,,0,0.0,Frostkaya,Lani + torikushiii agree
+タカ豆,10,Taka,0.3,Hawk Beans,3,1.0,Hawk Bean,theirs (reviewed lines)
+ロンク,10,Ronk,1.0,,1,0.0,Ronk,keep (ours consistent)
+ダンハレイ,10,Danharei,0.4,Danha Rei,5,1.0,Danha Rei,theirs (reviewed/official)
+ウィンベル,10,Wimbel,0.8,,0,0.0,Wimbel,make ours consistent
+ルイーザ,10,Louisa,0.9,,0,0.0,Louisa,keep (ours consistent)
+チッチ,10,Chichi's Mother,0.5,,1,0.0,Chichi,fixed: was a mined fragment/truncation (theirs spelling)
+ノワルタケ,10,Nowarutake,0.4,,1,0.0,Nowarutake,make ours consistent
+マッシマ,10,Mashima,1.0,,1,0.0,Mashima,keep (ours consistent)
+ペコ,10,Peko,0.6,,1,0.0,,short loanword (no pin)
+採石場,9,Quarry,1.0,,0,0.0,Quarry,keep (ours consistent)
+アクリ,9,Acri,1.0,,1,0.0,Acri,keep (ours consistent)
+ヨウガ,9,Youga,1.0,,0,0.0,Youga,keep (ours consistent)
+グーグ,9,Gug,1.0,,0,0.0,Gug,keep (ours consistent)
+キャラクエスト,9,Clear,1.0,,0,0.0,Character Quest,keep (ours consistent)
+サンディア,9,Sandia,0.67,,0,0.0,Sandia,make ours consistent
+カニア,9,Kania,0.89,Kania,4,1.0,Kania,keep (ours consistent)
+オリヴァー,9,Oliver,1.0,,0,0.0,Oliver,keep (ours consistent)
+アルブタケ,9,Mushroom,0.67,,0,0.0,Albutake,make ours consistent
+マルティナ,8,Martina,1.0,,0,0.0,Martina,keep (ours consistent)
+ポール,8,Paul,1.0,,0,0.0,Paul,keep (ours consistent)
+エリアクエスト,8,Area Quests,0.75,,0,0.0,Area Quests,make ours consistent
+禍津丸,8,Magatsumaru,0.88,,0,0.0,Magatsumaru,keep (ours consistent)
+鏡鉄鉱,8,Mirror Iron Ore,0.75,,0,0.0,Mirror Iron Ore,make ours consistent
+金精鉱,8,spirit ore,0.38,,0,0.0,spirit ore,make ours consistent
+堅岩石,8,Hardstone,0.62,,0,0.0,Firm Rock,CPDD (user approved list)
+ゴールドロップ,8,,0.0,,0,0.0,Goldrop,CPDD (user approved list)
+ゾーエ,8,Zoey,1.0,,0,0.0,Zoey,keep (ours consistent)
+ブルーヴィン,8,Blue Vin,0.38,,0,0.0,Blue Vin,make ours consistent
+ダフネ,8,Daphne,1.0,,1,0.0,Daphne,keep (ours consistent)
+ケリー,8,Kelly,0.88,,0,0.0,Kelly,keep (ours consistent)
+リンカ,7,Linka,1.0,,2,0.0,Linka,keep (ours consistent)
+ノーマ,7,Norma,0.57,,0,0.0,Norma,make ours consistent
+蘭将軍,7,General Lan,1.0,,0,0.0,General Lan,keep (ours consistent)
+採集小屋,7,Gathering Hut,0.86,,0,0.0,Gathering Hut,keep (ours consistent)
+エンリコ,7,Enrico,1.0,,0,0.0,Enrico,keep (ours consistent)
+エミリー,7,Emily,0.71,,0,0.0,Emily,make ours consistent
+キャバードキング,7,King,1.0,,0,0.0,Cabbird King,keep (ours consistent)
+グリッド,7,puzzle grid,0.71,,0,0.0,puzzle grid,make ours consistent
+チィル,7,Chiiro,0.43,,0,0.0,Chiiro,make ours consistent
+フィミー,7,Fimi,1.0,,0,0.0,Fimi,keep (ours consistent)
+フランシスコ,7,Francisco,0.71,,0,0.0,Francisco,make ours consistent
+ヤアル,7,Yarl,1.0,,0,0.0,Yarl,keep (ours consistent)
+マチルダ,7,Matilda,1.0,,0,0.0,Matilda,keep (ours consistent)
+アウラルベリー,7,Berry,0.86,,0,0.0,Auralberry,CPDD (user approved list)
+レニー,7,Lani,0.71,,1,0.0,Lani,make ours consistent
+マダラキノコ,7,Mushroom,0.86,,0,0.0,Mottled Mushroom,keep (ours consistent)
+カドゥリア,7,Kaduria,0.57,,0,0.0,Kaduria,make ours consistent
+レジェラ,7,Regera,1.0,,1,0.0,Regera,keep (ours consistent)
+懐中時計,7,pocket watch,0.43,,0,0.0,pocket watch,make ours consistent
+レイル,7,Rail,0.86,,0,0.0,Rail,keep (ours consistent)
+ゾーラ,7,Zora,0.71,,0,0.0,Zora,make ours consistent
+ディレッタ,7,Diletta,1.0,,0,0.0,Diletta,keep (ours consistent)
+ドンドン,6,it with,0.33,,0,0.0,,make ours consistent
+ダルク,6,Dulks,0.33,,0,0.0,Dalc,Lani + torikushiii agree
+エーファ,6,Efa,0.83,,0,0.0,Efa,make ours consistent
+セリンディ,6,Serindi,1.0,,1,0.0,Serindi,keep (ours consistent)
+閃錫鉱,6,Flash Tin Ore,0.67,,0,0.0,Flash Tin Ore,make ours consistent
+偽仙狐,6,who severed,0.33,,0,0.0,who severed,make ours consistent
+レオン,6,Leon,0.83,,0,0.0,Leon,make ours consistent
+ミドゥ,6,Midu,0.83,,0,0.0,Midu,make ours consistent
+ノオミ,6,Noomi,1.0,,1,0.0,Noomi,keep (ours consistent)
+伐木場,6,Logging Camp,0.83,,0,0.0,Logging Camp,make ours consistent
+ワープポイント,6,Warp,1.0,,0,0.0,Warp Point,keep (ours consistent)
+マウロ,6,Mauro,0.83,,0,0.0,Mauro,make ours consistent
+閃硝鉱,6,Ore,0.67,,0,0.0,Flash Nitrate Ore,CPDD (user approved list)
+幽岐島,5,Yuki Island,0.8,,0,0.0,Yuki Island,make ours consistent
+モール,5,Mole,1.0,,1,0.0,Mole,keep (ours consistent)
+サララ,5,Sarara,1.0,,0,0.0,Sarara,keep (ours consistent)
+ネール,5,Neil,0.8,,0,0.0,Neil,make ours consistent
+サルラ,5,Grandpa Sarura,0.8,,0,0.0,Sarula,fixed: was a mined fragment/truncation (theirs spelling)
+オルゴール,5,music box,0.6,,0,0.0,Music Box,standalone (English-word name)
+ゴルド,5,Gordo,0.8,,0,0.0,Gordo,make ours consistent
+タンタロマ,5,Tantaro-ma,0.6,,2,0.0,Tantaloma,theirs (reviewed lines)
+ウォリック,5,Warwick,1.0,,0,0.0,Warwick,keep (ours consistent)
+パルカ,5,Parca,0.4,,0,0.0,Parca,make ours consistent
+カルホーン,5,Calhorn,0.8,,1,0.0,Calhorn,make ours consistent
+落ち葉の山,5,pile of,1.0,,0,0.0,Pile of Fallen Leaves,keep (ours consistent)
+巨岩,5,waves her,0.4,,0,0.0,,make ours consistent
+ライル,5,name written,0.6,,0,0.0,Lyle,make ours consistent
+ラニー,5,Lani,1.0,,1,0.0,Lani,keep (ours consistent)
+小玉,,,,,,,Xiaoyu,official (other patch notes)
+フリス,,,,,,,Fleece,user pick
+ユニ,,,,,,,Uni,ours majority
+竜人,,,,,,,Dragonkin,theirs (reviewed)
+聖樹の楔,,,,,,,Sacred Tree Wedge,theirs (reviewed lines)
+ベタベタ弾,,,,,,,Sticky Shot,theirs (reviewed lines)
+ウッドエルフ,,,,,,,Forest Elf,theirs (reviewed lines)
+鷹の連峰,,,,,,,Hawk Range,theirs (reviewed lines)
+影蝕の崖,,,,,,,Shadow Cliff,theirs (reviewed lines)
+封生のルーン,,,,,,,Life-Sealing Rune,theirs (reviewed lines)
+ぷーちゃん,,,,,,,Pu-chan,theirs (reviewed lines)
+ノノ特製豆板醤,,,,,,,Nono's Special Chili Bean Paste,theirs (reviewed lines)
+スーニヤ,,,,,,,Suniya,theirs (reviewed lines)
+カルマーナ,,,,,,,Kalamana,theirs (reviewed lines)
+カルマーナ湖,,,,,,,Lake Kalamana,theirs (reviewed lines)
+シフォン,,,,,,,Chiffon,theirs (reviewed lines)
+フレイザー,,,,,,,Fraser,theirs (reviewed lines)
+ヤルハドーム,,,,,,,Yarha Dome,theirs (reviewed lines)
+ハイガーデン,,,,,,,Highgarden,theirs (reviewed lines)
+クーカ,,,,,,,Kuka,theirs (reviewed lines)
+ウーナ,,,,,,,Una,theirs (reviewed lines)
+ドゥヤ,,,,,,,Duya,theirs (reviewed lines)
+厄位,,,,,,,Curse Class,theirs (reviewed lines)
+天道の塔,,,,,,,Tower of the Heavenly Path,theirs (reviewed lines)
+角曲がりの一族,,,,,,,Curved Horn Clan,theirs (reviewed lines)
+鱗形族,,,,,,,Scale Family,official site (playpark SEA)
+獣形族,,,,,,,Beast Family,official site (playpark SEA)
+翼形族,,,,,,,Feather Family,official site (playpark SEA)
+霧幻の幽境,,,,,,,Mist-Veiled Hollow,official site (playpark SEA)
+星彩,,,,,,,Starlight,"ours (most used), user asked for consistency"
+異彩,,,,,,,Prismatic,"ours (most used), user asked for consistency"
+エーテルゲイザー,,,,,,,Aether Gazer,official (Lani patch official list = SEA site)
+アズールプロミリア,,,,,,,Azur Promilia,official (Lani patch official list = SEA site)
+スターリンクの印,,,,,,,Starlink Mark,Lani + torikushiii agree
+ベルベットの共鳴,,,,,,,Velvet Resonance,Lani + torikushiii agree
+元素の微粒子,,,,,,,Elemental Particles,Lani + torikushiii agree
+先駆者の前哨地,,,,,,,Pioneer's Outpost,Lani + torikushiii agree
+原初の雫,,,,,,,Primordial Drop,Lani + torikushiii agree
+幻彩のステラカード,,,,,,,Phantom Stella Card,Lani + torikushiii agree
+幻彩の霊精,,,,,,,Phantom Spirit,Lani + torikushiii agree
+怨念の息吹,,,,,,,Breath of Resentment,Lani + torikushiii agree
+星の律動,,,,,,,Star Rhythm,Lani + torikushiii agree
+普通のペペ,,,,,,,Ordinary Pepe,Lani + torikushiii agree
+村長の家,,,,,,,Chief's House,Lani + torikushiii agree
+波動の果実,,,,,,,Fruit of Vibration,Lani + torikushiii agree
+源流の地,,,,,,,Headwaters,Lani + torikushiii agree
+皮革の手帳,,,,,,,Leather Notebook,Lani + torikushiii agree
+織物のレシピ,,,,,,,Textile Recipe,Lani + torikushiii agree
+赤蠍針の射手,,,,,,,Red Scorpion Needle Archer,Lani + torikushiii agree
+追憶の糸緒,,,,,,,Thread of Memories,Lani + torikushiii agree
+闇元素の微粒子,,,,,,,Dark Element Particle,Lani + torikushiii agree
+鷹の断崖,,,,,,,Hawk Cliffs,Lani + torikushiii agree
+青華の幼狐,,,,,,,Azure Flower Kit,CPDD (user approved list)
+綺華の霊狐,,,,,,,Elegant Spirit Fox,CPDD (user approved list)
+夢華の九尾,,,,,,,Dream-Bloom Nine-Tails,CPDD (user approved list)
+蒜絨,,,,,,,Garlic Fuzz,CPDD (user approved list)
+ダルクナイト,,,,,,,Dalc Knight,CPDD (user approved list)
+審問の堅壁騎士,,,,,,,Inquisitorial Bulwark Knight,CPDD (user approved list)
+審問の聖裁騎士,,,,,,,Inquisitorial Saint-Verdict Knight,CPDD (user approved list)
+断牙キングラーガ,,,,,,,Broken-Fang King-Raga,CPDD (user approved list)
+赤蠍爪の略奪者,,,,,,,Red Scorpion Claw Plunderer,CPDD (user approved list)
+赤蠍甲の闘士,,,,,,,Red Scorpion Shell Warrior,CPDD (user approved list)
+赤蠍螯の暴徒,,,,,,,Red Scorpion Nipper Thug,CPDD (user approved list)
+無垢な痕跡,,,,,,,Pristine Trace,CPDD (user approved list)
+狩猟ポイント,,,,,,,Hunting Points,CPDD (user approved list)
+ウィンディール,,,,,,,Windire,CPDD (user approved list)
+幽光の鱗,,,,,,,Ghost-Light Scale,CPDD (user approved list)
+鱗殻の果実,,,,,,,Scale Shell Fruit,CPDD (user approved list)
+心得ポイント,,,,,,,Knowledge Points,CPDD (user approved list)
+晦冥の星砂,,,,,,,Dusklight Stardust,CPDD (user approved list)
+秘文の円盤,,,,,,,Esoteric Script Disk,CPDD (user approved list)
+閃耀のステラカード,,,,,,,Resplendent Stella Card,CPDD (user approved list)
+因子の果樹の種,,,,,,,Seed of the Factor Fruit Tree,CPDD (user approved list)
+地元素の微粒子,,,,,,,Earth Elemental Particles,CPDD (user approved list)
+星満の果樹の種,,,,,,,Star-Filled Fruit Tree Seed,CPDD (user approved list)
+源脈の果樹の種,,,,,,,Source Pulse Fruit Tree Seed,CPDD (user approved list)
+空鉄鉱,,,,,,,Ether-Iron Ore,CPDD (user approved list)
+転変の軟殻,,,,,,,Transmutation Soft Shell,CPDD (user approved list)
+ポリーの感謝の手紙,,,,,,,Polly's Thank-You Letter,CPDD (user approved list)
+冷香キャンドル,,,,,,,Cool-Scented Candle,CPDD (user approved list)
+源金の実,,,,,,,Source Gold Fruit,CPDD (user approved list)
+焔光の原石,,,,,,,Flame Light Raw Stone,CPDD (user approved list)
+雷元素の微粒子,,,,,,,Thunder Element Particle,CPDD (user approved list)
+風元素の微粒子,,,,,,,Wind Element Particle,CPDD (user approved list)
+フリスのファイト経験,,,,,,,Fleece Combat Experience,CPDD (user approved list)
+ボス星祝の秘礼・中級,,,,,,,Intermediate Boss Star-Blessing Rite,CPDD (user approved list)
+リーフォの共鳴,,,,,,,Leafho Resonance,CPDD (user approved list)
+完熟の星満の果実,,,,,,,Fully Ripened Star-Filled Fruit,CPDD (user approved list)
+恒光のタマゴ・選択,,,,,,,Constant-Light Egg (Choice),CPDD (user approved list)
+明暗石,,,,,,,Light-Dark Stone,CPDD (user approved list)
+永耀の星辰・煌,,,,,,,Star of Eternal Radiance: Glow,CPDD (user approved list)
+牧畜ポイント,,,,,,,Husbandry Points,CPDD (user approved list)
+百戦錬磨の栄章,,,,,,,Badge of the Seasoned Warrior,CPDD (user approved list)
+蒼火黄鉱,,,,,,,Blue Fire Yellow Ore,CPDD (user approved list)
+蝶変の鏡,,,,,,,Mirror of Metamorphosis,CPDD (user approved list)
+轟雷の王冠,,,,,,,Thunder King Crown,CPDD (user approved list)
+農業ポイント,,,,,,,Farm Points,CPDD (user approved list)
+雷鳴の活木,,,,,,,Thunder-Clap Living Wood,CPDD (user approved list)
+糖啾,,,,,,,Sugarchirp,CPDD (user approved list)
+風障りの山砦,,,,,,,Windbarrier Fortress,CPDD (user approved list)
+風浴び小道,,,,,,,Breezebathed Path,CPDD (user approved list)
+イオーク大風車,,,,,,,Iork Great Windmill,CPDD (user approved list)
+堅岩の隧道,,,,,,,Hardrock Tunnel,CPDD (user approved list)
+幽湾の白き洞,,,,,,,White Cave of Gloom Bay,CPDD (user approved list)
+招雷の遺跡,,,,,,,Thunderbeck Ruins,CPDD (user approved list)
+灰石遺跡,,,,,,,Greystone Ruins,CPDD (user approved list)
+花林の幽境,,,,,,,Blossomwood Sanctuary,CPDD (user approved list)
+託言の祭壇,,,,,,,Altar of Entrusted Words,CPDD (user approved list)
+フリスの対戦場,,,,,,,Fleece Battle Arena,CPDD (user approved list)
+屹湖の湾,,,,,,,Craglake Bay,CPDD (user approved list)
+岩崖の峰,,,,,,,Cragcliff Peak,CPDD (user approved list)
+星躍始動,,,,,,,Stellar Leap Initiation,CPDD (user approved list)
+狩影の丘,,,,,,,Huntshade Hill,CPDD (user approved list)
+追憶の原野,,,,,,,Fields of Remembrance,CPDD (user approved list)
+風鳴りの森,,,,,,,Windsong Forest,CPDD (user approved list)
+フレイザーの葉,,,,,,,Fraser Leaf,CPDD (user approved list)
