@@ -8918,7 +8918,7 @@ HP<color=#B07373>%s</color>アップ,2,HP +<color=#B07373>%s</color>
 光の刻印 最大スタック時ダメージ,2,Light Sigil: Damage at Max Stacks
 寒悠悠 通常攻撃4発,2,Han Youyou: 4 Normal Attacks
 寒悠悠 通常攻撃5発,2,Han Youyou: 5 Normal Attacks
-寒悠悠チャージ攻撃2 - 爆弾爆発,2,Han Youyou Charged Attack 2 - Bomb Burst
+寒悠悠チャージ攻撃2 - 爆弾爆発,2,Han Youyou Charged Attack 2 - Bomb Explosion
 寒悠悠チャージ攻撃1 - 花火,2,Han Youyou Charged Attack 1 - Fireworks
 寒悠悠チャージ攻撃2 - 花火,2,Han Youyou Charged Attack 2 - Fireworks
 寒悠悠の奥義 - 花火,2,Han Youyou's Ultimate - Fireworks
@@ -21104,7 +21104,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 キメラフェーズ移行-吹き飛ばし,1,Chimera Phase Transition: Knockback
 リリィシールド,1,Lily Shield
 寒悠悠フィールドスキル - 集敵,1,Han Youyou Field Skill - Gather Enemies
-寒悠悠チャージ攻撃1 - 爆弾爆発,1,Han Youyou Charged Attack 1 - Bomb Burst
+寒悠悠チャージ攻撃1 - 爆弾爆発,1,Han Youyou Charged Attack 1 - Bomb Explosion
 源千代鬼火刃光1,1,Minamoto Chiyo Will-o'-Wisp Blade Light 1
 源千代鬼火刃光2,1,Minamoto Chiyo Will-o'-Wisp Blade Light 2
 源千代鬼火刃光3,1,Minamoto Chiyo Will-o'-Wisp Blade Light 3
@@ -21199,7 +21199,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 暗影連陣,1,Shadow Array
 炎の足跡,1,Flame Footprints
 地面に燃え続ける炎を残し、<color=#d25556>火属性ダメージ</color>を与える。,1,Leaves lingering flames on the ground that deal <color=#d25556>Fire DMG</color>.
-火の玉爆発,1,Fireball Burst
+火の玉爆発,1,Fireball Explosion
 15秒ごとに対象の位置へ空中に浮かぶファイアボールを放つ。その後、爆発し、<color=#d25556>火属性ダメージ</color>を与える。,1,"Every 15 seconds, launches a floating fireball at the target's position. It then explodes, dealing <color=#d25556>Fire DMG</color>."
 不滅の灼火,1,Undying Scorchflame
 命中した対象に「燃焼」を付与する（効果時間：16秒）。 「燃焼」：対象に1秒ごとに<color=#d25556>火属性ダメージ</color>を与える。,1,Inflicts Burn on hit targets (duration: 16 seconds). Burn: Deals <color=#d25556>Fire DMG</color> to the target every 1 second.
@@ -51613,7 +51613,7 @@ Unlocked upon obtaining ""Ranko"""
 風柱狂舞,1,Wind Pillar Wild Dance
 旋風連環,1,Whirlwind Chain
 気刃繚乱,1,Blade Qi Chaos
-種子の大爆発,1,Great Seed Burst
+種子の大爆発,1,Great Seed Explosion
 轟天の落雷,1,Heaven-Shaking Thunderbolt
 広がる影,1,Spreading Shadow
 暗蝕連環,1,Dark Eclipse Chain
@@ -104225,7 +104225,7 @@ Lv.{0}の決闘者を解放,1,Unlock Lv.{0} Duelist
 配置できるキャラクターの上限に達しました。,1,You have reached the maximum number of characters that can be deployed.
 名前を表示,1,Show Name
 金,1,Gold
-準備を呼びかける,1,Call for Preparation
+準備を呼びかける,1,Ready Check
 逃げてしまいました。どうやら機嫌を損ねたようです……,1,It fled. It seems you've put it in a bad mood...
 反対側の部屋へ向かう,1,Head to the room on the opposite side
 メッセージがタイムアウトしました。,1,The message timed out.
