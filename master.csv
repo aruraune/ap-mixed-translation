@@ -5213,7 +5213,7 @@ HP increases by 800."
 精巧な技術で鍛え、光沢を引き出し見事な器へ,4,"Forge it with exquisite skill, bring out its luster, and turn it into a splendid vessel."
 群星の光が陰りを払い、世界を照らす！,4,The light of the myriad stars dispels the gloom and illuminates the world!
 ボードイン,4,Boardin
-爆発,4,Explosion
+爆発,4,Burst
 デイリー,4,Daily
 パーティ募集,4,Party Recruitment
 毎週購入制限：{0}/{1},4,Weekly Purchase Limit: {0}/{1}
@@ -8918,7 +8918,7 @@ HP<color=#B07373>%s</color>アップ,2,HP +<color=#B07373>%s</color>
 光の刻印 最大スタック時ダメージ,2,Light Sigil: Damage at Max Stacks
 寒悠悠 通常攻撃4発,2,Han Youyou: 4 Normal Attacks
 寒悠悠 通常攻撃5発,2,Han Youyou: 5 Normal Attacks
-寒悠悠チャージ攻撃2 - 爆弾爆発,2,Han Youyou Charged Attack 2 - Bomb Explosion
+寒悠悠チャージ攻撃2 - 爆弾爆発,2,Han Youyou Charged Attack 2 - Bomb Burst
 寒悠悠チャージ攻撃1 - 花火,2,Han Youyou Charged Attack 1 - Fireworks
 寒悠悠チャージ攻撃2 - 花火,2,Han Youyou Charged Attack 2 - Fireworks
 寒悠悠の奥義 - 花火,2,Han Youyou's Ultimate - Fireworks
@@ -13686,7 +13686,7 @@ EX強度+110,2,EX Strength +110
 光耀連撃,2,Radiant Combo
 もふもふ爆弾,2,Fluffy Bomb
 鬼火の息,2,Will-o'-Wisp Breath
-獄炎爆発,2,Hellfire Explosion
+獄炎爆発,2,Hellfire Burst
 獄炎一閃,2,Hellfire Flash
 旋風突撃,2,Whirlwind Charge
 叩き落とし,2,Knock Down
@@ -21066,7 +21066,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 メーツァのエネルギー回復球,1,Metsa's Energy Recovery Orb
 メーツァのHP回復球,1,Metsa's HP Recovery Orb
 シンフォーリア_奥義,1,Symphoria_Ultimate
-源千代_鬼火爆発,1,Minamoto Chiyo_Will-o'-Wisp Explosion
+源千代_鬼火爆発,1,Minamoto Chiyo_Will-o'-Wisp Burst
 シンフォーリア_アウラスキル,1,Symphoria_Aura Skill
 源千代_奥義地面炎,1,Minamoto Chiyo_Ultimate Ground Flame
 ルルカ フクロウ調律1,1,Luruka Owl Attunement 1
@@ -21104,7 +21104,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 キメラフェーズ移行-吹き飛ばし,1,Chimera Phase Transition: Knockback
 リリィシールド,1,Lily Shield
 寒悠悠フィールドスキル - 集敵,1,Han Youyou Field Skill - Gather Enemies
-寒悠悠チャージ攻撃1 - 爆弾爆発,1,Han Youyou Charged Attack 1 - Bomb Explosion
+寒悠悠チャージ攻撃1 - 爆弾爆発,1,Han Youyou Charged Attack 1 - Bomb Burst
 源千代鬼火刃光1,1,Minamoto Chiyo Will-o'-Wisp Blade Light 1
 源千代鬼火刃光2,1,Minamoto Chiyo Will-o'-Wisp Blade Light 2
 源千代鬼火刃光3,1,Minamoto Chiyo Will-o'-Wisp Blade Light 3
@@ -21113,7 +21113,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 ルルカ_チャージ攻撃のチャージ1段階,1,Luruka_Charged Attack Charge Stage 1
 ルルカ_チャージ攻撃のチャージ2段階,1,Luruka_Charged Attack Charge Stage 2
 ルルカ_通常攻撃3の弾,1,Luruka_Normal Attack 3 Projectile
-アニス_星響スキル爆発,1,Anis_Star Echo Skill Explosion
+アニス_星響スキル爆発,1,Anais_Star Echo Skill Burst
 蘭香子 陣符,1,Ranko Formation Talisman
 丹砂_協同攻撃,1,Dansha_Coordinated Attack
 アマルテイア_水球,1,Amaltheia_Water Orb
@@ -21199,7 +21199,7 @@ BWスーニヤの侵蝕,1,BW Suniya's Erosion
 暗影連陣,1,Shadow Array
 炎の足跡,1,Flame Footprints
 地面に燃え続ける炎を残し、<color=#d25556>火属性ダメージ</color>を与える。,1,Leaves lingering flames on the ground that deal <color=#d25556>Fire DMG</color>.
-火の玉爆発,1,Fireball Explosion
+火の玉爆発,1,Fireball Burst
 15秒ごとに対象の位置へ空中に浮かぶファイアボールを放つ。その後、爆発し、<color=#d25556>火属性ダメージ</color>を与える。,1,"Every 15 seconds, launches a floating fireball at the target's position. It then explodes, dealing <color=#d25556>Fire DMG</color>."
 不滅の灼火,1,Undying Scorchflame
 命中した対象に「燃焼」を付与する（効果時間：16秒）。 「燃焼」：対象に1秒ごとに<color=#d25556>火属性ダメージ</color>を与える。,1,Inflicts Burn on hit targets (duration: 16 seconds). Burn: Deals <color=#d25556>Fire DMG</color> to the target every 1 second.
@@ -51613,7 +51613,7 @@ Unlocked upon obtaining ""Ranko"""
 風柱狂舞,1,Wind Pillar Wild Dance
 旋風連環,1,Whirlwind Chain
 気刃繚乱,1,Blade Qi Chaos
-種子の大爆発,1,Great Seed Explosion
+種子の大爆発,1,Great Seed Burst
 轟天の落雷,1,Heaven-Shaking Thunderbolt
 広がる影,1,Spreading Shadow
 暗蝕連環,1,Dark Eclipse Chain
@@ -51626,8 +51626,8 @@ Unlocked upon obtaining ""Ranko"""
 火球散射,1,Fireball Scatter
 火の雨,1,Rain of Fire
 火炎の突撃,1,Flame Charge
-火炎爆発,1,Flame Explosion
-烈火爆発,1,Fierce Flame Explosion
+火炎爆発,1,Flame Burst
+烈火爆発,1,Fierce Flame Burst
 連環炎爆,1,Chain Flame Burst
 メテオフォール,1,Meteor Fall
 メテオシャワー,1,Meteor Shower
@@ -52545,7 +52545,7 @@ Can trigger even while on standby.[6]"
 凛風,1,Cold Wind
 風霊の息吹,1,Breath of the Wind Spirit
 闇炎の波動,1,Wave of Dark Flame
-冥星爆発,1,Nether Star Explosion
+冥星爆発,1,Nether Star Burst
 冥炎の渦,1,Vortex of Nether Flame
 ボアラーガの体当たり,1,Boaraga Body Slam
 ボアラーガのダッシュ,1,Boaraga Dash
@@ -52645,7 +52645,7 @@ Can trigger even while on standby.[6]"
 棺桶 調律2出生1 Eスキル,1,Coffin Attunement 2 Spawn 1 E Skill
 棺桶 死亡,1,Coffin Death
 棺桶 調律2出生2 Rスキル,1,Coffin Attunement 2 Spawn 2 R Skill
-アニス_小スキル爆発,1,Anis_Minor Skill Explosion
+アニス_小スキル爆発,1,Anais_Minor Skill Burst
 ローグライク_砲塔ランク0攻撃,1,Roguelike_Turret Rank 0 Attack
 ローグライク_砲塔ランク1攻撃,1,Roguelike_Turret Rank 1 Attack
 ローグライク_砲塔Eスキル攻撃,1,Roguelike_Turret E Skill Attack
@@ -52654,7 +52654,7 @@ Can trigger even while on standby.[6]"
 ローグライク_砲塔2_ランク1攻撃,1,Roguelike_Turret 2_Rank 1 Attack
 ローグライク_砲塔2_Eスキル攻撃,1,Roguelike_Turret 2_E Skill Attack
 ローグライク_砲塔2_Qスキル攻撃,1,Roguelike_Turret 2_Q Skill Attack
-千代爆発,1,Chiyo Explosion
+千代爆発,1,Chiyo Burst
 シュネルフの噛みつき,1,Schnelf's Bite
 レイニィの水球,1,Rainy's Water Ball
 レインエルの水球,1,Rainel's Water Ball
@@ -52903,7 +52903,7 @@ Can trigger even while on standby.[6]"
 茨の頭突き,1,Thorn Headbutt
 ウッダの重撃,1,Udda's Heavy Blow
 荊棘の生長,1,Thorn Growth
-茨の爆発,1,Thorn Explosion
+茨の爆発,1,Thorn Burst
 リンディの重撃,1,Lindy's Heavy Strike
 地鳴りの茨,1,Earthshaking Thorns
 フォーリーの重撃,1,Folly's Heavy Strike
