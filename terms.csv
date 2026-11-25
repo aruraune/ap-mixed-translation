@@ -12,7 +12,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 チャージ,371,Charged Attack,0.68,charge attack,4,0.75,,make ours consistent
 ミィティ,371,Myti,0.89,Mitty,242,0.88,Mitty,theirs (reviewed/official)
 芽吹の谷,338,Sprout Valley,0.88,Sprout Valley,29,0.9,Sprout Valley,theirs (reviewed/official)
-キボファイト,319,Kibo Fight,0.99,,2,0.0,Kibo Fight,keep (ours consistent)
+キボファイト,319,Kibo Fight,0.99,,2,0.0,Kibo Duel,user pick (matches map datamine kibo_duel)
 シンフォーリア,319,Symphoria,0.89,Symphoria,57,0.67,Symphoria,theirs (reviewed/official)
 メーツァ,307,Meza,0.85,Metsa,61,0.62,Metsa,theirs (reviewed/official)
 ウル,291,Uru,0.76,Uru,42,0.88,Uru,theirs (reviewed/official)
@@ -370,7 +370,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 レイナ,14,Reina,1.0,,0,0.0,Reina,keep (ours consistent)
 ロスク,13,Rosk,1.0,,1,0.0,Rosk,keep (ours consistent)
 アエルータ,13,Aeruta,0.69,,0,0.0,Aeruta,make ours consistent
-キボファイトセンター,13,Kibo Fight Center,0.92,,0,0.0,Kibo Fight Center,keep (ours consistent)
+キボファイトセンター,13,Kibo Fight Center,0.92,,0,0.0,Kibo Duel Center,keep (ours consistent)
 コリン,13,Corin,1.0,,0,0.0,Corin,keep (ours consistent)
 サトゥル,13,Satur,0.92,Saturn,3,1.0,Saturn,theirs (reviewed lines)
 レジェンド,13,Legend,0.54,,0,0.0,Legend,make ours consistent

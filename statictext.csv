@@ -59,7 +59,7 @@ if three lines, adjust the bottom height. Hide after receiving"
 13EF15FC,1/123456,1/123456
 151985F0,称号未設定,Title Not Set
 15457D45,ソロモードの記録と同期,Sync with Solo Mode records
-15AB366D,キボファイトに招待されました,Invited to Kibo Fight
+15AB366D,キボファイトに招待されました,Invited to Kibo Duel
 1624519C+2,購入後すぐに獲得,Obtain immediately after purchase
 168340D6,購入して獲得,Purchase and Obtain
 169ACB62,所持:,Owned:
@@ -238,7 +238,7 @@ Stamina Potion x3"
 5AD4866A,飛行権限解放,Flight Authorization Unlocked
 5BD93974,HDFXCHF JDJ,HDFXCHF JDJ
 5C46CB96,千里の彼方へ想いを寄せる千里の彼方へ想いを寄せる千里の彼方へ想いを寄せる,Yearning for the distant horizon Yearning for the distant horizon Yearning for the distant horizon
-5C5219C0,キボファイト,Kibo Fight
+5C5219C0,キボファイト,Kibo Duel
 5CB68019,強化素材,Enhancement Material
 5CD6DC81,一括解放,Unlock All
 5CD8CB2B,現在のレベル,Current Level
@@ -335,7 +335,7 @@ Stamina Potion x3"
 7CBC7335,分解すると獲得可能,Obtainable by dismantling
 7CD55117,今日の市場相場,Today's Market Prices
 7D066543,04,04
-7DA8F641,キボファイトや危機討伐など、新コンテンツが続々登場予定！,New content such as Kibo Fight and Crisis Subjugation is coming soon!
+7DA8F641,キボファイトや危機討伐など、新コンテンツが続々登場予定！,New content such as Kibo Duel and Crisis Subjugation is coming soon!
 7E0E6171,SHOP,SHOP
 7E42A7D7,ランダム再生,Random Playback
 7EB1D548,【能力と戦う能力と戦う能力と戦う能力と戦う能力と戦う】からの招待（5s）,【Fighting with Ability and Fighting with Ability and Fighting with Ability and Fighting with Ability and Fighting with Ability】Invitation from (5s)
@@ -1506,7 +1506,7 @@ You can deliver any number of times per day."
 54E63F84,分解,Dismantle
 5510FD2C,\xB7本日未解放\xB7,\xB7Not unlocked today\xB7
 5513149D,図鑑選択,Codex Selection
-551E964A,キボファイトを開始,Start Kibo Fight
+551E964A,キボファイトを開始,Start Kibo Duel
 551F2862,クールタイム：1日1時間20秒,Cooldown: 1 hour 20 seconds per day
 55256A45,PERSONALIZED SIGNATURE,PERSONALIZED SIGNATURE
 5526D60F,Del,Del
@@ -1720,7 +1720,7 @@ The heated argument made the other contestants and the spectators who had come t
 Anyway, the championship effectively went to the third-place finisher—a boy living in Fleece named Paul. His work, titled 'Burning Art', was extremely original, created without gardening shears by pruning the shrub with flame. The scorch marks scattered across the lush green shrub were the scars of the plant being torn apart in the flames, and the remaining branches and leaves reaching upward alongside those wounds showed an indomitable vitality, delivering a powerful impact to all who saw it. This work was truly the most concrete expression of the pain of growth."
 68F9741E,職種\xB7伐採,Profession·Logging
 692E6C27,孵化中,Hatching
-69469F64,キボファイトのマッチングを1回行い、さらにキボファイトのマッチングを1回行う,"Perform 1 Kibo Fight match, then perform 1 more Kibo Fight match"
+69469F64,キボファイトのマッチングを1回行い、さらにキボファイトのマッチングを1回行う,"Perform 1 Kibo Duel match, then perform 1 more Kibo Duel match"
 694F2B6C,装備推奨,Recommended Equipment
 694FC5EF,更新,Update
 695C5F31,キボのレベル上限Lv.50を解放可能、突破レベルⅢを解放可能、キボの異文2を追加,"Can unlock Kibo level cap Lv.50, can unlock Breakthrough Level III, add Kibo Apocrypha 2"
@@ -2659,7 +2659,7 @@ C0D81736,左の一覧から入れ替えるキボを選択,Select Kibo to swap fr
 C0DBC820,レベル：,Level:
 C0DD17FF,レッドフレイム神器使いセット(4/6),Red Flame Artifact Wielder Set (4/6)
 C0EC704C,親愛なる星臨者様：,Dear Starborn:
-C0F7769F,キボファイト大決戦・大局,Kibo Fight Grand Battle - Grand Scheme
+C0F7769F,キボファイト大決戦・大局,Kibo Duel Grand Battle - Grand Scheme
 C122F2D3,ショップ更新まで：9時間22分,Shop Refresh in: 9h 22m
 C16CCAED,報酬,Rewards
 C17C7C9D,芽吹の谷探索-スポット巡り,Sprout Valley Exploration - Spot Tour
@@ -3010,7 +3010,7 @@ E3A52697,クリアタイム,Clear Time
 E3AF1E41,クリア済み,Cleared
 E3BE2069,キズナストーリーは制作中です。お楽しみに……,Kizuna Stories are in production. Stay tuned...
 E40267F1,伝説/特殊生命体記録【10/20】,Legendary/Special Lifeform Records【10/20】
-E4095126,キボファイト,Kibo Fight
+E4095126,キボファイト,Kibo Duel
 E42B99D5,月,Moon
 E45425C9,PosOffset,PosOffset
 E4560CB6,普通以上の彫像の数が15個未満です。,There are fewer than 15 statues of Normal rarity or above.
@@ -3356,7 +3356,7 @@ EC950F48,書籍を獲得,Obtain Books
 9928065A,フレンド招待,Invite Friend
 A7ECCF6B,星巣ショップ,Star Nest Shop
 D316330B+1,段階,Stage
-0294E48E,決闘\xB7キボファイト,Duel·Kibo Fight
+0294E48E,決闘\xB7キボファイト,Duel·Kibo Duel
 03387F72,衣装専用カラー,Costume-Exclusive Color
 070F558E,"購入後7日を超えた場合、またはメールボックスからアイテムを受け取った場合、
 またアイテムを使用した場合は、
