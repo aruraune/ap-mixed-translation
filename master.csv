@@ -57551,7 +57551,7 @@ Rosk the bookseller is well versed in many languages, so he might be able to tel
 また錬金術の本でもお探しかね？",1,"Oh? If it isn't Miss Tasha, the ""Great Alchemist of the Future.""
 Looking for another alchemy book?"
 今回は違うの。さっき手に入れたこの本を見てほしくて……,1,Not this time. I'd like you to take a look at this book I just got…
-ほう……ほほう……これはエルフの言葉で書かれているな。どこで手に入れたんだ？,1,"Hmm… Well, well… This is written in Elf. Where did you get it?"
+ほう……ほほう……これはエルフの言葉で書かれているな。どこで手に入れたんだ？,1,"Hmm… Well, well… This is written in Elvish. Where did you get it?"
 "そういえば、それを聞いてなかったわ。
 {playerName}さん、あなたとニャアホはどこでこの本を見つけたの？",1,"Come to think of it, I never asked.
 {playerName}, where did you and Nyahoo find this book?"
@@ -57559,8 +57559,8 @@ Looking for another alchemy book?"
 大きな石の下だよ。,1,Under a big rock.
 ククウッ！,1,Kukuu!
 "ふむ、なるほどな……わしはエルフ語が読めるが、これを完全に読み解くことはできん……
-古いエルフ語が多く使われているし、錬金術の専門用語も混ざっているからな……",1,"Hmm, I see… I can read Elf, but I can't fully decipher this…
-It uses a lot of archaic Elf, and alchemy jargon is mixed in too…"
+古いエルフ語が多く使われているし、錬金術の専門用語も混ざっているからな……",1,"Hmm, I see… I can read Elvish, but I can't fully decipher this…
+It uses a lot of archaic Elvish, and alchemy jargon is mixed in too…"
 申し訳ない、ターシャお嬢さん。この本の内容を知りたかったんだろうが……,1,"My apologies, Miss Tasha. I know you wanted to learn what this book says..."
 ……ロスクさんがわからないとなると、だれに頼めばいいのかしら……,1,"…If even Mr. Rosk can't read it, who should I ask…?"
 "エルフ語といえば……最近、金麦穂カーニバルのために
@@ -86940,7 +86940,7 @@ All right, I'll get something ready."
 こんにちは。なにか用か？,1,Hello. Do you need something?
 私はフリスの錬金術士よ。最近、錬金術の本を偶然手に入れたの……,1,I'm an alchemist of Fleece. Recently I happened to get my hands on an alchemy book...
 "ただ、この本はエルフ語で書かれていてね、できればエルフの方に解読してほしくて……
-もちろん、相応のお礼はするつもりよ。",1,"However, this book is written in the Elven language, so I was hoping an Elf could decipher it for me... 
+もちろん、相応のお礼はするつもりよ。",1,"However, this book is written in Elvish, so I was hoping an Elf could decipher it for me... 
  Of course, I intend to provide a proper reward."
 なるほど、わかった……すこし見せて。,1,"I see, understood... Let me take a look."
 はい、この本よ……,1,"Yes, this book..."
@@ -108468,7 +108468,7 @@ Just scaring them a little to drive them away should be enough—could you do th
 侵蝕されるまえは群れのリーダーだった個体。凶獣化してからもミステルフを率いて、狂気の狩りを続けている。ディーガルムはよく、一体のミステルフを尖兵として偵察と敵を誘き寄せるエサに使い、物陰に隠れて奇襲のタイミングを伺う。,1,"An individual that was the leader of its pack before being corrupted. Even after becoming a Fiendbeast, it continues to lead Mistelfs in a frenzy of hunting. Deegarm often uses a single Mistelf as a vanguard for scouting and as bait to lure enemies, hiding in the shadows while waiting for the right moment to ambush."
 キラミィは夜間に活動することが多く、その最大の目的は、できるだけ多くの星の光を集めることだ。吸収した星の光は胸の宝珠に蓄えられ、魔力の源となる。だがキラミィの宝珠はまだ小さいため、蓄えられる星の光もわずかで、魔力もすぐに尽きてしまう。それでも星の光は成長に役立ち、毛並みを滑らかにするだけでなく、やがて尻尾を光らせるようにもなる。,1,"Kiramy is often active at night, and its greatest purpose is to gather as much starlight as possible. The absorbed starlight is stored in the orb on its chest and becomes a source of magic power. However, Kiramy's orb is still small, so it can only store a little starlight, and its magic power runs out quickly. Even so, starlight helps it grow—not only making its fur smoother, but eventually causing its tail to glow as well."
 大人しく優雅な外見に反して、キノカはとても活発だ。その体は俊敏で力強く、森のなかを自由自在に駆け抜ける。よく林の小川のほとりを歩き回っている。,1,"Despite its docile and elegant appearance, Kinoka is very lively. Its body is agile and powerful, and it races freely through the forest. It is often seen wandering along the banks of woodland streams."
-美しい青緑の毛皮を持ち、森を歩く姿は軽やかさと優雅さに溢れている。ほとんどのファウンディはエルフの言葉を理解できるため、いざという時は肩を並べて敵と戦ってくれると言われている。,1,"With beautiful teal fur, its figure walking through the forest is full of lightness and elegance. Most Foundie can understand the Elven language, so it is said that in times of need they will fight shoulder to shoulder against enemies."
+美しい青緑の毛皮を持ち、森を歩く姿は軽やかさと優雅さに溢れている。ほとんどのファウンディはエルフの言葉を理解できるため、いざという時は肩を並べて敵と戦ってくれると言われている。,1,"With beautiful teal fur, its figure walking through the forest is full of lightness and elegance. Most Foundie can understand the Elvish, so it is said that in times of need they will fight shoulder to shoulder against enemies."
 "ロックフレイはよく見られる元素生物で、その外見は火鉢を思わせる。
 おとなしいロックフレイは、旅する者たちの間では、自然の照明として重宝されている……ただし、好奇心旺盛な彼らが不意に近づいてきて、火傷しないよう気をつけよう。",1,"Rockflay are common elemental creatures whose appearance resembles a brazier.
 The docile Rockflay are prized by travelers as natural lanterns... but be careful, as these curious creatures may suddenly approach and burn you."
@@ -118256,10 +118256,10 @@ The villagers are also deeply grateful that Metsa has protected and helped the v
 Siy tir precirea lal muva",1,"Elvish: Hear our prayer.
 Siy tir precirea lal muva"
 "エルフ語：我らが鼓動と聖なる樹の根は繋がれり
-Ohm ungwanth amirindo fil (radisie lal)Mundrahch",1,"Elf: Our heartbeats and the roots of the sacred tree are joined.
+Ohm ungwanth amirindo fil (radisie lal)Mundrahch",1,"Elvish: Our heartbeats and the roots of the sacred tree are joined.
 Ohm ungwanth amirindo fil (radisie lal)Mundrahch"
 "エルフ語：我が心と分かち合ひしその傷はついに癒える
-Tuffa treltir mova tana，siy santuffa nwalanus",1,"Elf: The wound I shared with my heart is finally healed.
+Tuffa treltir mova tana，siy santuffa nwalanus",1,"Elvish: The wound I shared with my heart is finally healed.
 Tuffa treltir mova tana，siy santuffa nwalanus"
 これは……私があの小さな子に渡したお守りね……この紐は彼女が付けたのかしら？,1,This is... the charm I gave that little child... Did she tie this cord on it herself?
 『小さな子』……っていうことは、ふたりが会ったのは彼女が子どもだったときかな？,1,'Little girl'... does that mean they met when she was a child?
