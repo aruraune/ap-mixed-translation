@@ -401,7 +401,7 @@ Stamina Potion x3"
 9BC16613,乗りものの効果：,Mount Effects:
 9C4D7B34,プレイヤーが見つかりませんでした,Player not found
 9D5E42C0,'''Up to seven characters ''','''Up to seven characters '''
-9D8EB4B2,成体期,Adult
+9D8EB4B2,成体期,Mature Form
 9DC2CDD4,有効化済みポイント,Active Points
 9DCBF642,1111111111111,1111111111111
 9EA73A4A,冒険へ,Start Adventure
@@ -899,7 +899,7 @@ chapter..."
 1941B1BC,血への渇望,Bloodlust
 19426BC8,未建設,Not Built
 194BB7FE,120<size=38>/150</size>,120<size=38>/150</size>
-194DB02F,星脈の活性度,Star Vein Activity
+194DB02F,星脈の活性度,Star Vessel Activity
 19556C70,挑戦成功,Challenge Complete
 1957251C,調査報酬,Investigation Rewards
 196AD010,殺意の剣気,Killing Aura Blade
@@ -1028,7 +1028,7 @@ Back later"
 24FB8692,保持,Keep
 251A59CC,対決に敗北,Duel Lost
 252DB55F,攻撃,Attack
-25345C93,星脈レベルがLv.2に到達,Reach Star Vein Lv. 2
+25345C93,星脈レベルがLv.2に到達,Reach Star Vessel Lv. 2
 2560B304,地区,Region
 259F0C65,テストテキスト,Test Text
 25CF9626,中国語,Chinese
@@ -1212,7 +1212,7 @@ Defeat in One Hit"
 36E9EBB8,チームに残る,Stay in Party
 36FB998C,テストテキスト,Test Text
 3711B0A8,お気に入り登録,Add to Favorites
-371A6D47,星脈の活性度を上げますか？今回はクールタイムが発生しません,Raise Star Vein activity? No cooldown this time.
+371A6D47,星脈の活性度を上げますか？今回はクールタイムが発生しません,Raise Star Vessel activity? No cooldown this time.
 37361B6B,お気に入りスタンプ,Favorite Stamps
 3736731F,関連コンテンツはまだ登録されていません,No related content yet.
 3739A1F5,今週の在庫：20/111,Weekly Stock: 20/111
@@ -2030,7 +2030,7 @@ Follow the guide to explore this world bit by bit."
 88E6724A,テストテキスト,Test Text
 88EC56DB,Lv.7,Lv.7
 8930125C,マルチ挑戦,Co-op Challenge
-89679F4D,星脈の活性度：1,Star Vein Activity: 1
+89679F4D,星脈の活性度：1,Star Vessel Activity: 1
 897EA629,マッチング中,Matchmaking...
 89855FF6,あと19:00:00で使い切る見込みです。,Projected to run out in 19:00:00.
 89BF6909,魔法防御力,Magic DEF
@@ -2331,7 +2331,7 @@ A3F39FDD,Lv.80で解放。10名の敵に一撃につき210%のダメージを与
 A40E9036,n/m,n/m
 A46075D7,MISSION,MISSION
 A46B2717,おすすめキボ,Recommended Kibo
-A4717978,星脈,Star Vein
+A4717978,星脈,Star Vessel
 A4B12AEC,現在のチームの目標ダンジョンではありません。,This isn't your party's target dungeon.
 A4C1E4F9,カウントダウン：23時間59分,Countdown: 23h 59m
 A4DC00D8,ランキング,Ranking
@@ -3107,7 +3107,7 @@ EC211F7C,ADD,ADD
 EC2322CF,上下に移動：,Move Up/Down:
 EC244700,悦の星湧,Joyful Starwell
 EC2D635D,ドロップ報酬,Drops
-EC300B27,幼体期,Juvenile Stage
+EC300B27,幼体期,Young Form
 EC4457FC,02:35,02:35
 EC46CFEF,LEVEL,LEVEL
 EC69B34F,CLOTH,CLOTH
@@ -3264,7 +3264,7 @@ F8AB9481,画面のどこかを押して続ける,Tap anywhere to continue.
 F8B666C7,赤ドラゴンの咆哮セット（2/6）,Red Dragon's Roar Set (2/6)
 F8D76B15,クリア報酬,Clear Rewards
 F8DD0CA6,メンバー変更,Change Members
-F8DEC94B,ダンジョンの難易度は星脈の活性度によって調整されます。,Dungeon difficulty scales with Star Vein activity.
+F8DEC94B,ダンジョンの難易度は星脈の活性度によって調整されます。,Dungeon difficulty scales with Star Vessel activity.
 F9259660,アイテムアイコンを長押しすると詳細を確認できます,Hold an item icon for details.
 F943BDD2,MI_未派遣,MI_Not Dispatched
 F970D027,消費,Cost
@@ -3333,7 +3333,7 @@ FE573660,ベース,Base
 FE855FD8,キャラクターが見つかりませんでした。,Character not found.
 FED84F9D,キボとのお別れは取り消せません。慎重に操作してください。,Parting with a Kibo can't be undone. Proceed with care.
 FEDF51BE,収穫,Harvest
-FEF4B1BD,星脈の活性度を調整,Adjust Star Vein Activity
+FEF4B1BD,星脈の活性度を調整,Adjust Star Vessel Activity
 FEFEE650,PETITEM,PETITEM
 FF01F462,鞍を所持していません,No saddle owned
 FF71C1DF,説明を入力,Enter Description
@@ -3469,7 +3469,7 @@ FF44570A,J,J
 0A57AEEA,jp技星赐,Skill Star Gift
 0CB0D328,jp<color=#76777D>(友好度达到</color><color=#FF7E6D>2550</color><color=#76777D>)</color>,<color=#76777D>(Reach </color><color=#FF7E6D>2550</color><color=#76777D> Affinity)</color>
 0E46D8D6,jp任务,Quests
-0E7C0828,jp听闻那方山谷中部，中心范围内有充沛的星脉能量，后遭受特殊攻击后，星脉破裂，再空中凝聚成型，形成水花状的巨大水晶束,"The valley center reportedly held abundant Star Vein energy. A special attack shattered the veins, which condensed in midair into giant spray-shaped crystal clusters."
+0E7C0828,jp听闻那方山谷中部，中心范围内有充沛的星脉能量，后遭受特殊攻击后，星脉破裂，再空中凝聚成型，形成水花状的巨大水晶束,"The valley center reportedly held abundant Star Vessel energy. A special attack shattered the veins, which condensed in midair into giant spray-shaped crystal clusters."
 0EAD2D1D,"jp进化后会获得属性成长,奇波技能和特性在进化后有概率改变",Evolution boosts stats and may change Kibo skills and traits.
 0FA48171,"jp菜鸡
 ","Rookie
@@ -3634,7 +3634,7 @@ Bring back from Southern Valley
 6E79A10E,jp无敌奇迹闪闪 一身正气余生,"Invincible Miracle Sparkle, a Life of Righteousness"
 6F03BE2C,jp红色浆果追踪中..,Tracking Red Berry...
 703475D1,jp稍后再看,View Later
-70F0F331,jp星脉节点,Star Vein Node
+70F0F331,jp星脉节点,Star Vessel Node
 7173FF34,jp普通模式,Normal Mode
 71C1F4CD,jp伊波杏树,Ibo Apricot Tree
 73308513,jp伐木效率大师Ⅱ：锯木台加工一个物品的时间减少20%锯木台加工一个物品的时间减少20%,Lumber Efficiency Master II: Sawbench processing time per item -20%. Sawbench processing time per item -20%.
@@ -3651,7 +3651,7 @@ Rate Up"
 79C5BCC1,jp村,Village
 7A6EBDCC,jp语音资源管理,Manage Voice Data
 7A870241,jp饰品,Accessories
-7BBE1B07,jp星脉树世界,Star Vein Tree World
+7BBE1B07,jp星脉树世界,Star Vessel Tree World
 7BEF7725,jp通关,Clear
 7C271C38,jp查看奖励,View Rewards
 7C5B8827,jp【苍鹰图鉴】已被啥拉拉穿戴，是否替换？,[Gray Hawk Index] is equipped by Shalala. Swap it?

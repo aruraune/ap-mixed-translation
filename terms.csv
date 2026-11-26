@@ -7,7 +7,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 凶獣,517,,0.0,,136,0.0,Fiendbeast,user pick
 アビィ,486,Avi,0.89,Abby,27,0.85,Abby,theirs (reviewed/official)
 翼人,446,,0.0,Wingfolk,118,0.92,Wingfolk,user pick
-ルミィ,410,Lumy,0.88,Lumie-sama,90,0.4,Lumie,theirs (reviewed lines)
+ルミィ,410,Lumy,0.88,Lumie-sama,90,0.4,Lumi,official (user confirmed 2026-11-26)
 星臨者さま,381,Stargazer,0.9,Starborn,111,0.99,Starborn,theirs (reviewed/official)
 チャージ,371,Charged Attack,0.68,charge attack,4,0.75,,make ours consistent
 ミィティ,371,Myti,0.89,Mitty,242,0.88,Mitty,theirs (reviewed/official)
@@ -114,7 +114,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ティナナ,55,Tinana,0.84,Tinana,12,1.0,Tinana,theirs (reviewed/official)
 アルマロ,54,Almaro's,0.5,Almaro,3,1.0,Almaro,make ours consistent
 セレーシャ,54,Selesha,0.59,,0,0.0,Seresha,Lani + torikushiii agree
-星脈ノード,54,Starvein Node,0.87,,0,0.0,Starvein Node,keep (ours consistent)
+星脈ノード,54,Starvein Node,0.87,,0,0.0,Star Vessel Node,keep (ours consistent)
 ユースベリー,54,Youth,0.63,Youth,7,1.0,Youth Berry,hand-corrected
 カラベッコ,53,Karabekko,0.58,,0,0.0,Carabecco,Lani + torikushiii agree
 ピーチィ,53,Peachy's,0.55,Peachy,3,1.0,Peachy,make ours consistent
@@ -475,7 +475,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 小玉,,,,,,,Xiaoyu,official (other patch notes)
 フリス,,,,,,,Fleece,user pick
 ユニ,,,,,,,Uni,ours majority
-竜人,,,,,,,Dragonkin,theirs (reviewed)
+竜人,,,,,,,Dragonborn,official (user confirmed 2026-11-26)
 聖樹の楔,,,,,,,Sacred Tree Wedge,theirs (reviewed lines)
 ベタベタ弾,,,,,,,Sticky Shot,theirs (reviewed lines)
 ウッドエルフ,,,,,,,Forest Elf,theirs (reviewed lines)
@@ -484,7 +484,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 封生のルーン,,,,,,,Life-Sealing Rune,theirs (reviewed lines)
 ぷーちゃん,,,,,,,Pu-chan,theirs (reviewed lines)
 ノノ特製豆板醤,,,,,,,Nono's Special Chili Bean Paste,theirs (reviewed lines)
-スーニヤ,,,,,,,Suniya,theirs (reviewed lines)
+スーニヤ,,,,,,,Sunya,official (user confirmed 2026-11-26)
 カルマーナ,,,,,,,Kalamana,theirs (reviewed lines)
 カルマーナ湖,,,,,,,Lake Kalamana,theirs (reviewed lines)
 シフォン,,,,,,,Chiffon,theirs (reviewed lines)
@@ -606,3 +606,6 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 仙狐,,,,,,,Immortal Fox,user pick 2026-11-26
 スターリンク,,,,,,,Star Link,user pick 2026-11-26 (Star-Link as verb)
 装備ダンジョン,,,,,,,Gear Dungeon,user pick 2026-11-26
+星脈,,,,,,,Star Vessel,official (user confirmed 2026-11-26)
+幼体期,,,,,,,Young Form,official (user confirmed 2026-11-26)
+成体期,,,,,,,Mature Form,official (user confirmed 2026-11-26)
