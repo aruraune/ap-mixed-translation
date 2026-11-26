@@ -430,7 +430,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エミリー,7,Emily,0.71,,0,0.0,Emily,make ours consistent
 キャバードキング,7,King,1.0,,0,0.0,Cabbird King,keep (ours consistent)
 グリッド,7,puzzle grid,0.71,,0,0.0,puzzle grid,make ours consistent
-チィル,7,Chiiro,0.43,,0,0.0,Chiiro,make ours consistent
+チィル,7,Chiiro,0.43,,0,0.0,Chil,torikushiii 1.6.8 (reviewed name)
 フィミー,7,Fimi,1.0,,0,0.0,Fimi,keep (ours consistent)
 フランシスコ,7,Francisco,0.71,,0,0.0,Francisco,make ours consistent
 ヤアル,7,Yarl,1.0,,0,0.0,Yarl,keep (ours consistent)
@@ -650,3 +650,4 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ラリー,,Larry,,,,,Rally,torikushiii 1.6.7 (reviewed name)
 コーンクラッカー,,,,,,,Corn Crackers,torikushiii 1.6.7 (reviewed name)
 ウルフリット,,,,,,,Wolf Frites,torikushiii 1.6.7 (reviewed name)
+リィフ,,,,,,,Lief,torikushiii 1.6.8 (reviewed name)
