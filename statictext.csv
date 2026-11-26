@@ -29,7 +29,7 @@ This quarry is committed to efficient and safe stone extraction, supporting loca
 0A918992,マッチング,Matchmaking
 0B0A2979,チュートリアルを閉じる,Close Tutorial
 0B8BC057,栗栗花には大きな計画がある。自分の農産物展に新芽の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！　そのために販売用の農産物を懸命に集め始めたが、成果はあまり上がっていない…,"Kuri Kuri Hana has a big plan. Not only will she showcase all the high-quality produce of Sprout Valley at her own produce exhibition, but she will also make sure visitors can buy them immediately whenever they want! To that end, she started eagerly gathering produce to sell, but the results haven't been very impressive..."
-0BCE96DE,星識レベル30で解放,Unlocks at Star Insight Level 30
+0BCE96DE,星識レベル30で解放,Unlocks at Star Sense Level 30
 0C30262F,受け取る,Claim
 0CBA8490,工業,Industry
 0CBAA1F3,"下部の最大幅はこれで。テキストは1行なら中央揃え、
@@ -50,7 +50,7 @@ if three lines, adjust the bottom height. Hide after receiving"
 118237F8,編成を確定,Confirm Formation
 11B3B819,キボが自由に作業中,Kibo is working freely
 125B8576,1111111111111111111111111111111111111111111111111111,1111111111111111111111111111111111111111111111111111
-12D317C1,メインストーリーを進め、星識レベルを上げると、より高いマップレベルが解放されます,Advance the main story and raise your Star Insight level to unlock higher map levels
+12D317C1,メインストーリーを進め、星識レベルを上げると、より高いマップレベルが解放されます,Advance the main story and raise your Star Sense level to unlock higher map levels
 12E9FC0E,ホームレベル2に到達,Reach Home Level 2
 13821AA4,観測回数,Observation Count
 13A0AC07,編成可能なキボがいません,No deployable Kibo available
@@ -369,7 +369,7 @@ Stamina Potion x3"
 8E2FF9D1,定弦は最大です,Tuning is at maximum
 8EF98D25,絞り込んだ職種のキボを所持していません。,You do not own any Kibo of the filtered job type.
 8F7A53FD,新たな才能を解放,Unlock New Talent
-8FF4E6C2,星識レベル20に達する,Reach Star Insight Level 20
+8FF4E6C2,星識レベル20に達する,Reach Star Sense Level 20
 90492604,残り時間:  42日12時間,Time Remaining: 42 days 12 hours
 9107D4DA,期間限定報酬,Limited-Time Rewards
 9157FF03,初期ボーナス,Initial Bonus
@@ -393,7 +393,7 @@ Stamina Potion x3"
 98F13708,20,20
 998B9032,地域の特産品,Regional Specialty
 998CFC16,ランク：,Rank:
-99B973A2,星識レベル27（<color=#2fbf4a>25</color>）以上が必要,Requires Star Insight Level 27 (<color=#2fbf4a>25</color>) or higher
+99B973A2,星識レベル27（<color=#2fbf4a>25</color>）以上が必要,Requires Star Sense Level 27 (<color=#2fbf4a>25</color>) or higher
 9A0EF48C,南の谷,Southern Valley
 9AA63551,玉石を修復,Restore Jade
 9AD79ADF+1,配色,Color Scheme
@@ -465,7 +465,7 @@ BA9DFAB0,キャラクターの満腹度を自動回復するしきい値（％�
 BAA6129C,報酬を受け取る,Claim Rewards
 BAB65305,（友好度が<color=#f16767>2500</color>に到達）,(Affinity reaches <color=#f16767>2500</color>)
 BB3EA589+1,マルチ対戦,Multiplayer Battle
-BB7F3B1A,星識レベルが13に達していません。レベルアップへ,Star Insight Level has not reached 13. Go to Level Up
+BB7F3B1A,星識レベルが13に達していません。レベルアップへ,Star Sense Level has not reached 13. Go to Level Up
 BC0A4704,生態の豊かさ,Ecological Richness
 BCAF02EB,装着者のステータスの10％を継承,Inherits 10% of the wearer's stats
 BD40094C,縁結びの約束を見る,View Bonding Promise
@@ -484,7 +484,7 @@ C3596A72,本日の残り行動回数,Today's Remaining Actions
 C4B6536C,キボのタマゴ,Kibo Egg
 C4CA4238,1,1
 C509E45C+1,旅行へ,Travel
-C54C59F1,現在の星識レベル,Current Star Insight Level
+C54C59F1,現在の星識レベル,Current Star Sense Level
 C596BADF,<size=22>Lv.</size>60,<size=22>Lv.</size>60
 C7D50C92,断鳳崖,Broken Phoenix Cliff
 C7F5B956,おすすめ,Featured
@@ -683,7 +683,7 @@ chapter..."
 0537A64D,クイック選択,Quick Select
 0541026D,X3,X3
 055CFE7A,寮ショップ,Dorm Shop
-0563AB62,星識レベルが<color=xxx>20</color>に達すると、レベル上限を解放できます,"When your Star Insight level reaches <color=xxx>20</color>, you can raise the level cap."
+0563AB62,星識レベルが<color=xxx>20</color>に達すると、レベル上限を解放できます,"When your Star Sense level reaches <color=xxx>20</color>, you can raise the level cap."
 056F32EE,asdad,asdad
 05853D9C,ズーム,Zoom
 05E21CD9,平均DPSが最も高いキボのタイプ。挑発の強度（中／弱）と、近距離／遠距離の区分に対応する。,The Kibo type with the highest average DPS. Corresponds to taunt intensity (medium/weak) and melee/ranged classification.
@@ -713,7 +713,7 @@ chapter..."
 08F1BF0C,プリセット編成,Preset Formation
 09086980,獲得可能報酬,Available Rewards
 093F03A5,種族フィルター,Race Filter
-093FE697,星識レベルが足りません,Insufficient Star Insight Level
+093FE697,星識レベルが足りません,Insufficient Star Sense Level
 097AA5CC,ピンクボタン,Pink Button
 099FAD1C,翌日,Next Day
 09C595B3+1,端末の温度が高すぎるため、画質を自動調整して負荷を軽減しました。,"The device temperature is too high, so image quality was automatically adjusted to reduce load."
@@ -758,7 +758,7 @@ chapter..."
 0D98C747,その他,Other
 0DEB6762,全員の準備が整いました。まもなく開始します（2秒）。,All players are ready. Starting shortly (2s).
 0E44A1A5,起動の泉,Fountain of Activation
-0E61D2EA,星識レベルLv.40,Star Insight Level Lv.40
+0E61D2EA,星識レベルLv.40,Star Sense Level Lv.40
 0EA387D5,DISORDER,DISORDER
 0EAC8802,在庫数,Stock
 0EC5326F,出現する可能性がある魚,Fish that may appear
@@ -798,7 +798,7 @@ chapter..."
 116755B8,レベルで解放,Unlocked by Level
 117F5CEF,プレゼント,Gift
 118C9059,マルチ,Multiplayer
-11927C89,星識レベルを20にする必要があります。,Must reach Star Insight level 20.
+11927C89,星識レベルを20にする必要があります。,Must reach Star Sense level 20.
 11982DBA,ボタンの音量,Button Volume
 11A7A705,キャバード,Cabbird
 11E8C71E,推奨レベル：,Recommended Level: 
@@ -968,7 +968,7 @@ chapter..."
 1F4A41E7,ファイトリーグ,Fight League
 1F4F38B9,Lv.35,Lv.35
 1F60E8CB,【和能力打】からの招待（5秒）,Invitation from [Wunengda] (5s)
-1F611603,星識レベルで解放,Unlocked at Star Insight Level
+1F611603,星識レベルで解放,Unlocked at Star Sense Level
 1F6C439E,チャット一覧から会話するフレンドを探してください,Find a friend to talk to from the chat list
 1F6F210D,以下の効果は,The following effects are
 1F893B13,種を長押しでドラッグ,Long-press and drag seeds
@@ -1039,7 +1039,7 @@ Will be back later"
 262E372A,テララ,Terara
 265F273C,天候,Weather
 2664F03A,ADDRESS,ADDRESS
-268CCE80,星識,Star Insight
+268CCE80,星識,Star Sense
 26A4B44A,MAX,MAX
 26B17225,+,+
 26B86990,通常攻撃,Normal Attack
@@ -1236,7 +1236,7 @@ in one hit"
 39459F87,54秒,54 seconds
 396BC9F1,ロールが<color=#ff8c04>[増幅]</color>のキャラクターに有効,Effective on characters with the <color=#ff8c04>[Amplify]</color> role
 398B7EF0,プレイヤー同士の1対1対戦,Player-versus-player 1v1 match
-39996C7B,星識レベルが<color=ffa200>20</color>に達すると、レベル上限を解放できます,Reach Star Insight level <color=ffa200>20</color> to unlock the level cap
+39996C7B,星識レベルが<color=ffa200>20</color>に達すると、レベル上限を解放できます,Reach Star Sense level <color=ffa200>20</color> to unlock the level cap
 39CB8693,探索記録をあと1つ解放すると、次の段階の報酬を獲得できます,Unlock 1 more Exploration Record to get the next tier of rewards
 39F39A4F,装備中,Equipped
 3A3EA00C,E,E
@@ -1254,7 +1254,7 @@ in one hit"
 3BC5E602,メールボックス,Mailbox
 3BD4D771,現在のスターリンクボーナス合計,Current Total Starlink Bonus
 3BD62A09,スタミナポーション,Stamina Potion
-3BD89BBC,星識レベル,Star Insight Level
+3BD89BBC,星識レベル,Star Sense Level
 3BDD08AD,説明,Description
 3BDE446E,ランダム,Random
 3C3E3F77,ステージをランダム選択中……,Randomly selecting stage...
@@ -1885,7 +1885,7 @@ Using it increases your birthday festival entry count by 1."
 78FA8E77,同種の素材がありません,No matching materials available
 78FE203E,推奨Lv.1000000000,Recommended Lv.1000000000
 79083224,推奨レベル：,Recommended Level: 
-790E02E7,星識レベル10が必要,Requires Star Insight Level 10
+790E02E7,星識レベル10が必要,Requires Star Sense Level 10
 792FD9E4,Lv.60に到達すると成長できます。,Can grow upon reaching Lv.60.
 7948834E,1回の生産上限：5,Production Limit per Batch: 5
 795DDD0E,まだ装備を装着していません。,No equipment equipped yet.
@@ -2036,7 +2036,7 @@ explore this world!"
 89BF6909,魔法防御力,Magic DEF
 89C59027,出撃中,Deployed
 89D036F0,WORKING,WORKING
-89DDCAA5,星識レベルを13に上げる,Raise Star Insight Level to 13
+89DDCAA5,星識レベルを13に上げる,Raise Star Sense Level to 13
 89EF60E0,DECORATE,DECORATE
 8A08DDC7,準備未完了,Not Ready
 8A2A65BF,参加可能なチームがあまりありません。,There aren't many teams available to join.
@@ -2185,7 +2185,7 @@ explore this world!"
 95B55B17,趣味：朝寝坊,Hobby: Sleeping In
 95E0D70D,レベル,Level
 9617C399,時空異常,Spacetime Anomaly
-963026A1,星識レベルがLV.に上昇,Star Insight level increased to LV.
+963026A1,星識レベルがLV.に上昇,Star Sense level increased to LV.
 9633D716,一括投入,Add All
 965B5FEA,派遣,Dispatch
 965EE0A3,精算報酬,Settlement Reward
@@ -2689,7 +2689,7 @@ C36B8B6B,ここだよ！,Here it is!
 C3898CA2,納品,Submit
 C3992269,戻る,Back
 C39A1AE0,報酬,Rewards
-C3BF3750,モーレン,Moren
+C3BF3750,モーレン,Morwyn
 C3D072ED,No.1 キャラクター,No.1 Character
 C402FA3A,UAN,UAN
 C424F672,再挑戦,Retry
@@ -2800,7 +2800,7 @@ CED1152A,収穫箱を使うには、採集担当のキボを配置してくだ�
 CED3D089,作業管理,Task Management
 CEFED15A,対決目標,Duel Objective
 CF16C2F6,この書籍はまだ獲得していません。,You have not obtained this book yet.
-CF32AAFC,星識レベルが<color=#ffa200>20</color>に到達すると、レベル上限を上げられます。,"When Star Insight Level reaches <color=#ffa200>20</color>, the level cap can be raised."
+CF32AAFC,星識レベルが<color=#ffa200>20</color>に到達すると、レベル上限を上げられます。,"When Star Sense Level reaches <color=#ffa200>20</color>, the level cap can be raised."
 CF840D3F,除去する,Remove
 CFA02609,通常冒険,Normal Adventure
 CFA3B3B7,視野角を調整,Adjust Field of View

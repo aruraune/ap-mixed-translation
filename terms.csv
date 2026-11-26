@@ -36,14 +36,14 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ルダリス,142,Ludaris,0.87,Rudalis,70,0.89,Rudalis,theirs (reviewed/official)
 エイプル,135,Aipuru,0.99,Aple,57,0.63,Aple,theirs (reviewed/official)
 カタル,135,Katal,0.82,Katalua,97,0.78,Katalua,theirs (reviewed/official)
-ルビーナ,130,Rubina,0.78,,0,0.0,Rubina,make ours consistent
+ルビーナ,130,Rubina,0.78,,0,0.0,Ruby,theirs 1.6.2 + wiki/official art (user)
 アマルテイア,129,Amaltheia,0.82,,0,0.0,Amaltheia,make ours consistent
 ロイレー,128,Royray,0.72,,0,0.0,Roirey,CPDD (user approved list)
 寒悠悠,125,Han Youyou,0.85,,2,0.0,Han Youyou,keep (ours consistent)
-モーレン,119,Moren,0.82,,1,0.0,Moren,make ours consistent
+モーレン,119,Moren,0.82,,1,0.0,Morwyn,theirs 1.6.2 + wiki/official art (user)
 採鉱場,119,Mining Site,0.92,,0,0.0,Mining Site,keep (ours consistent)
 クロディーメ,118,Kurodime,0.74,,0,0.0,Cloudy,CPDD (user pick)
-ポンポン,114,Pompon,0.72,Pengpeng,5,0.4,Pompon,make ours consistent
+ポンポン,114,Pompon,0.72,Pengpeng,5,0.4,Pengpeng,theirs 1.6.2 + wiki/official art (user)
 ホークガル,113,Hawkgal,0.98,Hawkguard,72,1.0,Hawkguard,theirs (reviewed/official)
 塗山小玉,111,Tushan Xiaoyu,0.83,,2,0.0,Tushan Xiaoyu,make ours consistent
 鏡花州,108,Jinghua,0.61,,0,0.0,Jinghua Cape,official site (playpark SEA)
@@ -52,7 +52,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ドゥル,106,Duru,0.71,,2,0.0,Dur,theirs (reviewed lines)
 ブルーダ,106,Bruda,0.74,,0,0.0,Bluda,official site (playpark SEA)
 リリィ,104,Lily,0.83,,1,0.0,Lily,make ours consistent
-蘭香子,104,Ranko,0.8,,0,0.0,Ranko,make ours consistent
+蘭香子,104,Ranko,0.8,,0,0.0,Lan Xiangzi,theirs 1.6.2 + wiki/official art (user)
 グルル,104,Gururu,0.68,,1,0.0,Gururu,make ours consistent
 キャスベル,103,Casbell,0.89,,0,0.0,Cathbelle,official site (playpark SEA)
 モーモ,100,Momo,0.67,Momo's Aple,5,0.6,Momo,make ours consistent
@@ -589,8 +589,8 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 風鳴りの森,,,,,,,Windsong Forest,CPDD (user approved list)
 フレイザーの葉,,,,,,,Fraser Leaf,CPDD (user approved list)
 友好度,,,,,,,Affinity,user pick
-星識,,,,,,,Star Insight,most used (user asked consistency)
-星識レベル,,,,,,,Star Insight Level,most used (user asked consistency)
+星識,,,,,,,Star Sense,theirs 1.6.2 + wiki/official art (user)
+星識レベル,,,,,,,Star Sense Level,theirs 1.6.2 + wiki/official art (user)
 異生類,,,,,,,Unique Class,official (Manjuu promo card / site) or its pattern
 幻生類,,,,,,,Fantasy Class,official (Manjuu promo card / site) or its pattern
 汎生類,,,,,,,Common Class,official (Manjuu promo card / site) or its pattern
