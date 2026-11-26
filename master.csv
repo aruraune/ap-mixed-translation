@@ -5674,7 +5674,7 @@ MAX,4,MAX
 フィールドの伐木場。建設すると、農園の果樹園にバフ効果をもたらす。,4,A field logging camp. Building it grants a buff to the Farm's orchard.
 フィールドの星輝採鉱場。建設すると、農園の星輝採鉱場にバフ効果をもたらす。,4,A field Starlight Mining Site. Building it grants a buff to the Starlight Mining Site on your Farm.
 粘土板,4,Clay Tablet
-竜人の調査物,4,Dragonborn Research Item
+竜人の調査物,4,Dragonkin Research Item
 食料品店の客,4,Grocery Store Customer
 潮汐の円環Ⅰ,3,Tidal Ring I
 潮汐の円環Ⅱ,3,Tidal Ring II
@@ -8791,7 +8791,7 @@ The sealed Karma flows into the hourglass, activating the Energy Core."
 焔光石,3,Flameglow Stone
 白英石,3,White Quartzstone
 タンタロマ,3,Tantaloma
-星脈の渦,3,Star Vessel Vortex
+星脈の渦,3,Star Vein Vortex
 懐中時計,3,Pocket Watch
 フェザーリーフ風車塔,3,Featherleaf Windmill Tower
 痕跡,3,Trace
@@ -106618,7 +106618,7 @@ Each villager has their own worries and wishes: finding a lost shell, watching o
 金精鉱,1,Gold Essence Ore
 巨大な金麦,1,Giant Golden Wheat
 訓練用の草巻き,1,Training Grass Roll
-竜人遺跡の扉,1,Dragonborn Ruins Door
+竜人遺跡の扉,1,Dragonkin Ruins Door
 『ドゥルに注意』の看板,1,"""Beware of Dur"" Sign"
 フリスの掲示板,1,Fleece Bulletin Board
 ガイド曲線,1,Guide Curve
