@@ -3621,7 +3621,7 @@ One is that, based on the idea that ""you gain the nutrients of the part you eat
 居合の修行,5,Iai Training
 返し刀の修行,5,Counterblade Training
 制敵の修行,5,Enemy Subjugation Training
-最終試験の日,5,The Day of the Final Exam
+最終試験の日,5,The Day of the Final Trial
 輝くキボのタマゴ・水,5,Glowing Kibo Egg: Water
 輝くキボのタマゴ・氷,5,Glowing Kibo Egg: Ice
 輝くキボのタマゴ・風,5,Glowing Kibo Egg: Wind
@@ -11568,7 +11568,7 @@ Gain 2 extra Mana points per training."
 「仙狐さまの修行する姿、とても素敵ですね！」,2,“Lady Senko looks so wonderful when she trains!”
 「クリスピーケーキ、一緒に仙狐さまに力を貸してあげよう！」,2,"“Crispy Cake, let's work together to help Lady Senko!”"
 「仙狐さまのお役に立てればいいのだけれど」,2,“I hope I can be of help to Lady Senko.”
-「仙狐さまが試験を通過できるように、全力を尽くすよ！」,2,“I'll do my best so Lady Senko can pass the exam!”
+「仙狐さまが試験を通過できるように、全力を尽くすよ！」,2,“I'll do my best so Lady Senko can pass the trial!”
 「ふん、今回だけは……特別に手を貸してあげる！」,2,"""Hmph, just this once... I'll lend you a hand as a special favor!"""
 「仙狐さま、私の新しい演奏をお聞きください！」,2,"“Lady Senko, please listen to my new performance!”"
 「仙狐さま、鏡花州の新しいお菓子を持って帰ってきたよ！」,2,"""Immortal Fox, I brought back some new sweets from Jinghua Cape!"""
@@ -11745,8 +11745,8 @@ SS,2,SS
 物語にどんでん返しを！,2,Add a twist to the story!
 テーマを昇華させねば！,2,I must elevate the theme!
 甘いふれあいがほしい！,2,I want some sweet affection!
-居合試験,2,Iai Test
-返し刀試験,2,Counter Blade Test
+居合試験,2,Iai Trial
+返し刀試験,2,Counter Blade Trial
 小玉は法術を使い、自身の姿を周囲の風景に溶け込ませた。,2,Xiaoyu used a spell to blend her form into the surrounding scenery.
 軽やかさを取り戻した体を感じながら、小玉は夢幻のごとく優雅に舞い踊る。,2,"Feeling the lightness return to her body, Xiaoyu dances gracefully, like a dream."
 丸一日観察したけど、日中に異状はなかった。そして――,2,"I observed for a whole day, but there was nothing unusual during the daytime. And then—"
@@ -12025,7 +12025,7 @@ A tale told by a Pammy about the Furrian hunts."
 初期「心眼」能力値が<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイントアップ。,2,"Initial ""Mind's Eye"" stat increased by <cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace> points."
 さらに<cspace=-0.06em><b><color=#5d7bb0>4</color></b></cspace>人の初期サポート仲間と知り合う。,2,Get acquainted with <cspace=-0.06em><b><color=#5d7bb0>4</color></b></cspace> additional initial support companions.
 絆ポイントの獲得量が40%アップ。,2,Bond Point gain increased by 40%.
-試験で獲得するステータスが15%アップ。,2,Stats gained in exams increase by 15%.
+試験で獲得するステータスが15%アップ。,2,Stats gained in trials increase by 15%.
 スタミナ回復量が10%アップ。,2,Stamina recovery increased by 10%.
 カラバードの協力,2,Cooperation from Pepperbird
 オータミットの協力,2,Autamit's Assistance
@@ -12037,7 +12037,7 @@ A tale told by a Pammy about the Furrian hunts."
 満腹になると、千代は身のこなしが軽くなる。修行時のユニ消費量-20%、集中消費量+20%。,2,"When she's full, Chiyo moves with a lighter step. Uni cost during training -20%, Focus cost +20%."
 午後のお茶を楽しんだ千代は、心も甘く満たされた。修行サポートの効果+50%。,2,"Having enjoyed afternoon tea, Chiyo felt sweetly fulfilled. Training support effect +50%."
 より困難な挑戦は、より多くの収穫をもたらす。修行時のステータス獲得量+{0}%。,2,Greater challenges yield greater rewards. Stat gains during training +{0}%.
-試験の日,2,Exam Day
+試験の日,2,Trial Day
 星煌ファイトリーグ,2,Starlight League
 公式Xアカウントをフォロー,2,Follow our official X account
 星識レベル22で解放,2,Unlocks at Star Sense Lv. 22
@@ -18277,12 +18277,12 @@ Hmph, we're done! We're disbanding today!"
 There's definitely something behind this. I have to find the mastermind!"
 "でも、今日は小玉の試験の日だよ。
 軽はずみに動いて法力を使いすぎたり、悪縁を結んだりしたら、
-試験に影響するかも。",2,"But today is your exam day, Xiaoyu. 
+試験に影響するかも。",2,"But today is your trial day, Xiaoyu. 
 If you move recklessly and use too much spiritual power, or form ill-fated connections, 
-it might affect your exam."
+it might affect your trial."
 "みんなの幸せと安らぎに比べたら、
 うちの試験なんて取るに足らないんだから！",2,"Compared to everyone's happiness and peace,
-my exam is nothing!"
+my trial is nothing!"
 それなら、一緒に立ち向かうよ。,2,Then I'll face it alongside you.
 "侠客さん。どうかうちを導いて。
 この最後の『巡り合わせ』も、無事に切り抜けられるように！",2,"Knight-Errant, please guide me.
@@ -32620,7 +32620,7 @@ The training effectiveness of training support increased by 30%."
 小玉と偶然、縁を結んだ『パリリ』も、小玉の修行に力を貸すことにしたようだ！,1,"It seems 'Pariri', who accidentally formed a bond with Xiaoyu, has also decided to lend a hand in Xiaoyu's training!"
 "修行効果が4%アップ
 絆レベルが上がると、奇縁「パリリの協力」を獲得し、試験で獲得するステータス値がアップ。",1,"Training effect +4%
-When Bond Level increases, gain the Fated Bond ""Pariri's Assistance"", increasing the stat values gained from Exams."
+When Bond Level increases, gain the Fated Bond ""Pariri's Assistance"", increasing the stat values gained from Trials."
 『パリリ』が小玉の抱える多くの難題を解決したことで、一行の間の縁もいっそう深まった。,1,"Pariri has solved many of Xiaoyu's problems, and the bond among the group has grown even deeper."
 小玉の懸命な修行に心を打たれ、『パリリ』は彼女こそが偉大な神仙狐であると認めた！,1,"Moved by Xiaoyu's dedicated training, 'Pariri' has acknowledged that she is indeed a great divine fox!"
 小玉と偶然、縁を結んだ『ロミミ』も、小玉の修行に力を貸すことにしたようだ！,1,"It seems 'Romimi', who accidentally formed a bond with Xiaoyu, has also decided to lend a hand in Xiaoyu's training!"
@@ -33663,7 +33663,7 @@ SSS,1,SSS
 I want to recharge with your shoulder and some Peach Blossom Cakes, Knight-Errant..."
 "気づけばこんなに続けてきたんだね！
 試験が終わったら、シュガーパイ30個、一気に食べちゃうんだから！",1,"Before I knew it, I've kept going this long!
-Once the exam's over, I'm eating 30 sugar pies in one go!"
+Once the trial's over, I'm eating 30 sugar pies in one go!"
 修行計画は確認済みです。さあ、はじめましょう。,1,"The training plan is confirmed. Now, let's begin."
 本日の予定をこなしていきましょう。,1,Let's work through today's schedule.
 "すこし疲れが溜まっていますが、
@@ -33719,14 +33719,14 @@ Could it be... that the kindest, gentlest, most understanding Starborn would tak
 But the dishes a court chef makes come at court-level prices too... Which dish shall we try?
 <color=#bd5576>(Different dishes may have different effects. Go ahead and give one a try!)</color>"
 食堂,1,Dining Hall
-試験の前夜,1,The Night Before the Exam
+試験の前夜,1,The Night Before the Trial
 "いよいよ明日は、妖狐の試験結果が出る日だ。もしかしたら……最後の悪あがきをするチャンスが残っているかもしれない！
-<color=#bd5576>（ステータスを大幅にアップできる）</color>",1,"Tomorrow is finally the day the fox spirit exam results come out. Maybe... there's still a chance for one last desperate effort!
+<color=#bd5576>（ステータスを大幅にアップできる）</color>",1,"Tomorrow is finally the day the fox spirit trial results come out. Maybe... there's still a chance for one last desperate effort!
 <color=#bd5576>(Can greatly boost your stats)</color>"
 もふもふ減量記・1,1,The Fluffy Weight Loss Chronicle・1
 "試験に合格するため、小玉は修行に励まねばならない。それと同時に、おばあちゃんがしつこく言っていた体重の問題も気にかけないと……
-<color=#bd5576>（【法力】試験を含みます。上手く立ち回れば、新しい仲間と出会えるかもしれません）</color>",1,"To pass the exam, Xiaoyu must devote herself to training. At the same time, she has to mind the weight issue Grandma kept nagging her about...
-<color=#bd5576>(Includes a [Spirit Power] test. Handle it well and you may meet a new companion)</color>"
+<color=#bd5576>（【法力】試験を含みます。上手く立ち回れば、新しい仲間と出会えるかもしれません）</color>",1,"To pass the trial, Xiaoyu must devote herself to training. At the same time, she has to mind the weight issue Grandma kept nagging her about...
+<color=#bd5576>(Includes a [Spirit Power] trial. Handle it well and you may meet a new companion)</color>"
 もふもふ減量記・2,1,The Fluffy Weight Loss Chronicle・2
 "小玉に助けられてからというもの、あのモフリーネは時折小玉のもとへ遊びに来るようになった。
 ある日、モフリーネは耳を振って、小玉をかくれんぼに誘ったのだった。
@@ -33752,7 +33752,7 @@ At a time like this, there's no way the future immortal fox could look the other
 お化け屋敷の入り口に佇み、未来の仙狐さまはある問題に直面していた。なかに入るまえに、どんな準備をしておくべきだろうか？
 <color=#bd5576>（【勇気】試験を含む）</color>",1,"The Colorful Parade Troupe has rolled out an entertainment called the 『Haunted House』. Apparently... it can greatly train participants' <color=#bd5576>『Courage』</color>.
 Standing at the entrance of the haunted house, the future Immortal Fox faces a certain question. Before going in, what kind of preparation should she make?
-<color=#bd5576>(Includes a 【Courage】 test)</color>"
+<color=#bd5576>(Includes a 【Courage】 trial)</color>"
 ロージアの流儀,1,Rosia's Way
 "飛空船乗り場では、ベラが愁いに満ちた様子で歩き回っていた。歩くたびにため息をついている。小玉が『縁』に関する悩みを解決できると聞くと、ベラは目を輝かせた。
 <color=#bd5576>（もしかして、ベラさんとの絆を深められるかもしれません）</color>",1,"At the airship dock, Vera was pacing around with a worried look, sighing with every step. When she heard that Xiaoyu could solve problems related to ""bonds"", Vera's eyes lit up.
@@ -33829,7 +33829,7 @@ A haughty voice called Xiaoyu to a halt. It seems Henrietta had a small quarrel 
 この思いがけない臨時収入に、小玉はしばし物思いに耽る。
 <color=#bd5576>（【結縁】試験を含みます。うまく対処すれば【結縁】属性が上がるかもしれません）</color>",1,"A strong gust suddenly swept through. When Xiaoyu glanced down at her feet, 10 Uni had appeared there before she knew it.
 Xiaoyu falls into thought for a while over this unexpected windfall.
-<color=#bd5576>(Includes an [Affinity] test. Handle it well and your [Affinity] attribute may rise)</color>"
+<color=#bd5576>(Includes an [Affinity] trial. Handle it well and your [Affinity] attribute may rise)</color>"
 縁の分かれ道,1,Crossroads of Fate
 "市場は溢れんばかりの人々でひときわ賑わっていたが、小玉は眉をひそめた。
 ふたつの極めて強烈な、結ばれるのを待つ『縁』の気配が、異なる方向から漂ってくる。どちらを先に助けに行くべきか……
@@ -33847,7 +33847,7 @@ No time like the present! Xiaoyu eagerly kept her needle moving, but ran out of 
 なんと、痩せたカラベッコが列のなかに紛れ込んでしまった！大変だ……グレナードがカラベッコに対して攻撃の構えを見せている！
 <color=#bd5576>（【結縁】試験を含みます。準備を整えてから挑戦してください）</color>",1,"Grenard is handing out tasty wheat grains to Grainy and the others.
 But a skinny Pepperling has wandered into the line! Oh no... Grenard is taking an Attack stance toward the Pepperling!
-<color=#bd5576>(Includes a 【Bond】 test. Please prepare yourself before attempting.)</color>"
+<color=#bd5576>(Includes a 【Bond】 trial. Please prepare yourself before attempting.)</color>"
 機関の秘術,1,The Institution's Secret Art
 "寒悠悠が訪ねてきたとき、小玉は婆さまからの手紙を前に頭を抱えていた……
 <color=#bd5576>（『寒悠悠』との絆が上昇します。予期せぬ収穫があるかもしれません）</color>",1,"When Han Youyou came to visit, Xiaoyu was tearing her hair out over a letter from Granny...
@@ -33910,7 +33910,7 @@ If it really is a Lake Deity, surely if she tosses something in, it will return 
 "カルノン療養院より依頼が投稿された。病を抱える者たちの心をほぐすため、なにかイベントを企画してほしいとのことだ。
 <color=#bd5576>（【洞察】、【縁結び】判定を含みます。【洞察】、【結縁】の属性値が上昇します）</color>",1,"A commission has been posted by Carnon Sanatorium. They would like some kind of event planned to put the minds of the ailing at ease.
 <color=#bd5576>(Includes [Insight] and [Matchmaking] checks. Raises [Insight] and [Bonding] stats)</color>"
-結縁の試験,1,The Bonding Test
+結縁の試験,1,The Bonding Trial
 "性格の異なる者たちとの交流を通じ、相手に応じた話し方を身につけること――これもまた、『縁結び』の能力を鍛える術のひとつである。
 <color=#bd5576>（『メイプル』との絆値を上げることができる）</color>",1,"Through interactions with people of different personalities, learning to speak in a way that suits the other party is also a method of honing one's 'Bonding' ability. 
 <color=#bd5576>(You can increase your bond value with 'Maple'.)</color>"
@@ -33983,19 +33983,19 @@ Cathbelle holds maple syrup pancakes baked golden brown, Nanacha a salted meat s
 匿名レシピの謎,1,The Mystery of the Anonymous Recipe
 "ルイーザの家の玄関には、自家製の魚の塩漬けがつるされている。ある日帰宅すると、心優しき者が残したフルーツ風味の魚の塩漬けレシピが置いてあった。ルイーザがそのレシピを試してみると、自分のレシピを使ったものよりはるかにおいしく仕上がった！
 <color=#bd5576>（【洞察】、【結縁】試験を含みます）</color>",1,"Homemade salted fish hangs at the entrance of Louisa's house. One day she came home to find a recipe for fruit-flavored salted fish left behind by some kind soul. When Louisa tried the recipe, it turned out far tastier than what she made with her own!
-<color=#bd5576>(Includes [Insight] and [Bonding] tests)</color>"
+<color=#bd5576>(Includes [Insight] and [Bonding] trials)</color>"
 謎のマスター,1,Mysterious Master
 "市場に、みずからを『鏡花州』から来たマスターと名乗る者が現れた。その店には、あらゆる奇珍異宝や秘薬が並んでいる。
 小玉が近づいてみると、滋養によい素材を漬け込んだ薬酒に、百朔のときを経て伝わる骨董品、そして上質の茶葉――どれもが、どこか疑わしい雰囲気を漂わせていた……
 <color=#bd5576>（【洞察】試験を含みます）</color>",1,"A person who calls themselves a master from 'Jinghua Cape' has appeared in the market. The stall is lined with all sorts of rare treasures and secret medicines. 
 When Xiaoyu approached, she saw herbal wine soaked with nourishing ingredients, antiques handed down through hundreds of years, and high-quality tea leaves—all of which exuded a somewhat suspicious atmosphere... 
-<color=#bd5576>(Includes an [Insight] test.)</color>"
+<color=#bd5576>(Includes an [Insight] trial.)</color>"
 辛さで厄落とし！？,1,Warding Off Misfortune with Spice!?
 "市場に人だかりができていた。小玉が人混みをかき分けてなかを覗き込むと――そこには、屋台のまえで狂ったような勢いで激辛炙り肉を口に運び続ける傭兵の姿があった。辛さでその目からは涙が止まらないというのに、肉を運ぶ手は一瞬たりとも止まらない。
 すこしの間その様子を見ていた小玉だが、どうにも違和感を覚える……
 <color=#bd5576>（【洞察】試験を含みます）</color>",1,"A crowd had gathered in the market. When Xiaoyu pushed through the throng and peered in, there was a mercenary in front of a stall, stuffing super-spicy grilled meat into his mouth at a frenzied pace. Tears streamed nonstop from his eyes from the heat, yet the hand carrying the meat never paused for an instant.
 Xiaoyu watched for a little while, but something just feels off...
-<color=#bd5576>(Includes an [Insight] test)</color>"
+<color=#bd5576>(Includes an [Insight] trial)</color>"
 隠れたか？,1,"Hiding, Are You?"
 "優れた洞察力は、他者の一挙手一投足に目を光らせるだけでなく、逆探知能力にも如実に表れる。
 今日、シンフォーリアはかくれんぼ勝負を通じて、小玉が逆探知能力をどれだけ鍛えられたか試そうとしている！
@@ -34007,7 +34007,7 @@ Today, Symphoria intends to test how far Xiaoyu has trained her counter-detectio
 まて。これもしや……小玉の洞察力を試すテストではないか？
 <color=#bd5576>（【洞察】、【勇気】試験を含みます）</color>",1,"Symphoria brought a reward for Xiaoyu after a hard day of training! Colorful candies--which one to pick?
 Wait. Could this be... a test of Xiaoyu's insight?
-<color=#bd5576>(Includes [Insight] and [Courage] tests)</color>"
+<color=#bd5576>(Includes [Insight] and [Courage] trials)</color>"
 "朝、目を覚ますと、小玉は世界がすっかり変わってしまったように感じた――窓の外から聞こえる鳥のさえずりは耳元で鳴っているかのように鮮明で、市場の焼き菓子の香りはすぐそこに漂い、抜け落ちたしっぽの毛の先までくっきりと見える。
 もしや……『洞察』の修行が順調に進んでいるのだろうか？さっそく試してみよう！
 <color=#bd5576>（【洞察】ステータスをアップできる）</color>",1,"Waking up in the morning, Xiaoyu felt as if the world had completely changed—the birdsong outside the window was as clear as if it were right by her ear, the smell of baked sweets from the market drifted right under her nose, and she could clearly see down to the tips of her shed tail fur.
@@ -34037,7 +34037,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 もうひとりの同族？,1,Another of My Kind?
 "「仙狐さま！」と、幼い声が小玉を呼び止めた。メルトレイクの畔で、小玉を『プリン』と間違えたあの少女だった。しかし、いまの小玉は人間の姿をしているため、相手が気づくはずもない。
 <color=#bd5576>（【結縁】試験を含む）</color>",1,"""Lady Immortal Fox!"" a young voice called out, stopping Xiaoyu. It was that little girl from the shores of Meltlake who had mistaken Xiaoyu for ""Pudding."" But Xiaoyu is in human form now, so there's no way the girl would notice.
-<color=#bd5576>(Includes an 【Affinity】 test)</color>"
+<color=#bd5576>(Includes an 【Affinity】 trial)</color>"
 『古エルデンランドの300勇士』,1,"""The 300 Heroes of Old Eldenland"""
 『名探偵ミル』,1,Detective Mil
 『相手を感動させて泣かせる3つの秘訣』,1,'3 Secrets to Moving Someone to Tears'
@@ -34054,7 +34054,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 露天パフォーマンスの屋台を見に行く。,1,Go check out the street performance stall.
 パミーの吟遊詩人の屋台を見に行く。,1,Go check out Pammy's bard stall.
 ユニ！,1,Uni!
-月末試験の第1位！,1,First Place in the Month-End Exam!
+月末試験の第1位！,1,First Place in the Month-End Trial!
 ラブストーリー。,1,A love story.
 ホラーストーリー。,1,A horror story.
 ミステリーストーリー。,1,A mystery story.
@@ -34135,7 +34135,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 まずはカラベッコをチームから外す。,1,"First, drop Pepperling from the team."
 『縁結びの木』の順位を改ざんできる機関が欲しい！,1,I want an organization that can tamper with the Bond-Binding Tree rankings!
 自分の功績を自動で宣伝してくれるからくりが欲しい！,1,I want a contraption that automatically advertises my achievements!
-試験なんてどうでもいい。それより、手っ取りはやく体重を減らせるからくりはない？,1,"Who cares about the exam. More importantly, is there a contraption that'll help me lose weight quickly?"
+試験なんてどうでもいい。それより、手っ取りはやく体重を減らせるからくりはない？,1,"Who cares about the trial. More importantly, is there a contraption that'll help me lose weight quickly?"
 オータミットに、衛生面に気をつけるよう説得する。,1,Convince Autamit to be more mindful of hygiene.
 守護させるのに適した農地がないか見てみよう。,1,See if there's any farmland suitable for it to guard.
 香り高い飾りをつけてあげる。,1,Give it a fragrant decoration.
@@ -34182,9 +34182,9 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 森のなかでの狩り！,1,Hunting in the forest!
 湖に降りて魚を捕まえよう！,1,Let's head down to the lake and catch some fish!
 山へタケノコ掘りに！,1,Go to the mountains to dig for bamboo shoots!
-勇気試験-低,1,Courage Test - Low
+勇気試験-低,1,Courage Trial - Low
 キボ単体とファイトする。,1,Fight a single Kibo.
-勇気試験-中,1,Courage Test - Medium
+勇気試験-中,1,Courage Trial - Medium
 複数のキボとファイトする。,1,Fight multiple Kibo.
 たくさんのキボとファイトする！,1,Fight a whole bunch of Kibo!
 赤いキノコを試してみよう。,1,Let's try the red mushroom.
@@ -34274,7 +34274,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 エツィオの小細工に気づく。,1,Notice Ezio's trick.
 商品が地面に落ちるまえにキャッチする。,1,Catch the goods before they hit the ground.
 地面の痕跡を観察し、どこが変化したのか推測する。,1,Observe the traces on the ground and guess what has changed.
-心眼試験-<color=#ac4b5b>高難易度</color>,1,Mind's Eye Test - <color=#ac4b5b>High Difficulty</color>
+心眼試験-<color=#ac4b5b>高難易度</color>,1,Mind's Eye Trial - <color=#ac4b5b>High Difficulty</color>
 先ほどの情景を思い出し、どこが変化したかを見つける。,1,Recall the scene from earlier and spot what has changed.
 店に入り、容疑者の痕跡を探す。,1,Enter the shop and search for traces of the suspect.
 店の裏口へ回り、容疑者の行く手を阻む。,1,Go around to the shop's back entrance and block the suspect's path.
@@ -34322,7 +34322,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 パミーたちの歌やダンスを見ているうちにときは流れ、気づけば辺りはすっかり暗くなっていた。,1,"Time passed while watching the singing and dancing of Pammy and the others, and before she knew it, it had grown quite dark."
 年長のパミーは微笑みを浮かべながら小玉を見つめ、彼女にどんな物語が聞きたいのかを尋ねた。,1,The elder Pammy gazed at Xiaoyu with a smile and asked her what kind of story she wanted to hear.
 年長のパミーが語る甘い恋の話を聞いて、小玉は修行の疲れをすっかり忘れた。,1,"Listening to the elder Pammy's sweet love story, Xiaoyu completely forgot the fatigue of her training."
-小玉は年長のパミーが語る、鏡花州の学生が勉強を怠けて、試験で最下位をとってしまった話を聞いた……これまで小玉が聞いたなかで、一番恐ろしい話だった！,1,Xiaoyu listened to the elder Pammy tell of a student in Jinghua Cape who slacked off on studying and came in dead last on an exam... It was the scariest story Xiaoyu had ever heard!
+小玉は年長のパミーが語る、鏡花州の学生が勉強を怠けて、試験で最下位をとってしまった話を聞いた……これまで小玉が聞いたなかで、一番恐ろしい話だった！,1,Xiaoyu listened to the elder Pammy tell of a student in Jinghua Cape who slacked off on studying and came in dead last on a trial... It was the scariest story Xiaoyu had ever heard!
 パミーの物語は、真相が明かされるまえに唐突に途切れてしまった。残りの部分は小玉自身で推理するしかない。いったいどういうことなのだろうか？小玉はいくら考えても、その答えにたどり着くことができなかった。,1,"Pammy's story ended abruptly before the truth was revealed. The rest of it is left for Xiaoyu to deduce on her own. What on earth could it mean? No matter how hard she thought about it, she couldn't reach the answer."
 ロージア帝国の名高い宮廷料理人がメイメイハウスのシェフとして招かれた。通りがかったなら、見逃す手はない。,1,"A renowned court chef of the Rosia Empire has been invited to be the chef of Meimei House. If you pass by, you shouldn't miss it."
 しかし宮廷料理人が作る料理は、価格もまた宮廷級だ……どの料理を食べてみようか。,1,But the dishes a court chef makes come at court-level prices too... Which dish shall we try?
@@ -34333,11 +34333,11 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 だしで煮たあまキャベツ――たったの一切れ！味は最高だけど、いくらなんでも量が少なすぎるでしょ。この価格ならロージア人にだけ売ってくれ……,1,"Sweet cabbage boiled in broth—only one piece! The flavor is great, but the portion is way too small. If it costs this much, they should just sell it to Rosians..."
 砂糖漬けのスイミツカだった……酸っぱくて甘い、たしかに『はじめてのときめき』の味だ。,1,"It was candied Suimitsuka... Sour and sweet, it really does taste like ""First Flutter."""
 料理に致死量のペペが入っている！口にすると、涙が止まらなくなって……,1,There's a lethal dose of Pepe in the dish! One bite and the tears won't stop...
-いよいよ明日は、妖狐の試験の結果が出る日だ。もしかしたら……最終段階での悪あがきをするチャンスが残っているかもしれない！,1,Tomorrow is the day the results for the Fox Spirit test are released. Perhaps... there is still a chance to make a last-ditch effort!
+いよいよ明日は、妖狐の試験の結果が出る日だ。もしかしたら……最終段階での悪あがきをするチャンスが残っているかもしれない！,1,Tomorrow is the day the results for the Fox Spirit trial are released. Perhaps... there is still a chance to make a last-ditch effort!
 小玉は一晩中フリスの街中や郊外を駆け回り、仲違いをしていた残り数すくない住民やキボたちが抱える悩みを解決していた。夜が明けるころには、彼女もようやく肩の力を抜くことができた。すくなくとも……全力を出し切った！,1,"Xiaoyu ran all night through the streets and outskirts of Fleece, resolving the worries of the few remaining residents who had been at odds and of Kibo and the others. By the time dawn broke, she could finally relax her shoulders. At least...she had given it her all!"
-だめだめ！試験で最下位になったとしても、不正なんてしちゃいけない。それに、小玉がそんなことをしたら……芷霜姉さんにバレたら、どうなるかわかったものじゃない。,1,"No, no! Even if I come in last on the exam, I mustn't cheat. Besides, if Xiaoyu did something like that... there's no telling what would happen if Sister Zhishuang found out."
+だめだめ！試験で最下位になったとしても、不正なんてしちゃいけない。それに、小玉がそんなことをしたら……芷霜姉さんにバレたら、どうなるかわかったものじゃない。,1,"No, no! Even if I come in last on the trial, I mustn't cheat. Besides, if Xiaoyu did something like that... there's no telling what would happen if Sister Zhishuang found out."
 小玉は不安げに祈りを捧げたが、果たして効果があるのかどうか……,1,"Xiaoyu offered up an anxious prayer, though whether it would do any good was another matter..."
-試験に合格するため、小玉は修行に励まねばならない。それと同時に、おばあちゃんがしつこく言っていた体重の問題も気にかけないと……,1,"To pass the exam, Xiaoyu must devote herself to training. At the same time, she has to mind the weight issue Grandma kept nagging her about..."
+試験に合格するため、小玉は修行に励まねばならない。それと同時に、おばあちゃんがしつこく言っていた体重の問題も気にかけないと……,1,"To pass the trial, Xiaoyu must devote herself to training. At the same time, she has to mind the weight issue Grandma kept nagging her about..."
 小玉は頭を悩ませていた。どうすれば桃花餅を食べる量を減らさずに、体重を落とせるだろう……そのとき、どこからともなく助けを求める声が聞こえてきた。,1,"Xiaoyu was racking her brain. How could she lose weight without cutting back on Peach Blossom Cakes... Just then, a cry for help came from out of nowhere."
 小玉が顔を上げると、モフリーネが2本の枝の間に挟まっていた。,1,"When Xiaoyu looked up, a Downybrinny was wedged between two branches."
 困っているモフリーネを見て、小玉は助けてあげることにした。,1,"Seeing the Downybrinny in trouble, Xiaoyu decided to help."
@@ -34603,7 +34603,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 小玉は全力を尽くしたが、痩せたカラベッコの仲間たちを見つけることはできなかった……,1,"Xiaoyu did her utmost, but couldn't find the scrawny Pepperling's companions..."
 痩せ細ったカラベッコは列を離れるや否や、すぐさま寂しそうに鳴きはじめた。グレナードはそれを見ると、残った麦の粒に目をやり、仕方なさそうに麦を1粒、そのカラベッコへと分け与えたのだった……,1,"As soon as the scrawny Pepperling left the line, it began chirping mournfully. Seeing this, Grenard glanced at the remaining wheat grains and reluctantly shared one grain with that Pepperling..."
 寒悠悠が訪ねてきたとき、小玉は婆さまからの手紙を前に頭を抱えていた……,1,"When Han Youyou came to visit, Xiaoyu was racking her brain over a letter from Granny..."
-小玉が間もなく受ける試験について耳にした寒悠悠は、頼もしくもこう申し出た。必要があればカラクリを使っていくらでも力になる、遠慮なく言ってほしい、と。,1,"Hearing about the exam Xiaoyu would soon take, Han Youyou reassuringly offered: if need be, she would help as much as it takes with her contraptions, so don't hesitate to ask."
+小玉が間もなく受ける試験について耳にした寒悠悠は、頼もしくもこう申し出た。必要があればカラクリを使っていくらでも力になる、遠慮なく言ってほしい、と。,1,"Hearing about the trial Xiaoyu would soon take, Han Youyou reassuringly offered: if need be, she would help as much as it takes with her contraptions, so don't hesitate to ask."
 親友の方から声をかけてくれたことだし、なにかお願いごとでもしてみようかな……,1,"Since my best friend has offered, maybe I should ask for a favor..."
 寒悠悠は困った様子で、自分には縁結びの木の仕組みがよくわからないため、実現は難しそうだと打ち明けた。,1,"Han Youyou confessed, looking troubled, that she doesn't really understand how the Bond-Binding Tree works, so it would probably be hard to pull off."
 ひとしきりいじくり回した末、寒悠悠は小玉の願いを叶えることに成功した。頭に乗せることのできるそのからくりは、「神仙狐のお通りだ！跪いて拝め！」という文句を、うるさいほど大音量で唱え続ける代物だった。一度試してみた小玉は、それ以来二度と身につけようとはしなかった……,1,"After tinkering for quite a while, Han Youyou succeeded in granting Xiaoyu's wish. The contraption, which could be worn on the head, kept chanting at deafening volume, ""Make way for the Immortal Fox! Kneel and worship!"" After trying it once, Xiaoyu never put it on again..."
@@ -34704,7 +34704,7 @@ In the morning forest, he caught sight of a beautiful figure. Dancing in the mor
 雑技や手品、歌や踊りが次々と披露され、会場の患者たちはみんな、楽しそうに観覧していた。,1,"Acrobatics, magic tricks, songs, and dances were performed one after another, and the patients in the audience all watched with delight."
 小玉は必死に調整を試みたが、人手も時間も足りないため、カラフルパレード団が持つ大量の設備を療養院へ運ぶのは難しく、その案は断念せざるを得なかった……,1,"Xiaoyu tried desperately to make the arrangements, but with too few hands and too little time, transporting the Colorful Parade Troupe's mass of equipment to the sanatorium proved difficult, and the plan had to be abandoned..."
 性格の異なる者たちとの交流を通じ、その相手に応じたコミュニケーション技巧を学ぶこと――これもまた、『縁結び』の能力を鍛える術のひとつである。,1,"Learning communication skills suited to each person through interacting with people of different personalities—this, too, is one way to hone the 『Matchmaking』 ability."
-今日のメイプル教室は市場で開かれた。今日の試験問題は『果物屋の店主相手に、どうやって値切るか』だ。小玉はどう答えるのだろうか……,1,"Today's Maple Class was held at the market. Today's exam question is ""How do you haggle with a fruit seller?"" How will Xiaoyu answer...?"
+今日のメイプル教室は市場で開かれた。今日の試験問題は『果物屋の店主相手に、どうやって値切るか』だ。小玉はどう答えるのだろうか……,1,"Today's Maple Class was held at the market. Today's trial question is ""How do you haggle with a fruit seller?"" How will Xiaoyu answer...?"
 店主は、小玉の活発さが遠方へ遊学に出ている自分の娘によく似ていると喜び、いくつもの果物を小玉にサービスしてくれた！,1,"The shop owner was delighted that Xiaoyu's liveliness reminded her so much of her own daughter, who is away studying in a distant land, and threw in several fruits for Xiaoyu for free!"
 女将は、飼っているキボがいつも棚の上に飛び乗っては果物を落としてしまうので困り果てていた。小玉はそんな女将に、棚の両側に果物が落ちないよう板を取り付けるのがいいと提案した。,1,The proprietress was at her wits' end because her Kibo kept jumping onto the shelves and knocking the fruit off. Xiaoyu suggested she attach boards to both sides of the shelves so the fruit wouldn't fall.
 女将は小玉の提案をいたく気に入り、お礼として彼女にたくさんの果物を無料でくれた！,1,The proprietress loved Xiaoyu's suggestion and gave her lots of fruit for free as thanks!
@@ -35894,7 +35894,7 @@ EX強度が20%上昇する。,1,EX Strength increases by 20%.
 二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>50000</color></cspace>ユニの返済が必要。,1,"After the second expedition, you must repay a base debt of <cspace=-0.06em><color=#5d7bb0>50000</color></cspace> Uni."
 最後の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>65000</color></cspace>ユニの返済が必要。,1,"After the final expedition, you must repay a base debt of <cspace=-0.06em><color=#5d7bb0>65000</color></cspace> Uni."
 星臨者の思いやりⅠ,1,Starborn's Compassion I
-試験中に獲得するステータスが20%アップ。,1,Stats gained during exams increase by 20%.
+試験中に獲得するステータスが20%アップ。,1,Stats gained during trials increase by 20%.
 星臨者の思いやりⅡ,1,Starborn's Compassion II
 テララの激励,1,Terara's Encouragement
 スタミナ回復量が15%アップ。,1,Stamina recovery increases by 15%.
@@ -35916,7 +35916,7 @@ EX強度が20%上昇する。,1,EX Strength increases by 20%.
 ジュリアンの協力,1,Julian's Cooperation
 ジュリアンと一緒に修行する時、消費するスタミナが8%ダウン。,1,"When training with Julian, the Stamina consumed is reduced by 8%."
 スターミィの協力,1,Starmy's Cooperation
-試験で獲得するステータスが10%アップ。,1,Stats gained in exams increase by 10%.
+試験で獲得するステータスが10%アップ。,1,Stats gained in trials increase by 10%.
 スタミナ回復量が5%アップ。,1,Stamina recovery increases by 5%.
 遊歴中に獲得するステータスが10%アップ。,1,Stats gained during Travel increase by 10%.
 修行時「あまり効果がない」確率が4%ダウン。,1,"The chance of ""Not Very Effective"" results during training decreases by 4%."
@@ -35967,7 +35967,7 @@ EX強度が20%上昇する。,1,EX Strength increases by 20%.
 この貴重な実戦経験を経て、小玉の修行も一段と進んだ。修行時に獲得する洞察ステータスが10%アップ。,1,"Through this valuable combat experience, Xiaoyu's training advanced further. Insight stat gained during training is increased by 10%."
 実戦修練：勇気,1,Combat Training: Courage
 この貴重な実戦経験を経て、小玉の修行も一段と進んだ。修行時に獲得する勇気ステータスが10%アップ。,1,"Through this valuable combat experience, Xiaoyu's training has advanced a step. Courage stat gained during training increases by 10%."
-実地試験：結縁,1,Field Test: Bonding
+実地試験：結縁,1,Field Trial: Bonding
 この貴重な実戦経験を経て、小玉の修行も一段と進んだ。修行時に獲得する結縁ステータスが10%アップ。,1,"Through this valuable combat experience, Xiaoyu's training has advanced a step. Affinity stat gained during training increases by 10%."
 うとうと,1,Drowsy
 え？いつ夜が明けたの？小玉は死にそうなくらい眠い。修行時に消費するスタミナが20%アップする。,1,Huh? When did the sun come up? Xiaoyu is so sleepy she could die. Stamina consumed during training increases by 20%.
@@ -36281,9 +36281,9 @@ DAY7,1,DAY7
 遊歴イベントを20回完了する,1,Complete 20 roaming events
 遊歴イベントを80回完了する,1,Complete 80 roaming events
 "「試練」モードで、最高スコアが8,000を超える",1,"Achieve a high score of over 8,000 in Trial mode"
-"最終試験のスコアが8,000に到達する",1,"Reach a final exam score of 8,000"
-"最終試験のスコアが10,000に到達する",1,"Reach a final exam score of 10,000"
-"最終試験のスコアが12,000に到達する",1,"Reach a final exam score of 12,000"
+"最終試験のスコアが8,000に到達する",1,"Reach a final trial score of 8,000"
+"最終試験のスコアが10,000に到達する",1,"Reach a final trial score of 10,000"
+"最終試験のスコアが12,000に到達する",1,"Reach a final trial score of 12,000"
 修行エンディングを1つ達成する,1,Achieve 1 Training Ending
 修行エンディングを2つ達成する,1,Achieve 2 training endings
 修行エンディングを3つ達成する,1,Achieve 3 training endings
@@ -49150,7 +49150,7 @@ Listen up. This time, Pengpeng has been invited as a special guest. Next time yo
 そのときが来たら、おまえの昇格試験の相手にペイペイを指名するぞ！
 ペイペイに勝てたら、吉逸楼で勝利の宴を開いてやる。負けても、吉逸楼の美食で慰めてやるからなっ。",1,"Big news! This master sees how hard you've worked and is making a special exception. You're Pengpeng's partner now!
 Your technique needs work, but learn from Pengpeng and you'll get better fast. Before long we'll be pulling off spectacular combo moves together!
-When you're ready, I'll name Peipei as your opponent in the promotion test!
+When you're ready, I'll name Peipei as your opponent in the promotion trial!
 Beat Peipei and I'll throw you a victory feast at Jiyi Pavilion. Lose and I'll cheer you up with their finest food!"
 "今日はどんな一日だった？ポンポンはとてもじゅーじつしていたぞ。ずっと厳しい修行をしていたからな。おまえもわかってるだろう、未来の天下一として、一瞬たりとも休んではいられないんだっ！
 陽が昇って、起きてすぐに屋根のうえで座禅をして、天地の英気を受け取って、鳥からはちゃんとした羽ばたきの姿勢を学んだんだ。
@@ -87751,7 +87751,7 @@ So I'd like you to take part as well, Yekuu."
 翼人の飛翔の儀はただの宴というより、一種の試練でもあるからな。",1,"Hm? ...Oh, that won't be necessary.
 The Wingfolk's Rite of Flight is less a feast than a kind of trial."
 "なるほどね……それって中間試験みたいなこと？
-ほら、学習の成果を確認するためにするでしょ？",1,"I see... So it's like a midterm exam?
+ほら、学習の成果を確認するためにするでしょ？",1,"I see... So it's like a midterm trial?
 You know, the kind you take to check what you've learned?"
 "その通りだ。ただその範囲が、
 生まれてからこれまでに学んだすべて、ではあるんだがな。",1,"Exactly.
@@ -91087,7 +91087,7 @@ Who left this here, anyway... wait, this is!"
 Grandmother Fox must have come to see how my training is going..."
 "「小玉や、青華郷を離れてずいぶん経つのう。
 この月末に妖狐の試験があるのを覚えておるか？」",1,"""Xiaoyu, it's been quite a while since you left Qinghua Township.
-Do you remember that the fox spirit exam is at the end of this month?"""
+Do you remember that the fox spirit trial is at the end of this month?"""
 "月末……って、あと15日しかない！？
 え、えへへ、もちろん覚えてたよ！うん！",1,"End of the month... That's only 15 days away!?
 Eh, ehehe, of course I remembered! Yep!"
@@ -91097,7 +91097,7 @@ Eh, ehehe, of course I remembered! Yep!"
 Apart from your weight, you've hardly grown at all.
 Of late you seem to struggle even to keep your human form."""
 "「もし試験に合格できないようなら、
-芷霜がみずから青華郷に連れ戻し、鍛え直すと言っておる」",1,"""If you fail the exam,
+芷霜がみずから青華郷に連れ戻し、鍛え直すと言っておる」",1,"""If you fail the trial,
 Zhishuang says she will personally drag you back to Qinghua Township and retrain you."""
 "えっ、そんな！やだやだっ……どうしよう？
 手紙を書いてお願いしたら、方法を考えてくれるかな？",1,"What, no way! No, no...! What do I do?
@@ -91116,10 +91116,10 @@ passing the trial should prove no great feat."""
 You saw right through what I was thinking!"
 "うちももっと頑張って、
 試験で一番を取るすごい妖狐になりたいよ～",1,"I want to work even harder and 
-become an amazing Fox Spirit who gets the top score on the exam~"
+become an amazing Fox Spirit who gets the top score on the trial~"
 "そういうわけで、一番すごい人間の侠客さん！
 うちの修行に付き合って、試験に合格させて！",1,"So, that's why, greatest human Knight-Errant!
-Please help with my training and get me through the exam!"
+Please help with my training and get me through the trial!"
 "侠客さん、最近の修行のおかげで、うちの法力はすっごく上がったよ。
 そろそろ修行の成果を試すときだね！",1,"Knight-Errant, thanks to all my recent training, my Magic Power has gone way up.
 It's about time to test the results of my training!"
@@ -91398,7 +91398,7 @@ and placed among the top ranks."""
 ふっふーん。もっともっと、もっと褒めて――あっ！,1,"Hehe. Praise me more, more, more—ah!"
 "「おばあさまから、今回の試験で貴方が
 一躍有名になったと聞きました。喜ばしいことです。
-青華郷でのお務めを手伝ってもらえる日も近いのでしょうね」",1,"I heard from Grandmother that you became an overnight sensation in this test.
+青華郷でのお務めを手伝ってもらえる日も近いのでしょうね」",1,"I heard from Grandmother that you became an overnight sensation in this trial.
 It's wonderful news.
 The day you'll be able to help with your duties in Qinghua Township is likely close at hand."
 「ふん！今回は運が味方みたいだね。つぎは絶対負けないから！」,1,"""Hmph! Looks like luck was on your side this time. I won't lose next time!"""
@@ -91551,7 +91551,7 @@ If I fail, I won't even be able to go on with my daily life..."""
 "でも、うちの拳ってそんなに強かったかな？
 侠客さんがうちの修行を見てくれた成果が出たみたい！",1,"But were my punches really that strong?
 Looks like the training you watched over for me paid off, Knight-Errant!"
-これで試験も無事に合格できそうだね。,1,Looks like I'll be able to pass the exam without any trouble.
+これで試験も無事に合格できそうだね。,1,Looks like I'll be able to pass the trial without any trouble.
 "うん！もしかして、このままどんどん修行を重ねたら――
 塗山のなかで物理が一番強い仙狐になれちゃうかも！",1,"Yeah! Maybe if I keep training like this—
 I could become the physically strongest immortal fox in Tushan!"
@@ -91681,7 +91681,7 @@ With my insight now, I'm sure I can help them find the right path!"
 I'm sure to pass the trial with no trouble!"
 "えっと、つまり、フリスの一番賑やかな場所で『信奉者』を集めて……
 試験をクリアしたいってこと？",1,"So, um, you want to gather ""followers"" at the busiest spot in Fleece...
-and clear your exam?"
+and clear your trial?"
 "うん。冒険者ギルドならぴったりじゃないかと思って。
 受付をして依頼を手伝いながら、いい縁も結べる。
 悪くなさそうじゃない？",1,"Yeah. I figured the Adventurer's Guild would be perfect.
@@ -91879,7 +91879,7 @@ Everyone seems to have gotten their usual connections back."
 I think you've got what it takes to be a guide, nya!"
 "うう～……これも信奉者の目標数を達成するため！
 うちは、試験のためにも、まだまだ『縁』を結んでまわらなきゃ！",1,"Ugh... fine, it's all to reach my target number of followers!
-For my exam, I've still got to go around forming lots more ""bonds""!"
+For my trial, I've still got to go around forming lots more ""bonds""!"
 『因縁』の導きによると、この荷物の持ち主はこの方だよ！,1,"According to the guidance of ""karmic ties,"" the owner of this parcel is this person!"
 "わあぁ～、コムギさん！
 小玉さんを紹介してくれてありがとうございます！",1,"Waaah~ Komugi!
@@ -91918,7 +91918,7 @@ And it's an extraordinarily strong one!"
 "この縁を結ぶことができれば！
 月末の試験どころか、半朔後の修行の任務だって、
 一気に達成できちゃいそう！",1,"If I could just form this bond!
-Forget the end-of-month exam—even the training mission half a month from now
+Forget the end-of-month trial—even the training mission half a month from now
 would be completed in one go!"
 "ねえ、そこのお嬢さん。
 よかったら、その方とのこと、うちに詳しく聞かせてよ！",1,"Hey, miss.
@@ -102764,7 +102764,7 @@ Check it soon!"
 元素の微粒子の貯蔵上限に達したため、現在受け取れません。,1,Elemental Particle storage is full. You can't claim more.
 スタイル5,1,Style 5
 現在、キャラクターを切り替えられません。,1,You can't switch characters right now.
-試験の目標達成まであと一歩でした。次の周回でまた頑張りましょう！,1,You nearly met the exam goal. Give it another try next run!
+試験の目標達成まであと一歩でした。次の周回でまた頑張りましょう！,1,You nearly met the trial goal. Give it another try next run!
 悪縁が小玉を幻境へ引き込んだ。敵を倒して悪縁を断ち切ろう！,1,Ill fate pulled Xiaoyu into an illusion. Defeat the enemies to sever it!
 <color=#DAA520>アビィ</color>はどこ？,1,Where's <color=#DAA520>Abby</color>?
 キャラクター操作,1,Character Controls
@@ -102781,7 +102781,7 @@ Check it soon!"
 現在のスコア,1,Current Score
 挑戦開始前はこの操作を行えません。,1,You can't do this before starting the challenge.
 派遣できるキボがいません。,1,No Kibo available to dispatch.
-推奨修行境界に達していて、他の周回でこの試験を★3でクリアしている場合、この戦闘をスキップできます。,1,You can skip this fight if you've reached the recommended training Realm and cleared this exam with 3★ in another run.
+推奨修行境界に達していて、他の周回でこの試験を★3でクリアしている場合、この戦闘をスキップできます。,1,You can skip this fight if you've reached the recommended training Realm and cleared this trial with 3★ in another run.
 商品購入,1,Buy Item
 {0}を使用して、原初の潮を{1}回復する。,1,Use {0} to restore {1} Primordial Tide.
 展示枠切り替え,1,Switch Display Slot
@@ -103231,7 +103231,7 @@ Download it and switch?"
 {1}の後に次の段階のクエストが解放されます。,1,Next quest stage unlocks in {1}.
 キボ小屋の名前は空欄にできません。,1,Enter a name for the Kibo hut.
 編成を調整するとステージがリセットされます。現在の挑戦を放棄しますか？,1,Adjusting the party will reset the stage. Abandon this challenge?
-試験の戦闘編成は調整できません。,1,You can't change the combat party for this exam.
+試験の戦闘編成は調整できません。,1,You can't change the combat party for this trial.
 建設済み,1,Built
 調整はまだ完了していません。外見変更を終了しますか？,1,You're still editing. Exit appearance customization?
 農園への派遣も取り消す,1,Cancel Farm Dispatch Too
@@ -103386,7 +103386,7 @@ The resulting Factor will be lower quality."
 対戦相手の公平モード有効化の確認を待っています（廃棄）,1,Waiting for your opponent to confirm enabling Fair Mode. (Unused)
 {0}後にアップグレードを再開,1,Upgrade resumes in {0}
 <color=#DAA520>ケリー</color>はどこ？,1,Where's <color=#DAA520>Kelly</color>?
-現在の修行境界は<color=#e7782d>{0}</color>、今回の試験の推奨境界は<color=#e7782d>{1}</color>です。戦闘難易度は<color=#71a83f>適正</color>です。,1,Current training Realm: <color=#e7782d>{0}</color>. Recommended for this exam: <color=#e7782d>{1}</color>. Combat difficulty is <color=#71a83f>suitable</color>.
+現在の修行境界は<color=#e7782d>{0}</color>、今回の試験の推奨境界は<color=#e7782d>{1}</color>です。戦闘難易度は<color=#71a83f>適正</color>です。,1,Current training Realm: <color=#e7782d>{0}</color>. Recommended for this trial: <color=#e7782d>{1}</color>. Combat difficulty is <color=#71a83f>suitable</color>.
 実績の詳細を見る,1,View Achievement Details
 必要なキボ数が足りないため、提出できません。,1,Not enough Kibo to submit.
 難易度：{0},1,Difficulty: {0}
@@ -104989,7 +104989,7 @@ Lv.100 名前テキスト,1,Lv. 100 Name Text
 戦闘中はキボ謎解きグリッドを使用できません,1,You can't use the Kibo Puzzle Grid during combat.
 {0}後に続行,1,Continuing in {0}
 ウミィはどこかな,1,Where's Umi?
-試験日,1,Exam Day
+試験日,1,Trial Day
 翼人の戦いを支援する,1,Help the Wingfolk fight
 ネットワーク機能を利用できません。,1,Network features unavailable.
 手がかりを取り外してください。,1,Remove the clue.
@@ -109742,8 +109742,8 @@ When Bond Level rises, you can obtain the Fortuitous Bond ""Maegalum's Cooperati
 他のエンディングをクリアし、「法力」ステータスがSランクに達すると解放される。,1,"Unlocked after clearing another ending and when the ""Mana"" stat reaches S rank."
 心の迷いを無くしてはじめて、『朧影』の勢いを制御できる。,1,Only once the doubts in your heart are gone can you control the force of Oborokage.
 "試験に合格するため、小玉は修行に励まねばならない。同時に、婆さまがしつこく言っていた体重の問題も気にかけないと……
-<color=#bd5576>（【法力】試験を含みます。上手く立ち回れば、新しい仲間と出会えるかもしれません）</color>",1,"To pass the exam, Xiaoyu must devote herself to training. At the same time, she must also pay attention to the weight issue that Granny kept nagging about...
-<color=#bd5576>(Includes the 【Mana】 exam. If you play your cards right, you might meet a new companion)</color>"
+<color=#bd5576>（【法力】試験を含みます。上手く立ち回れば、新しい仲間と出会えるかもしれません）</color>",1,"To pass the trial, Xiaoyu must devote herself to training. At the same time, she must also pay attention to the weight issue that Granny kept nagging about...
+<color=#bd5576>(Includes the 【Mana】 trial. If you play your cards right, you might meet a new companion)</color>"
 "小玉に助けられてからというもの、あのモフリーネは時折小玉のもとへ遊びに来るようになった。
 ある日、モフリーネは耳を振って、小玉をかくれんぼに誘ったのだった。
 <color=#bd5576>（【法力】検定あり。「モフリーネ」との絆値を上げることができる。）</color>",1,"Ever since Xiaoyu rescued it, that Downybrinny has been coming by to play from time to time.
@@ -109765,7 +109765,7 @@ At a time like this, the future Great Fox Spirit cannot pretend not to notice.
 お化け屋敷の入り口に佇み、未来の仙狐さまはある問題に直面していた。中に入るまえに、まずはどんな準備をしておくべきだろうか？
 <color=#bd5576>（【勇気】試験を含む）</color>",1,"The Colorful Parade Troupe has put on an entertainment called the ""Haunted House"". Apparently... it can greatly train participants' <color=#bd5576>""Courage""</color>.
 Standing at the entrance of the haunted house, the future Great Fox Spirit faced a certain question. Before going in, what kind of preparation should she do first?
-<color=#bd5576>(Includes a 【Courage】 test)</color>"
+<color=#bd5576>(Includes a 【Courage】 trial)</color>"
 "飛空船乗り場では、ベラが愁いに満ちた様子で歩き回っていた。歩くたびにため息をついている。小玉が「縁」に関する悩みを解決できると聞くと、ベラは目を輝かせた。
 <color=#bd5576>（もしかして、ベラさんとの絆を深められるかもしれません。）</color>",1,"At the airship dock, Vera was wandering about with a sorrowful look. She sighed with every step she took. When she heard that Xiaoyu could resolve troubles related to ""bonds,"" Vera's eyes lit up.
 <color=#bd5576>(Perhaps I can deepen my bond with Vera.)</color>"
@@ -109824,7 +109824,7 @@ An arrogant voice called Xiaoyu to a stop. There seems to have been a small quar
 この思いがけない臨時収入に、小玉はしばし物思いに耽る。
 <color=#bd5576>（【縁結び】試験を含みます。うまく対処すれば【縁結び】属性が上がるかもしれません）</color>",1,"A sudden strong gust of wind blew through. When Xiaoyu happened to glance down at her feet, she found 10 Uni lying there, as if out of nowhere.
 With this unexpected windfall, Xiaoyu fell into thought for a while.
-<color=#bd5576>(Includes a 【Matchmaking】 test. If handled well, your 【Matchmaking】 attribute may increase.)</color>"
+<color=#bd5576>(Includes a 【Matchmaking】 trial. If handled well, your 【Matchmaking】 attribute may increase.)</color>"
 "小玉は最近、恋愛のテクニックを学んだ。それは、気になる相手に自分の姿を模した羊毛フェルトを贈ることで、相手に自分のことを常に思い出してもらうというものだ。
 思い立ったが吉日！小玉は張り切って針を動かし続けたが、途中で羊毛が尽きてしまった。そこで小玉はどうすべきか考え込む……
 <color=#bd5576>（「星臨者」との絆値が上がり、【勇気】、【縁結び】、【洞察】属性が上昇します。）</color>",1,"Xiaoyu recently learned a romance technique: giving the person you're interested in a wool felt figure modeled after yourself, so they'll always be reminded of you.
@@ -109977,9 +109977,9 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 傭兵が手に持っている物を観察する。,1,Observe what the mercenary is holding.
 作者はキボとの意思疎通に向けた様々な発音やジェスチャーをまとめ上げたが、それが本当に役に立つものなのかは定かではない……,1,"The author compiled various pronunciations and gestures for communicating with Kibo, but it's unclear whether they are actually useful..."
 パミーたちの歌やダンスを見ているうちに時は流れ、気づけば辺りはすっかり暗くなっていた。,1,"As Xiaoyu watched the Pammy sing and dance, time slipped by, and before she knew it, it had gotten completely dark."
-小玉は年長のパミーが語る、鏡花州の学生が勉強を怠けて、試験で最下位をとってしまった話を聞いた……これまで小玉が聞いた中で、一番恐ろしい話だった！,1,Xiaoyu heard an elder Pammy tell a story about a student in Jinghua Cape who slacked off on studying and came in last place on the exam... It was the scariest story Xiaoyu had ever heard!
+小玉は年長のパミーが語る、鏡花州の学生が勉強を怠けて、試験で最下位をとってしまった話を聞いた……これまで小玉が聞いた中で、一番恐ろしい話だった！,1,Xiaoyu heard an elder Pammy tell a story about a student in Jinghua Cape who slacked off on studying and came in last place on the trial... It was the scariest story Xiaoyu had ever heard!
 小玉は一晩中フリスの街中や郊外を駆け回り、仲たがいをしていた残り数すくない住民やキボたちが抱える悩みを解決していた。夜が明けるころには、彼女もようやく肩の力を抜くことができた。すくなくとも……全力を出し切った！,1,"Xiaoyu ran all night around the city of Fleece and its outskirts, solving the troubles of the few remaining residents and Kibo who were still at odds with each other. By the time dawn broke, she could finally relax a little. At the very least... she had given it her all!"
-試験に合格するため、小玉は修行に励まねばならない。同時に、婆さまがしつこく言っていた体重の問題も気にかけないと……,1,"To pass the exam, Xiaoyu has to throw herself into training. At the same time, she has to worry about that weight problem Granny kept nagging her about..."
+試験に合格するため、小玉は修行に励まねばならない。同時に、婆さまがしつこく言っていた体重の問題も気にかけないと……,1,"To pass the trial, Xiaoyu has to throw herself into training. At the same time, she has to worry about that weight problem Granny kept nagging her about..."
 小玉は頭を悩ませていた。いかにして桃花餅を食べる量を減らさずに、体重を落とせるだろうか……そのとき、どこからともなく助けを求める声が聞こえた。,1,"Xiaoyu was troubled. How could she lose weight without cutting down on the amount of peach blossom cakes she ate... Just then, a cry for help came from somewhere."
 困るモフリーネの姿を見て、小玉は助けてあげることにした。,1,"Seeing Downybrinny in trouble, Xiaoyu decided to help her."
 脱出したモフリーネは、すぐに小玉の目の前まで浮かび上がると、親しげにその手に体をすり寄せて感謝を示した……,1,"Once free, the Downybrinny floated up right in front of Xiaoyu and nuzzled affectionately against her hand to show its gratitude..."
@@ -110570,7 +110570,7 @@ It carries the blessing of the ""Senko-sama""~"
 この本を読み終え、小玉に閃きがあった。次回の修行時に獲得する縁結びステータスが200%アップ。,1,"After finishing this book, Xiaoyu had an inspiration. Bonding stats gained during the next training increased by 200%."
 清波のうえ,1,Upon the Clear Waves
 拳で扉を破ることに成功し、小玉は拳の新たな使い道を悟った。次回の修学時に獲得する勇気ステータスが100%アップ。,1,"Having broken down a door with her fists, Xiaoyu realized a new use for them. Courage stat gained during next study session +100%."
-実地試験：縁結び,1,Field Test: Bonding
+実地試験：縁結び,1,Field Trial: Bonding
 この貴重な実戦経験を経て、小玉の修行も一段と進んだ。修行時に獲得する縁結びステータスが10%アップ。,1,"Through this valuable combat experience, Xiaoyu's training advanced another step. Bonding stats gained during training increased by 10%."
 偶然得た秘伝のレシピ,1,A Secret Recipe Found by Chance
 縁の痕跡が消えるのを見て、小玉は物思いにふけった。修行時に獲得する縁結びステータスが10%アップ。,1,"Watching the traces of bonds fade, Xiaoyu fell into thought. Bonding stats gained during training increased by 10%."
@@ -110817,7 +110817,7 @@ Enjoy the adventure!"
 法力の修行をしたいまの小玉さんなら、目の前の状況にも簡単に対処できる。判定選択肢を押してモフリーネを救おう！,1,"Having trained her Magic Power, Xiaoyu can handle this situation easily. Tap the check choice to save the Downybrinny!"
 <color={highlight}>確認</color>を押してください。,1,Please press <color={highlight}>Confirm</color>.
 遊歴中の奇遇イベントでは、新しい仲間と出会い、修行ステータスを高め、さまざまな「奇縁」を獲得できます。,1,"During Chance Encounter events on your journey, you can meet new companions, raise your training stats, and gain various 「fated bonds」."
-戦略を活用して小玉さんの各ステータスを高め、試験に合格できるよう手助けしよう！,1,Use strategy to raise each of Xiaoyu's stats and help her pass the exam!
+戦略を活用して小玉さんの各ステータスを高め、試験に合格できるよう手助けしよう！,1,Use strategy to raise each of Xiaoyu's stats and help her pass the trial!
 <color={highlight}>縁起</color>を押して、小玉の修行の旅を始めましょう！,1,Press <color={highlight}>Fortune</color> to begin Xiaoyu's training journey!
 異なる集中方針を選ぶと、さまざまな修行効果や物語を体験できます。,1,Choosing different Focus policies lets you experience various training effects and stories.
 最初の旅は<color={highlight}>「身を挺して世に入る」</color>から始めましょう！,1,Start your first journey with <color={highlight}>「Throw Yourself Into the World」</color>!
@@ -110827,7 +110827,7 @@ Enjoy the adventure!"
 そんな時は、小玉さんにしっかり<color={highlight}>休息</color>してもらうにゃ！,1,"In times like that, let Xiaoyu get a good <color={highlight}>rest</color>, meow!"
 <color={highlight}>「休息」</color>ボタンを押し、小玉様を休ませてスタミナを回復しましょう！,1,Press the <color={highlight}>「Rest」</color> button to let Lady Xiaoyu rest and recover Stamina!
 いつの間にか、試練の日がきてたにゃ！,1,"Before you know it, the day of the trial has arrived, meow!"
-小玉さんは今日、縁結びの試験という大きな挑戦に臨むんだよ！,1,"Today, Xiaoyu faces a big challenge: the Bond-Tying exam!"
+小玉さんは今日、縁結びの試験という大きな挑戦に臨むんだよ！,1,"Today, Xiaoyu faces a big challenge: the Bond-Tying trial!"
 まずはここを押して、小玉さんがこれまでに習得した新しい能力を確認しよう！,1,"First, press here to check the new abilities Xiaoyu has acquired so far!"
 修行ステータスが上がるにつれて、小玉さんは新しい能力を次々と習得するの。ここで詳細を確認できるにゃ！,1,"As her training stats rise, Xiaoyu learns new abilities one after another. You can check the details here, meow!"
 準備は整いました。勇気を出して試練の日に挑みましょう！,1,Everything is ready. Take courage and face the day of the trial!
@@ -119048,7 +119048,7 @@ Rのアニマを自動でスタックする,1,Automatically stack R Anima
 選択中のキャラクターの弦位はすべて解放済みです。それでも受け取りますか？受け取ると<color=#4D92E7>{0}</color>は{1}×{2}に変換されます。,1,"All String Positions of the selected character are already unlocked. Receive anyway? If received, <color=#4D92E7>{0}</color> will be converted to {1}×{2}."
 異なる修行方針のエンディングをクリアする,1,Clear endings of different training policies
 解放済み・戦闘スキップ,1,Unlocked · Skip Combat
-試験に不合格でした。,1,You failed the exam.
+試験に不合格でした。,1,You failed the trial.
 応援キャラクター,1,Supporting Character
 サポートキャラクター,1,Support Character
 サポートキャラクター<cspace=-0.06em><b><color=#ec8b56>「{0}」</color></b></cspace>を解放しました！,1,"Support Character<cspace=-0.06em><b><color=#ec8b56>""{0}""</color></b></cspace> has been unlocked!"
