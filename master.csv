@@ -4253,7 +4253,7 @@ Every 5 times this Skill is activated, the next activation simultaneously fires 
 対象地点を中心に氷の棘を環状に複数呼び出し、命中した時、<color=#69c0bd>氷属性ダメージ</color>を与える。,5,"Summons multiple ice spikes in a ring around the target location, dealing <color=#69c0bd>Ice DMG</color> on hit."
 対象範囲の周囲へ大量の小型ファイアボールを放ち、1発につき攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,5,"Fires a large number of small fireballs around the target area, each dealing {0} of ATK as <color=#d25556>Fire DMG</color>."
 エネミーに大きなバブルを放ち、<color=#02a0e9>水属性ダメージ</color>を与えて攻撃力を低下させる。,5,"Fires a large bubble at enemies, dealing <color=#02a0e9>Water DMG</color> and reducing their ATK."
-大きなサンダーボールを1発放ち、飛行中に小さなサンダーボールを放ち続ける。どちらも命中したエネミーに<color=#6f75d4>雷属性ダメージ</color>を与え、一定時間後に爆発して範囲内のエネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。,5,"Fires 1 large thunderball that keeps releasing small thunderballs during flight. Both deal <color=#6f75d4>Lightning DMG</color> to enemies hit and explode after a certain time, dealing <color=#6f75d4>Lightning DMG</color> to enemies within the area."
+大きなサンダーボールを1発放ち、飛行中に小さなサンダーボールを放ち続ける。どちらも命中したエネミーに<color=#6f75d4>雷属性ダメージ</color>を与え、一定時間後に爆発して範囲内のエネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。,5,"Fires 1 large Thunder Ball that keeps releasing small Thunder Balls in flight. Both deal <color=#6f75d4>Thunder DMG</color> to enemies hit, then explode after a set time, dealing <color=#6f75d4>Thunder DMG</color> to enemies in range."
 空中で力をためた後、前方へ突進し、進路上のエネミーに<color=#74bc74>木属性ダメージ</color>を与える。エネミーに命中した時、命中地点に刺激臭のある煙を残し、触れたエネミーの被ダメージを増加させ、触れた味方のブレイク効率を上昇させる。,5,"Gathers power in midair, then charges forward, dealing <color=#74bc74>Wood DMG</color> to enemies in its path. On hitting an enemy, leaves pungent smoke at the point of impact, increasing the damage taken by enemies that touch it and the Break Efficiency of allies that touch it."
 エネミーを攻撃して<color=#6f75d4>雷属性ダメージ</color>を与える。,5,Attacks the enemy to deal <color=#6f75d4>Thunder DMG</color>.
 対象へ水流を噴射し、進路上のエネミーに継続的に<color=#02a0e9>水属性ダメージ</color>を与える。,5,"Sprays a water stream at the target, continuously dealing <color=#02a0e9>Water DMG</color> to enemies in the path."
@@ -4560,7 +4560,7 @@ Every 4 times this Skill is activated, fires 1 additional Charged Dark Star. The
 "エネミーを攻撃して<color=#d25556>火属性ダメージ</color>を与える。<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ消費すると、EXダメージを1回与える。",5,"Attacks the enemy to deal <color=#d25556>Fire DMG</color>. Consuming 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> deals EX DMG once."
 "前方へ炎晶の欠片を12個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボの基礎HP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。",5,"Throws 12 flame crystal shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to enemies per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 of this Kibo's base max HP, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> to all allies."
 エネミーの近くに砂塵の竜巻を3つ発生させる。竜巻はエネミーの周囲を旋回しながら近づき、進路上のエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。,5,"Creates 3 dust tornadoes near the enemy. The tornadoes close in while circling the enemy, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies in their path."
-大きなサンダーボールを1発放ち、飛行中に周囲へ小さなサンダーボールを8発放つ。大きな弾はエネミーに0.2秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾はエネミーに0.5秒ごとに攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。一定時間後、両方が同時に爆発する。大きな弾は1回につき範囲内のエネミーに攻撃力の{2}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾は1回につき範囲内のエネミーに攻撃力の{3}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,5,"Fires 1 large thunder ball that releases 8 small thunder balls around it in flight. The large ball deals <color=#6f75d4>Thunder DMG</color> equal to {0} of ATK to enemies every 0.2s, and the small balls deal <color=#6f75d4>Thunder DMG</color> equal to {1} of ATK to enemies every 0.5s. After a set time, both explode simultaneously. The large ball deals <color=#6f75d4>Thunder DMG</color> equal to {2} of ATK per hit to enemies in range, and the small balls deal <color=#6f75d4>Thunder DMG</color> equal to {3} of ATK per hit to enemies in range."
+大きなサンダーボールを1発放ち、飛行中に周囲へ小さなサンダーボールを8発放つ。大きな弾はエネミーに0.2秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾はエネミーに0.5秒ごとに攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。一定時間後、両方が同時に爆発する。大きな弾は1回につき範囲内のエネミーに攻撃力の{2}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾は1回につき範囲内のエネミーに攻撃力の{3}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,5,"Fires 1 large Thunder Ball that releases 8 small Thunder Balls around it in flight. The large ball deals <color=#6f75d4>Thunder DMG</color> equal to {0} of ATK to enemies every 0.2s, and the small balls deal <color=#6f75d4>Thunder DMG</color> equal to {1} of ATK to enemies every 0.5s. After a set time, both explode simultaneously. The large ball deals <color=#6f75d4>Thunder DMG</color> equal to {2} of ATK per hit to enemies in range, and the small balls deal <color=#6f75d4>Thunder DMG</color> equal to {3} of ATK per hit to enemies in range."
 追尾する風の刃を4枚放つ。刃は爆発し、エネミーに<color=#d2915d>風属性ダメージ</color>を与える。,5,"Fires 4 homing wind blades. The blades explode, dealing <color=#d2915d>Wind DMG</color> to enemies."
 前方の扇状範囲へ風刃を3枚放ち、命中したエネミーに1枚につき攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。,5,"Fires 3 wind blades in a fan-shaped area ahead, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies hit."
 対象へ水流を噴射し続ける。噴射中、進路上のエネミーに1回につき攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える（効果時間：1.6秒）。,5,"Continuously sprays a water stream at the target. While spraying, deals <color=#02a0e9>Water DMG</color> equal to {0} of ATK per hit to enemies in the path (duration: 1.6s)."
@@ -10467,7 +10467,7 @@ That's why... I always keep my hammer with me."
 ... I want you to join the exploration team."
 "アヴァリアン、いきたい。
 キラキラも、お宝も、いっぱい……って、ティティが言ってた。",2,"I want to go to Avalian.
-Lots of sparkles, lots of treasure... that's what Titi said."
+Lots of sparkly things and treasure... or so Titi said."
 "シャルル村のみんな、あまり遠くに出かけないって……
 
 でも、あそこのお肉は、おいしい！
@@ -20485,7 +20485,7 @@ Oh、アズールプロミリアショー,1,"Oh, Azur Promilia Show"
 巨大な凶鳥（情緒は安定しています）,1,A giant ferocious bird (emotionally stable)
 マップ難易度IIIでスパイトホーンを倒す,1,Defeat Spithorn at Map Difficulty III
 超巨大な凶鳥（情緒は安定しています）,1,A colossal ferocious bird (emotionally stable)
-マップ難易度Vでスパイトホーンを倒す,1,Defeat Spithorn on map difficulty V.
+マップ難易度Vでスパイトホーンを倒す,1,Defeat Spithorn at Map Difficulty V
 金色の麦も雨のように降るか,1,Does golden wheat fall like rain too?
 フィールドでセレーシャを倒す,1,Defeat Seresha in the field
 金色の鈴花が風に揺れて鳴る,1,Golden bellflowers sway and chime in the wind
@@ -32474,7 +32474,7 @@ But at the same time, it also carried a troublesome notice that the 'Cultivation
 大会の1位になれば百万ユニの報酬を獲得できる。千代は絶対にそれを手に入れようと意気込んでいる！",1,"The ""Fiendbeast Hunter Tournament"" is in full swing in Fleece.
 Winning first place earns a reward of one million Uni. Chiyo is determined to win it at all costs!"
 夕霞を追いかけて,1,Chasing the Evening Glow
-メインストーリークエスト「幼き翼」をクリア,1,Clear the Main Story Quest 'Fledgling Wings'
+メインストーリークエスト「幼き翼」をクリア,1,"Clear the Main Story Quest ""Fledgling Wings"""
 『天道の余塵』に挑戦し、★4キャラクター『寒悠悠』を獲得しよう！,1,Challenge 'Lingering Dust of the Heavenly Dao' and obtain the ★4 character 'Han Youyou'!
 星影の予兆,1,Omen of the Star Shadow
 04.30-05.25,1,04.30-05.25
@@ -50585,7 +50585,7 @@ The pure life born in the Star Vessel harbors unknown natural power, waiting for
 小玉イベント（Lv.80）-クックルク,1,Xiaoyu Event (Lv.80) - Cookluck
 小玉イベント（Lv.80）-スカイホーク,1,Xiaoyu Event (Lv.80) - Skyhawk
 小玉イベント（Lv.80）-フログレーミ,1,Xiaoyu Event (Lv.80) - Frogremi
-ルダリスボス戦 – 大狼ウル,1,Ludaris Boss Battle - Great Wolf Uru
+ルダリスボス戦 – 大狼ウル,1,Rudalis Boss Battle - Great Wolf Uru
 カメレウス系,1,Chameleus-type
 サラマンド系,1,Salamand Type
 メロウミー系,1,Mellowmee Type
@@ -69797,7 +69797,7 @@ It sounded like singing..."
 甘やかさない。,1,Don't spoil it.
 今回だけは許してやる。,1,I'll let it slide just this once.
 フウゥゥン……！,1,Fuuuun...!
-こらぁ！その甘えスキルはルミィさまの秘奥義だぞ！,1,Hey! That coddle-me skill is Lumi's secret technique!
+こらぁ！その甘えスキルはルミィさまの秘奥義だぞ！,1,Hey! That cutesy act is Lumi's secret ultimate technique!
 （許さないと、ここでずっと「フンフン」言ってそう……）,1,"(If I don't forgive it, it'll probably keep going ""fun fun"" here forever...)"
 今回だけだよ。,1,Just this once.
 「許して」と言ってるぞ？やっと反省したのだ。,1,"It's saying ""forgive me""? It's finally learned its lesson."
@@ -101595,7 +101595,7 @@ The jolt of its complex, intense flavor may be able to wake her from her dream."
 This gift of the earth will make a beautiful decoration for the Fire Rite festival."
 村を出る準備をする,1,Prepare to leave the village
 水晶の採集地点へ向かう,1,Head to the crystal gathering spot
-凶獣を撃退する（1/2）,1,Repel the Fiendbeasts (1/2).
+凶獣を撃退する（1/2）,1,Repel the Fiendbeasts (1/2)
 近くの水晶を採集する,1,Gather the nearby crystals
 村長に水晶を渡す,1,Give the crystals to the Village Chief
 "採集した水晶を村長に渡す。
@@ -114357,7 +114357,7 @@ Laceration: The target takes <color=#83959d>Non-Attribute DMG</color> equal to {
 フィールド上のキャラクタークターに継続してエネルギーを供給し、攻撃力を上昇させる。雷属性のキャラクタークターは会心ダメージも増加する。,1,"Continuously supplies energy to Characters on the field, increasing their ATK. Lightning Characters also gain increased CRIT DMG."
 フィールド上のキャラクタークターにエネルギーを供給する（効果時間：8秒）。この間、対象の攻撃力を{0}上昇させる。雷属性のキャラクタークターは、さらに会心ダメージを{1}増加させる。,1,"Supplies energy to Characters on the field (duration: 8s). During this time, increases the target's ATK by {0}. Lightning Characters additionally gain {1} CRIT DMG."
 サンダーボールを1発放つ。エネミーに命中した時、爆発し、範囲内のエネミーに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,1,"Fires 1 Thunderball. On hitting an enemy, it explodes, dealing {0} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies within the area."
-大きなサンダーボールを1発放ち、飛行中に周囲へ小さなサンダーボールを8発放つ。大きな弾はエネミーに0.3秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾はエネミーに0.3秒ごとに攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。一定時間後、両方が同時に爆発する。大きな弾は範囲内のエネミーに攻撃力の{2}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾は範囲内のエネミーに攻撃力の{3}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,1,"Fires 1 large Thunderball, which releases 8 small Thunderballs around it during flight. The large orb deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies every 0.3s, and the small orbs deal {1} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies every 0.3s. After a set time, both explode simultaneously. The large orb deals {2} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies within the area, and the small orbs deal {3} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies within the area."
+大きなサンダーボールを1発放ち、飛行中に周囲へ小さなサンダーボールを8発放つ。大きな弾はエネミーに0.3秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾はエネミーに0.3秒ごとに攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。一定時間後、両方が同時に爆発する。大きな弾は範囲内のエネミーに攻撃力の{2}分の<color=#6f75d4>雷属性ダメージ</color>を与え、小さな弾は範囲内のエネミーに攻撃力の{3}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,1,"Fires 1 large Thunder Ball, which releases 8 small Thunder Balls around it during flight. The large orb deals {0} of ATK as <color=#6f75d4>Thunder DMG</color> to enemies every 0.3s, and the small orbs deal {1} of ATK as <color=#6f75d4>Thunder DMG</color> to enemies every 0.3s. After a set time, both explode simultaneously. The large orb deals {2} of ATK as <color=#6f75d4>Thunder DMG</color> to enemies within the area, and the small orbs deal {3} of ATK as <color=#6f75d4>Thunder DMG</color> to enemies within the area."
 "チェーンライトニングでエネミー1体を攻撃し、合計で攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与えて「感電」を2スタック付与する。
 「麻痺」：「感電」が10スタックに達した時、発動する。3秒ごとに対象の行動を中断させる（効果時間：9秒）。",1,"Attacks 1 enemy with Chain Lightning, dealing a total of {0} of ATK as <color=#6f75d4>Lightning DMG</color> and applying 2 stacks of ""Shock"".
 ""Paralysis"": Triggers when ""Shock"" reaches 10 stacks. Interrupts the target's actions every 3s (duration: 9s)."
