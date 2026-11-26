@@ -5012,7 +5012,8 @@ HPが継続的に減少する。,4,HP continuously decreases.
 農牧,4,Farming
 活躍,4,Activity
 旅路,4,Journey
-星源の庭,4,Star Source Garden
+星源の庭,4,"Star Source
+Garden"
 カメラ,4,Camera
 欲しいものリスト,4,Wishlist
 災厄の残影,4,Remnant of Calamity
@@ -36865,7 +36866,7 @@ If you are too close when this happens, you will be hit by Magatsumaru's <color=
 <actionkey>UI/Submit</actionkey> で<color={highlight}>心得</color>を開く,1,Open <color={highlight}>Insights</color> with <actionkey>UI/Submit</actionkey>
 <actionkey>UI/Submit</actionkey> で<color={highlight}>ヘルプ</color>を開く,1,Open <color={highlight}>Help</color> with <actionkey>UI/Submit</actionkey>
 <actionkey>UI/Submit</actionkey> で<color={highlight}>キボ図鑑</color>を開く,1,Open the <color={highlight}>Kibo Encyclopedia</color> with <actionkey>UI/Submit</actionkey> 
-<actionkey>UI/Submit</actionkey> で<color={highlight}>星源の庭</color>を開く,1,Open the <color={highlight}>Starseed Garden</color> with <actionkey>UI/Submit</actionkey>
+<actionkey>UI/Submit</actionkey> で<color={highlight}>星源の庭</color>を開く,1,Open the <color={highlight}>Star Source Garden</color> with <actionkey>UI/Submit</actionkey>
 <actionkey>UI/Submit</actionkey> で<color={highlight}>クエスト</color>を開く,1,<actionkey>UI/Submit</actionkey> to open <color={highlight}>Quest</color>
 <actionkey>UI/Submit</actionkey> で<color={highlight}>実績</color>を開く,1,Open <color={highlight}>Achievements</color> with <actionkey>UI/Submit</actionkey>
 <actionkey>GamepadUI/GamepadUI_R1</actionkey> で<color={highlight}>装備</color>タブを切り替えてください,1,Switch to the <color={highlight}>Equipment</color> tab with <actionkey>GamepadUI/GamepadUI_R1</actionkey>
