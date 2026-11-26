@@ -2664,7 +2664,7 @@ TINY HERO,10,TINY HERO
 フリス・Ⅷ,9,Fleece・VIII
 芽吹の谷・Ⅷ,9,Sprout Valley・Ⅷ
 芽吹の谷エリアで、さらに多くのファイターを解放する,9,Unlock even more fighters in the Sprout Valley area.
-都市国家フリスエリアのファイターをさらに解放する,9,Unlock more fighters in the Fleece City area.
+都市国家フリスエリアのファイターをさらに解放する,9,Unlock more fighters in the City-State of Fleece area.
 レニー,9,Lenny
 森番,9,Forest Warden
 キャラクタースキン,9,Character Skin
@@ -11249,7 +11249,7 @@ Roirey is calm toward others, but gentle with Shal, and it will never betray tho
 When music is played nearby, Piad comes alive, its eyes sparkling, and joins in the performance."
 楽観的で明るい性格のフログーレは、音楽を愛するすべての生きものに友好的だ。だれかが落ち込んでいるときや、ネガティブな感情を感知したときは、音楽を奏でて相手を励まそうとする。,2,"Optimistic and cheerful, Frogure is friendly to every creature that loves music. When someone is down or it senses negative emotions, it plays music to try to cheer them up."
 フログレーミはとても自信に満ちており、周囲の音波の流れを操り、強力な音域を作り出すことができる。この音域内では、どんな者が生み出す音楽もフログレーミの音をかき消せない――いつもこの豪胆なやり方で、周囲にみずからの登場を知らしめるのだ！,2,"Frogremi is extremely confident and can manipulate the flow of sound waves around it to create a powerful sound field. Within this field, no music produced by anyone can drown out Frogremi's sound—it always announces its arrival to those around it in this bold manner!"
-モーキュンは風船のような形をしたキボで、オジー旅団のマスコットとして都市国家フリス内でよく見かけられる。体のなかは空洞で丸く膨らんでおり、自然と宙に浮かぶ。性格は温和で親しみやすく、長きにわたり、知恵ある種族と生活をともにしてきた。,2,"Mokyun is a balloon-shaped Kibo, often seen in Fleece City as the mascot of the Ozzy Brigade. Its body is hollow and round, and it floats in the air naturally. Gentle and approachable, it has lived alongside intelligent races for a very long time."
+モーキュンは風船のような形をしたキボで、オジー旅団のマスコットとして都市国家フリス内でよく見かけられる。体のなかは空洞で丸く膨らんでおり、自然と宙に浮かぶ。性格は温和で親しみやすく、長きにわたり、知恵ある種族と生活をともにしてきた。,2,"Mokyun is a balloon-shaped Kibo, often seen in the City-State of Fleece as the mascot of the Ozzy Brigade. Its body is hollow and round, and it floats in the air naturally. Gentle and approachable, it has lived alongside intelligent races for a very long time."
 グレイニーが生まれて最初に行うのは、みずからの痕跡をしっかりと隠し、グレイターグの縄張りを探すことだ。力が弱いため、グレイニーは天敵に見つからないよう、あちこちに身を隠さなければならない。グレイターグの縄張りにたどり着くと、グレイニーはある程度の庇護を受けられるようになる。だが、それからは自由を失い、グレイターグのために穀粒をかき集めるなどして、一日中奔走しなければならない。,2,"The first thing Grainy does after being born is to carefully hide its own traces and search for Graintarg's territory. Because it is weak, Grainy must hide in various places to avoid being found by natural enemies. Once it reaches Graintarg's territory, Grainy can receive a certain degree of protection. However, from then on it loses its freedom and must run about all day gathering grains for Graintarg."
 グレナードはすらりとした体つきで、動きも俊敏だ。ある程度の戦闘能力を備えており、もはや隠れ回る必要はない。しっぽからは粘液を分泌し、見つけてきた麦をくっつけて運ぶのに役立てる。いざというときはしっぽを切り離し、麦を残して逃げ延びることもできる。ゆえに進んでは戦い、退いては麦の穂に擬態して身を隠し、敵わぬときはすばやく逃げ去ることができるのだ。,2,"Grenard has a slender body and agile movements. It possesses a certain level of Combat ability and no longer needs to hide around. It secretes mucus from its tail, using it to stick and carry wheat it has found. In an emergency, it can detach its tail, leave the wheat behind, and escape with its life. Therefore, it can advance and fight, retreat and mimic wheat ears to hide itself, and when outmatched, quickly flee."
 温厚で友好的な性格で、めったに怒らないキボ。落ち着きがあって頼りになり、後ろ足を触られても蹴り返すことはない。頭や肩を撫でられると、うれしそうに嘶き声を上げる。喜んでいるときはつま先で『ポニーロステップ』と呼ばれる軽やかなステップを踏む。そのかわいらしい動きは、ほかのキボたちにもよく真似されている。,2,"A gentle, friendly Kibo that rarely gets angry. Calm and dependable, it won't kick back even if you touch its hind legs. When stroked on the head or shoulders, it whinnies happily. When it is pleased, it performs a light step on its toes called the ""Ponyro Step."" Other Kibo often imitate its adorable movements."
@@ -20166,7 +20166,7 @@ It will Cut,1,It will Cut
 キボを空腹状態のまま24時間連続で労働させる,1,Make a Kibo work for 24 hours straight while hungry.
 芽吹の谷ワープ理論,1,Sprout Valley Warp Theory
 芽吹の谷の星脈ノードをすべて解放する,1,Unlock all Star Vessel Nodes in Sprout Valley
-都市国家フリスワープ理論,1,Fleece City Warp Theory
+都市国家フリスワープ理論,1,City-State of Fleece Warp Theory
 フリスの星脈ノードをすべて解放する,1,Unlock all Star Vessel Nodes in Fleece
 星旅・芽吹の谷,1,Star Journey: Sprout Valley
 芽吹の谷の探索レベルを10にする,1,Reach Exploration Level 10 in Sprout Valley.
@@ -21894,7 +21894,7 @@ She makes her living surveying ruins, digging out ore veins, and treasure huntin
 溢れる元気とキュートな『ネコパンチ』、そして抜群の記憶力で、訪れるすべての者に最高にエネルギッシュでプロフェッショナルなサービスをお届けする。
 まさに、なくてはならない黄金色の陽ざしの
 ように。
-「そうそう！キボファイトのことなら、な～んでもメイプルに聞いてね♪」",1,"The Adventurer's Guild's poster girl whom everyone in Fleece City knows—Maple.
+「そうそう！キボファイトのことなら、な～んでもメイプルに聞いてね♪」",1,"The Adventurer's Guild's poster girl whom everyone in the City-State of Fleece knows—Maple.
 With overflowing energy, her cute ""Neko Punch,"" and outstanding memory, she delivers the most energetic and professional service to all who visit.
 She is truly like an indispensable
 golden ray of sunshine.
@@ -46254,7 +46254,7 @@ and watching over the journey's end is the eternal white peak."
 現存する文献から見ると、アマルテイアが示した能力は、主に水源の浄化と植物の成長促進のふたつに集中している。その力は穏やかで持続性もあり、ひとや家畜を傷つけた記録は一切ない。まごうことなき、守護者だったのだ。",1,"...What is the reason the Fleece Valley so rapidly regained its vitality after the war? Besides the indomitable pioneering spirit of the ancient pioneers, there is one presence that absolutely cannot be ignored—Kibo's ""Amaltheia.""
 According to records in the surviving volumes of the ""Pioneer's Notes,"" two thousand Shuo ago, when the city walls of Fleece were built and pioneering began, Amaltheia was already active in the valley. At that time, Fleece's soil was thin and barren, and its water sources were murky. Even though the pioneers worked day and night, the harvests were poor. It was Amaltheia's intervention during this difficult period that brought a turning point to this land.
 Rather than saying Amaltheia ""gave"" something, it was closer to ""restoration""—using power derived from the water's Star Vessel energy, it purified rivers contaminated by the fires of war, returned nutrients to the soil, and transformed wasteland originally unsuited for farming into fertile land. According to one record, wherever Amaltheia's tears fell, new sprouts emerged even from gravel-strewn barren ground. The endless waves of wheat that Fleece takes pride in are built upon this foundation.
-However, Amaltheia did not seem to seek a closer relationship with humans. After Fleece City prospered day by day and the pioneering work got on track, Amaltheia gradually faded from people's sight. According to the testimony of the early pioneers, the last place Amaltheia was sighted was around Meltlake, and for several hundred Shuo since, almost no one has seen its true form.
+However, Amaltheia did not seem to seek a closer relationship with humans. After the City-State of Fleece prospered day by day and the pioneering work got on track, Amaltheia gradually faded from people's sight. According to the testimony of the early pioneers, the last place Amaltheia was sighted was around Meltlake, and for several hundred Shuo since, almost no one has seen its true form.
 Judging from extant documents, the abilities Amaltheia displayed are mainly concentrated in two things: purification of water sources and promotion of plant growth. Its power was gentle and sustainable, and there is no record of it ever harming people or livestock. It was, without a doubt, a guardian."
 "子どもたちよ、きみたちは不思議に思ったことはないだろうか？なぜフリスの麦がほかよりも黄金色に輝き、川の水がほかよりも澄んで甘みがあるのか、ということに。
 それはずっとずっと昔、ここに何体かの優しい守護者が住んでいたからだ。
@@ -54509,7 +54509,7 @@ That is precisely the moment the apprentice knight vowed to protect."
 Peipei is dead serious—a ""Knight-errant"" can't afford to fail at shopping."
 "都市国家フリスの風は、今日も凪いでいる。
 陰の功労者たちの束の間の休息がいよいよはじまった。
-思いっきり楽しもう！",1,"The winds over Fleece City are calm again today.
+思いっきり楽しもう！",1,"The winds over the City-State of Fleece are calm again today.
 The unsung heroes' brief respite has finally begun.
 Let's enjoy it to the fullest!"
 芽吹の谷の探索度報酬,1,Sprout Valley Exploration Reward
@@ -80131,7 +80131,7 @@ a war broke out between those two nations."
 戦争が終結したあと、辰王朝は古エルデンランドと平和条約を結んで……",1,"Fleece was the battlefield back then.
 After the war ended, the Chen Dynasty signed a peace treaty with Old Eldenland..."
 "その条約で、戦場になっていた所有者のない土地が
-中立地帯に定められて、いまの都市国家フリスになったの。",1,"Under that treaty, the ownerless land that served as the battlefield was established as a neutral zone, which became what is now Fleece City.
+中立地帯に定められて、いまの都市国家フリスになったの。",1,"Under that treaty, the ownerless land that served as the battlefield was established as a neutral zone, which became what is now the City-State of Fleece.
 "
 "そういえば、例の冒険者のふたり組も辰王朝の格好をしていたな。
 辰のほうからやってきた幽霊退治の専門家だと言っていた。",1,"Speaking of which, those two adventurers were dressed in Chen Dynasty style too.
@@ -83738,7 +83738,7 @@ It'd be a disaster if anything happened to the future Lord!"
 This concerns Aeolian, so I have to look into it myself!"
 "コムギさん、お気持ちはわかりますが……
 あなたの立場は都市国家フリスの意志そのもの。軽率に行動してはいけません。",1,"Komugi, I understand how you feel, but...
-Your position embodies the will of Fleece City itself. You must not act rashly."
+Your position embodies the will of the City-State of Fleece itself. You must not act rashly."
 うぅ……うん、わかった……,1,"Ugh... alright, I understand..."
 "私もともに参ります。ルビーナは私の依頼のターゲット。
 妙な動きを見せれば、即座に取り押さえます。",1,"I will go as well. Ruby is the target of my commission.
@@ -106495,7 +106495,7 @@ It is said that within the forest lies a path leading to the territory of the Hi
 託言の祭壇・簡易ノード,1,Oracle Altar - Simple Node
 メルトレイクの瀑布・簡易ノード,1,Meltlake Falls - Simple Node
 カスカード湖・簡易ノード,1,Cascade Lake - Simple Node
-依頼・都市国家フリス,1,Request: Fleece City
+依頼・都市国家フリス,1,Request: City-State of Fleece
 "ここにはフリスの住民たちの願いが記されており、都市国家内外のさまざまな依頼クエストを受注できる。
 異郷の行商が紛失した貨物契約書や、野外に現れた怪しい人影への対処を手伝ってほしいという保安官の頼み、さらには一部のキボが遭遇したトラブルまで……
 自由と契約を尊ぶこの都市国家では、誰もが大小さまざまな困難や要望をクエスト掲示板に貼り出し、救いの手を差し伸べてくれる冒険者を待っている。
@@ -107670,7 +107670,7 @@ In truth, however, it is usually she who gets startled and jumps when strangers 
 "都市国家フリスでだれもが目にする冒険者ギルドの看板娘――メイプル。
 溢れる元気とキュートな「ネコパンチ」、そして抜群の記憶力で、訪れるすべての者に最高にエネルギッシュでプロフェッショナルなサービスをお届けする。
 まさに、なくてはならない黄金色の陽ざしのように。
-「そうそう！キボファイトのことなら、な〜んでもメイプルに聞いてね♪」",1,"Maple―the poster girl of the Adventurer's Guild whom everyone sees in Fleece City.
+「そうそう！キボファイトのことなら、な〜んでもメイプルに聞いてね♪」",1,"Maple―the poster girl of the Adventurer's Guild whom everyone sees in the City-State of Fleece.
 With boundless energy, a cute ""Cat Punch,"" and an outstanding memory, she delivers the most energetic and professional service to every visitor.
 Truly like indispensable golden sunshine.
 ""That's right! If it's about Kibo Duel, ask Maple a~nything♪"""
@@ -110610,7 +110610,7 @@ A card condensed from Starshine Ore of near-perfect purity. Its flawless, clear 
 心のこだま,1,Echo of the Heart
 今日も波風なし,1,Calm Seas Again Today
 "都市国家フリスは今日も平穏無事。
-陰の功労者たちの憩いのひとときがいよいよ始まる。思いっきり楽しもう！",1,"The Fleece City is peaceful and quiet again today.
+陰の功労者たちの憩いのひとときがいよいよ始まる。思いっきり楽しもう！",1,"The City-State of Fleece is peaceful and quiet again today.
 The unsung heroes' moment of respite is finally about to begin. Let's enjoy it to the fullest!"
 "青華の幼狐は体が小さく、柔らかな毛を持ち、尻尾の先にある炎のようなピンク色の毛の房が一番の特徴だ。
 幼体期は青華の幼狐がもっとも活発になる。いたずらを好む時期であり、遊ぶのも食べるのも大好きだ。ゆっくりと舞い落ちる桃の花びらであろうと、ほかほかの蒸しまんじゅうが入ったせいろであろうと、青華の幼狐の熱い視線を惹きつけてしまうだろう。綺華の霊狐や夢華の九尾が見張っていなければ、あっという間に騒ぎが起きてしまうだろう。",1,"The Bluebloom Kit is small-bodied with soft fur, and its most distinctive feature is the flame-like tuft of pink fur at the tip of its tail.
@@ -113848,7 +113848,7 @@ After this city-state grew strong enough to weather storms on its own, Amaltheia
 ホタホタルは密林で生まれ、尾に光を吸収し、放つ性質を持つ。この発光こそ、ホタホタル最大の特徴といえる。性格は臆病で恥ずかしがり屋、わずかな物音にもすぐに驚いてしまう。そのため木の葉や草むらのなかによく身を隠し、だれにも邪魔されない静かな時間を楽しむ。,1,"Hotahotaru was born in the dense forest and has the property of absorbing and emitting light through its tail. This luminescence can be called Hotahotaru's greatest characteristic. It is timid and shy by nature, easily startled even by the slightest sound. For that reason it often hides among leaves and grass, enjoying quiet time undisturbed by anyone."
 フィアールはピカリンから成長した姿である。幼いころの森の探索期を経て性格は明るくなり、好奇心を隠すこともなくなった。森を訪れる者を見つけると、自ら親しげに近づき、興味深そうに周囲を飛び回る。相手の様子を観察しながらも、その小さな光と舞いで友好の意を伝えている。,1,"Fiarl is the grown form of Pikarin. Having gone through its childhood forest-exploring phase, its personality has become cheerful, and it no longer hides its curiosity. When it spots someone visiting the forest, it approaches them familiarly on its own and flits around them with great interest. While observing the other party, it conveys friendliness through its small light and dancing."
 フログレーミはとても自信に満ちており、周囲の音波の流れを操り、強力な音域を作り出すことができる。この音域内では、誰の楽の音もフログレーミの音をかき消せない――いつもこの豪胆なやり方で、周囲に自らの登場を知らしめるのだ！,1,"Frogremi is extremely confident and can manipulate the flow of sound waves around it to create a powerful sound field. Within this field, no one's music can drown out Frogremi's sound—it always announces its arrival to those around it in this bold manner!"
-モーキュンは風船のような形をしたキボで、オジー旅団のマスコットとして都市国家フリス内でよく見かけられる。体の中は空洞で丸く膨らんでおり、自然と宙に浮かぶ。性格は温和で親しみやすく、長きにわたり、知恵ある種族と生活をともにしてきた。,1,"Mokyun is a balloon-shaped Kibo often seen around Fleece City as the mascot of the Ozzy Brigade. Its body is hollow and puffed up round, so it naturally floats in the air. Gentle and friendly, it has lived alongside intelligent races for a long time."
+モーキュンは風船のような形をしたキボで、オジー旅団のマスコットとして都市国家フリス内でよく見かけられる。体の中は空洞で丸く膨らんでおり、自然と宙に浮かぶ。性格は温和で親しみやすく、長きにわたり、知恵ある種族と生活をともにしてきた。,1,"Mokyun is a balloon-shaped Kibo often seen around the City-State of Fleece as the mascot of the Ozzy Brigade. Its body is hollow and puffed up round, so it naturally floats in the air. Gentle and friendly, it has lived alongside intelligent races for a long time."
 グレイターグは、かつてのすばやく活発な性格から一転し、今ではのんびりとした性格へと変化している。自らの穀物の山のそばに腰を下ろし、グレイニーやグレナードたちからの貢ぎ物を悠然と待つ姿がよく見られる。胸元を覆う鱗甲には、厳選された大粒の穀物がびっしりと飾られており、グレイニーやグレナードたちはそのコレクションにたびたび驚嘆の声を漏らす。そのたびにグレイターグは誇らしげに胸を張り、自慢げな表情を浮かべるという。,1,"Graintarg has transformed from its once quick and lively nature into a laid-back one. It is often seen sitting beside its mountain of grain, leisurely awaiting offerings from Grainy and Grenard. The scale armor covering its chest is densely adorned with carefully selected large grains, and Grainy and Grenard frequently gasp in admiration at that collection. Each time, Graintarg proudly puffs out its chest with a smug expression."
 "近接格闘を得意とする赤蠍団のメンバー。もともと非常に頑丈な体だが、金属製の護身用甲殻を装備したことで、さらに剣を恐れなくなった。
 武力は組織の中でも一、二を争うが、あまりに暴力を好むせいで仲間にすら敬遠されている。そのため、用心棒の役割しか与えられないことが多い。",1,"A Red Scorpion Gang member who excels at close-quarters combat. His body was already extremely sturdy, and the metal protective carapace he now wears has left him fearing swords even less.
@@ -114886,7 +114886,7 @@ A quiet night when all life sleeps peacefully—that is the moment the apprentic
 Peipei is utterly serious—
 in the name of 'Chivalry', this shopping trip absolutely cannot fail."
 "都市国家フリスは今日も風は凪いでいるだ。
-影の功労者たちの、束の間の休息がついにはじまった。存分に楽しもう！",1,"The winds are calm in Fleece City today as well.
+影の功労者たちの、束の間の休息がついにはじまった。存分に楽しもう！",1,"The winds are calm in the City-State of Fleece today as well.
 The unsung heroes' brief respite has finally begun. Let's enjoy it to the fullest!"
 "メイドの手入れが行き届いた邸宅に、害虫の逃げ場はございません。
 ……『掃除』の音が多少響いても、どうかお気になさらず。手慣れておりますので。",1,"In a mansion meticulously maintained by maids, there is no escape for pests.
