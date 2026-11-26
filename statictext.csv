@@ -676,7 +676,7 @@ chapter..."
 0442314D,戦闘シーンを変更,Change Battle Scene
 0445C1B8,残り時間,Time Left
 044DCBC4,スタート,Start
-047F7871,異彩,Prismatic
+047F7871,異彩,Variant
 04F11051,キャラクターの最大HPの9%を回復し、さらにHPを4000回復する1,Restores 9% of the character's Max HP plus 4000 HP. 1
 04FEBE01,'lv:','lv:'
 0530287B,平原エリア,Plains
@@ -1576,7 +1576,7 @@ Deliver as often as you like each day."
 5B6CE216,探索度,Exploration Progress
 5C00308B,毎秒、現在HPの10%分のダメージを与え、さらに闇属性ダメージ+35%を付与する。,Deals 10% of current HP as DMG per second and grants +35% Dark DMG.
 5C1E16E0,空室,Vacant
-5C380FA5,討伐\xB7ギガンシャウラ,Hunt Giganshaura
+5C380FA5,討伐\xB7ギガンシャウラ,Hunt Giganshaula
 5C532DED,孵化プレビュー,Hatch Preview
 5C6BA251,TAB,TAB
 5C980C4F,カメラ,Camera
@@ -2542,7 +2542,7 @@ B73CBF91,右側の既存因子を選択,Select an existing factor on the right.
 B745A844,任意の場所をタップして続ける,Tap anywhere to continue.
 B7870EA1,装備中のアニマがありません,No Anima equipped.
 B7A0B613,礼,Bow
-B7B221F2,輝くキボと異彩キボの職種評価上限は通常キボと同じです。,Shining and Prismatic Kibo have the same job rating cap as normal Kibo.
+B7B221F2,輝くキボと異彩キボの職種評価上限は通常キボと同じです。,Shining and Variant Kibo have the same job rating cap as normal Kibo.
 B8596277,おまけ,Bonus
 B860D750,孵化を完了,Finish Hatching
 B8771BC6,AFFECTION,AFFECTION
