@@ -1314,7 +1314,7 @@ Defeat in One Hit"
 424A2AD8,準備,Ready
 425046F9,ZHE          UAN,ZHE          UAN
 426EC9EF,ロールが<color=#FF8C04>[増幅]</color>のキャラクターに有効,Applies to <color=#FF8C04>[Amplify]</color> characters.
-427B10DB,図鑑調査ボーナス,Compendium Research Bonus
+427B10DB,図鑑調査ボーナス,Codex Research Bonus
 427F8FA8,フレンドリスト,Friends
 428FE9A2,闇,Dark
 4296D7D2,高,High
@@ -2131,7 +2131,7 @@ exceeds 50%, gain another 15% DEF."
 919260D8,幽晶梅 x 5,Ghost Crystal Plum x 5
 91960A38,やり直す,Retry
 919E0517,IPを手動で入力,Enter IP Manually
-919FB7F6,キボ図鑑一覧,Kibo Compendium
+919FB7F6,キボ図鑑一覧,Kibo Codex
 91B75372,20時間後に更新,Refreshes in 20h
 91BDB10F,入居者を変更,Change Resident
 91C3D032,～入居するキャラクターを選択してください～,~Select a character to move in~
@@ -2448,7 +2448,7 @@ AED1DFBC,中,Medium
 AF068897,待機​,Standby
 AF0E7B04,GENE   SKILL,GENE   SKILL
 AF78AE19,UIDを入力してフレンドに追加,Enter a UID to add a friend.
-AF825C66,魚図鑑,Fish Compendium
+AF825C66,魚図鑑,Fish Codex
 AF826612,押して撮影,Press to take photo
 AF8B06F2,お試し,Trial
 AF9CC469,ボックス1,Box 1
