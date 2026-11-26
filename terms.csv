@@ -436,7 +436,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ヤアル,7,Yarl,1.0,,0,0.0,Yarl,keep (ours consistent)
 マチルダ,7,Matilda,1.0,,0,0.0,Matilda,keep (ours consistent)
 アウラルベリー,7,Berry,0.86,,0,0.0,Auralberry,CPDD (user approved list)
-レニー,7,Lani,0.71,,1,0.0,Lani,make ours consistent
+レニー,7,Lani,0.71,,1,0.0,Lenny,ours
 マダラキノコ,7,Mushroom,0.86,,0,0.0,Mottled Mushroom,keep (ours consistent)
 カドゥリア,7,Kaduria,0.57,,0,0.0,Kaduria,make ours consistent
 レジェラ,7,Regera,1.0,,1,0.0,Regera,keep (ours consistent)
@@ -471,7 +471,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 落ち葉の山,5,pile of,1.0,,0,0.0,Pile of Fallen Leaves,keep (ours consistent)
 巨岩,5,waves her,0.4,,0,0.0,,make ours consistent
 ライル,5,name written,0.6,,0,0.0,Lyle,make ours consistent
-ラニー,5,Lani,1.0,,1,0.0,Lani,keep (ours consistent)
+ラニー,5,Lani,1.0,,1,0.0,Lanny,ours
 小玉,,,,,,,Xiaoyu,official (other patch notes)
 フリス,,,,,,,Fleece,user pick
 ユニ,,,,,,,Uni,ours majority
@@ -618,3 +618,6 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 パミーメール,,,,,,,Pammy Mail,"compound of pinned name (katakana-glued, checker skips the base name)"
 アニスママ,,,,,,,Mama Anais,"compound of pinned name (katakana-glued, checker skips the base name)"
 メルトレイクエリア,,,,,,,Meltlake area,"compound of pinned name (katakana-glued, checker skips the base name)"
+吉逸楼,,,,,,,Jiyi Pavilion,torikushiii 1.6.3/1.6.4 name fix
+灶娘,,,,,,,Zaoniang,torikushiii 1.6.3/1.6.4 name fix
+縁の結び,,,,,,,Fate Knots,torikushiii 1.6.3/1.6.4 name fix
