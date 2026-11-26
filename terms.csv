@@ -121,7 +121,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 フログレーミ,53,,0.0,,0,0.0,,needs a decision
 メロウミー,52,Mellowmy,0.63,,0,0.0,Mellowmee,CPDD (user approved list)
 メーフィ,52,Mefy,0.58,,0,0.0,Mefy,make ours consistent
-チシキ,52,Chishiki,0.88,,2,0.0,Chishiki,keep (ours consistent)
+チシキ,52,Chishiki,0.88,,2,0.0,Chishiki Nut,torikushiii 1.6.7 (reviewed name)
 シュネルフ,52,Shunelf's,0.56,,2,0.0,Schnelf,Lani + torikushiii agree
 レオバーンド,51,Leoburn's,0.53,,0,0.0,Leoburn,make ours consistent
 メテオール,51,Meteor,0.65,,0,0.0,Staray,official site (playpark SEA)
@@ -139,7 +139,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ガドリ,47,Gadri's,0.43,,2,0.0,Gadori,theirs (reviewed lines)
 カメレウス,46,Chameleus,0.33,,0,0.0,Chameleus,make ours consistent
 ハーチャ,46,Hacha's,0.46,,0,0.0,Harcha,Lani + torikushiii agree
-アヴィーナ,45,Aveena,0.87,,0,0.0,Aveena,keep (ours consistent)
+アヴィーナ,45,Aveena,0.87,,0,0.0,Avina,torikushiii 1.6.7 (reviewed name)
 ブルル,45,Bururu's,0.47,,2,0.0,Bururu,make ours consistent
 ギガンシャウラ,45,Giganshaura,0.69,,0,0.0,Giganshaula,torikushiii 1.6.6 (reviewed name)
 ハイディ,45,Heidi's,0.56,,0,0.0,Heidi,make ours consistent
@@ -317,7 +317,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 バインデスト,23,Bindest's,0.83,,0,0.0,Vindest,torikushiii 1.6.6 (reviewed name)
 ローザ,23,Rosa,0.7,,0,0.0,Rosa,make ours consistent
 憤怨坊,23,Fungonbō's,0.78,,0,0.0,Wrathmask,torikushiii 1.6.6 (reviewed name)
-バレット,23,Bullet,0.96,,0,0.0,Bullet,keep (ours consistent)
+バレット,23,Bullet,0.96,,0,0.0,Barrett,torikushiii 1.6.7 (reviewed name)
 大白大黒,23,Daibai Daikoku's,0.78,,0,0.0,Big Chalky & Inky,torikushiii 1.6.6 (reviewed name)
 ラザドゥーナ,23,Razaduna,0.48,,0,0.0,Lazadoona,Lani + torikushiii agree
 ドラフォルグ,23,Dorafolg's,0.35,,0,0.0,Draforg,Lani + torikushiii agree
@@ -352,7 +352,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エリート,17,Elite,0.88,,0,0.0,Elite,keep (ours consistent)
 風導の森,17,Forest,1.0,,1,0.0,Windguide Forest,CPDD (user approved list)
 ハーベストバレー,17,Harvest Valley,0.94,,0,0.0,Harvest Valley,keep (ours consistent)
-ジルス,17,Jils,1.0,,0,0.0,Jils,keep (ours consistent)
+ジルス,17,Jils,1.0,,0,0.0,Jirus,torikushiii 1.6.7 (reviewed name)
 ミステルフ,16,Mistelf,0.62,,0,0.0,Mistelf,make ours consistent
 エキスパート,16,Expert,1.0,,0,0.0,Expert,keep (ours consistent)
 ペガサスノヴァ,16,Pegasus Nova,0.94,,0,0.0,Pegasus Nova,keep (ours consistent)
@@ -364,15 +364,15 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ルーキー,14,Rookie,1.0,,0,0.0,Rookie,keep (ours consistent)
 キリ,14,Kiri,0.43,Kiri,3,0.67,,short loanword (no pin)
 ルル,14,Lulu,0.93,,1,0.0,,short loanword (no pin)
-ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mishroom,Lani + torikushiii agree
-ポカポカポトフ,14,Pot-au-Feu,1.0,,0,0.0,Warm Pot-au-Feu,keep (ours consistent)
+ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mistshroom,torikushiii 1.6.7 (reviewed name)
+ポカポカポトフ,14,Pot-au-Feu,1.0,,0,0.0,Cozy Pot-au-Feu,torikushiii 1.6.7 (reviewed name)
 イザベル,14,Isabel,0.86,,0,0.0,Isabel,keep (ours consistent)
 レイナ,14,Reina,1.0,,0,0.0,Reina,keep (ours consistent)
 ロスク,13,Rosk,1.0,,1,0.0,Rosk,keep (ours consistent)
 アエルータ,13,Aeruta,0.69,,0,0.0,Aeruta,make ours consistent
 キボファイトセンター,13,Kibo Fight Center,0.92,,0,0.0,Kibo Duel Center,keep (ours consistent)
 コリン,13,Corin,1.0,,0,0.0,Corin,keep (ours consistent)
-サトゥル,13,Satur,0.92,Saturn,3,1.0,Saturn,theirs (reviewed lines)
+サトゥル,13,Satur,0.92,Saturn,3,1.0,Satul,torikushiii 1.6.7 (reviewed name)
 レジェンド,13,Legend,0.54,,0,0.0,Legend,make ours consistent
 ルタ,13,Luta,0.85,,2,0.0,Ruta,theirs (reviewed lines)
 ポーヤ,13,Poya,0.92,,2,0.0,Poya,keep (ours consistent)
@@ -389,12 +389,12 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 園芸展,11,gardening exhibition,0.64,,0,0.0,gardening exhibition,make ours consistent
 レーブ,11,Rave,0.82,,0,0.0,Lebe,official (Lani patch official list = SEA site)
 冒険家,10,Adventurer,0.3,,2,0.0,Adventurer,make ours consistent
-オージー,10,Augie,0.9,,0,0.0,Augie,standalone (English-word name)
+オージー,10,Augie,0.9,,0,0.0,Ozzie,torikushiii 1.6.7 (reviewed name)
 ダロマグラス,10,Daroma Grass,1.0,,0,0.0,Daroma Grass,keep (ours consistent)
-フロストカヤ,10,Frost,0.9,,0,0.0,Frostkaya,Lani + torikushiii agree
+フロストカヤ,10,Frost,0.9,,0,0.0,Frostgrass,torikushiii 1.6.7 (reviewed name)
 タカ豆,10,Taka,0.3,Hawk Beans,3,1.0,Hawk Bean,theirs (reviewed lines)
 ロンク,10,Ronk,1.0,,1,0.0,Ronk,keep (ours consistent)
-ダンハレイ,10,Danharei,0.4,Danha Rei,5,1.0,Danha Rei,theirs (reviewed/official)
+ダンハレイ,10,Danharei,0.4,Danha Rei,5,1.0,Danharei,torikushiii 1.6.7 (reviewed name)
 ウィンベル,10,Wimbel,0.8,,0,0.0,Wimbel,make ours consistent
 ルイーザ,10,Louisa,0.9,,0,0.0,Louisa,keep (ours consistent)
 チッチ,10,Chichi's Mother,0.5,,1,0.0,Chichi,fixed: was a mined fragment/truncation (theirs spelling)
@@ -402,14 +402,14 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 マッシマ,10,Mashima,1.0,,1,0.0,Mashima,keep (ours consistent)
 ペコ,10,Peko,0.6,,1,0.0,,short loanword (no pin)
 採石場,9,Quarry,1.0,,0,0.0,Quarry,keep (ours consistent)
-アクリ,9,Acri,1.0,,1,0.0,Acri,keep (ours consistent)
+アクリ,9,Acri,1.0,,1,0.0,Akuri,torikushiii 1.6.7 (reviewed name)
 ヨウガ,9,Youga,1.0,,0,0.0,Youga,keep (ours consistent)
 グーグ,9,Gug,1.0,,0,0.0,Gug,keep (ours consistent)
 キャラクエスト,9,Clear,1.0,,0,0.0,Character Quest,keep (ours consistent)
 サンディア,9,Sandia,0.67,,0,0.0,Sandia,make ours consistent
 カニア,9,Kania,0.89,Kania,4,1.0,Kania,keep (ours consistent)
 オリヴァー,9,Oliver,1.0,,0,0.0,Oliver,keep (ours consistent)
-アルブタケ,9,Mushroom,0.67,,0,0.0,Albutake,make ours consistent
+アルブタケ,9,Mushroom,0.67,,0,0.0,Arbu Mushroom,torikushiii 1.6.7 (reviewed name)
 マルティナ,8,Martina,1.0,,0,0.0,Martina,keep (ours consistent)
 ポール,8,Paul,1.0,,0,0.0,Paul,keep (ours consistent)
 エリアクエスト,8,Area Quests,0.75,,0,0.0,Area Quests,make ours consistent
@@ -437,7 +437,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 マチルダ,7,Matilda,1.0,,0,0.0,Matilda,keep (ours consistent)
 アウラルベリー,7,Berry,0.86,,0,0.0,Auralberry,CPDD (user approved list)
 レニー,7,Lani,0.71,,1,0.0,Lenny,ours
-マダラキノコ,7,Mushroom,0.86,,0,0.0,Mottled Mushroom,keep (ours consistent)
+マダラキノコ,7,Mushroom,0.86,,0,0.0,Speckled Mushroom,torikushiii 1.6.7 (reviewed name)
 カドゥリア,7,Kaduria,0.57,,0,0.0,Kaduria,make ours consistent
 レジェラ,7,Regera,1.0,,1,0.0,Regera,keep (ours consistent)
 懐中時計,7,pocket watch,0.43,,0,0.0,pocket watch,make ours consistent
@@ -458,7 +458,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 マウロ,6,Mauro,0.83,,0,0.0,Mauro,make ours consistent
 閃硝鉱,6,Ore,0.67,,0,0.0,Flash Nitrate Ore,CPDD (user approved list)
 幽岐島,5,Yuki Island,0.8,,0,0.0,Yuki Island,make ours consistent
-モール,5,Mole,1.0,,1,0.0,Mole,keep (ours consistent)
+モール,5,Mole,1.0,,1,0.0,Mol,torikushiii 1.6.7 (reviewed name)
 サララ,5,Sarara,1.0,,0,0.0,Sarara,keep (ours consistent)
 ネール,5,Neil,0.8,,0,0.0,Neil,make ours consistent
 サルラ,5,Grandpa Sarura,0.8,,0,0.0,Sarula,fixed: was a mined fragment/truncation (theirs spelling)
@@ -467,7 +467,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 タンタロマ,5,Tantaro-ma,0.6,,2,0.0,Tantaloma,theirs (reviewed lines)
 ウォリック,5,Warwick,1.0,,0,0.0,Warwick,keep (ours consistent)
 パルカ,5,Parca,0.4,,0,0.0,Parca,make ours consistent
-カルホーン,5,Calhorn,0.8,,1,0.0,Calhorn,make ours consistent
+カルホーン,5,Calhorn,0.8,,1,0.0,Calhoun,torikushiii 1.6.7 (reviewed name)
 落ち葉の山,5,pile of,1.0,,0,0.0,Pile of Fallen Leaves,keep (ours consistent)
 巨岩,5,waves her,0.4,,0,0.0,,make ours consistent
 ライル,5,name written,0.6,,0,0.0,Lyle,make ours consistent
@@ -622,3 +622,31 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 灶娘,,,,,,,Zaoniang,torikushiii 1.6.3/1.6.4 name fix
 縁の結び,,,,,,,Fate Knots,torikushiii 1.6.3/1.6.4 name fix
 竜族,,,,,,,Dragonkin,user pick 2026-11-26 (dragon race; 竜人 = Dragonborn)
+ソーンエリア,,Thorn Area,,,,,Thorn Field,torikushiii 1.6.7 (reviewed name)
+ニャンニャンラッシュ,,Meow Meow Rush,,,,,Meow Rush,torikushiii 1.6.7 (reviewed name)
+グルルガス,,Gururugas,,,,,Gururu Gas,torikushiii 1.6.7 (reviewed name)
+ボウボウ,,Boubou,,,,,Bowbow,torikushiii 1.6.7 (reviewed name)
+ライティ,,Laiti,,,,,Lighty,torikushiii 1.6.7 (reviewed name)
+雲三顧,,Unzanko,,,,,Yun Sangu,torikushiii 1.6.7 (reviewed name)
+楚期,,Chuqi,,,,,Chu Qi,torikushiii 1.6.7 (reviewed name)
+ボードイン,,Boardin,,,,,Bowdoin,torikushiii 1.6.7 (reviewed name)
+寧琅,,Ninglang,,,,,Ning Lang,torikushiii 1.6.7 (reviewed name)
+江離,,Jiangli,,,,,Jiang Li,torikushiii 1.6.7 (reviewed name)
+ウィルド,,Wield,,,,,Wilde,torikushiii 1.6.7 (reviewed name)
+アサム,,Asam,,,,,Asamu,torikushiii 1.6.7 (reviewed name)
+ヘディ,,Hedi,,,,,Hedy,torikushiii 1.6.7 (reviewed name)
+アルバート・アクート,,Albert Acht,,,,,Albert Acuto,torikushiii 1.6.7 (reviewed name)
+岩背,,Iwayo,,,,,Rockback,torikushiii 1.6.7 (reviewed name)
+リィン,,Rin,,,,,Lynn,torikushiii 1.6.7 (reviewed name)
+ムームゥト,,Muumuto,,,,,Moomuto,torikushiii 1.6.7 (reviewed name)
+モルトカッター,,Molt Cutter,,,,,Maltcutter,torikushiii 1.6.7 (reviewed name)
+フーリィ,,Furii,,,,,Foori,torikushiii 1.6.7 (reviewed name)
+グロウツリー,,Glow Tree,,,,,Growtree,torikushiii 1.6.7 (reviewed name)
+堅尾,,Sturdtail,,,,,Jianwei,torikushiii 1.6.7 (reviewed name)
+ベターン,,Betan,,,,,Betarn,torikushiii 1.6.7 (reviewed name)
+オレリアン,,Aurelian,,,,,Aurelien,torikushiii 1.6.7 (reviewed name)
+強覇,,Overlord,,,,,Qiangba,torikushiii 1.6.7 (reviewed name)
+ピィピィ,,Pii Pii,,,,,Pippi,torikushiii 1.6.7 (reviewed name)
+ラリー,,Larry,,,,,Rally,torikushiii 1.6.7 (reviewed name)
+コーンクラッカー,,,,,,,Corn Crackers,torikushiii 1.6.7 (reviewed name)
+ウルフリット,,,,,,,Wolf Frites,torikushiii 1.6.7 (reviewed name)
