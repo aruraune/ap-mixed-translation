@@ -395,7 +395,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 タカ豆,10,Taka,0.3,Hawk Beans,3,1.0,Hawk Bean,theirs (reviewed lines)
 ロンク,10,Ronk,1.0,,1,0.0,Ronk,keep (ours consistent)
 ダンハレイ,10,Danharei,0.4,Danha Rei,5,1.0,Danharei,torikushiii 1.6.7 (reviewed name)
-ウィンベル,10,Wimbel,0.8,,0,0.0,Wimbel,make ours consistent
+ウィンベル,10,Wimbel,0.8,,0,0.0,Windbell,torikushiii 1.6.10 reviewed (was Wimbel)
 ルイーザ,10,Louisa,0.9,,0,0.0,Louisa,keep (ours consistent)
 チッチ,10,Chichi's Mother,0.5,,1,0.0,Chichi,fixed: was a mined fragment/truncation (theirs spelling)
 ノワルタケ,10,Nowarutake,0.4,,1,0.0,Nowarutake,make ours consistent
