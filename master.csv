@@ -14978,8 +14978,8 @@ But that doesn't mean I can leave the shop empty! Someone might come, you know!"
 しょうがないなぁ……,2,Guess I have no choice...
 ほっほ。星臨者か、わしに用かのう？,2,"Ho-ho. Starborn, do you have business with me?"
 "カークから荷物を届けるように頼まれたんだ。
-自分は店番で手が離せないからって。",2,"Kirk asked me to deliver this package. 
- He said he couldn't leave because he's minding the shop."
+自分は店番で手が離せないからって。",2,"Kirk asked me to deliver this package.
+He said he couldn't leave because he's minding the shop."
 それはご苦労じゃった。,2,That was quite the effort.
 "カークは最近客が減っておるようじゃな。
 なんどか話してみたが、聞く耳を持たん。",2,"Kirk seems to be losing customers of late.
@@ -15005,11 +15005,11 @@ Hah, an old man's memory is so vague..."
 苦労の末に、村長の宝箱が掘り出された。,2,"After much effort, the Village Chief's treasure chest was dug up."
 ほっほ、これじゃ！どれどれ……,2,"Ho ho, this is it! Let's see now..."
 "よかったよかった、冒険の記録は無事のようじゃな。
-うむ、懐かしいのう……",2,"Wonderful, wonderful, my adventure record seems to be intact.
-Hmm, how nostalgic…"
+うむ、懐かしいのう……",2,"Wonderful, wonderful, my adventure log seems to be intact.
+Hmm, how nostalgic..."
 "さて、わしの冒険について聞かせてやろう。
 物語は、一匹の手負いの小さなドゥルからはじまるんじゃ……",2,"Now then, let me tell you about my adventures.
-The tale begins with one small, wounded Dur…"
+The tale begins with one small, wounded Dur..."
 追いかけてみよう。,2,Let's follow.
 おかえり！どうだった？,2,Welcome back! How did it go?
 "【実装対象外／【P3】新芽山谷_中支线_列杰拉的礼物.xlsx】
@@ -85160,9 +85160,9 @@ Then off we go!"
 ブウ？……ブウ……,1,Buu? ...Buu...
 "あっ、起きない、もぉ……
 星臨者さま、この星輝鉱のかけらを、ぷーちゃんにかがせてみてください。
-石のありかを教えてくれるはずですから！",1,"Ah, she won't wake up, oh my... 
- Lady Starborn, try letting Pu-chan smell this fragment of Starshine Ore. 
- She should be able to tell us where the stone is!"
+石のありかを教えてくれるはずですから！",1,"Ah, he won't wake up, oh my...
+Starborn, try letting Pu-chan smell this fragment of Starshine Ore.
+He should be able to tell us where the stone is!"
 ブ……ブヒ？ブウ……,1,Oink...oink? Oink...
 "においは覚えた？
 無駄にしちゃだめよ。
@@ -85170,7 +85170,7 @@ Then off we go!"
 Don't waste it.
 This sample was pretty expensive, you know!"
 ブウ……,1,Oink...
-ぷーちゃん……だいじょうぶ？,1,Pu-chan...are you okay?
+ぷーちゃん……だいじょうぶ？,1,Pu-chan... are you okay?
 "大丈夫、ぷーちゃんは賢いもの。
 ふつうのブタさんと違って、においを追跡できるんだから。",1,"He'll be fine, Pu-chan is clever.
 Unlike ordinary pigs, he can track a scent."
@@ -85194,7 +85194,7 @@ Don't tell me you're tired already?
 No, that can't be... You don't usually cry like this..."
 この鳴き声、ぷーちゃんのじゃない……,1,That cry... isn't Pu-chan's.
 え？……き、きゃぁぁぁっ！？ボアラーガ！？い、いったいどこから……？,1,Huh? ...Eeeek?! A Boaraga?! Wh-where did it come from...?
-なわばりに入ってしまったんだと思う……怒らせたみたいだ、気をつけて！|なわばりに入っちゃったんだと思う……怒らせたみたい、気をつけて！,1,"I think we've wandered into its territory... It looks like we've angered it, watch out!"
+なわばりに入ってしまったんだと思う……怒らせたみたいだ、気をつけて！|なわばりに入っちゃったんだと思う……怒らせたみたい、気をつけて！,1,"I think we've wandered into its territory... It looks like we've angered it, watch out!|I think we've wandered into its territory... It looks like we've angered it, watch out!"
 ノノ、つかれた……,1,Nono is...tired...
 "ぷーちゃん、どういうこと！？
 星輝鉱のありかを教えてくれるんじゃなかったの？
@@ -85209,7 +85209,7 @@ Why are you leading us to a Boaraga!?"
 "えっ？い、言われてみればたしかに……
 石ばっかりで歩きづらいって文句を言ってた場所だっけ。",1,"Huh? N-Now that you mention it...
 That's the place we complained was all rocks and hard to walk on, wasn't it?"
-きれいな、いし……でこ、ぼこ。,1,Pretty rocks...bumpy.
+きれいな、いし……でこ、ぼこ。,1,Pretty rocks... bumpy.
 "ということは……もしかして、あそこの石が星輝鉱だった……！？
 そうとわかれば、ノノ、行こう！
 星臨者さま、あそこで待ってますね！",1,"Which means... could the stones over there be Starshine Ore...?!
@@ -85227,7 +85227,7 @@ Once Kibo like that fall asleep, they won't wake even if an earthquake hits!"
 まちがいなくすごいものですよ、これは！",1,"Wow... what a huge amount of ore!
 The color and the shine are perfect!
 This is definitely something amazing!"
-せいきこう……みつけた……！,1,Starshine Ore...found it...!
+せいきこう……みつけた……！,1,Starshine Ore... found it...!
 "あ、あれっ？
 この石、なんだか妙にあたたかい……",1,"Oh, huh?
 This stone feels strangely warm..."
@@ -85241,7 +85241,7 @@ I've seen similar ore in Charlulu Village."
 しまった……！,1,Oh no...!
 ご、ごご、ごめんなさい……わざとじゃないんですぅ！,1,I-I-I'm so sorry... I didn't mean to!
 はやく逃げないと――,1,We have to run――
-ああ、ダメだ、間に合わない。戦いは避けられないか……|ああ、ダメ、間に合わない。戦いは避けられないね……,1,"Ah, no, it's too late. I guess a fight is inevitable..."
+ああ、ダメだ、間に合わない。戦いは避けられないか……|ああ、ダメ、間に合わない。戦いは避けられないね……,1,"Ah, no, it's too late. I guess a fight is inevitable...|Ah, no, it's too late. I guess a fight is inevitable..."
 はぁ……はぁ……なんとか、逃げられました……,1,Haah... haah... We managed to get away...
 ふぅ、とりあえずは安全だね。,1,"Phew, at least we're safe for now."
 "逃げるのに必死で、無我夢中でしたが……ここはいったい、どこなんでしょう？
@@ -85290,7 +85290,7 @@ I hope she gets better... but..."
 もしこれを持ち去ったら、死んでしまう可能性も……",1,"Hmm...
 It seems this Rubitz survives thanks to the stone slabs of Seikimine.
 If I take this away, there's a chance I could die..."
-せいきこう……ノノ、いらない。,1,Star-Glow Ore... Nono doesn't need it.
+せいきこう……ノノ、いらない。,1,Starshine Ore... Nono doesn't need it.
 うん、そうだね……私もいらない！,1,"Yeah, that's right... I don't need it either!"
 "星輝鉱はなくなったりしませんしね。
 印をつけて、また今度きてみましょう。",1,"It's not as if the Starshine Ore is going anywhere.
@@ -85352,7 +85352,7 @@ I'm a bit tied up at the moment. Sorry, but could you take it to him?"
 村長――あれ？,1,Village Chief――huh?
 （こっ、これは……！？なんて迫力……！）,1,(Wh-What is this...!? Such intensity...!)
 ……おお？{playerName}か。ほっほ、わしになにか用かのう？,1,"...Oh? {playerName}, is that you? Hohoho, do you need something from me?"
-実は……エンカクの代わりにこれを届けに来たんだ。|実は……エンカクの代わりにこれを届けに来たの。,1,Actually... I'm here to deliver this in place of Enkaku.
+実は……エンカクの代わりにこれを届けに来たんだ。|実は……エンカクの代わりにこれを届けに来たの。,1,Actually... I'm here to deliver this in place of Enkaku.|Actually... I'm here to deliver this in place of Enkaku.
 "ふむ、すっかり忘れておった。
 よく届けてくれたのう。",1,"Hmm, I'd forgotten all about it.
 Thank you for bringing it."
@@ -85397,8 +85397,8 @@ To liven things up, I put my adventure log in one of the treasure chests!"
 あれこれ探してるうち、わしもその箱をどこに埋めたのか忘れてしまった……",1,"The hunt itself was a success, but nobody could find the one chest with the log in it.
 And while everyone was searching high and low, I forgot where I'd buried it myself..."
 "そうじゃ、カークに聞いてみるがいい。
-宝探しで一番多くの宝箱を見つけておったから、なにか手がかりを知っているかもしれん。",1,"Right, you should ask Kirk. 
- He found the most treasure chests during the hunt, so he might know a clue or two."
+宝探しで一番多くの宝箱を見つけておったから、なにか手がかりを知っているかもしれん。",1,"Right, you should ask Kirk.
+He found the most treasure chests during the hunt, so he might know a clue or two."
 "ほっほっほ、それじゃこういうのはどうじゃ？
 その記録を見つけ出せたら、宝箱のなかに入っていたものは全部おぬしにくれてやるぞ。",1,"Hohoho, then how about this?
 If you find that record, I'll give you everything that was inside the chest."
@@ -85409,8 +85409,8 @@ If you find that record, I'll give you everything that was inside the chest."
 ああ、宝探しのときに最後まで見つからなかった宝箱のこと？",1,"An adventure record...?
 Oh, you mean the treasure chest we never found during the treasure hunt?"
 "それにしても村長ってば。
-あんなに大事にしてた『おとぎ話』を宝箱に入れるなんて……",1,"Still, the Village Chief is something else. 
- To think he'd put such precious 'fairy tales' into a treasure chest..."
+あんなに大事にしてた『おとぎ話』を宝箱に入れるなんて……",1,"Still, the Village Chief is something else.
+To think he'd put such precious 'fairy tales' into a treasure chest..."
 『おとぎ話』？,1,『Fairy tale』?
 "へへっ、ボクたちはこっそりそう呼んでるんだ。
 村長は全部実体験だって言うけど、どう聞いてもありえない話ばかりだから、おとぎ話として聞いてるんだ。",1,"Heh, that's what we secretly call them.
@@ -85424,7 +85424,7 @@ I think the Village Chief figured we were bored in the village and made up fun s
 本当だったかどうか、自分の目でたしかめてみたくないの？,1,Don't you want to see for yourself whether they were true?
 "もちろん自分でたしかめたいよ！宝探しでボクは一位を取ったし！
 でも、まだ準備ができてないって、村長はボクを旅に行かせてくれないんだ……",1,"Of course I want to see for myself! I took first place in the treasure hunt, after all!
-But the Village Chief says I'm not ready yet, so he won't let me go on a journey…"
+But the Village Chief says I'm not ready yet, so he won't let me go on a journey..."
 "まあ、ボクのことは置いといて。
 村長がボクに聞いてって言ったのは、宝箱の場所を忘れたからなんだよね？",1,"Anyway, never mind me.
 The Village Chief told me to ask you because he forgot where the treasure chest is, right?"
@@ -85439,9 +85439,9 @@ We just ran out of time before the contest ended, so I couldn't dig it up!"
 で、どこに埋まってるのか、教えてくれない？,1,"So, won't you tell me where it's buried?"
 "ボクが見つけたのは……「御霊さまの抱擁のなかでタナを呼ぶ」っていう手がかりだ。
 これは絶対に遠吠え平原にあるトーテムポールのこと！
-つまり、そのトーテムポールの近くをしっかり探せば、きっと……",1,"The clue I found was: ""Call to Tana in the Embrace of the Spirits.""
+つまり、そのトーテムポールの近くをしっかり探せば、きっと……",1,"The clue I found was: ""Call to Tana in the embrace of the Elder Spirit.""
 That's got to be the totem pole on the Howling Plains!
-So if we search carefully around that totem pole, we're sure to…"
+So if we search carefully around that totem pole, we're sure to..."
 って、村長！？どうしてここに？,1,"Wait, Village Chief!? Why are you here?"
 "ほっほ、おぬしは頭は切れるが、いかんせん体が弱いからのう。
 冒険に出て遊歴をしたいのならば、ラルたちにもっと稽古をつけてもらわねば！",1,"Ho ho, you've a sharp mind, but your body is unfortunately on the frail side.
@@ -85463,7 +85463,7 @@ But he keeps refusing to take it. He still thinks his body's as sturdy as ever."
 "お前さんが一緒に行くなら、かわりに持っていってくれないか。
 万一のときは、こいつが役に立つはずだ。",1,"If you're going with him, could you carry it along instead?
 If anything happens, it should come in handy."
-安心して、僕がついてるから。|安心して、私がついてるから。,1,"Don't worry, I'll be with you."
+安心して、僕がついてるから。|安心して、私がついてるから。,1,"Don't worry, I'll be with him.|Don't worry, I'll be with him."
 "若い時分は体が丈夫だったかもしれないが、いまは歳を取ってるんだ……
 やはり心配だからな。",1,"He may have been sturdy in his youth, but he's old now...
 I can't help worrying."
@@ -85471,12 +85471,12 @@ I can't help worrying."
 エンカクも村長の話は作り話だと思ってる？,1,"Enkaku, do you think the Village Chief's stories are made up too?"
 "どうだろうな。
 ただかなり盛っているのは間違いない、信じたくても信じようがない……",1,"Who knows.
-He's definitely embellishing quite a bit, though. Even if I wanted to believe him, I couldn't…"
+He's definitely embellishing quite a bit, though. Even if I wanted to believe him, I couldn't..."
 まっ、俺も小さいころには夢中になって聞いてたがな、ハハハッ！,1,"Well, I was hooked on them as a kid too, hahaha!"
 じゃ、道中気を付けるんだぞ。,1,"Well then, be careful on your way."
 "ここに来るのもひさびさじゃ。
 昔を思い出すのう。ほっほ……",1,"It's been a long while since I last came here.
-It brings back memories. Ho ho…"
+It brings back memories. Ho ho..."
 村長、危ない！ボアラーガがこっちを狙ってる！,1,"Village Chief, look out! A Boaraga is targeting us!"
 "ほほう、でかい獲物じゃのう。
 わしと勝負したいのか？",1,"Oho, what a big catch.
@@ -85486,7 +85486,7 @@ You wish to challenge me?"
 村長、念のためにエンカクがくれたこのアーマーを着たほうが！",1,"Hold on!
 Village Chief, just in case, you should put on this armor Enkaku gave us!"
 {playerName}、カークの言っていた手がかりのことは覚えてるかの？,1,"{playerName}, do you remember the clue Kirk mentioned?"
-ええと……「御霊さまの抱擁のなかでタナを呼ぶ」？,1,"Um... ""Call Tana within the embrace of the Spirit""?"
+ええと……「御霊さまの抱擁のなかでタナを呼ぶ」？,1,"Um... ""Call to Tana in the embrace of the Elder Spirit""?"
 そうじゃ、その謎を解けば、わしの冒険の記録もきっと見つかるじゃろう、ほっほ。,1,"That's right. Solve that riddle, and my adventure log will surely turn up, ho ho."
 "村長はそのまま地面に座り、古びた冊子を開いて、
 自分でも忘れかけていた伝説のような歳月を語りはじめた……",1,"The Village Chief sat right down on the ground, opened an old booklet,
@@ -85525,9 +85525,9 @@ it stirs real passion in the hearts of those who hear it and becomes a genuine w
 真実か偽りか、白か黒かの境界線などあるものか。",1,"As more people come to know a story, it eventually becomes legend, then myth, something people believe in that shows them the way.
 Truth or falsehood, black or white. As if any such line exists."
 "――とはいえ、わしの冒険譚はすべて偽りなき実体験じゃ！
-ほっほ。",1,"--That said, every one of my adventures is a true experience, with not a word of a lie!
+ほっほ。",1,"――That said, every one of my adventures is a true experience, with not a word of a lie!
 Ho ho."
-あはは……なんでみんながあんなに村長を尊敬してるのか、わかった気がする。,1,Ahaha...I think I understand now why everyone respects the Village Chief so much.
+あはは……なんでみんながあんなに村長を尊敬してるのか、わかった気がする。,1,Ahaha... I think I understand now why everyone respects the Village Chief so much.
 "当然じゃ。村に長く生きた者がいることは、お宝を持っているに等しい。
 それにこれほど多くの物語を知っている村長は、どこを探してもいないじゃろう。",1,"Naturally. For a village, having someone who has lived long is the same as owning a treasure.
 And you won't find a village chief who knows this many stories anywhere."
@@ -85577,7 +85577,7 @@ I mean, it's kind of interesting...)"
 （……）,1,(...)
 （もう1回、つまんでみよう）,1,(Let me try pinching it one more time.)
 {playerName}、これ以上鼻をつまんでたら、その子の涙がチャチャの滝まで流れるぞ。,1,"{playerName}, if you keep pinching her nose like that, her tears will flow all the way to Chacha Falls."
-仕方なかったんだよ。僕の手が勝手に動いて……|仕方なかったのよ。私の手が勝手に動いて……,1,I couldn't help it. My hands just moved on their own...
+仕方なかったんだよ。僕の手が勝手に動いて……|仕方なかったのよ。私の手が勝手に動いて……,1,I couldn't help it. My hands just moved on their own...|I couldn't help it. My hands just moved on their own...
 "先程の戦いは、無謀に突っ込みすぎだ。
 焦りすぎていたのか知らないが、弱点を露呈してしまったんだ。",1,"In that last fight, it charged in far too recklessly.
 I don't know if it was being impatient, but it exposed its weak point."
@@ -85592,12 +85592,12 @@ Many Kibo love eating them."
 まあ、なんてタイミング！,1,"Oh, what perfect timing!"
 "今日はたくさんの果物があるわよ。
 ほら、ムーンベリー、ユースベリー、リッチモモ……
-ただ、エイプルだけは切らしてるの。",1,"I have plenty of Fruit today. 
- Let's see, Moonberry, Youth Berry, Rich Momo... 
- It's just that I'm out of Aple."
+ただ、エイプルだけは切らしてるの。",1,"I have plenty of fruit today.
+Let's see, Moonberry, Youth Berry, Rich Momo...
+It's just that I'm out of Aple."
 これって、エイプルの値段を上げるための策略とかじゃないよね？,1,"This isn't some scheme to drive up the price of Aples, is it?"
 えっ！？なにを言ってるの、お客さん！？今日はそういうのじゃないって。,1,"Huh!? What are you talking about, customer!? It's not like that today."
-「今日は」っていうことは……本当にそんなことしたことあるんだ！？|「今日は」っていうことは……本当にそんなことしたことあるの！？,1,"The fact that you said ""today"" means... you've actually done something like that before!?"
+「今日は」っていうことは……本当にそんなことしたことあるんだ！？|「今日は」っていうことは……本当にそんなことしたことあるの！？,1,"The fact that you said ""today"" means... you've actually done something like that before!?|The fact that you said ""today"" means... you've actually done something like that before!?"
 "……いや、そんなことより……
 どうしてエイプルだけ切らしてるの？いつもだいたい置いてるのに……",1,"...No, more importantly...
 Why are you out of Aple? You usually have some..."
