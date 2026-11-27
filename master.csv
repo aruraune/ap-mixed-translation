@@ -4742,7 +4742,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 【実装対象外／【P3】新芽山谷_短支线_失踪的贝壳 文本迭代.xlsx】,5,【Out of Scope／【P3】Newbud Valley_Short Sidequest_The Missing Shell_Text Iteration.xlsx】
 うん、ありがとう。,5,"Yeah, thanks."
 ちょっと見てるだけ。|ちょっと見てただけ。,5,Just looking around.|I was just looking.
-いまなら、果物と交換すると、おまけがついてくるよ。,5,"If you trade using Fruit right now, I'll even throw in a bonus."
+いまなら、果物と交換すると、おまけがついてくるよ。,5,"If you trade using fruit right now, I'll even throw in a bonus."
 やっぱりいいや。また今度。,5,"On second thought, no. Another time."
 さあ、特別なお客さま！なににします？,5,"Now then, special customer! What'll it be?"
 フリスの行商,5,Fleece Peddler
@@ -5447,11 +5447,11 @@ In stories, the ones who go on adventures are always heroes, and they slay evil 
 Just imagining it gets me so excited!"
 "すごいお宝ってどんなものかなぁ。
 『天翔る流星のハンマー』？栄光の鎧？魔石の剣……？",4,"I wonder what kind of amazing treasure it'd be.
-The ""Hammer of the Soaring Meteor""? Armor of glory? A sword of magic stone...?"
+A ""Sky-Soaring Meteor Hammer""? Armor of glory? A sword of magic stone...?"
 "そういえば、エンカクさんに『天翔る流星のハンマー』を作ってくれって
 頼んだけど、断られちゃったんだ……",4,"Come to think of it, I asked Enkaku to make me a ""Sky-Soaring Meteor Hammer,""
 but he turned me down..."
-星臨者、もしどこかで『天翔る流星のハンマー』を見つけたら交換してくれないか？,4,"Starborn, if you ever find the ""Hammer of the Soaring Meteor"" somewhere, would you trade it to me?"
+星臨者、もしどこかで『天翔る流星のハンマー』を見つけたら交換してくれないか？,4,"Starborn, if you ever find a ""Sky-Soaring Meteor Hammer"" somewhere, would you trade it to me?"
 いや、それよりも、ボクを冒険に連れていってよ！,4,"No, forget that—take me on an adventure!"
 雑貨屋はどうするの？,4,What about the general store?
 "……そうだよな。
@@ -15359,11 +15359,11 @@ You have to take care of your body properly, or you'll regret it when you get ol
 私も触って……じゃなかった、会ってみたいなぁ。,2,"I'd love to touch... I mean, meet one too."
 この古傷を見ればわかるだろうが……俺も昔はハンターだったんだ。,2,You can probably tell from these old scars... I used to be a hunter too.
 "数朔前に事故で片目と片足をやられてな。
-ソザンカさまのご加護でなんとか歩けるようにはなったが……",2,"A few months ago, an accident cost me one eye and one leg.
-Thanks to Lord Sozanka's protection, I can somehow walk now, but..."
+ソザンカさまのご加護でなんとか歩けるようにはなったが……",2,"A few moons ago, an accident cost me one eye and one leg.
+By Sozanka-sama's blessing, I can walk again, but..."
 "目はどうしようもなくて……
 ハンターは片目じゃ続けられないんだ……はぁ……",2,"There's nothing to be done about my eye...
-A hunter can't keep going with one eye... sigh..."
+A hunter can't keep going with one eye... *sigh*..."
 知ってるか？俺はかなり腕が立つんだぜ。,2,You know what? I'm pretty darn skilled.
 若い奴らは聞いたこともねえような獣どもをぶっ倒してきたんだ！わははは！,2,I've taken down beasts the young folk have never even heard of! Wahaha!
 獣舎の手伝いに来てくれたの？,2,Did you come to help out at the beast pens?
@@ -15495,7 +15495,7 @@ You take nicely browned Hearty Charcoal-Seared Meat and soak it in honey! It's t
 "ピピってほんとにかわいいよね。
 これ以上、大きくならないでほしいなぁ。",2,"Pipi really is so cute, isn't she?
 I hope she doesn't grow any bigger than this."
-でも大きくなっても、シャルル村で一番かわいいキボなのは変わらないよ。うん！,2,"But even when it's bigger, it'll still be the cutest Kibo in Charlulu Village. Yep!"
+でも大きくなっても、シャルル村で一番かわいいキボなのは変わらないよ。うん！,2,"But even when she's bigger, she'll still be the cutest Kibo in Charlulu Village. Yep!"
 コリナが言ってた話、どこかで聞いたことがあるな……うーん……,2,That story Kolina mentioned... I feel like I've heard it somewhere before... Hmm...
 ホントなんだって！ケイに聞いてみてよ！,2,"It's true, I tell you! Just ask Kei!"
 "歳を取ると眠りが浅くなりますからね……
@@ -15509,14 +15509,14 @@ I was thinking about the pattern for the next fabric I'll weave..."
 タタの激辛焼き魚もおいしいし、がっつり炭火炙り肉もサイコーだし……困っちゃうなぁ。,2,"Tata's Extra-Spicy Grilled Fish is delicious, and Hearty Charcoal-Seared Meat is the best... I can't decide."
 うちの妹と一緒ね。あの子は育ち盛りだから、もっと食べてもらわなきゃ。,2,"You're just like my little sister. She's at an age where she's growing fast, so I have to make sure she eats plenty."
 "うんうん、タタの激辛焼き魚はシャルル村名物だからね。
-ちょうど大きい魚も釣れたし、今日は焼き魚にしよう！",2,"Yeah yeah, Tata's super-spicy grilled fish is a specialty of Charlulu Village.
+ちょうど大きい魚も釣れたし、今日は焼き魚にしよう！",2,"Yeah yeah, Tata's Extra-Spicy Grilled Fish is a specialty of Charlulu Village.
 We caught a nice big fish too, so today let's have grilled fish!"
 がっつり炭火炙り肉は大好きなんだけど、たまには気分を変えたくなるよね。,2,"I love Hearty Charcoal-Seared Meat, but sometimes I want a change of pace."
 "たしかにそうだよね！炙りたてのカリッとした食感のあとに、肉汁がじゅわ～……
 熱いうちに食べるのが最高だよね！",2,"That's so true! After that crisp, fresh-off-the-grill bite, the juices just gush out~...
 Eating it while it's hot is the best!"
 "うん、タタの激辛焼き魚も捨てがたいよね……
-ピリッとしたレッチルフが味の癖になる！",2,"Yeah, Tata's super-spicy grilled fish is also hard to beat...
+ピリッとしたレッチルフが味の癖になる！",2,"Yeah, Tata's Extra-Spicy Grilled Fish is also hard to beat...
 The zingy kick of the Retchilf spice is addictive!"
 "ケガしたら、すぐに薬草で手当てしないとね。
 でも、たまーにおまじないで治ることもあるよ！試してみる？",2,"If you get hurt, you need to treat it with medicinal herbs right away.
@@ -15608,9 +15608,9 @@ Every one of them is wonderful."
 いまは本を読む気にならないかな……,2,I'm not in the mood to read right now...
 "そうね……おすすめは、やっぱりまずはイトーン文学ね！
 ストーリーが重厚でスケールも大きくて、複雑な葛藤もあってね。
-イトーンを代表する本なの。",2,"Well, for recommendations, it simply has to be Ithorne literature!
+イトーンを代表する本なの。",2,"Well, for recommendations, it simply has to be Iton literature!
 The stories are profound, grand in scale, and full of complex conflicts.
-These are books that represent Ithorne."
+These are books that represent Iton."
 "この間お渡しした本はもう全部読み終えてしまったのね。
 ……ごめんなさい、いまここにあるのはもうこの古い本ばかりで……
 また今度いらっしゃるときまでに探しておくわ！",2,"So you've already finished all the books I gave you the other day.
