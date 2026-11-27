@@ -94185,15 +94185,15 @@ Look through them while you search!"
 and ask how to make Fleece's regional dishes."
 "それから、シャインさんに
 ペペアメの秘伝のレシピをお聞きして……",1,"After that, we'll ask Shine
-for Pepea's secret recipe..."
+for the secret to his Pepe Candy..."
 最後は農場で、郷土料理の秘訣を聞く……,1,"And finally, at the farm, we'll hear the secrets of homestyle cooking..."
 だいたいこのような予定になっております。,1,That's roughly the plan.
 さすが記憶力がいいね。じゃあ、行こう。,1,"You really do have a good memory. Okay, let's go."
-話はもう聞いてるよ～,1,I already heard about it～
+話はもう聞いてるよ～,1,I already heard all about it~
 えっ？だれに聞いたの？,1,Huh? Who told you?
 "リリカがフリスでお店をやってる
-みんなに手紙をくれたんだよ。",1,"Lilica runs a shop in Fleece.
-She sent letters to everyone."
+みんなに手紙をくれたんだよ。",1,"Lilica sent letters to everyone
+who runs a shop in Fleece."
 それで、みんなで協力しようって。,1,So we all agreed to pitch in.
 そうだったんだ。ありがとう。,1,So that's what happened. Thank you.
 うん。それで、うちで手伝えることはある？,1,"Sure. So, is there anything we can help with?"
@@ -94217,11 +94217,11 @@ the secret to making delicious Pepe Candy."
 ほう？おいしいペペアメの秘訣か……,1,"Oh? The secret to delicious Pepe Candy, eh..."
 そんなものはないんだよ。,1,There's no such thing.
 "ペペアメは、『ペペ』と『アメ』でできている。
-つまり、基本の味はふたつだけだが……",1,"Pepeame is made from 'Pepe' and 'Ame.'
+つまり、基本の味はふたつだけだが……",1,"Pepe Candy is made from 'Pepe' and 'candy.'
 In other words, it has only two basic flavors, but..."
 "ペペアメのおいしさは、
-ペペとアメの味だけでは語れないんだ。",1,"The deliciousness of Pepeame
-can't be explained by the flavors of Pepe and Ame alone."
+ペペとアメの味だけでは語れないんだ。",1,"What makes Pepe Candy delicious
+can't be explained by the flavors of Pepe and candy alone."
 "そのおいしさの秘訣を知るには――
 あらゆるおいしいものを味わわなくては。",1,"To learn the secret of that deliciousness—
 you must taste every delicious thing there is."
@@ -94231,14 +94231,14 @@ you must taste every delicious thing there is."
 from the Shine Candy Shop."
 "すべてのペペアメを食べてはじめて、
 ペペアメのおいしさのわけがわかる。
-試してみなさい。",1,"Only after eating every Pepeame will you understand
-why Pepeame is so delicious.
+試してみなさい。",1,"Only after eating every Pepe Candy will you understand
+why Pepe Candy is so delicious.
 Give it a try."
 なるほど。まずはすべてのペペアメを食べることから……,1,I see. So I begin by eating every Pepe Candy...
 ありがとう、シャイン。,1,"Thank you, Shine."
 "ははっ、ペペアメのおいしさを広められるのは、
-わたしの喜びなんだ。",1,"Haha, spreading the deliciousness of Pepeame
-is my joy."
+わたしの喜びなんだ。",1,"Haha, spreading the joy of Pepe Candy
+is my pleasure."
 あれ、今日はどうしたの？,1,"Oh, what brings you here today?"
 フリスの郷土料理について、話を聞きたくて。,1,I wanted to ask about Fleece's local cuisine.
 このあたりの名物料理をご存じでしょうか？,1,Do you happen to know the specialty dishes of this area?
@@ -94272,11 +94272,11 @@ But I do want to get better..."
 おお～、完成したんだね！,1,"Ohh, you finished it!"
 お口に合うでしょうか？,1,Will it suit your taste?
 シャルさん、自分では食べてみた？,1,"Shal, did you taste it yourself?"
-うぅ……その、すこし緊張してしまって。,1,"Uuu... well, I got a little nervous."
+うぅ……その、すこし緊張してしまって。,1,"Um... well, I got a little nervous."
 おなかが空いちゃった。食べていいかな？,1,I'm hungry. Can I eat it?
 あっ、{playerName}さま！いつからそちらに？,1,"Ah, {playerName}! How long have you been there?"
 ぜんぜん気づかなかったよ！,1,I didn't notice at all!
-楽しすぎて、まわりが見えてなかったのかな？,1,Was I having too much fun to notice my surroundings?
+楽しすぎて、まわりが見えてなかったのかな？,1,Were you two having so much fun you didn't notice me?
 "{playerName}さま、よろしければどうぞ、
 お食べください。",1,"{playerName}, if you'd like,
 please have some."
@@ -94326,7 +94326,7 @@ At first I thought he was just a normal customer, but..."
 in the Rosia Empire's biggest monthly gourmet magazine?""
 That's what he asked me."
 "丁重にお断りしたんだけど、
-「それなら、近いうちに悪い記事が載るだろう」って。",1,"I politely declined, but then they said,
+「それなら、近いうちに悪い記事が載るだろう」って。",1,"I politely declined, but then he said,
 ""In that case, a bad article about you will be published soon."""
 どうしてそんな……卑劣です！,1,How could he... that's despicable!
 "おや、お前たちは……
@@ -94367,8 +94367,8 @@ And this time we even brought a secret weapon!"
 説明はいらないだろう。このふたりを倒せ！,1,No explanation needed. Take these two down!
 きみたちの顔、そろそろ見飽きてきちゃったよ……,1,I'm getting pretty tired of seeing your faces...
 "ちっ、ただのチンピラかと思いきや、
-手こずらせてくれるな。",1,"Tch.
-I thought they were just thugs, but they're giving me more trouble than I expected."
+手こずらせてくれるな。",1,"Tch, I took you for common thugs,
+but you're more trouble than I expected."
 "このような卑劣な行為、アヴァリアンとペガサス騎士団は
 断じて許しません。",1,"Avalian and the Pegasus Knights will
 never forgive such despicable acts."
@@ -94408,14 +94408,14 @@ even we can't control that thing..."
 won't stand by and let this pass!"
 代償を払うことになるぞ！,1,You'll pay the price!
 "さきにフリスで悪事を働いたのは
-あなたの方です！",1,"You're the one who committed wrongdoing in Fleece first!
-"
+あなたの方です！",1,"You're the one who did wrong
+in Fleece first!"
 "それがどうした？俺は言論の自由を行使しただけ。
 正直なグルメレポートを書いただけだ。",1,"So what? I was just exercising my freedom of speech.
 I merely wrote an honest gourmet review."
 "その『正直なグルメレポート』っていうのは、
-店に汚名を着せたり、重要な点をぼかして書くことなの？",1,"Is that what you call an 'honest gourmet review,' 
-by slandering a shop and conveniently omitting the most important facts?"
+店に汚名を着せたり、重要な点をぼかして書くことなの？",1,"Is that what you call an 'honest gourmet review,'
+slandering a shop and conveniently leaving out the most important facts?"
 お前……！,1,You...!
 僕が持ってるこの注釈付きの原稿にはこう書いてあるけどね。|私が持ってるこの注釈付きの原稿にはこう書いてあるけどね。,1,Funny. This annotated manuscript I have says something else.|Funny. This annotated manuscript I have says something else.
 "「ペペの悪評を立てて、帝国産の調味料が
@@ -94440,14 +94440,14 @@ the lord's manor of this matter?"
 レックスをフリス市街に連行し、シロロにことの経緯を説明した……,1,We took Rex to the city of Fleece and explained the situation to Shiroro...
 "なるほど。お知らせありがとうございます。
 領主さまにもお伝えしておきますね。",1,"I see. Thank you for letting us know.
-I'll pass it on to the Lord as well."
+I'll pass it on to the lord as well."
 やはり、フリスにご迷惑をかけてしまったでしょうか……,1,Have we caused trouble for Fleece after all...
 いいえ、そんなふうにお考えにならないでください。,1,"No, please don't think of it that way."
 貿易はフリスの命綱……,1,Trade is Fleece's lifeline...
 "たとえ帝国の者だとしても、
 市場を破壊するような行為は容認できません。",1,"Even if they are from the Empire,
 I cannot allow acts that would destroy the market."
-僕にとっても、大切な場所だから。|私にとっても、大切な場所だから。,1,Because it's a precious place to me as well.
+僕にとっても、大切な場所だから。|私にとっても、大切な場所だから。,1,It's a precious place to me as well.|It's a precious place to me as well.
 "ええ、おふたりがいなければ、
 私どもと大事な店主たちとの信頼関係が
 壊されてしまっていたかもしれません……",1,"Indeed, had it not been for the two of you,
@@ -94458,8 +94458,8 @@ might have been destroyed..."
 遠慮なくおっしゃってください。",1,"If there is ever anything we can do for you in the future,
 please do not hesitate to say so."
 "そういえば、シャルから
-すこしお願いしたいことがあるんだけど……",1,"By the way, Shal,
-there's a small favor I wanted to ask of you..."
+すこしお願いしたいことがあるんだけど……",1,"By the way, there's something
+Shal would like to ask of you..."
 え？あっ！私から、ですか？,1,Huh? Ah! From me?
 はい、どうぞお聞かせください。,1,"Yes, please, tell me."
 おかえり～！,1,Welcome back~!
@@ -94468,7 +94468,7 @@ there's a small favor I wanted to ask of you..."
 傷つけるようなことは金輪際ありません。",1,"Yes. That man will never again do anything to
 harm the honor of Meimei House."
 "なんてお礼を言ったらいいのか。
-本当にありがとう！",1,"I don't even know how to thank you. 
+本当にありがとう！",1,"I don't even know how to thank you.
 Thank you so, so much!"
 あ、フェデリカ、ちょっと話が……,1,"Oh, Federica, a quick word..."
 えっ？それって、シャルさんには聞かせられないこと？,1,Huh? Is it something you can't let Shal hear?
@@ -94492,13 +94492,13 @@ I'll be sure to deliver it."
 お待ちしていました。,1,I've been waiting for you.
 シャル、わくわくしてる？,1,"Shal, are you excited?"
 "ええ、あの、どう言えばいいでしょうか……
-楽しみですが、恥ずかしい気もしていて……",1,"Yes, um, how should I put this... 
+楽しみですが、恥ずかしい気もしていて……",1,"Yes, um, how should I put this...
 I'm looking forward to it, but I also feel a bit embarrassed..."
 楽しみ？,1,Looking forward to it?
 恥ずかしい？,1,Embarrassed?
 "あの男の件で、皆さんがお礼を準備してくれていると
 お聞きしましたから。",1,"Because I heard everyone is preparing a thank-you
-gift over that man's matter."
+for dealing with that man."
 "また余計なことをして、
 波風を立ててしまったような気がします……",1,"I feel like I've gone and done something unnecessary again,
 and stirred up trouble..."
@@ -94507,7 +94507,7 @@ and stirred up trouble..."
 "だれにでも優しくて
 いつも真っ先に助けの手を差し伸べて……",1,"You're kind to everyone,
 always the first to lend a helping hand..."
-おいしいものをなんでも食べたがってさ。|おいしいものをなんでも食べたがって。,1,And you always want to eat everything delicious.
+おいしいものをなんでも食べたがってさ。|おいしいものをなんでも食べたがって。,1,And you always want to eat everything delicious.|And you always want to eat everything delicious.
 あの……？最後のはすこし、恥ずかしいのですが……,1,Um...? That last one is a little embarrassing...
 そんなシャルが一番輝いてる。そう思わない？,1,"That's when you shine the brightest, Shal. Don't you think so?"
 "だから、シャルがなにかを願うなら、
