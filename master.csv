@@ -92705,7 +92705,7 @@ They seem to have something to say, so I'll stop hogging you here."
 ひとつお聞きしてもよろしいでしょうか？",1,"I apologize for the sudden interruption, {playerName}.
 May I ask you something?"
 そのフログーレは、いったいなぜここにいるのでしょうか？,1,Why exactly is that Frogure here?
-フログーレと一緒に行動している理由をルルに説明した……,1,You explained to Lulu why you're traveling with the Frogure...
+フログーレと一緒に行動している理由をルルに説明した……,1,I explained to Lulu why I'm traveling with the Frogure...
 "あれ？でもルルが質問してきたということは――
 このフログーレについてなにか知っているのかな？",1,"Huh? But the fact that Lulu asked means—
 does she know something about this Frogure?"
@@ -92730,7 +92730,7 @@ Everyone cares about those two very much, you see."
 オージーくんとケリーちゃんはみんなに心配をかけたくないと言っていました。",1,"I went to deliver meals to their room this morning, and
 Ozzie and Kelly said they didn't want to worry everyone else."
 "もしフログーレが療養院のみんなのために演奏すれば、
-みんな笑顔を取り戻せると思いますし、オージーくんとケリーちゃんも喜ぶのではないでしょうか？",1,"If Frogure plays for everyone at the sanitarium,
+みんな笑顔を取り戻せると思いますし、オージーくんとケリーちゃんも喜ぶのではないでしょうか？",1,"If Frogure plays for everyone at the sanatorium,
 I believe everyone will get their smiles back, and Ozzie and Kelly will be happy too, don't you think?"
 "フログーレはこの仕事を引き受ける準備ができてるみたいだね。
 ……って、どうして僕を押すの？一緒に演奏してほしいの？|フログーレはこの仕事を引き受ける準備ができてるみたいだね。
@@ -92757,7 +92757,7 @@ Hee hee, to think such a misunderstanding was going on..."
 わたしたちは手紙で連絡を取り合っていたの。",1,"Actually, ever since Lindeanna settled in the Rosia Empire,
 we've been keeping in touch by letter."
 "それでこのまえ、フログーレと星絆を結んだことを彼女から教えてもらったわ。
-その子がする演奏の音色が、皆を心の底から喜ばせるからって。",1,"Recently she told me she formed a Star Bond with a Frogure.
+その子がする演奏の音色が、皆を心の底から喜ばせるからって。",1,"Recently she told me she formed a Star Link with a Frogure.
 She said the tones it plays bring everyone heartfelt joy."
 "それを聞いた私は、「フログーレの音楽をいくつか録音して送ってくれないか」って彼女に頼んだの。
 療養中の患者にとっても、日々を楽しく過ごすことは重要なのよ。",1,"When I heard that, I asked her, ""Could you record some of the Frogure's music and send it to me?""
@@ -92858,12 +92858,12 @@ In no time at all, my heart was filled with happiness..."
 ただ……なぜでしょう。私まで、ふわふわしてきたような……,1,But... why is it? I feel like I've gone all fluffy too...
 頭が……くらくらします……,1,My head... is spinning...
 危ない！お客さま――,1,Watch out! Guest—
-大変だわ……急に倒れちゃった！,1,Oh no... They suddenly collapsed!
+大変だわ……急に倒れちゃった！,1,Oh no... he suddenly collapsed!
 "療養院のほうへお連れして、看護師さんに診てもらわないと……
-{playerName}さん、すこし手伝っていただけますか？",1,"We need to take them to the sanatorium and have a nurse examine them...
+{playerName}さん、すこし手伝っていただけますか？",1,"We need to take him to the sanatorium and have a nurse examine him...
 {playerName}, could you lend a hand?"
 うん、わかったよ。療養院にすぐに行こう。,1,"Yeah, got it. Let's head to the sanatorium right away."
-療養院で一通り治療を受けたあと……,1,After receiving treatment at the Sanatorium...
+療養院で一通り治療を受けたあと……,1,After receiving treatment at the sanatorium...
 マチルダさん、観光客の方の具合は大丈夫でしょうか？,1,"Matilda, is the tourist going to be all right?"
 検査は済ませたわ。どうやら、ポポティの綿毛にアレルギー反応を起こしたようね……,1,I've finished the examination. It seems he had an allergic reaction to Popoty fluff...
 "それで倒れてしまったんですか？
@@ -92898,7 +92898,7 @@ And he wasn't used to the climate either, so he got a mild heatstroke and collap
 どうして僕は、その可能性に気づけなかったんでしょう……,1,Why didn't I notice that possibility...
 しかたないよ。,1,It can't be helped.
 事情があったわけだし……,1,There were circumstances...
-あの観光客も、自分がアレルギーだとは知らなかったって言っていたし……,1,That tourist said they didn't even know they had an allergy...
+あの観光客も、自分がアレルギーだとは知らなかったって言っていたし……,1,That tourist said he didn't even know he had an allergy...
 "そうだわ。それに、ポポティは本当にかわいいじゃない？
 触ってみたくなるのも自然なことよ……",1,"Exactly. Besides, Popoty really are adorable, aren't they?
 It's only natural to want to touch them..."
@@ -92913,9 +92913,9 @@ you should avoid touching Popoty, garden goods, and plants as much as possible..
 シロロ、まだかなり落ち込んでいるわね……,1,Shiroro is still feeling pretty down...
 "きっと、あの観光客のことをまだ心配しているんだと思う。
 僕もシロロを手伝ってくるよ。|きっと、あの観光客のことをまだ心配しているんだと思う。
-私もシロロを手伝ってくるね。",1,"I think she's still worried about that tourist.
-I'll go help Shiroro too.|I think she's still worried about that tourist.
-I'll go help Shiroro too."
+私もシロロを手伝ってくるね。",1,"I think Shiroro's still worried about that tourist.
+I'll go help too.|I think Shiroro's still worried about that tourist.
+I'll go help too."
 いったい、どうすれば……,1,What in the world should I do...
 シロロ、まださっきのことを気にしているの？,1,"Shiroro, are you still bothered by what happened earlier?"
 いいえ、いまは別のことを考えているんです……,1,"No, I'm thinking about something else now..."
@@ -92932,7 +92932,7 @@ Something soft, fluffy, and round, like he said..."
 布と、クロディーメの毛、それからボタン、針、糸を買ってきてもらえませんか？",1,"{playerName}, please!
 Could you go buy some fabric, Clodime fur, and some buttons, needles, and thread?"
 こんにちは。薄緑色の布とクロディーメの毛をすこしと、ボタンをいくつかもらえるかな？,1,"Hello. Could I get some light green fabric, a little Clodime fur, and a few buttons?"
-もちろんです、どうぞお受け取りください！全部で500ユニです。,1,"Of course, please take them! That'll be 500 units in total."
+もちろんです、どうぞお受け取りください！全部で500ユニです。,1,"Of course, please take them! That'll be 500 Uni in total."
 （必要なものはそろったし、シロロに持っていこう）,1,"(I've got everything I need, time to take it to Shiroro.)"
 頼まれていたものは、全部ここにあるよ。,1,Everything you asked for is right here.
 "ありがとうございます！
