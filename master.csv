@@ -18191,16 +18191,16 @@ But it will be alright. This child will guide you out of the mist and return you
 その、わたくし……,2,"Well, I..."
 "……ってあれ？キャスベルさん、どうかされたのですか？
 なんだか、あまりお元気ではないような……
-あ、もちろん、キャスベルさんはそれでもわたくしよりはずっとお元気だとは思いますが……",2,"...Wait? Miss Cathbelle, is something the matter? 
-You don't seem very well... 
-Ah, of course, I am sure that Miss Cathbelle is still doing much better than me, but..."
+あ、もちろん、キャスベルさんはそれでもわたくしよりはずっとお元気だとは思いますが……",2,"...Huh? Miss Cathbelle, is something the matter?
+You don't seem very well...
+Ah, of course, I am sure Miss Cathbelle is still doing much better than me, but..."
 大丈夫です、とくに問題はありません。ただ、すこし……,2,"It's all right. There's no particular issue. Just, a little..."
 ……ふあ……,2,...Fuaah...
 "もしかして眠いのでしょうか？やはり睡眠は大切ですからね。
 きちんと眠らないと、わたくしのようになってしまうかもしれませんし……",2,"Are you perhaps sleepy? Sleep is important, after all.
 If you don't sleep properly, you might end up like me..."
 "あ、いえ、違います……！
-キャスベルさんがわたくしのようになるという意味ではなく、ただ……",2,"Ah, no, that's not it...! 
+キャスベルさんがわたくしのようになるという意味ではなく、ただ……",2,"Ah, no, that's not it...!
 I don't mean that Miss Cathbelle will end up like me, it's just..."
 いえ、貴方のおっしゃる通りです。,2,"No, you are quite right."
 ご忠告、ありがとうございました。気をつけるようにいたします。,2,Thank you for your advice. I will be careful.
@@ -62911,7 +62911,7 @@ I must have seemed like a country bumpkin..."
 恥ずかしがることないよ。,1,You don't need to be embarrassed.
 知らないものに触れることで、世界の見え方はどんどん変わっていくものだから。,1,Encountering things you don't know keeps changing how you see the world.
 そうなのですか……？,1,Is that so...?
-うん、僕も香子と同じ。まだまだ探ってる途中だよ。|うん、私も香子と同じ。まだまだ探ってる途中だよ。,1,"Yeah, I'm just like Kyoko. I'm still in the middle of exploring too."
+うん、僕も香子と同じ。まだまだ探ってる途中だよ。|うん、私も香子と同じ。まだまだ探ってる途中だよ。,1,"Yeah, I'm just like Xiangzi. I'm still in the middle of exploring too."
 "ありがとうございます……そうですね！
 きっとあなたさまの言うとおりなのでしょう……
 外には、わたくしの知らないことが溢れていますし……",1,"Thank you... Yes!
@@ -63631,7 +63631,7 @@ I want this to be a world without war."
 起こったっていう大戦のことかな。",1,"War... Could that be the great war said to have broken out
 between the Chen Dynasty and ancient Eldenland?"
 "香子、呪符の術はわが一族の秘伝だ。
-生死や宿命を覗き、鬼神を使役することができる。",1,"Koko, talisman arts are our family's secret tradition.
+生死や宿命を覗き、鬼神を使役することができる。",1,"Xiangzi, talisman arts are our family's secret tradition.
 They let one peer into life, death, and fate, and command spirits and gods."
 この術を習得してこそ、おのれの身を守ることができるのだ。,1,Only by mastering this art can you protect yourself.
 もしかして……呪符で母さまを生き返らせることもできる？,1,Then... can talismans bring Mother back to life too?
@@ -64826,7 +64826,7 @@ the basic magic trick props..."
 気になるなら、見に行けばいいんじゃないか？",1,"But there's no point standing here imagining things.
 If you're worried, why not just go and see?"
 なあ、聞いたか？命を奪う幽魂の噂を……,1,"Hey, did you hear? The rumor about the ghost that takes lives..."
-もちろん、知ってるわよ。『三大怪異事件』のひとつでしょ？,1,"Of course I know. It's one of the 'Three Great Mysteries,' right?"
+もちろん、知ってるわよ。『三大怪異事件』のひとつでしょ？,1,"Of course I know. It's one of the 'Three Great Paranormal Incidents,' right?"
 "そう……夕暮れどき、かつての大戦で死んだ古戦場の亡霊が、重い棺を引きずりながら
 屋敷の廊下に現れるらしいんだよな……で、もしも見つかってしまったら――",1,"Right... At dusk, the ghost of someone who died on an ancient battlefield in the great war of old appears
 in the mansion's hallway, dragging a heavy coffin... And if it spots you--"
@@ -64839,7 +64839,7 @@ And then you become one of them!"
 そんな亡霊が本当にいるのなら、とっくにみんな知っているはずなのだ！",1,"...That sounds fishy!
 If there were really a ghost like that, everyone would have known about it ages ago!"
 ……じゃあ、君も遭遇したのか？,1,"...So, have you encountered it too?"
-ええ、見たわ……あの噂の『三大怪異事件』のひとつを……,1,"Yes, I saw it... One of the rumored 'Three Great Mysteries'..."
+ええ、見たわ……あの噂の『三大怪異事件』のひとつを……,1,"Yes, I saw it... One of the rumored 'Three Great Paranormal Incidents'..."
 "『三大怪異事件』のひとつ……
 廊下をさまよう、かつての古戦場で死んだ少女の怨霊……",1,"One of the Three Great Paranormal Incidents...
 The vengeful ghost of a girl who died on the Old Battlefield, wandering the corridors..."
@@ -64985,7 +64985,7 @@ If you feel like it, you should try battling them!"
 とにかく気をつけろよ。あそこはいま、物騒だからな！,1,"Anyway, be careful. That place is dangerous right now!"
 屋敷で……心霊現象？,1,Supernatural phenomena... at the mansion?
 どーしたのだ？,1,What's the matter?
-香子のことを思い出して。いま屋敷にいるから、ちょっと心配なんだ。|香子のことを思い出して。いま屋敷にいるから、ちょっと心配なの。,1,"I'm thinking about Koko. She's at the mansion right now, so I'm a little worried.|I'm thinking about Koko. She's at the mansion right now, so I'm a little worried."
+香子のことを思い出して。いま屋敷にいるから、ちょっと心配なんだ。|香子のことを思い出して。いま屋敷にいるから、ちょっと心配なの。,1,"I'm thinking about Xiangzi. She's at the mansion right now, so I'm a little worried.|I'm thinking about Xiangzi. She's at the mansion right now, so I'm a little worried."
 たしかに、あんなに人が出入りしてたら、あの子は耐えられそうにないのだ。,1,"True, with that many people coming and going, that girl probably can't stand it."
 心配なら見に行ってみよう。でも、そのまえに心霊現象の情報を集めないと！,1,"If you're worried, let's go check on her. But first, we need to gather info on the paranormal activity!"
 うん、はやく事件を解決すれば、屋敷に探検に来る人もいなくなるはずだしね。,1,"Yeah, if we solve the case quickly, people should stop coming to the mansion to explore."
@@ -88399,11 +88399,11 @@ Metsa conversed with the sapling of Yggdrasil, and Yggdrasil answered Metsa's pr
 くっ、ひとが多いのだ……！いつもはここまで多くないのに！,1,"Ugh, there are so many people...! It's never this crowded!"
 ん？むこうでなにか話しているみたいだね。,1,Hm? Looks like they're talking about something over there.
 聞いたか？領主の屋敷で起きている謎の事件のこと！,1,Did you hear? About the mysterious incidents at the lord's manor!
-もちろん知ってるよ……『三大怪異事件』だろ……？,1,"Of course I know... The 『Three Great Mysteries』, right...?"
+もちろん知ってるよ……『三大怪異事件』だろ……？,1,"Of course I know... The ""Three Great Paranormal Incidents,"" right...?"
 そうそう、あの噂の――,1,"Yeah, yeah, that rumored――"
-『三大怪異事件』……？,1,『Three Great Mysteries』...?
+『三大怪異事件』……？,1,『Three Great Paranormal Incidents』...?
 "んー、これはこれは……すこし目を離した隙に、ここではずいぶんおもしろそ……
-いや、厄介なことが起きていたとは！",1,"Hmm, well well... to think that while I looked away for just a moment, something so interesting... 
+いや、厄介なことが起きていたとは！",1,"Hmm, well well... to think that while I looked away for just a moment, something so interesting...
 or rather, something so troublesome has occurred!"
 "さあ星臨者、ぐずぐずしてないで、
 三大なんとかの情報をはやくあの暇そうな連中に聞くのだ！",1,"Now, Starborn, no dawdling!
@@ -88424,13 +88424,13 @@ I think you should move out of that manor right away..."
 "ルミィはどこかでこの話を見たことない？
 みんなが『怪異事件』を話しているのを聞いていて、僕は既視感があったんだ……|ルミィはどこかでこの話を見たことない？
 みんなが『怪異事件』を話しているのを聞いていて、私は既視感があったの……",1,"Haven't you seen this story somewhere, Lumi?
-Hearing everyone talk about the 'Anomaly Incident', I had a sense of déjà vu...|Haven't you seen this story somewhere, Lumi?
-Hearing everyone talk about the 'Anomaly Incident', I had a sense of déjà vu..."
+Hearing everyone talk about these 'paranormal incidents', I had a sense of déjà vu...|Haven't you seen this story somewhere, Lumi?
+Hearing everyone talk about these 'paranormal incidents', I had a sense of déjà vu..."
 んー、そう言われるとたしかに……どこかで体験したような気が……ん？,1,"Hmm, now that you mention it... I feel like I've been through this somewhere... Hm?"
 "本当に足手まといでごめんなさい……！
 こんなに長くここに置いていただいているのに、道も覚えられないなんて……ごめんなさい！",1,"I'm so sorry for being such a burden...!
 You've let me stay here for so long, and I still can't even learn my way around... I'm sorry!"
-香子？,1,Kouko?
+香子？,1,Xiangzi?
 ……は、はい！,1,...Y-yes!
 このまま立ち話を続けてもらちがあかないので、香子を貴賓室へ連れていった。,1,"Standing around talking wasn't getting us anywhere, so I took Xiangzi to the guest room."
 "ごめんなさい！
@@ -88438,7 +88438,7 @@ You've let me stay here for so long, and I still can't even learn my way around.
 I-it's all because I still can't remember my way around..."
 ……道を覚える？,1,...Remember the way?
 "はい……書斎の本をお借りし、いまの世を学ぶことを領主さまにお許しいただきまして、
-わたくしは毎日この時間に書斎に通っているのです。",1,"Yes... His Lordship has permitted me to borrow books from the study and learn about the present world,
+わたくしは毎日この時間に書斎に通っているのです。",1,"Yes... Her Ladyship has permitted me to borrow books from the study and learn about the present world,
 so I go to the study at this hour every day."
 ですが、ここはあまりに広く、扉はどれも同じように見えるものですから……,1,"But this place is so vast, and every door looks the same..."
 まさか、怪異事件の謎がこんなにはやく解けるとは思わなかったのだ……,1,I never thought the mystery of the strange incidents would be solved so quickly...
@@ -88446,12 +88446,12 @@ so I go to the study at this hour every day."
 『少女の怨霊』は、道を尋ねていた香子……
 そして『さまよう鬼影』は香子本人……っていうことだったんだね。",1,"The 'Life-Taking Vengeful Spirit' was the coffin Xiangzi was dragging.
 The 'Girl's Vengeful Spirit' was Xiangzi asking for directions...
-And the 'Wandering Ghostly Shadow' was Xiangzi herself... So that's what it was."
+And the 'Wandering Phantom' was Xiangzi herself... So that's what it was."
 "つまらないのだ！結局ぜんぶ香子が原因だったのか……
 噂を聞いたときから、なんか聞いたことがあると思ったのだ！",1,"How boring! So it was all Xiangzi's doing after all...
 I knew it sounded familiar from the moment I heard the rumors!"
 "あの、星臨大人……蘭香子、お尋ねしたいことがございます……あなたさまとルミィさまは、
-先ほどから『怪異事件』というものについてお話しされているようですが……",1,"Um, Lord Starborn... I, Lan Xiangzi, have something I wish to ask... You and Lady Lumi
+先ほどから『怪異事件』というものについてお話しされているようですが……",1,"Um, Honored Starborn... I, Lan Xiangzi, have something I wish to ask... You and Lady Lumi
 seem to have been speaking of 'paranormal incidents' for some time now..."
 その、つまり……『怪異事件』とは、いったい……,1,"That is, um... what exactly are these 'paranormal incidents'..."
 蘭香子に『三大怪異事件』の噂と、自分たちの推理を簡潔に話した。,1,I briefly told Lan Xiangzi about the rumor of the 'Three Great Paranormal Incidents' and our deductions.
@@ -88463,7 +88463,7 @@ As a terrifying apparition...?"
 実際、棺を引きずりながら屋敷を歩き回って、人に道を聞くなんてのは、もうキミしかいないのだ。",1,"True, everyone was exaggerating...
 But honestly, dragging a coffin around the mansion and asking people for directions? Nobody but you would do that."
 "わたくしはただ……道術や符篆で事件を解決して、
-お世話になったご恩に報いることができればと思っていたのに……",1,"I only wanted to solve incidents using my Taoist arts and talismans, 
+お世話になったご恩に報いることができればと思っていたのに……",1,"I only wanted to solve incidents using my Taoist arts and talismans,
 so that I could repay everyone for the kindness they showed me by taking me in..."
 まさか、迷惑をかけていたのがわたくし自身だったなんて！,1,To think that I myself was the one causing trouble!
 "わたくしのようなものを受け入れていただいた屋敷の皆さまに、
@@ -88484,7 +88484,7 @@ If you explain it properly to everyone, I don't think anyone in the mansion will
 なんてことを思っているんじゃないだろうな？",1,"Don't tell me you're thinking,
 ""I'd rather be thrown out than have to explain myself to anyone""?"
 うぅ……はい……その……まさかです……,1,Uuu... yes... well... I suppose I am...
-大人、教えてください……このフリスの街には――,1,"Honored Starcomer, please tell me... In this city of Fleece..."
+大人、教えてください……このフリスの街には――,1,"Honored Starborn, please tell me... In this city of Fleece..."
 "雨風をしのげて、人目のすくない暗がりのようなところはありますか？
 あ、雨風をしのげなくても構いません。あるいは、街外れでも……",1,"Is there somewhere dark, sheltered from the wind and rain, where few people go?
 O-or it doesn't have to be sheltered. Even the outskirts of the city would do..."
@@ -88499,13 +88499,13 @@ this place might become famous for mysterious incidents, you know? Are you reall
 Fleece has a lot of people, after all."
 そ、それは……！,1,Th-that is...!
 "大人のおっしゃる通りですね……
-わ、わ、わたくし、皆さまにきちんと説明いたします……！",1,"You are quite right, my lord...
+わ、わ、わたくし、皆さまにきちんと説明いたします……！",1,"You are quite right, Honored one...
 I-I-I shall explain it properly to everyone...!"
 "まったく、それにしてもなぁ……ほかのふたつはともかく、
 夜中なんかに屋敷を歩き回っていたら、怪しい者だと思われるに決まっているのだ！",1,"Honestly, though...
 Setting the other two aside, wandering around a mansion in the middle of the night is sure to make people think you're suspicious!"
 お待ちください……夜中……とおっしゃいましたか……？,1,Please wait... did you say... the middle of the night...?
-……どうしたの、香子？,1,"...What's wrong, Kouko?"
+……どうしたの、香子？,1,"...What's wrong, Xiangzi?"
 "わたくしが書斎へ本を読みに行くのは、夕暮れどきだけです……
 夜は……皆さまを驚かせないよう、ずっと棺のなかにおりますから……",1,"I only go to the study to read at dusk...
 At night... I stay in my coffin the whole time so as not to startle anyone..."
@@ -88516,7 +88516,7 @@ At night... I stay in my coffin the whole time so as not to startle anyone..."
 香子とは関係ない……ってことだよね？",1,"So, that means... the 'Wandering Phantom'...
 has nothing to do with Xiangzi... right?"
 "待つのだ！今回の事件は全部、香子が引き起こしたものじゃなかったのか？
-関係がないって、どういうことなのだ！",1,"Wait! Wasn't this whole incident caused by Kouko?
+関係がないって、どういうことなのだ！",1,"Wait! Wasn't this whole incident caused by Xiangzi?
 What do you mean, it has nothing to do with her!"
 申し訳ありません！いますぐ皆さまに、この件もわたくしのせいだと説明を――,1,I'm so sorry! I'll go explain to everyone right now that this is my fault too—
 なんでなのだ！自分と関係ないことまで背負い込む必要はないのだ！,1,Why would you do that?! You don't have to shoulder things that have nothing to do with you!
@@ -88525,16 +88525,16 @@ What do you mean, it has nothing to do with her!"
 すみません、お手数をおかけいたします……！,1,I'm sorry to trouble you...!
 "わたくしは、目立たぬ砂粒のように、だれにもご迷惑をかけず、
 ここであなたさまのお戻りをお待ちしております――",1,"I shall wait here for your return, like an inconspicuous grain of sand,
-causing no trouble to anyone--"
+causing no trouble to anyone――"
 はいはい……じゃあ星臨者、行くのだ！,1,"Yeah, yeah... Come on, Starborn, let's go!"
 ねえ……僕たちが聞き込みに行くよりも……|ねえ……私たちが聞き込みに行くよりも……,1,Hey... Rather than us going around asking questions...|Hey... Rather than us going around asking questions...
 もっと適任がいるんじゃない？,1,Wouldn't someone else be a better fit?
-香子、行こうよ！,1,"Kouko, let's go!"
-香子、きみがみんなに話を聞いておいでよ。,1,"Kouko, why don't you go ask everyone for us?"
+香子、行こうよ！,1,"Xiangzi, let's go!"
+香子、きみがみんなに話を聞いておいでよ。,1,"Xiangzi, why don't you go ask everyone for us?"
 わ、わわ、わたくしが行くのですか？ですが……その……これは……,1,M-m-me? You want me to go? But... um... this is...
 なあ星臨者、こんな状態で話を聞いてこれるのか？,1,"Hey, Starborn, can she really get answers in this state?"
 "香子は符篆や道術の専門家だからね。
-『怪異事件』の真相をより正しく理解できるかもしれない。それに――",1,"Kouko is an expert in talismans and Taoist arts, after all.
+『怪異事件』の真相をより正しく理解できるかもしれない。それに――",1,"Xiangzi is an expert in talismans and Taoist arts, after all.
 She might be able to grasp the truth of the 'supernatural incidents' more accurately. And besides――"
 ほかのひとと話せば、社交性も上がると思うよ、香子。,1,"I think talking with other people will make you more sociable, Xiangzi."
 "ほら、みんなに受け入れてもらった恩を返したいんだよね？
@@ -88580,12 +88580,12 @@ I've already sold off all my savings and I'm betting everything!"
 いまこそ、フリスでいちばんの長者になるときだ！",1,"It's all or nothing!
 Now is the time to become the richest person in Fleece!"
 "ねえ……もうすこしよく考えたほうがいいと思うわよ……
-ってそういえば……いま女の子の声が聞こえなかった？",1,"Hey... I really think you should give this a bit more thought... 
+ってそういえば……いま女の子の声が聞こえなかった？",1,"Hey... I really think you should give this a bit more thought...
 Wait, speaking of which... did you hear a girl's voice just now?"
 "多分、風の音だろう、そんなものは聞こえなか……
 って待てよ、それって、まさか噂の……",1,"Probably just the wind, I didn't hear anyth—
 Wait a moment, could that be... the rumor?"
-香子、いまにも泣きそうなのだ……,1,Kouko looks like she's about to cry...
+香子、いまにも泣きそうなのだ……,1,Xiangzi looks like she's about to cry...
 大丈夫、ほかのひともいるんだし、気を取り直して頑張ろう！,1,"It's okay, there are other people too. Let's pick ourselves up and keep going!"
 わ、わたくし……頑張ります……,1,I-I... shall do my best...
 あの優しそうな女性に聞いてみようか。,1,Shall we ask that kind-looking woman?
@@ -88609,10 +88609,10 @@ I have some Pepe Candy in my pocket—"
 あ、メイド長さま。,1,"Oh, Head Maid."
 お困りのご様子ですが、なにか私にお手伝いできることはございますか？,1,You appear to be in some difficulty. Is there anything I may help you with?
 そうだね、そのことなんだけど――,1,"Yeah, about that—"
-ナナチャに、ここまでの経緯を説明した。,1,You explained the story so far to Nanacha.
+ナナチャに、ここまでの経緯を説明した。,1,We explained the story so far to Nanacha.
 そうでしたか。怪異の噂、でございますね。,1,"I see. So, you're talking about the rumors of supernatural phenomena."
 本当に申し訳ございません。みなさまにご迷惑を……,1,I am truly sorry. I've caused everyone so much trouble...
-そのようなこと、お気になさらないでくださいませ、香子さま。,1,"Please, do not concern yourself with such things, Lady Kyoko."
+そのようなこと、お気になさらないでくださいませ、香子さま。,1,"Please, do not concern yourself with such things, Lady Xiangzi."
 そのような取るに足らない流言を理由に、あなたを責めることはございません。,1,We would never blame you on account of such trifling gossip.
 "むしろあなたは、被害者なのです。
 皆さまの好奇心によって生まれた噂に巻き込まれてしまったのですから。",1,"If anything, you are the victim.
@@ -88650,8 +88650,8 @@ She never said the case was solved."
 それに、なぜでしょう……わたくし、どうにも嫌な予感がしておりまして……,1,"And, for some reason... I have a terrible feeling about this..."
 "「嫌な予感」という言葉がキミの口から出ると、
 なぜか本当によくないことが起きそうなのだ……",1,"When the words ""bad feeling"" come out of your mouth,
-it somehow feels like something bad really will happen, noda..."
-まあたしかに……気味は悪いのだ……この噂だけは真相がわからないしな……,1,"Well, certainly... it is unsettling... especially since I still don't know the truth behind that specific rumor..."
+it somehow feels like something bad really will happen..."
+まあたしかに……気味は悪いのだ……この噂だけは真相がわからないしな……,1,"Well, certainly... it is unsettling... we still don't know the truth behind that one rumor..."
 "それだけじゃないんだ。
 3つ目の噂そのものに、どうしても見過ごせないところがあるんだよね。|それだけじゃないの。
 みっつ目の噂そのものに、どうしても見過ごせないところがあるんだよね。",1,"That's not all.
@@ -88660,7 +88660,7 @@ There's something about the third rumor itself that I just can't overlook."
 み、見過ごせない点……ですか？それはいったい……,1,A-a point you can't overlook...? What exactly...
 3つ目の噂で不自然なヶ所は……,1,The unnatural part of the third rumor is...
 "鬼影が目撃されているのは深夜。
-でも、香子に関係していたほかの怪異は、どれも夕暮れどきに起きている。",1,"The Oni Shadow was seen at midnight.
+でも、香子に関係していたほかの怪異は、どれも夕暮れどきに起きている。",1,"The Wandering Phantom was seen at midnight.
 But all the other apparitions connected to Xiangzi happened at dusk."
 "そうですね、わたくしはいつも夕暮れどきに書斎へ本を読みに行っています……
 夕暮れどきはひともすくなく、日も沈みきっておりませんので……",1,"That's right, I always go to the study to read at dusk...
@@ -88670,9 +88670,9 @@ At dusk there are few people about, and the sun hasn't fully set yet..."
 でも、『さまよう鬼影』が目撃されたのは深夜……|どんな噂にも、必ず情報源があるはずよ。
 ほかのふたつの噂は、客人たちが偶然香子の姿を見たことが発端だった。
 でも、『さまよう鬼影』が目撃されたのは深夜……",1,"Every rumor is bound to have a source.
-The other two rumors started because guests happened to catch a glimpse of Kyoko.
+The other two rumors started because guests happened to catch a glimpse of Xiangzi.
 Yet the ""Wandering Phantom"" was sighted in the dead of night...|Every rumor is bound to have a source.
-The other two rumors started because guests happened to catch a glimpse of Kyoko.
+The other two rumors started because guests happened to catch a glimpse of Xiangzi.
 Yet the ""Wandering Phantom"" was sighted in the dead of night..."
 "仮に、本当に香子が屋敷内を歩き回っていたとして……
 その目撃者はいったいどこから来たんだろう。",1,"Even supposing Xiangzi really was wandering the manor...
@@ -88710,7 +88710,7 @@ That's when the Wandering Phantom appears, after all."
 ……いま、あのふたりのどっちが怖いのかわからなくなったのだ……,1,"...Right now, I can't tell which of those two is scarier..."
 見つかったよ。はやく行こう！,1,I found her. Let's hurry!
 "うぅ……どうしてこんな目に遭うのだ！
-あたしたちは手助けに来たはずなのにぃ！",1,"Ugh...why do we have to go through this!
+あたしたちは手助けに来たはずなのにぃ！",1,"Ugh... why do we have to go through this!
 We came here to help!"
 香子は？,1,Where's Kako?
 "こ、怖かったです！わ、わたくし、死ぬかと思いました……
@@ -88724,7 +88724,7 @@ Cathbelle has been possessed by the ""Wandering Phantom""!"
 そ、それに関しては……,1,A-about that...
 "さきほど、キャスベルさんから逃げているときに感じたのですが、呼吸もお顔も穏やかでした。
 あの様子は取り憑かれているというよりは、むしろ……",1,"Earlier, when I was running away from Cathbelle, I felt that her breathing and her expression were calm.
- The way she looked seemed less like she was possessed, and more like..."
+The way she looked seemed less like she was possessed, and more like..."
 眠っているように見えました……,1,She looked like she was asleep...
 "眠っているだって！？……だがたしかに、最近のキャスベルはずっと眠そうだったのだ。
 もしかすると、この数日ずっと巡回していたからなのかもしれないのだ。",1,"Asleep?! ...But now that you mention it, Cathbelle has looked sleepy all this time lately.
@@ -88739,7 +88739,7 @@ how can she attack everyone in sight while patrolling!?"
 ""A first-rate warrior enters a state of selflessness in battle, casts off all idle thoughts, and acts on fighting instinct alone""..."
 もしかして……キャスベルは武の天才？,1,Could it be that Cathbelle is a martial arts genius?
 残業で無我の境地に入るなんて悲しすぎる！,1,In the zone from overtime? That's sad!
-あっ、そういえば……追跡からこちらへ走って逃げてきたとき――,1,"Ah, come to think of it... when I ran this way to escape her pursuit--"
+あっ、そういえば……追跡からこちらへ走って逃げてきたとき――,1,"Ah, come to think of it... when I ran this way to escape her pursuit――"
 キャスベルさんも、こちらへ来ていたような気がします。,1,I think Cathbelle was coming this way too.
 そうなのか！？,1,Really?!
 ど、どど、どうしましょう！？い、いまはどうすればよいのでしょうか！,1,W-w-what should we do!? W-what are we supposed to do now!
@@ -88751,7 +88751,7 @@ There are no ""other people"" here besides us right now!"
 あたしじゃないのだ！,1,It wasn't me!
 わたくしでもありません！,1,It wasn't me either!
 しまった、見つかった！,1,"Oh no, we've been found!"
-ナナチャさま……？それに……星臨者さま……？,1,Lady Nanacha...? And... Lord Starborn...?
+ナナチャさま……？それに……星臨者さま……？,1,Lady Nanacha...? And... Starborn...?
 はあ……助かったのだ……,1,Phew... We're saved...
 本当に……申し訳ございません……,1,I am truly... terribly sorry...
 ベルちゃん。,1,Bell.
@@ -97708,7 +97708,7 @@ Obeying her command, I decided to ""watch"" her beautiful sword dance through to
 ううっ！こ、この法陣のことを、忘れていたなんて……,1,Ngh! T-to think I forgot about this spell circle...
 ですが、これでもう、悩んだり、苦しむことは……,1,"But now, I won't have to worry or suffer anymore..."
 いっそ、このまま、長い眠りについてしまえば……,1,If only I could just drift into a long slumber like this...
-香子！大丈夫！？,1,Kouko! Are you all right!?
+香子！大丈夫！？,1,Xiangzi! Are you all right!?
 長い眠りって……どういうこと？,1,A long sleep... what do you mean?
 せ、星臨大人！？,1,S-Sir Seirin!?
 "こ、これは、その……
@@ -97724,7 +97724,7 @@ to let me fall into a long sleep..."
 "使命を果たすために、長い……長い時が必要でしたから……
 こうしなければ、孤独に耐えられなかったのです……",1,"Fulfilling my mission required a long... long time...
 Without this, I could not have borne the loneliness..."
-香子のことが心配だよ。,1,"I'm worried about you, Kouko."
+香子のことが心配だよ。,1,"I'm worried about you, Xiangzi."
 "心配……？わたくしが？
 いいえ、わたくしのような者には……
 ご心配いただくような価値はありません……",1,"Worried...? About me?
@@ -98002,7 +98002,7 @@ who hides in a coffin, to say such a thing..."
 恐ろしい存在ではありませんか……",1,"am I not the frightening one,
 being neither living nor dead...?"
 僕だって、現世の一員だけど……|私だって、現世の一員だけど……,1,"I'm part of the living world too, you know...|I'm part of the living world too, you know..."
-香子のことを、怖いなんて思わないよ。,1,"I don't think you are scary, Kyoko."
+香子のことを、怖いなんて思わないよ。,1,"I don't think you are scary, Xiangzi."
 "わたくし、もうわかっているのです。
 おのれの在り方を変えることはできないと……",1,"I already know. 
 I cannot change what I am..."
@@ -117784,7 +117784,7 @@ Do not leave me..."
 "えっ！？わ、わたくしのそばにいるのですか？
 ど、どこに……？",1,"Eh!? Y-you're staying by my side?
 Wh-where...?"
-香子のことを怖いなんて思わないよ。,1,I don't think Koko is scary at all.
+香子のことを怖いなんて思わないよ。,1,I don't think Xiangzi is scary at all.
 "もしかして……さっきの『転変』の対象は僕？|
 もしかして……さっきの『転変』の対象は私？",1,"Could it be... that the target of that 'Transmutation' earlier was me?|
 Could it be... that the target of that 'Transmutation' earlier was me?"
@@ -119553,7 +119553,7 @@ While I was unconscious, you were watching over me the whole time, weren't you, 
 <ruby=にる……ほ>Illur ho</ruby>,1,<ruby=Sleep...tight>Illur ho</ruby>
 <ruby=あ……こん……にちは……>Ne ho</ruby>,1,<ruby=Ah... hel...lo...>Ne ho</ruby>
 クゥ〜！,1,Kuu~!
-僕らには、香子の力が必要なんんだ。|私たちは、香子の力が必要なの。,1,We need Kouko's power.|We need Kouko's power.
+僕らには、香子の力が必要なんんだ。|私たちは、香子の力が必要なの。,1,We need Xiangzi's power.|We need Xiangzi's power.
 "{playerName}大人……もしかして
 わたくしを助けに来てくださったのですか？",1,"{playerName}-sama...could it be that
 you came to rescue me?"
