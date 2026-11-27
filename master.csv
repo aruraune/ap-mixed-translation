@@ -16813,8 +16813,8 @@ Every day at this time, I find myself worrying about what to eat for dinner."
 そうそう！まさにそれ！,2,"Yes, yes! Exactly that!"
 じゃあさ、星臨者さん、今日の夜食べるもの決めてくれない？,2,"Then, Starborn, could you decide what I should eat for dinner tonight?"
 もちろんお礼はちゃんと用意するからさ！,2,"I'll have a proper thank-you ready, of course!"
-いいよ、すぐに準備してくる。|いいよ、すぐに準備してくるね。,2,"Sure, I'll prepare it right away."
-わぁ、この香り……すごい！,2,"Wow, this aroma...it's amazing!"
+いいよ、すぐに準備してくる。|いいよ、すぐに準備してくるね。,2,"Sure, I'll prepare it right away.|Sure, I'll prepare it right away."
+わぁ、この香り……すごい！,2,"Wow, this aroma... it's amazing!"
 星臨者さん、どうやったの？これ、いままで食べたことないくらいおいしい！,2,"Starborn, how did you make this? This is the most delicious thing I've ever eaten!"
 褒めすぎだよ。気に入ってくれたなら、それで十分。,2,"You're praising me too much. If you like it, that's enough for me."
 もしまたなにを食べるかで悩んだら、頼っていい？,2,"If I'm ever stuck on what to eat again, can I count on you?"
@@ -16827,7 +16827,7 @@ I... dropped my precious carved wooden toy in the forest..."
 でも……あのおもちゃが恋しくて……だってあれは、チルル姉さんがくれた最初のプレゼントなんだ……",2,"It's dark there, and really scary.
 But... I miss that toy so much... because it was the first present Big Sis Chilul ever gave me."
 探してきてあげるよ。,2,I'll go find it for you.
-トビ、これ……きみのおもちゃかな？,2,"Tobi, is this...your toy?"
+トビ、これ……きみのおもちゃかな？,2,"Tobi, is this... your toy?"
 そう！それだよ！星臨者って本当にすごい……,2,"Yes! That's it! You really are amazing, Starborn..."
 ありがとう。僕、もう二度と、失くしたりしないよ！,2,"Thank you. I'll never lose it again, ever!"
 星臨者！お願いがあるの！,2,Starborn! I have a favor to ask!
@@ -16838,7 +16838,7 @@ It's easy to catch delicious fish there... but lately, I've been taken over by I
 "村のみんなが言ってたよ、星臨者はすごく強いって！
 なら絶対に追い払えるでしょ？",2,"Everyone in the village says you're really strong, Starborn!
 So you can definitely chase them off, right?"
-しょうがない、一度だけ手を貸すよ。|仕方ないなぁ、今回だけ手伝ってあげる。,2,"Fine, I'll lend a hand just this once."
+しょうがない、一度だけ手を貸すよ。|仕方ないなぁ、今回だけ手伝ってあげる。,2,"Fine, I'll lend a hand just this once.|Fine, I'll lend a hand just this once."
 アイシエルは全部追い払ったよ。,2,Icel drove everything away.
 わぁ！さすが星臨者！ははっ、これでまたベシー姉さんに魚を釣ってもらえる！,2,"Wow! That's the Starborn for you! Haha, now I can get Big Sis Bessie to catch fish for me again!"
 （……魚を釣るのは自分じゃないのか！）|（……自分で釣るんじゃないのね！）,2,(...So you're not the one doing the fishing!)|(...So you don't fish for yourself!)
@@ -16853,7 +16853,7 @@ Worse, they've turned violent, and many of the Wingfolk of Windbreak Weir are be
 このまえあなたが使っていたあの妙な道具を使えば、可能なはずです。",2,"I have a request for you, Starborn. Would you record my gallant figure as I fish?
 It should be possible with that strange device you were using the other day."
 いまは店の用事があるので、夜に川辺で会いましょう！,2,"I have shop business to attend to now, so let's meet by the riverside tonight!"
-（写真を撮るってことか……）わかった、夜に会おう。|（写真を撮るってことだよね……）うん、夜にね。,2,"(So she wants me to take a picture...) Understood, let's meet tonight."
+（写真を撮るってことか……）わかった、夜に会おう。|（写真を撮るってことだよね……）うん、夜にね。,2,"(So she wants me to take a picture...) Understood, let's meet tonight.|(So she wants me to take a picture...) Okay, see you tonight."
 よし、上手く撮れた。これをラニに見せよう。,2,"All right, that came out well. Let's show this to Rani."
 ラニ、頼まれていた写真だよ。,2,"Rani, here's the photo you asked for."
 おお……いいですね！一目で熟練の釣り師とわかりますね！,2,Ooh... wonderful! Anyone can tell at a glance that you're a skilled angler!
@@ -16879,8 +16879,8 @@ I never imagined he'd be interested in Iton's history..."
 市庁舎のあたりにいるはずだわ。",2,"Sorry, could you check with him for me?
 He should be somewhere near City Hall."
 "イトーンの歴史の書籍のことですか？
-……ああ、思い出しました。",2,"Are you talking about the book on Ithon's history?
-... Ah, I remember now."
+……ああ、思い出しました。",2,"Are you talking about the book on Iton's history?
+...Ah, I remember now."
 "先日リュドミラさんのところで本を借りたときに、
 急いでいて返却日を入れ忘れてしまったのです。",2,"When I borrowed a book from Lyudmila the other day,
 I was in a hurry and forgot to write the return date."
@@ -17000,7 +17000,7 @@ If you take it on, I'll make sure you're properly paid."
 "食事はみなさんに行き渡った？
 ……さすが、本当に手際がいいわね。いっそ、このまま働かない？",2,"Did everyone get their meal?
 ...Impressive, you're really efficient. Why not just stay on and work here?"
-誘ってくれてありがたいけど、まだやることがあるから、長くは居られないんだ。|誘ってくれてありがたいけど、まだやることがあるから、長くは居られないの。,2,"I appreciate the offer, but I still have things to do, so I can't stay for long."
+誘ってくれてありがたいけど、まだやることがあるから、長くは居られないんだ。|誘ってくれてありがたいけど、まだやることがあるから、長くは居られないの。,2,"I appreciate the offer, but I still have things to do, so I can't stay for long.|I appreciate the offer, but I still have things to do, so I can't stay for long."
 そうなのね……もし、気が変わったらいつでも歓迎するわよ。,2,"I see... If you ever change your mind, you're always welcome."
 今日は本当にありがとう。,2,Thank you so much for today.
 ああ――！僕のエサはどこだ！？,2,Ahh――! Where's my bait!?
@@ -17017,7 +17017,7 @@ Oh, but I need an Aple..."
 なあ、頼むからエイプルを取ってきてくれないか？,2,"Hey, could you please go get me an Aple?"
 お、助かった！でもさ、さっき試しにエサなしで釣ってみたんだよ。そしたら――,2,"Oh, that's a lifesaver! But you know, I actually tried fishing without bait earlier. And then—"
 本当に魚がかかったんだ、ハハ！,2,"I actually caught a fish, haha!"
-エサなしで釣れるんだ！|エサなしで釣れるの！,2,I can catch them without bait!|I can catch them without bait!
+エサなしで釣れるんだ！|エサなしで釣れるの！,2,You can catch them without bait!|You can catch them without bait?!
 "まあ運がよかっただけかもね。でも毎回そううまくはいかねえし、
 やっぱりちゃんとエサ作るに限るよ。",2,"Well, I might've just been lucky.
 It doesn't work out like that every time, so making proper bait is still the best way."
