@@ -97872,8 +97872,8 @@ Whatever danger lies ahead, I will be your shield."
 ロイレーもきみのことが心配そうだよ。ほら……,1,Royle seems worried about you too. Look...
 "そうですね。ロイレーは……気性は荒いですが、
 本当はだれよりも繊細な心の持ち主です。",1,"Indeed. Royle is... fierce in temper, but
-in truth, has a more delicate heart than anyone."
-私の使命を理解して、ともに背負ってくれています。,1,He understands my mission and shoulders it with me.
+in truth, she has the most delicate heart of anyone."
+私の使命を理解して、ともに背負ってくれています。,1,She understands my mission and shoulders it with me.
 "ふふっ……ロイレーも「ずっとそばにいる」と言ってくれました。
 星臨者さま、どうか私を……私たちを信じてください。",1,"Heh... Royle says, ""I'll always be by your side.""
 Starborn, please... believe in me. In us."
@@ -97902,12 +97902,12 @@ I will stake everything to advance together with you.
 Please, accept my wish and my vow."
 "太陽の下で、シャルは地面に槍を立てた。
 その誓いに応えるように槍先は鋭く輝きを放ち、ロイレーは低く嘶いて翼を広げた。まるで彼女の誓いを証明するかのように……",1,"Beneath the sun, Shal planted her spear in the ground.
-As if answering that vow, the spearhead shone sharply, and Royle gave a low neigh and spread its wings—as though to prove her oath..."
+As if answering that vow, the spearhead shone sharply, and Royle gave a low neigh and spread her wings, as though to prove Shal's oath..."
 "光のなかでひときわ大きく見える彼女の姿は、決して落ちることのない砦のようだった。
 口にされた誓いはただの約束ではない――
 それは、みずからの使命を宣言する言葉だった。",1,"Her figure, looking all the more imposing in the light, was like a fortress that would never fall.
-The vow she spoke was no mere promise—
-It was a declaration of her own mission."
+The vow she spoke was no mere promise――
+it was a declaration of her own mission."
 おかえり、パモーラ。,1,"Welcome back, Pamora."
 めずらしいね、ファランタがそんな表情を見せるなんて。,1,"It's rare to see you make a face like that, Faridah."
 パモーラも嬉しそうにしてる。,1,Pamora looks happy too.
@@ -97915,9 +97915,9 @@ It was a declaration of her own mission."
 "だから、降り立つときは、いつもここで待つことにしている。
 私の姿が見えるようにな。",1,"That's why, whenever she comes down to land, I always wait here.
 So that she can see me."
-晴れの日も、雨の日も変わらずに……それが、私たちのちょっとした約束だ。,1,"Rain or shine, without fail...that's our little promise."
+晴れの日も、雨の日も変わらずに……それが、私たちのちょっとした約束だ。,1,"Rain or shine, without fail... that's our little promise."
 約束？,1,A promise?
-我々は鷹神の末裔として……この翼と心の向かう先を決して忘れてはいけない。,1,As descendants of the Hawk God...we must never forget where these wings and this heart are headed.
+我々は鷹神の末裔として……この翼と心の向かう先を決して忘れてはいけない。,1,As descendants of the Hawk God... we must never forget where these wings and this heart are headed.
 たとえ、生まれながらに、青空に愛されていようとも……,1,Even if we are loved by the blue sky from birth...
 ただ漠然と『浮遊』しているだけでは、本当の『自由』とは言えないからな。,1,"Merely drifting aimlessly isn't what you could call true ""freedom."""
 パモーラの『自由』を守り、見届けること……それこそが、相棒である私の使命だ。,1,"To guard Pamora's ""freedom"" and bear witness to it... that is my duty as her partner."
@@ -97936,20 +97936,20 @@ All the while, their shadows never part,
 each serving as the other's guidepost and support."
 大地に立ち、空を舞う『君』をいつまでも見上げていた――,1,"Standing on the earth, I kept gazing up at 'you' dancing in the sky, forever—"
 "あっ……たた！ううぅ、転んでしまいました……
-マンドラゴン、逃げていないでしょうか……",1,"Ah...ouch! Ugh, I tripped and fell...
+マンドラゴン、逃げていないでしょうか……",1,"Ah... ouch! Ugh, I tripped and fell...
 I hope the Mandragon hasn't run off..."
 ふぅ、よかったです。こんなドジで貴重な薬草を逃したりしたら……,1,"Phew, thank goodness. If I'd lost such precious herbs because of my clumsiness..."
 ケガとかしてない？,1,Are you hurt?
 ええ、大丈夫です！ご心配をおかけしました……,1,"Yes, I'm fine! Sorry for worrying you..."
 ここはぬかるんでいますね。転んでしまったのは、きっとそのせいです。,1,"It's muddy here, isn't it? That must be why I fell."
 "すみません。舞い上がってしまって……ここの薬草をすべて持ち帰れると思ったら、
-うれしくて……つい足元の注意がおろそかに……",1,"I'm sorry. I got carried away...when I thought I could bring back all the herbs here,
-I was so happy...that I just stopped watching my step..."
+うれしくて……つい足元の注意がおろそかに……",1,"I'm sorry. I got carried away... when I thought I could bring back all the herbs here,
+I was so happy... that I just stopped watching my step..."
 あら、それは、カゴからこぼれたエイプル？ツリィフ、ありがとう……,1,"Oh my, are those Aples that spilled from the basket? Thank you, Tsulief..."
 それはあなたにあげます。たくさん採れましたから。,1,You can have it. I gathered plenty.
 あ、フィンヴォルフ！くしゃみは駄目ですよ！,1,"Ah, Finwolf! No sneezing!"
 いいですか？わたしたちがマンドラゴンを捕まえるまでは、我慢してくださいね……,1,All right? Please hold it in until we've caught the Mandragon...
-{playerName}さま、そちらの逃げ道を塞いでいただけますか？,1,"Master {playerName}, could you please block the escape route over there?"
+{playerName}さま、そちらの逃げ道を塞いでいただけますか？,1,"{playerName}, could you please block the escape route over there?"
 "わわっ……と……ちょっと欲ばりでしょうか……
 もうカゴに収まりきらないくらいなのに……",1,"Whoa... well... I wonder if I am being too greedy...
 Even though my basket is already overflowing..."
@@ -97964,7 +97964,7 @@ We have to gather them now to prepare for the lean season."
 support me... it gives me more strength than anything else."
 おかげで勇気が湧いて、自分の進むべき道を信じられるようになりました。,1,"Thanks to you, I've found my courage and come to believe in the path I should take."
 コホン、すこし話しすぎてしまいましたね……,1,"Ahem, I've said a little too much..."
-マンドラゴンも、完全に油断しているようです。,1,The mandragon seems completely off guard too.
+マンドラゴンも、完全に油断しているようです。,1,The Mandragon seems completely off guard too.
 いまが好機――,1,Now's our chance——
 参ります！,1,Here I go!
 "鋭い叫び声を上げるマンドラゴンが根っこごと引き抜かれた。
@@ -98077,7 +98077,7 @@ A breeze rushes in from outside the pavilion. The instant she opens her hands, c
 "ふわふわ、きらきら……！
 桃みたいに綺麗でかわいいキボ――小桃と桃海月。
 『花ノ舞』を見せてくれてるよ！",1,"Fluffy, sparkly...!
-Kibo and Xiaotao, pretty and cute like peaches.
+Xiaotao and Jellypeach, pretty and cute like peaches.
 They're showing us the 'Flower Dance'!"
 こんなにめずらしい『花ノ舞』、楽しまなきゃもったいないよね！,1,A 'Flower Dance' this rare—it'd be a waste not to enjoy it!
 "うーん、でも……よく考えたら……
@@ -98128,7 +98128,7 @@ Even though I just said it myself, it surprised me a little..."
 幻影が消えてしまうその瞬間まで、『花ノ舞』は続く。,1,"Until the very moment the illusion disappears, the 'Flower Dance' continues."
 "小桃と桃海月は、休むことなく舞い続けていた。
 まるでふたりの出会いが永遠となる運命をひっそりと暗示するかのように――",1,"Xiaotao and Jellypeach kept dancing without rest.
-As if quietly hinting that the two's meeting is destined to become eternal—"
+As if quietly hinting that their meeting was destined to last forever――"
 "おぉ、{playerName}！ちょうどいいところに来たのだ！
 これぞ、「うとうとしてるエルフには枕が……」じゃなくて！
 助けを求めるエルフには星臨者が現れる！",1,"Ohh, {playerName}! You've come at just the right time!
@@ -98198,7 +98198,7 @@ I'm afraid none of those are in stock."
 It'll help you study the Common Tongue too!"
 うーん、これでテララに共通語の本を買えたことになる、かな……？,1,"Hmm, I guess this counts as buying Terara a Common Tongue book... maybe...?"
 最後は……シンフォーリアが使う虫除けの香料だ。,1,Last up is... the insect-repellent incense Symphoria uses.
-あれ？どうしてここに？,1,Huh? Why is it here?
+あれ？どうしてここに？,1,Huh? What are you doing here?
 "つ、ついでにものを取りに来ただけなの。
 すぐ帰るつもりよ！",1,"I-I just came to pick something up while I was out.
 I'm heading straight home!"
@@ -98215,10 +98215,10 @@ Let's see... I think it's this one. Here you go."
 "（おかしい。まだリストを渡してないのに……
 どうして買おうとしてるものがわかったんだろう）|（おかしい。まだリストを渡してないのに……
 どうして買おうとしてるものがわかったのかな）",1,"(Strange. I haven't handed over the list yet...
-How did they know what I was going to buy?)|(Strange. I haven't handed over the list yet...
-How did they know what I was going to buy?)"
+How did she know what I was going to buy?)|(Strange. I haven't handed over the list yet...
+How did she know what I was going to buy?)"
 なんか、変な感じ……,1,Something feels... off...
-あれは……江離？どこへ行くんだろう？|あれは……江離？どこへ行くのかな？,1,Is that... Jiang Li? I wonder where she's going?
+あれは……江離？どこへ行くんだろう？|あれは……江離？どこへ行くのかな？,1,Is that... Jiang Li? I wonder where she's going?|Is that... Jiang Li? I wonder where she's going?
 （あとをつけて、たしかめてみよう）,1,(I'll follow her and find out.)
 足跡の形が変わった……？,1,The shape of the footprints changed...?
 すぐそこにいるみたいだ。|すぐそこにいるみたい。,1,She seems to be right there.|She seems to be right there.
