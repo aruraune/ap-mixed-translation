@@ -38,11 +38,11 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 カタル,135,Katal,0.82,Katalua,97,0.78,Katalua,theirs (reviewed/official)
 ルビーナ,130,Rubina,0.78,,0,0.0,Ruby,theirs 1.6.2 + wiki/official art (user)
 アマルテイア,129,Amaltheia,0.82,,0,0.0,Amaltheia,make ours consistent
-ロイレー,128,Royray,0.72,,0,0.0,Roirey,CPDD (user approved list)
+ロイレー,128,Royray,0.72,,0,0.0,Royle,torikushiii 1.7 reviewed (user pick 2026-11-27)
 寒悠悠,125,Han Youyou,0.85,,2,0.0,Han Youyou,keep (ours consistent)
 モーレン,119,Moren,0.82,,1,0.0,Morwyn,theirs 1.6.2 + wiki/official art (user)
 採鉱場,119,Mining Site,0.92,,0,0.0,Mining Site,keep (ours consistent)
-クロディーメ,118,Kurodime,0.74,,0,0.0,Cloudy,CPDD (user pick)
+クロディーメ,118,Kurodime,0.74,,0,0.0,Clodime,torikushiii 1.7 reviewed (user pick 2026-11-27)
 ポンポン,114,Pompon,0.72,Pengpeng,5,0.4,Pengpeng,theirs 1.6.2 + wiki/official art (user)
 ホークガル,113,Hawkgal,0.98,Hawkguard,72,1.0,Hawkguard,theirs (reviewed/official)
 塗山小玉,111,Tushan Xiaoyu,0.83,,2,0.0,Tushan Xiaoyu,make ours consistent
@@ -61,7 +61,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 キャベッコ,98,Cabecco,0.66,Cabbird,4,0.75,Birdling,torikushiii 1.6.6 (reviewed name)
 シロロ,98,Shiroro,0.95,,1,0.0,Shiroro,keep (ours consistent)
 辰王朝,97,Chen Dynasty,0.82,Dynasty,3,1.0,Chen Dynasty,make ours consistent
-リーフォ,97,Leefo,0.74,,1,0.0,Leafho,CPDD (user approved list)
+リーフォ,97,Leefo,0.74,,1,0.0,Leafo,torikushiii 1.7 reviewed (user pick 2026-11-27)
 モルフォーレ,95,Morphore,0.78,Morphore,6,0.83,Morphore,theirs (reviewed/official)
 フログーレ,95,Flogure,0.74,,0,0.0,Frogure,Lani + torikushiii agree
 ゲージ,91,Stance Gauge,0.92,,0,0.0,Gauge,keep (ours consistent)
@@ -119,7 +119,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 カラベッコ,53,Karabekko,0.58,,0,0.0,Pepperling,torikushiii 1.6.6 (reviewed name)
 ピーチィ,53,Peachy's,0.55,Peachy,3,1.0,Peachy,make ours consistent
 フログレーミ,53,,0.0,,0,0.0,,needs a decision
-メロウミー,52,Mellowmy,0.63,,0,0.0,Mellowmee,CPDD (user approved list)
+メロウミー,52,Mellowmy,0.63,,0,0.0,Melomey,torikushiii 1.7 reviewed (user pick 2026-11-27)
 メーフィ,52,Mefy,0.58,,0,0.0,Mefy,make ours consistent
 チシキ,52,Chishiki,0.88,,2,0.0,Chishiki Nut,torikushiii 1.6.7 (reviewed name)
 シュネルフ,52,Shunelf's,0.56,,2,0.0,Schnelf,Lani + torikushiii agree
@@ -129,7 +129,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 タウリック,50,Tauric's,0.48,Taurick,3,1.0,Taurick,theirs (reviewed lines)
 ポポクッキー,49,Popo,0.98,Cookies,3,1.0,Popo Cookie,keep (ours consistent)
 カーク,49,Kirk,0.84,Kirk,10,0.9,Kirk,theirs (reviewed/official)
-フレイムラーガ,49,Flame,0.59,,0,0.0,Flameraga,CPDD (user approved list)
+フレイムラーガ,49,Flame,0.59,,0,0.0,Flame Raga,torikushiii 1.7 reviewed (user pick 2026-11-27)
 源千代,48,Minamoto,1.0,,0,0.0,Minamoto Chiyo,keep (ours consistent)
 ポニーロ,48,Poniro's,0.46,,0,0.0,Poniro,make ours consistent
 スキャーク,48,Skyark's,0.54,,0,0.0,Scareclaw,official (Manjuu promo card / site)
@@ -151,7 +151,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 カラバード,42,Raise,0.31,,0,0.0,Pepperbird,torikushiii 1.6.6 (reviewed name)
 グラゴ,42,Grago,0.64,,0,0.0,Grago,make ours consistent
 密猟者,42,,0.0,,1,0.0,,not a name (no pin)
-メーウルフ,42,Meuolf's,0.43,,0,0.0,Meowolf,CPDD (user approved list)
+メーウルフ,42,Meuolf's,0.43,,0,0.0,Maewolf,torikushiii 1.7 reviewed (user pick 2026-11-27)
 ルマ,42,Luma,0.88,,1,0.0,,short loanword (no pin)
 スカーレック,42,Skarreck's,0.43,,0,0.0,Scarleck,torikushiii 1.6.6 (reviewed name)
 グルマンク,41,Gurumanku's,0.37,,0,0.0,Gurumonk,torikushiii 1.6.6 (reviewed name)
@@ -162,7 +162,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ゴンドーロ,41,Gondoro,0.85,,0,0.0,Gondoro,keep (ours consistent)
 ニィバット,40,Niibat's,0.5,,0,0.0,Niibat,make ours consistent
 モーニャ,40,Monya's,0.55,,0,0.0,Monya,make ours consistent
-グリファ,40,Grifa's,0.53,,0,0.0,Grypha,CPDD (user approved list)
+グリファ,40,Grifa's,0.53,,0,0.0,Griffa,torikushiii 1.7 reviewed (user pick 2026-11-27)
 アズドラーン,40,Azdran,0.33,,0,0.0,Azdran,make ours consistent
 グレイニー,40,Grainy's,0.47,,0,0.0,Grainy,make ours consistent
 チェシャバット,39,Cheshabat's,0.36,,0,0.0,Cheshabat,make ours consistent
@@ -212,11 +212,11 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ライト,32,Light,0.94,Light,4,1.0,Light,keep (ours consistent)
 シェディーバ,32,Raise,0.41,,0,0.0,Shadiva,torikushiii 1.6.6 (reviewed name)
 アイロ,32,Airo's,0.69,,0,0.0,Airo,make ours consistent
-ホワッポ,32,Whappo,0.59,,0,0.0,Howapo,CPDD (user approved list)
+ホワッポ,32,Whappo,0.59,,0,0.0,Whoappo,torikushiii 1.7 reviewed (user pick 2026-11-27)
 リンディ,32,Lindy's,0.72,,0,0.0,Lindy,make ours consistent
 チョフコ,31,Chofko's,0.45,,0,0.0,Chofuko,Lani + torikushiii agree
 フィアラーガ,31,Fialarga's,0.61,,0,0.0,Fireraga,torikushiii 1.6.6 (reviewed name)
-ファイエル,31,Faiyel's,0.42,,0,0.0,Fiyel,CPDD (user approved list)
+ファイエル,31,Faiyel's,0.42,,0,0.0,Firel,torikushiii 1.7 reviewed (user pick 2026-11-27)
 ララティ,31,Larrati's,0.39,,0,0.0,Laratty,CPDD (user approved list)
 ハルウ,31,Haruu's,0.35,,0,0.0,Halu,torikushiii 1.6.6 (reviewed name)
 フラテール,31,Fratelle's,0.58,,0,0.0,Flater,Lani + torikushiii agree
@@ -332,7 +332,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 サンデル,22,Sandel's,0.82,,0,0.0,Thundel,torikushiii 1.6.6 (reviewed name)
 ポポ,22,Popo,0.73,,0,0.0,,short loanword (no pin)
 エインズ,22,Ainz,0.91,,0,0.0,Ainz,keep (ours consistent)
-片塵石,22,Duststone,1.0,,0,0.0,Dust Stone,CPDD (user approved list)
+片塵石,22,Duststone,1.0,,0,0.0,Shardstone,torikushiii 1.7 reviewed (user pick 2026-11-27)
 フェザーリーフ,22,Featherleaf,0.82,Featherleaf,6,1.0,Featherleaf,theirs (reviewed/official)
 大教官,21,Grand Instructor,0.81,,1,0.0,Grand Instructor,make ours consistent
 シーリリィ,21,Sea Lily,0.71,,0,0.0,Sea Lily,make ours consistent
@@ -456,7 +456,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 伐木場,6,Logging Camp,0.83,,0,0.0,Logging Camp,make ours consistent
 ワープポイント,6,Warp,1.0,,0,0.0,Warp Point,keep (ours consistent)
 マウロ,6,Mauro,0.83,,0,0.0,Mauro,make ours consistent
-閃硝鉱,6,Ore,0.67,,0,0.0,Flash Nitrate Ore,CPDD (user approved list)
+閃硝鉱,6,Ore,0.67,,0,0.0,Glint Nitre Ore,torikushiii 1.7 reviewed (user pick 2026-11-27)
 幽岐島,5,Yuki Island,0.8,,0,0.0,Isle Yuki,torikushiii 1.6.11 reviewed
 モール,5,Mole,1.0,,1,0.0,Mol,torikushiii 1.6.7 (reviewed name)
 サララ,5,Sarara,1.0,,0,0.0,Sarara,keep (ours consistent)
@@ -475,7 +475,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 小玉,,,,,,,Xiaoyu,official (other patch notes)
 フリス,,,,,,,Fleece,user pick
 ユニ,,,,,,,Uni,ours majority
-竜人,,,,,,,Dragonborn,official (user confirmed 2026-11-26)
+竜人,,,,,,,Dragonkin,torikushiii 1.7 reviewed (user pick 2026-11-27)
 聖樹の楔,,,,,,,Sacred Tree Wedge,theirs (reviewed lines)
 ベタベタ弾,,,,,,,Sticky Shot,theirs (reviewed lines)
 ウッドエルフ,,,,,,,Forest Elf,theirs (reviewed lines)
@@ -535,7 +535,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 赤蠍爪の略奪者,,,,,,,Red Scorpion Raider,torikushiii 1.6.6 (reviewed name)
 赤蠍甲の闘士,,,,,,,Red Scorpion Shell Warrior,CPDD (user approved list)
 赤蠍螯の暴徒,,,,,,,Red Scorpion Thug,torikushiii 1.6.6 (reviewed name)
-無垢な痕跡,,,,,,,Pristine Trace,CPDD (user approved list)
+無垢な痕跡,,,,,,,Untouched Trace,torikushiii 1.7 reviewed (user pick 2026-11-27)
 狩猟ポイント,,,,,,,Hunting Points,CPDD (user approved list)
 ウィンディール,,,,,,,Windire,CPDD (user approved list)
 幽光の鱗,,,,,,,Ghost-Light Scale,CPDD (user approved list)
@@ -543,7 +543,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 心得ポイント,,,,,,,Knowledge Points,CPDD (user approved list)
 晦冥の星砂,,,,,,,Dusklight Stardust,CPDD (user approved list)
 秘文の円盤,,,,,,,Esoteric Script Disk,CPDD (user approved list)
-閃耀のステラカード,,,,,,,Resplendent Stella Card,CPDD (user approved list)
+閃耀のステラカード,,,,,,,Dazzling Stella Card,torikushiii 1.7 reviewed (user pick 2026-11-27)
 因子の果樹の種,,,,,,,Seed of the Factor Fruit Tree,CPDD (user approved list)
 地元素の微粒子,,,,,,,Earth Elemental Particles,CPDD (user approved list)
 星満の果樹の種,,,,,,,Star-Filled Fruit Tree Seed,CPDD (user approved list)
@@ -600,10 +600,10 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 機巧族,,,,,,,Automaton Family,official (Manjuu promo card / site) or its pattern
 木霊族,,,,,,,Sylvan Family,torikushiii 1.6.6 (reviewed name)
 カルノン療養院,,,,,,,Carnon Sanatorium,official (SEA site)
-侠客,,,,,,,Knight-Errant,user pick 2026-11-26
-侠客さん,,,,,,,Knight-Errant,user pick 2026-11-26
+侠客,,,,,,,Wanderer,torikushiii 1.7 reviewed (user pick 2026-11-27)
+侠客さん,,,,,,,Wanderer,torikushiii 1.7 reviewed (user pick 2026-11-27)
 星極,,,,,,,Star Apex,user pick 2026-11-26
-仙狐,,,,,,,Immortal Fox,user pick 2026-11-26
+仙狐,,,,,,,Fairy Fox,torikushiii 1.7 reviewed (user pick 2026-11-27)
 スターリンク,,,,,,,Star Link,user pick 2026-11-26 (Star-Link as verb)
 装備ダンジョン,,,,,,,Gear Dungeon,user pick 2026-11-26
 星脈,,,,,,,Star Vessel,official (user confirmed 2026-11-26)
