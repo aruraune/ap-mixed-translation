@@ -86153,7 +86153,7 @@ and before I could return the Aple, you found me...)"
 （まだ熟していないけど、ボクがいま、育てるよ！）",1,"Kyuu, kyuun!
 (They're not ripe yet, but I'll grow them right now!)"
 "コケッコ？
-（あんたにそんなことできるの？）",1,"*Keke?*
+（あんたにそんなことできるの？）",1,"Cluck?
 (Can you actually do that?)"
 "キュウ！
 （もちろんさ、見てて！）",1,"Kyuu!
@@ -86168,10 +86168,10 @@ and before I could return the Aple, you found me...)"
 （さっき……ご先祖さまの姿が見えたような……）",1,"Kyuun...
 (Just now... I thought I saw my ancestor...)"
 "コケッコ？
-（ん？リーフォしか見えなかったよ？）",1,"Kokekko?
+（ん？リーフォしか見えなかったよ？）",1,"Cluck?
 (Hm? I only saw Leafo?)"
 "ウゥゥ、ワォン。
-（ああ、ほかのキボは見かけなかった）",1,"*Uuu, woof.*
+（ああ、ほかのキボは見かけなかった）",1,"*Grr, woof.*
 (Yeah, I didn't see any other Kibo.)"
 "キュポッーー！
 （そうそう、見間違いだろう）",1,"Kyupooo!
@@ -86179,7 +86179,7 @@ and before I could return the Aple, you found me...)"
 （不思議……さっきの光景を見たのは僕とリーフォだけみたい……）|（不思議……さっきの光景を見たのは私とリーフォだけみたい……）,1,(Strange... it seems only Leafo and I saw that scene just now...)|(Strange... it seems only Leafo and I saw that scene just now...)
 （クローネックの伝説が現実になったみたいだね……）,1,(It's as if the Legend of Kronek has come true...)
 キュウキュウ～（まあいいか。とにかく、ユースベリーを食べてみよう）,1,"Kyuu, kyuu~ (Oh well. Anyway, let's try eating the Youth Berry.)"
-リーフォは熱心にユースベリーを採ってみんなに配り、あなたにもひとつ渡した。,1,"Leafo eagerly picked Youth Berries and handed them out to everyone, giving one to you as well."
+リーフォは熱心にユースベリーを採ってみんなに配り、あなたにもひとつ渡した。,1,"Leafo eagerly picked Youth Berries and handed them out to everyone, giving one to me as well."
 "キュウ！キューン！
 （さあ、食べてみて！とってもおいしいから！）",1,"Kyuu! Kyuun!
 (Go on, try it! It's really yummy!)"
@@ -86196,7 +86196,7 @@ and before I could return the Aple, you found me...)"
 "キュウ……？
 （いまのは……？）",1,"Kyuu...?
 (What was that just now...?)"
-同じくユースベリーを食べたキボたちを黙って見つめる。,1,Silently watch the Kibo who also ate the Youth Berry.
+同じくユースベリーを食べたキボたちを黙って見つめる。,1,I silently watched the Kibo who had also eaten the Youth Berry.
 "キュウ？キュウ？
 （なんでみんなそんな顔しているの？）",1,"Kyuu? Kyuu?
 (Why's everyone making that face?)"
@@ -86217,15 +86217,15 @@ and before I could return the Aple, you found me...)"
 (...Hey, maybe Leafo's tastes are just different from everyone else's?)"
 "キュポッ……キュポンッ……
 （本気でおいしいと思ってるらしいぞ……）",1,"Kyupo... kyupon...
-(Seems she genuinely thinks it's delicious...)"
+(Seems he genuinely thinks it's delicious...)"
 "コケッコ、コッコ……
-（エイプルがないのはかまわないけど、このユースベリーだけは――）",1,"Kokekko, kokko...
-(I don't mind not having Aple, but this Youth Berry is the one thing—)"
+（エイプルがないのはかまわないけど、このユースベリーだけは――）",1,"Cluck, cluck...
+(I don't mind not having Aple, but this Youth Berry is the one thing――)"
 "コケコッコー！
 （絶対に私の巣には持ってこないで！）",1,"Cluck-a-doodle-doo!
 (Don't you dare bring them anywhere near my nest!)"
 "コケッコ。
-（キャベッコはぼくと同じようにエイプルの方がいいよね）",1,"Kokekko.
+（キャベッコはぼくと同じようにエイプルの方がいいよね）",1,"Cluck.
 (Birdling, you prefer Aple just like I do, right?)"
 "キュウ？キューン～
 （みんな嫌いなの？うーん、それじゃ仕方ないね。ボクが全部食べちゃうよ）",1,"Kyuu? Kyuun~
@@ -86245,7 +86245,7 @@ I promised Cabeco. Now everyone's misunderstandings are cleared up.)"
 （じゃ、ボクは……）",1,"Kyu... kyuu...
 (Well, then I'll...)"
 "コケコッコーッ？
-（リーフォ、私たちといっしょに来る？）",1,"Koke-kokko?
+（リーフォ、私たちといっしょに来る？）",1,"Cluck-cluck?
 (Leafo, do you want to come with us?)"
 "キュウ？キュウ？
 （えっ？いいの？）",1,"Kyu? Kyu?
@@ -86269,7 +86269,7 @@ I promised Cabeco. Now everyone's misunderstandings are cleared up.)"
 ずいぶん探しました！",1,"{playerName}, so this is where you were.
 I've been looking all over for you!"
 お薬は効きましたか？,1,Did the medicine work?
-さっきまで、キボの言ってることがちゃんと聞こえてたのに……,1,"Until just a moment ago, I could clearly hear what Kibo was saying..."
+さっきまで、キボの言ってることがちゃんと聞こえてたのに……,1,"Until just a moment ago, I could clearly hear what the Kibo were saying..."
 "あれ？もしかして、あのときのお薬と同じように、
 予想外の効果が出たのでしょうか？特別な素材を入れたせいかもしれませんね……",1,"Oh?
 Perhaps, just like with that last potion, it had an unexpected effect? It might be because I used a special ingredient..."
@@ -86342,7 +86342,7 @@ Observation and blueprints—whoever wants to do it can do it!"
 ねえ、スカイホークの鳴き声だよ！すぐ近くにいる！,1,"Hey, that's a Skyhawk's cry! It's close by!"
 わあー！！！,1,Whoa!!!
 えっ、どういうこと！？,1,Huh? What do you mean?!
-突然現れたスカイホークが、あなたとライトを掴み、見たことのない場所へと飛び去る……,1,"A Skyhawk suddenly appeared, grabbed you and Light, and flew off to a place you've never seen..."
+突然現れたスカイホークが、あなたとライトを掴み、見たことのない場所へと飛び去る……,1,"A Skyhawk suddenly appeared, grabbed Light and me, and flew off to a place I'd never seen..."
 こ、ここはどこ！？,1,W-where is this!?
 あれはスカイホークのヒナ？まさかここは……,1,Is that a Skyhawk chick? Could this place be...
 間違いない、ここはきっとスカイホークの巣だ！,1,"No doubt about it, this must be the Skyhawk's nest!"
@@ -86378,14 +86378,14 @@ I'll build something no one has ever seen!"""
 やっと目を覚ましたね、{playerName}。,1,"You're finally awake, {playerName}."
 僕たちはどうやって……|私たちはどうやって……,1,How did we...|How did we...
 ここは風隠れ岩だ。,1,This is Windbreak Weir.
-スカイホークがふたりをここに連れてきたんだ。,1,Skyhawk brought the two of you here.
+スカイホークがふたりをここに連れてきたんだ。,1,A Skyhawk brought the two of you here.
 私はキアラ、翼衛戦士隊の隊長だ。,1,"I'm Kiara, captain of the Wingguard Warrior Squad."
 "規則では領地内への部外者の立ち入りは禁じられている。
 だが、おまえたちはスカイホークに認められた。
 よって、我々が止めることはない。",1,"The rules forbid outsiders from entering our territory.
-However, you have been acknowledged by Skyhawk.
+However, you have been acknowledged by the Skyhawk.
 Therefore, we will not stop you."
-スカイホークに認められ……あの子が助けてくれたんだ。|スカイホークに認められ……あの子が助けてくれたの。,1,Recognized by Skyhawk... that child saved us.|Recognized by Skyhawk... that child saved us.
+スカイホークに認められ……あの子が助けてくれたんだ。|スカイホークに認められ……あの子が助けてくれたの。,1,Acknowledged by the Skyhawk... so it saved us.|Acknowledged by the Skyhawk... so it saved us.
 "どうやらそうみたい。僕たちを連れ去っておいて、また助けてくれるなんて……
 いったいなにを考えてるのか、さっぱりわからないよ。",1,"Looks that way. First it carries us off, then it rescues us...
 I have no idea what it's thinking."
@@ -86409,18 +86409,18 @@ The sky is a place that draws people in and lets their dreams take flight."
 "そうか……
 ふっ、だとしたらスカイホークはおそらくそのことを見抜いたのだろう。",1,"I see...
 Heh, in that case the Skyhawk probably saw right through that."
-スカイホークは空を愛し、同じく空を愛する者から敬愛されている。,1,Skyhawk loves the sky and is respected by those who love it just as much.
+スカイホークは空を愛し、同じく空を愛する者から敬愛されている。,1,Skyhawks love the sky and are respected by those who love it just as much.
 "おまえは飛ぶことに憧れ、空を愛している。
 彼らはおそらく、その情熱に心を動かされ、手を差し伸べてくれたのだろう。",1,"You long to fly and you love the sky.
 They were likely moved by that passion and reached out to help you."
-つまりスカイホークは……,1,So that means Skyhawk...
+つまりスカイホークは……,1,So that means the Skyhawk...
 たしかに、巣のなかでの経験があったからこそ、ライトは情熱を取り戻せた。さっきだって……,1,"True, it was the experience in the nest that let Light regain his passion. Just now, too..."
 おまえは認められたんだ――空を愛する仲間として、な。,1,You were accepted—as a comrade who loves the sky.
-スカイホークが、僕を仲間として見てくれた……,1,Skyhawk saw me as a comrade...
+スカイホークが、僕を仲間として見てくれた……,1,The Skyhawk saw me as a comrade...
 "よかったな、ライト。スカイホークもきみを助けてくれたんだ。
 きっと素晴らしい飛空船を作れるはずだよ。|よかったね、ライト。スカイホークもきみを助けてくれたんだし。
-きっと素晴らしい飛空船を作れるはずだよ。",1,"I'm glad, Light. Skyhawk helped you too.
-I'm sure you'll be able to build a wonderful airship.|I'm glad, Light. Skyhawk helped you too, after all.
+きっと素晴らしい飛空船を作れるはずだよ。",1,"I'm glad, Light. The Skyhawk helped you too.
+I'm sure you'll be able to build a wonderful airship.|I'm glad, Light. The Skyhawk helped you too, after all.
 I'm sure you'll be able to build a wonderful airship."
 "そうだな、ありがとう！それじゃ、急いでフリスに戻らないとね！
 この気持ちが冷めないうちに、設計図をつかって飛空船を作らないと！",1,"You're right, thank you! Then I'd better hurry back to Fleece!
@@ -86442,16 +86442,16 @@ As thanks, I'll give you a ride on my airship!"
 そのときは、一緒にこの空を飛び回ろう！",1,"I'll come see you again!
 When I do, let's fly around this sky together!"
 同じ空を愛する仲間としてね！,1,As comrades who love the same sky!
-ライトはあなたとともに飛び降り、絶妙なタイミングでパラシュートを開いた。,1,Light jumped with you and opened the parachute at just the right moment.
+ライトはあなたとともに飛び降り、絶妙なタイミングでパラシュートを開いた。,1,Light jumped with me and opened the parachute at just the right moment.
 "だが、思うようにはいかなかった。
 パラシュートの布がすこしずつ裂け、ついに穴が開くと、
 ふたりは一気に落下した。",1,"But things didn't go as planned.
 The parachute's fabric tore little by little, and when a hole finally opened,
-the two of you plummeted."
+the two of us plummeted."
 "命の危機が迫るなか、スカイホークがふたりを掴んだ。
-突然の危険と救出に、ふたりは気を失った。",1,"As mortal danger closed in, a Skyhawk caught the two of you.
-Overwhelmed by the sudden danger and rescue, you both lost consciousness."
-スカイホークはふたりを連れて、安全な地上に向かった……,1,The Skyhawk carried you both toward safe ground...
+突然の危険と救出に、ふたりは気を失った。",1,"As mortal danger closed in, a Skyhawk caught the two of us.
+Overwhelmed by the sudden danger and rescue, we both lost consciousness."
+スカイホークはふたりを連れて、安全な地上に向かった……,1,The Skyhawk carried us both toward safe ground...
 ちっ、いい度胸だ。,1,"Tch, you've got some nerve."
 ガル……,1,Gar...
 来るのか？なら相手をしよう。,1,You're coming at me? Then I'll take you on.
@@ -86650,7 +86650,7 @@ and show me their beautiful struggling and despair. Ahahahaha!"
 尊敬すべき警備兵殿、森番のお嬢さん、そしてこちらの……星臨者殿。,1,"Honorable guards, young lady of the forest wardens, and you... Starborn."
 我々は保安官の仲裁を受け入れ、すべての責任を負う。,1,We accept the sheriff's mediation and will take full responsibility.
 テロップ,1,On-Screen Caption
-警備兵は密猟者たちを護送し、フリス市街へ戻っていった……,1,The gendarmes escorted the poachers and returned to the city of Fleece...
+警備兵は密猟者たちを護送し、フリス市街へ戻っていった……,1,The guards escorted the poachers and returned to the city of Fleece...
 これで、ひとまず一段落だな。,1,"Well, that's one matter settled for now."
 グルルルル。,1,Gurururu.
 ふふ、どうやらあなたのことが気に入ったようだ。,1,"Hehe, it seems this one has taken a liking to you."
