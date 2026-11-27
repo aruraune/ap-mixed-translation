@@ -4760,7 +4760,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 協会受付係,5,Association Receptionist
 戦熊,5,Warbear
 真面目な新兵,5,Serious Recruit
-コッ……,5,Clk...
+コッ……,5,Cluck...
 はあ……あむ！,5,Ahh... munch!
 テララ＆ルミィ,5,Terara & Lumi
 ピシャアッ！,5,Screee!
@@ -4909,7 +4909,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 いまだ！,4,Now!
 時は来た！,4,The time has come!
 ありがとう！,4,Thank you!
-いまです！,4,Right now!
+いまです！,4,Now!
 片付けを手伝ってもらえるかしら？,4,Could you help me clean up?
 ぎゃおぉぉー！,4,Raaawr!
 大丈夫？,4,Are you all right?
@@ -65898,23 +65898,23 @@ has to fit the shape of the Kibo it's made for."
 "『鞍』の製作には作業台が必要なんだけど……
 あっ！もう作ってあるんだな。それなら、話がはやい。",1,"You'll need a Workbench to make a ""Saddle""...
 Oh! You've already got one. That makes this easy."
-すべてが微睡んでいた原初に――,1,"In the beginning, when all things slumbered--"
+すべてが微睡んでいた原初に――,1,"In the beginning, when all things slumbered――"
 黄金の翼は一筋の曙光を零した……,1,the Golden Wing shed a single ray of dawn...
 けれど蔓延る邪悪が起こした洪水により,1,"But a flood, unleashed by spreading evil,"
 大地は崩れ 文明の灯火は潰えた,1,"brought the earth crumbling down, and the lamp of civilization was snuffed out."
 燦然たる光が穢れに呑まれかけたとき,1,When the resplendent light was all but swallowed by corruption
 輝く星が無窮の闇夜を祓う,1,a shining star banished the endless night.
 "7人の降臨者は絆を新たに 天を囲み
-こう告げた――",1,"The seven Descenders renew their bonds, surround the heavens,
-and thus declared――"
-「世界はまだ 終わっていない」,1,"""The world has not ended yet"""
+こう告げた――",1,"The seven Descenders renewed their bonds, encircled the heavens,
+and declared――"
+「世界はまだ 終わっていない」,1,"""The world has not ended yet."""
 はじまりから終わりへ あまねく臨界点を越えて,1,"From beginning to end, beyond every critical threshold,"
 輝ける星は再び命脈に降臨する,1,"Once more, the shining star descends upon the world's lifeblood."
 咲き誇る希望の白き花は 無垢なる魂を導く,1,"White flowers of hope, in full bloom, guide the innocent soul."
 "「火は決して消えない」――
 悠久のときにその信念は受け継がれる",1,"""The flame will never die.""
 Through endless ages, that conviction is passed on."
-やがて語り継がれた<ruby=うた>詩</ruby>は 新たな章を刻む,1,"In time, the <ruby=うた>poem</ruby> passed down will inscribe a new chapter"
+やがて語り継がれた<ruby=うた>詩</ruby>は 新たな章を刻む,1,"In time, the <ruby=うた>song</ruby> passed down will write a new chapter"
 停滞したときは再び流れだす……,1,The time that had stagnated begins to flow once more...
 幾度も繰り返し はじまりの海へ,1,"Again and again, back to the sea of beginnings"
 あれは凶獣……！,1,Those are fiendbeasts...!
@@ -65939,14 +65939,14 @@ In that case—"
 ここで片をつけます！,1,We settle this right here!
 さっすが、あたしのシンフォーリア！,1,That's my Symphoria for you!
 ……って、喜んでる余裕はなさそう。,1,...Though it doesn't look like we've got time to celebrate.
-ルミィ、サポートを。,1,"Lumi, support."
-フフン、任せるのだ！,1,"Fufun, leave it to me!"
+ルミィ、サポートを。,1,"Lumi, cover me."
+フフン、任せるのだ！,1,"Heh heh, leave it to me!"
 "また来たぁ……キリがないのだ。
 いっそあたしの最強魔法で一網打尽に～！",1,"They're back again... This never ends.
 Let's just wipe them all out with my strongest magic~!"
 はあ……ルミィ、森を巻き込まないでください。,1,"Sigh... Lumi, please don't drag the forest into this."
 ですが……このままでは……,1,But... at this rate...
-隙を見て、包囲を――,1,Find an opening and break the encirclement――
+隙を見て、包囲を――,1,If we can find an opening and break through――
 あっ、後ろっ！,1,"Ah, behind you!"
 やっと振り切れたのだ！,1,We finally shook them off!
 "まさか<color=#fed196>凶獣</color>がここまで来ているなんて。
@@ -65972,8 +65972,8 @@ this is the first time any of it has shown up in little Shalaka's scrying mirror
 "ハイガーデンの連中、普段はすっごいカタブツのくせに……
 今回の予言を知ったら急に大騒ぎ。
 のんび～り隠居中だったこのルミィさままで呼び出して。",1,"Those Highgarden folks are usually such stiff-necked sticklers...
-but once they heard about this prophecy, they suddenly made a huge fuss.
-Even dragging out this Lumi-sama, who was peacefully in hiding."
+but the moment they heard this prophecy, they went into a huge fuss.
+They even dragged out the great Lumi-sama, who was enjoying a nice, quiet retirement."
 "それにしても……ここにはもっと大勢で向かったはずなんだけど、
 まだだ～れも来てないのだ……？",1,"Still... a lot more of us should've been heading here,
 but nooobody's shown up yet...?"
@@ -65984,7 +65984,7 @@ The place the Great Sage Shalaka foretold should be somewhere around here, but..
 わあぁっ！見てみて、なにか来るのだ！,1,"Waaah! Look, look, something's coming!"
 "碧く燃ゆる星、蒼穹より来たる。
 万霊、星の降臨に祈りを捧げ、世界は蒼に染まる――",1,"A star burning azure comes from the blue heavens.
-All spirits offer prayers to the star's descent, and the world is dyed blue--"
+All spirits offer prayers to the star's descent, and the world is dyed blue――"
 これは……予言された光景そのもの。,1,This is... exactly what the prophecy described.
 すっごーい……！,1,So cooool...!
 きますっ！,1,Here it comes!
@@ -65995,7 +65995,7 @@ All spirits offer prayers to the star's descent, and the world is dyed blue--"
 "凄まじいエネルギー……
 ここからでもはっきりとカルマの波動を感じます。",1,"Such tremendous energy...
 Even from here, I can clearly feel the waves of Karma."
-フン！このルミィさまの魔法に比べれば、大したことないのだ。,1,"Hmph! Compared to Lady Lumi's magic, it's nothing special."
+フン！このルミィさまの魔法に比べれば、大したことないのだ。,1,"Hmph! Compared to the great Lumi-sama's magic, it's nothing special."
 "予言の通りになりましたね。
 ルミィ、急ぎましょう！",1,"Just as the prophecy foretold.
 Lumi, let's hurry!"
@@ -66003,7 +66003,7 @@ Lumi, let's hurry!"
 これが、ステラストーンの力……,1,So this is the power of the Stella Stone...
 大気が震えています……,1,The atmosphere is trembling...
 （<color=#fed196>必要な犠牲</color>……もしかしてこれが？）,1,(A <color=#fed196>necessary sacrifice</color>... Could this be it?)
-森が……泣いている……,1,The forest is...crying...
+森が……泣いている……,1,The forest is... crying...
 シフォン！あれを見るのだ！,1,Chiffon! Look at that!
 "あれがステラストーン……？
 想像したよりもずっと大きい……",1,"Is that the Stella Stone...?
@@ -66149,7 +66149,7 @@ Congratulations!"
 このあたりにいるはずなのだ。,1,She should be somewhere around here.
 ふむ……姿がありませんね。,1,Hmm... There's no sign of her.
 アビィー！アービー！,1,Abbyyy! Ab-byyy!
-あの子、どこ行ったの。,1,Where did that girl go?
+あの子、どこ行ったの。,1,Where did she run off to?
 ルミィ、凶獣が！,1,"Lumi, fiendbeasts!"
 もー！ほんと～にしつこいヤツらなのだ！,1,Ugh! These things just won't give up!
 アビィを置いてここを離れるわけには……,1,I can't just leave Abby behind and...
