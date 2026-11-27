@@ -94564,8 +94564,8 @@ Repaying the favor is only natural."
 は、はい！,1,Y-yes!
 食べないの？,1,Aren't you going to eat?
 "私は、その……{playerName}さまがさきに
-お食べになるのを待っています。",1,"I, um...I'm waiting for {playerName}-sama
-to take the first bite."
+お食べになるのを待っています。",1,"I, um... I'm waiting for you
+to take the first bite, {playerName}."
 僕も、待ってたんだけどな。|私も、待ってたんだけどな。,1,"I was waiting too, you know.|I was waiting too, you know."
 じゃあ、おさきに――はむっ。,1,Then I'll go first—*munch*.
 あっ……！,1,Ah...!
@@ -94582,7 +94582,7 @@ It's the tastiest dish you've ever made, Shal."
 きっと、そういうことなんだと思う。",1,"You made it picturing the happy face of the person who'd eat it.
 I'm sure that's what it comes down to."
 "い、いえ……その、なんでもありません！
-はやく食べましょう。温かいうちに……",1,"N-no...um, it's nothing!
+はやく食べましょう。温かいうちに……",1,"N-no... um, it's nothing!
 Let's eat quickly. While it's still warm..."
 おくすり……にがいよう……,1,The medicine... it's bitter...
 ピカピカの石……どこ？,1,Shiny stone...where?
