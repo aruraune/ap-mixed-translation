@@ -89621,8 +89621,8 @@ The farm's been rather noisy lately, so I have to keep on top of things."
 ……クロディーメが、増えた？,1,...Did the number of Clodime increase?
 ああ、ごめんなさい、あたしったら独り言を……ちゃんと説明するわね。,1,"Oh, sorry, I was just talking to myself... Let me explain properly."
 "あたし、娘のフィミーと湖のほとりまで散歩に行くの。
-もちろん、うちのクロディーメたちも連れてね。",1,"I'm going for a walk to the lakeside with my daughter, Fimi.
-Of course, I'm bringing our Clodime too."
+もちろん、うちのクロディーメたちも連れてね。",1,"I take walks to the lakeside with my daughter, Fimi.
+Along with our Clodime, of course."
 でも最近、散歩から帰ってくると、クロディーメが必ず一匹増えているのよ。,1,"But lately, whenever we come back from a walk, there's always one more Clodime."
 それだけじゃないわ。夜になると、農場から変な物音も聞こえてくるの。,1,"And that's not all. At night, I hear strange noises coming from the farm."
 "でもあたしが見に行くと、なにもなかったかのように静かになっていて……
@@ -89643,7 +89643,7 @@ There are 32 of them right now!"
 それじゃ、クロディーメたちを連れてお散歩に行ってらっしゃい。",1,"Good girl, well done.
 Now then, off you go and take the Clodime for a walk."
 クロディーメの群れを連れて、フィミーは散歩へ行った……,1,Fimi went off for a walk with the flock of Clodime...
-32匹……この数で合ってるの？,1,32...Is that the right number?
+32匹……この数で合ってるの？,1,32... Is that the right number?
 ええ。うちで飼っているクロディーメは32匹よ。,1,Yes. We keep 32 Clodime here.
 でも、散歩から帰ってきたら、クロディーメは33匹になっているの……,1,"But when we return from our walk, the number of Clodime becomes 33..."
 "もし仮に、だれかのクロディーメが迷い込んでいるだけならいいんだけど、
@@ -89665,7 +89665,7 @@ And I thought I knew Clodime well..."
 so we might be able to use that to tell them apart."
 そっか！えっと、メーフィは、お肉が好きだって本に書いてあったよ！,1,"Oh, right! Let's see, it says in the book that Mefy loves meat!"
 "なるほど……それじゃ、獣肉でメーフィをおびき出しましょう――
-本当にそれがメーフィなら、だけど。",1,"I see...Then let's lure Mefy out with some beast meat――
+本当にそれがメーフィなら、だけど。",1,"I see... Then let's lure Mefy out with some beast meat――
 if it really is Mefy, that is."
 本当にメーフィだったのね！,1,So it really was Mefy!
 星臨者さん、はやくあの子を連れ出しましょ！,1,"Starborn, let's get it out of there, quick!"
@@ -89698,15 +89698,15 @@ could you check whether Mefy is hiding near the ranch?"
 クロディーメがメーフィと仲良くできるだなんて……",1,"I never imagined...
 that Clodime could get along with a Mefy..."
 "もしかしたら、本に書かれていることだって、
-すこしは見直したほうがいいのかもしれないわね。",1,"Maybe I should reconsider what's written in the books, just a little.
-"
+すこしは見直したほうがいいのかもしれないわね。",1,"Maybe I should reconsider what's written in the books,
+just a little."
 目のまえにいるのはメテオールだ。鷹の連峰で見かけるとはめずらしい。,1,What's in front of me is Staray. It's rare to see it in the hawk mountain range.
 もしかしてなにか焦っている……？,1,Is it anxious about something...?
 ヨォ！ヨォヨォ！,1,Yo! Yo yo!
 もしかして……「ついてこい」って言ってるのかな？,1,"Could it be... it's telling me to ""follow it""?"
 わかった、道案内を頼む！|わかった、道案内をお願い！,1,"Got it, lead the way!|Got it, please lead the way!"
 ヨォォ～！,1,Yooo~!
-星……臨、者……？きて……くれて……あり……がと……,1,Star...ga...zer...? You came... for me... thank... you...
+星……臨、者……？きて……くれて……あり……がと……,1,Star...born...? You came... for me... thank... you...
 み……み、ず……,1,"Wa... wa, ter..."
 水を飲む？,1,Want some water?
 水をかけようか？,1,Should I splash some water on you?
@@ -89748,7 +89748,7 @@ I happened to save it once before, and that's when I made up my mind."
 だけど、こいつの毒だけは、どうしてもダメだった。",1,"There were problems living together, but we got past all of them.
 But his poison is the one thing I just couldn't overcome."
 "キリのおじさんは、フライリーのころから育てないと、
-毒を完全にさけるのは難しいって言ってた。",1,"Uncle Kiri said if you don't raise them from when they're a Flyly,
+毒を完全にさけるのは難しいって言ってた。",1,"Old man Kiri said if you don't raise them from when they're a Flyly,
 it's difficult to completely avoid the poison."
 ……なあ、星臨者さん、俺たちを助けてくれないか？,1,"...Hey, Starborn, would you help us out?"
 もちろん。僕はメテオールの専門家だからね！|もちろん。私はメテオールの専門家だからね！,1,Of course. I'm an expert on Staray! | Of course. I'm an expert on Staray!
@@ -89821,13 +89821,13 @@ When I passed through Kalamana during my hunt, it sounded like ""Ri, O""..."
 "あん、なんだって？俺はなんも聞こえなかったぞ。
 それよりも、この鉱石、回収していこうぜ。",1,"Huh, what was that? I didn't hear anything.
 Anyway, let's collect this ore."
-こいつは……世にもめずらしい宝石だ！ロックのやつら、きっと羨ましがるぞ……！,1,This is... an incredibly rare gem! The Rock tribe is going to be so jealous...!
+こいつは……世にもめずらしい宝石だ！ロックのやつら、きっと羨ましがるぞ……！,1,This is... an incredibly rare gem! Rock and his lot are gonna be so jealous...!
 わははは、今日はツイてるぜ！,1,"Wahahaha, today's my lucky day!"
 "そう考えるとよ、あの変な音ってのもソザンカさまのささやきだったのかもな。
 俺たちに、この宝石を見つけてほしかったんだ！きっとそうだ！",1,"Come to think of it, maybe that weird sound was Sozanka's whisper.
 She wanted us to find this gem! Yeah, that has to be it!"
 なんだか、嫌な予感がする……,1,I've got a bad feeling about this...
-う、うわぁぁっ！？ルビッツが湧いてきやがった！？,1,"U, uwaaaah!? Rubitz are swarming out!?"
+う、うわぁぁっ！？ルビッツが湧いてきやがった！？,1,Wh-whoaaa!? Rubitz are swarming out!?
 まずい！こっちに向かってきた！,1,This is bad! They're coming right at us!
 ど、どうなってんだ、こいつら？なんでいきなり俺たちを……,1,W-what's going on with these things? Why are they suddenly attacking us...
 いつもはおとなしくしてるはずなのに。,1,They're supposed to be docile.
@@ -89899,8 +89899,8 @@ I've prepared some warm tea. Oh, would you like a cup too, {playerName}?"
 あんたたち若者みたいに元気だったら……はあ……",1,"Even so, I've gotten quite old, haven't I...
 If only I were as energetic as you youngsters... *sigh*..."
 "ええ……このまえ、あるお店のまえを通りかかったとき、
-なにかの抽選会をやっていたの。景品はとてもかわいい人形だったわ。",1,"Yes...
-the other day, when I was passing by a shop, they were holding some kind of lottery. The prize was a very cute doll."
+なにかの抽選会をやっていたの。景品はとてもかわいい人形だったわ。",1,"Yes... the other day, when I was passing by a shop,
+they were holding some kind of lottery. The prize was a very cute doll."
 "でも、その後人形をどうしたのか覚えていなくてね……ほら、記憶力もだんだんと衰えてきててさ……
 まあ、手ぶらで帰ってきたんだから、当選しなかったんだろう……",1,"But I don't remember what happened with the doll afterward... My memory's been fading bit by bit, you see...
 Well, I came home empty-handed, so I suppose I didn't win..."
@@ -89965,7 +89965,7 @@ It almost looks like it's nodding..."
 ええ。なんといってもフリス最強のガイドですからね！,1,"Yes. After all, it's the strongest guide in Fleece!"
 この子は、ありとあらゆる香りと音を熟知しているんです……街の隅々まで……,1,This little one knows every scent and sound inside out... in every corner of town...
 モーキュンさえいれば、はじめてフリスに来た方でも行きたい場所へ行けるんです。,1,"With a Mokyun, even first-time visitors to Fleece can get wherever they want to go."
-すごいな！じゃあ早速出発しようか！|すごいね！じゃあ早速出発しよう！,1,That's amazing! Then let's get going right away!
+すごいな！じゃあ早速出発しようか！|すごいね！じゃあ早速出発しよう！,1,That's amazing! Then let's get going right away!|That's amazing! Then let's get going right away!
 ただいま、ソフィアさん。きみが探してた人形はこれかな？,1,"I'm back, Sophia. Is this the doll you were looking for?"
 "そうそう、この人形だよ！とてもかわいいだろう？
 それにしても、これをどこで見つけたんだい？",1,"Yes, yes, that's the doll! Isn't it adorable?
@@ -89999,7 +89999,7 @@ Thank you, Starborn!"
 外は危ないよ。,1,It's dangerous outside.
 どうしてこんなところに？,1,What are you doing in a place like this?
 "えっと、実は……ローザおば……ローザ先生から美術の課題が出まして。
-それが、キボのスケッチをするというもので……",1,"Um, actually... Aunt Ro... I mean, Miss Rosa gave us an art assignment.
+それが、キボのスケッチをするというもので……",1,"Um, actually... Aunt Ro... I mean, Ms. Rosa gave us an art assignment.
 We have to sketch a Kibo..."
 "ブルーシィグナが水面から出てくる様子が『美しい』と聞きまして、
 モデルにしようと思ったんです。",1,"I heard that the sight of a Blue Signa rising from the water is ""beautiful,""
@@ -90020,7 +90020,7 @@ If one's there, maybe I can see it coming out of the water—"
 "でも滝つぼのあたりは行ったことないですし……
 うーん……ローザ先生もあまり遠くには行かない方がいいって言ってましたし……",1,"But I've never been near the waterfall basin...
 Hmm... And Ms. Rosa told me not to go too far, either..."
-僕も一緒に行こう。それなら危険な目にあう心配もない。|私も一緒に行くよ。それなら危険な目にあう心配もないし。,1,"I'll go with you. That way, there's no need to worry about any danger."
+僕も一緒に行こう。それなら危険な目にあう心配もない。|私も一緒に行くよ。それなら危険な目にあう心配もないし。,1,"I'll go with you. That way, there's no need to worry about any danger.|I'll go with you. That way, there's no need to worry about any danger."
 "いいんですか、星臨者さま？ありがとうございます、なんて頼もしい……
 それではさっそく、向かいましょう！",1,"Are you sure, Starborn? Thank you, how reassuring...
 Then let's head there right away!"
@@ -90056,7 +90056,7 @@ I'm sorry, if only I hadn't been so selfish about wanting to find Blue Signa..."
 And the art assignment is due today... what should I do... *sigh*..."
 "やはり、モデルを変えるしかないですね……
 星臨者さま、ブルーダと一緒にモデルになってくれませんか？",1,"As I thought, I'll have to change the model...
-Starborn, wouldn't you and Bluda mind being my models?"
+Starborn, would you model for me, together with Bluda?"
 僕までキボ扱い！？|私までキボ扱い！？,1,I'm being treated like Kibo too!?|I'm being treated like Kibo too!?
 僕ってキボなの？|私ってキボなの？,1,Am I Kibo?|Am I Kibo?
 "違います、そういうわけでは……！
