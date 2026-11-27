@@ -3322,7 +3322,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 エネミーを追尾する小型ファイアボールを放ち、<color=#d25556>火属性ダメージ</color>を与える。,6,Launches a small homing Fireball that deals <color=#d25556>Fire DMG</color>.
 ピイ！,6,Chirp!
 シフォン！,6,Chiffon!
-竜人戦士,6,Dragonborn Warrior
+竜人戦士,6,Dragonkin Warrior
 やってみるよ。,6,I'll give it a try.
 そうか……,6,I see...
 "【実装対象外／【P3】新芽山谷_长支线_狼神传说 拆分迭代.xlsx】
@@ -6294,7 +6294,7 @@ If you encounter an opponent you absolutely can't win, you can drop the leaf's e
 "イエローダとイエローアルビは、ブルーダとブルーシィグナのように大きな違いがあるわけではなく、ただ大柄に成長しただけである。もちろん、より賢く、より力強くもなっている。
 ブルーシィグナの姿が優雅だからといって、イエローアルビにダイエットやシェイプアップをさせようとするのはまったくの無駄だ。イエローアルビの体は中身が詰まっており、彼らは自分にダイエットをさせようとするヤツを退屈な馬鹿だと思っている。",3,"Unlike Bluda and Blue Signa, there isn't much difference between Yellowda and Yellow Albi beyond size. Of course, Yellow Albi is smarter and stronger, too.
 Trying to put it on a diet or get it in shape just because Blue Signa looks elegant is a waste of time. Yellow Albi is solidly built and thinks anyone who tries to put it on a diet is a tedious fool."
-偽仙狐,3,False Immortal Fox
+偽仙狐,3,False Fairy Fox
 守衛,3,Guard
 そそっかしい赤蠍団のメンバー,3,Clumsy Red Scorpion Member
 "フリスに恵みの泉をもたらしたと伝えられる神秘的なキボ。
@@ -14310,13 +14310,13 @@ This time, it seems the Morphore has dragged in its friend Vespervamp to try to 
 シンフォーリアの案内で霧を抜け、イグドラシルの若木を育てる庭――エヴァーガーデンに辿りついた。,2,"Guided by Symphoria, they passed through the fog and reached the garden where Yggdrasil saplings are raised—the Garden of Evergreen."
 力を合わせた一行は、ついに不気味な竜人戦士を倒した……,2,"Working together, the party finally defeated the eerie Dragonkin warrior..."
 "巨像のまえに辿り着いた一行。星砂で記された竜人の文字が霧散すると同時に、一枚の竜鱗がそこからゆっくりと浮かび、星臨者のまえへと舞い降りた。
-星臨者がそれに触れた瞬間、巨竜と対話する不可思議な夢が突如として現れる――",2,"I reached the giant statue with the others. As the Dragonborn words written in Star Sand faded away, a single dragon scale lifted from them and drifted down in front of me.
+星臨者がそれに触れた瞬間、巨竜と対話する不可思議な夢が突如として現れる――",2,"I reached the giant statue with the others. As the Dragonkin words written in Star Sand faded away, a single dragon scale lifted from them and drifted down in front of me.
 The moment I touched it, I found myself speaking to a giant dragon in a strange dream—"
 "砂時計をひとつ起動させると、ルミィはみんなに、残りのエネルギーストーンを探すよう急かした。
 3つの砂時計すべてを起動できれば、扉を開くことができるかもしれない。",2,"After I activated one hourglass, Lumi hurried us along to find the remaining energy stones.
 If we got all three hourglasses working, we might be able to open the door."
-この研究報告には、竜人が翼形族のキボを利用してスパイトホーンを製作した際の手順が記されていた。禁忌に触れるその実験内容は、一行の背筋を凍りつかせた。,2,In the research report I read how the Dragonborn had used Feather Family Kibo to create Spithorn. The forbidden experiments it described sent a shiver down my spine.
-息絶えた竜人の兵士の遺体から、奇妙な石板が見つかった。特殊な形状は、一階にある石台の窪みと似ている。一行は、あとでそれを試してみることにした。,2,I found a strange stone tablet on the body of a Dragonborn soldier. Its shape looked like the recess in the pedestal on the first floor. We decided to try it later.
+この研究報告には、竜人が翼形族のキボを利用してスパイトホーンを製作した際の手順が記されていた。禁忌に触れるその実験内容は、一行の背筋を凍りつかせた。,2,In the research report I read how the Dragonkin had used Feather Family Kibo to create Spithorn. The forbidden experiments it described sent a shiver down my spine.
+息絶えた竜人の兵士の遺体から、奇妙な石板が見つかった。特殊な形状は、一階にある石台の窪みと似ている。一行は、あとでそれを試してみることにした。,2,I found a strange stone tablet on the body of a Dragonkin soldier. Its shape looked like the recess in the pedestal on the first floor. We decided to try it later.
 その少女は宙吊りの棺のなかに身を隠していた。星臨者は、彼女が以前村で噂に聞いた蘭香子ではないかと考えた。しかし蘭香子は、やってきた一行を宝を狙う者たちだと誤解し、追い払おうと全力で攻撃を仕掛けてくるのだった。,2,"The girl was hiding inside a coffin hanging in midair. The Starborn wondered whether she might be Lan Xiangzi, whom they'd heard rumors of in the village. But Lan Xiangzi mistook the party for treasure hunters and attacked with all her might to drive them off."
 蘭香子との誤解が解け、一行は彼女たちが代々守ってきた秘宝を見ようとした。しかしそのとき、寒悠悠が秘宝を奪って一目散に逃げ出した。さらに一行を足止めしようと、出口まで爆破していった。仕方なく、一行は蘭香子のもとへ戻って外へ出る方法を相談するのだった。,2,"With the misunderstanding with Lan Xiangzi cleared up, the party set out to see the secret treasure her people had guarded for generations. But just then, Han Youyou snatched the treasure and bolted. To stall the party, she even blew up the exit on her way out. With no other choice, the party returned to Lan Xiangzi to discuss how to get out."
 港の点検を終え、コムギは飛空船に乗ってみないかと一行を誘った……,2,"After finishing the port inspection, Komugi invited the party to take a ride on an airship..."
@@ -17827,7 +17827,7 @@ What could have happened here...?"
 ここが……最深部か？,2,So this is... the deepest part?
 "見てください。あそこにいるのは……
 竜人ではないでしょうか？",2,"Look over there. That figure...
-Could it be a Dragonborn?"
+Could it be a Dragonkin?"
 "ここに住んでたやつか？
 万朔も経ってるし、さすがに生きてはいないだろうけど……",2,"Think it used to live here?
 It's been ten thousand cycles, so it can't still be alive..."
@@ -18075,7 +18075,7 @@ Your ""bargaining chip"" didn't work! Think of something else, quick!"
 あら、あなたは……,2,"Oh my, you are..."
 ふふっ、星臨者さま、この子はアビィですよ。,2,"Hehe, this is Abby, Starborn."
 フフン！その顔が見たかったのだ！,2,Heh! I wanted to see that look on your face!
-驚いたか！アビィは竜人なんだぞ！,2,Surprised? Abby's a Dragonborn!
+驚いたか！アビィは竜人なんだぞ！,2,Surprised? Abby's a Dragonkin!
 人型のアビィを見ると、はじめはみんな驚くのだ！,2,Everyone's surprised the first time they see Abby in human form!
 安全第一だよ。|安全第一だよ。,2,Safety first.|Safety first.
 いやああ！！,2,Noooo!!
@@ -19403,7 +19403,7 @@ Over time, Pammy Post expanded and earned everyone's trust. It still offers conv
 護衛,2,Guard
 道しるべ草,2,Guidegrass
 進化教団の祭壇,2,Evolutionary Order Altar
-謎めいた竜人の女,2,Mysterious Dragonborn Woman
+謎めいた竜人の女,2,Mysterious Dragonkin Woman
 採鉱場の警備員,2,Mine Guard
 怨念に満ちた赤蠍団,2,Vengeful Red Scorpion
 願いの池,2,Wishing Pool
@@ -44721,7 +44721,7 @@ and lay the foundations of Veka Shuraga.
 本日、導流室を巡回。
 巡回中、導流球の正常な稼働を確認。保管室のアーカイブ記録の点検完了。
 訪問者は3名。許可区域の同僚であるローサー、レイガー、ダラス。4人で、執政王シークリッドさまの出征による新たな領土の開拓と、敵への完全勝利を祝った！
-それにしても天上の蟻どもめ、竜の翼が天を覆うとき、まとめて捻り潰してやる！",1,"Dragonborn language:
+それにしても天上の蟻どもめ、竜の翼が天を覆うとき、まとめて捻り潰してやる！",1,"Dragonkin language:
 I made my rounds of the Flow Chamber today.
 I confirmed that the Flow Orb was working properly and finished checking the records in the storeroom.
 Three visitors came: Roser, Rager, and Dallas, my colleagues with clearance for this area. The four of us celebrated Regent Seaclid's conquest of new territory and the crushing victory over the enemy!
@@ -56498,7 +56498,7 @@ Stay on your guard!"
 狼の群れはもう逃げません――,1,The wolves are done running—
 はっ――この一撃で貴様らを殲滅してやる！,1,Hah—I'll wipe you all out with this one blow!
 "竜人の悲願……貴様らのような
-取るに足らない種族に理解できるものか！",1,"The dream of the Dragonborn...
+取るに足らない種族に理解できるものか！",1,"The dream of the Dragonkin...
 How could lesser races like yours ever understand it?!"
 故郷を守る！,1,We'll defend our home!
 "5朔前、私たちはあの凶神を殺すことができなかった……
@@ -65960,7 +65960,7 @@ I hope Abby is all right..."
 You mean the ruins from the Dragon King's era we passed on the way here."
 "内部はどうなっているのでしょう。
 竜人文明の建築に興味はありますが……",1,"I wonder what's inside.
-I'd love to see the architecture of the Dragonborn, but..."
+I'd love to see the architecture of the Dragonkin, but..."
 "今回の目的は、あくまで予言の<color=#fed196>ステラストーン</color>……
 遺跡探索はまたつぎの機会にしましょう。",1,"Our goal this time is strictly the <color=#fed196>Stella Stone</color> of the prophecy...
 Let's save exploring the ruins for another time."
@@ -72369,7 +72369,7 @@ I still can't see the top, even from here!"
 この細長い塔、谷のなかでも特に目を惹くな……",1,"It certainly stands out.
 A tower that tall and narrow is hard to miss in this valley..."
 "フフーン！なかには竜人のお宝が眠ってるかもしれないぞ！
-星臨者！はやく入る方法を探すのだ！",1,"Heh-heh! There might be Dragonborn treasure inside!
+星臨者！はやく入る方法を探すのだ！",1,"Heh-heh! There might be Dragonkin treasure inside!
 Come on, Starborn. Let's find a way in!"
 "この石の扉……
 なにかの装置で封じられているようです。",1,"This stone door...
@@ -72396,7 +72396,7 @@ Try turning the device to let the Star Sand pour into the keyhole!"
 Did you sense something?"
 いま、竜の吐息が……それに閉ざされた竜の眼が見えた。,1,"Just now, I felt a dragon's breath... and saw its eyes, closed."
 アタシたちは、なにも感じなかったよな？,1,"We didn't feel anything, did we?"
-まさか、この塔には生きた竜人がいるのか！？,1,Could there really be living Dragonborn in this tower?!
+まさか、この塔には生きた竜人がいるのか！？,1,Could there really be living Dragonkin in this tower?!
 なあ……ほんとに行くのか？,1,Hey... are we really going in?
 "ここはスーニヤに汚染されています……
 このまま放置するわけにはいきません。",1,"This place is contaminated with Sunya...
@@ -72445,9 +72445,9 @@ Does the Star Sand still have any power left?"
 "文献によると……
 竜王時代の竜人は星砂で時間を操って、すべてをあるべき姿に修復したらしい。
 とにかく、おもしろい物質なのだ！",1,"According to the old records...
-the Dragonborn of the Dragon King's era used Star Sand to manipulate time and restore things to their proper state.
+the Dragonkin of the Dragon King's era used Star Sand to manipulate time and restore things to their proper state.
 It's fascinating stuff!"
-でも、星砂は竜人が作った特別な装置に入れないと使えない……,1,But Star Sand only works inside a special device the Dragonborn made...
+でも、星砂は竜人が作った特別な装置に入れないと使えない……,1,But Star Sand only works inside a special device the Dragonkin made...
 "たしか砂時計みたいな形の……
 あ、あったぞ！あそこだ！",1,"I think it was shaped like an hourglass...
 Oh, there! I found it!"
@@ -72463,22 +72463,22 @@ Lumi-sama sees this kind of thing all the time!"
 Even the things that were broken have been restored."
 おお、そこにあるのはお宝か！？見てみるのだ！,1,"Ooh, is that treasure over there!? Let's take a look!"
 この装置のなかにあるのは……タマゴでしょうか？,1,Inside this device is... an egg?
-ん～竜人のタマゴじゃない。普通のキボのタマゴかも。,1,"Hmm, it's not a Dragonborn egg. Might be an ordinary Kibo egg."
-え？竜人ってタマゴから生まれるのか？,1,Huh? Dragonborn hatch from eggs?
-そうだぞ。竜王時代は遠い昔のことだけど、竜人はまだ存在してるのだ。,1,"They do. The Dragon King's era was ages ago, but the Dragonborn are still around!"
+ん～竜人のタマゴじゃない。普通のキボのタマゴかも。,1,"Hmm, it's not a Dragonkin egg. Might be an ordinary Kibo egg."
+え？竜人ってタマゴから生まれるのか？,1,Huh? Dragonkin hatch from eggs?
+そうだぞ。竜王時代は遠い昔のことだけど、竜人はまだ存在してるのだ。,1,"They do. The Dragon King's era was ages ago, but the Dragonkin are still around!"
 "数はすくないが、プロミリア大陸にはいまも竜人がいる。
-ちゃんと子孫を残してるのだ。",1,"There aren't many left, but Dragonborn still live on the continent of Promilia.
+ちゃんと子孫を残してるのだ。",1,"There aren't many left, but Dragonkin still live on the continent of Promilia.
 And they still have children!"
 ですが、このタマゴ……なんだかおかしいですね。,1,But this egg... something seems off about it.
 おい、見ろ！地面からなにか流れてきてるぞ！？,1,"Hey, look! Something's flowing out from the ground!?"
 "これは……スーニヤです！
 この装置に流れ込んでいるようですが……いったい？",1,"That's... Sunya!
 It seems to be flowing into the device... but why?"
-竜人がスーニヤを利用してる？,1,Were the Dragonborn using Sunya?
-竜人がスーニヤを浄化してる？,1,Were the Dragonborn purifying Sunya?
+竜人がスーニヤを利用してる？,1,Were the Dragonkin using Sunya?
+竜人がスーニヤを浄化してる？,1,Were the Dragonkin purifying Sunya?
 "いいえ……古の竜王時代の文献を見ても、
 竜人がスーニヤを利用していたという記録はありませんでした……",1,"No... even in ancient records from the Dragon King's era,
-there's no mention of Dragonborn using Sunya..."
+there's no mention of Dragonkin using Sunya..."
 "うーん、この谷のスーニヤの濃さは明らかに変なのだ……
 あの禁域も、いきなり凶獣が出現するのも、普通じゃない。",1,"Hmm, there's far more Sunya in this valley than there should be...
 That forbidden area and the sudden appearance of fiendbeasts aren't normal, either."
@@ -72490,17 +72490,17 @@ We might learn something if we follow it."
 「<ruby=進化……復讐……>Kuratak……nar……</ruby>」,1,"""<ruby=Evolution...Revenge...>Kuratak...nar...</ruby>"""
 "や……やったぞ！
 やたら強かったな……これが竜人の力なのか……？",1,"W-we got it!
-That thing was strong... Is that how powerful Dragonborn are...?"
+That thing was strong... Is that how powerful Dragonkin are...?"
 "わかりません……これほどの強敵ははじめてです。
 力も速さも桁違い……厄介ですね。",1,"I don't know... I've never faced an enemy like that before.
 Its strength and speed were on another level. This is troubling."
 "ヤツの体内のスーニヤの濃さ、明らかにおかしいぞ……
 あのスパイトホーンそっくりなのだ！",1,"There's something wrong with how much Sunya is in its body...
 It's just like Spithorn!"
-つまり、どちらも竜人がスーニヤで生み出した……？,1,Then... could the Dragonborn have made both of them using Sunya?
+つまり、どちらも竜人がスーニヤで生み出した……？,1,Then... could the Dragonkin have made both of them using Sunya?
 "わけがわからないのだ……
 竜人がスーニヤに手を出すなんて、おかしいぞ……",1,"It doesn't make sense...
-Why would the Dragonborn ever meddle with Sunya?"
+Why would the Dragonkin ever meddle with Sunya?"
 このあたりを調べれば、なにかわかるかもしれません。,1,We might find something if we look around here.
 "近くで見ると、ホントにでっかい武器だな。
 なんかゾクゾクしてくるぞ！",1,"That weapon's huge up close.
@@ -72509,7 +72509,7 @@ I'm getting chills just looking at it!"
 実際にこれで戦ってたわけじゃないよな……",1,"Is it really just part of a statue?
 Nobody actually fought with that thing, right...?"
 "この大きさじゃ、竜人でも振り回せないと思うぞ？
-塔のなかに置かれてるんだし、信仰や崇拝の象徴だったんじゃないか。",1,"At that size, I doubt even a Dragonborn could swing it.
+塔のなかに置かれてるんだし、信仰や崇拝の象徴だったんじゃないか。",1,"At that size, I doubt even a Dragonkin could swing it.
 Since it's here in the tower, it was probably a symbol of their faith."
 "まあ、こんな大きな武器を吊るしてるくらいだし、
 ここの竜人たちの戦闘狂ぶりはわかるのだ。",1,"Still, anyone who hangs up a weapon that huge
@@ -72599,7 +72599,7 @@ Are you hungry or something?"
 すっ、数千朔だと！？つまり竜王時代が終わったときからずっと？,1,Th-thousands of cycles?! You mean all the way back to the end of the Dragon King's era?
 "おいおい、また寝ぼけてるのか？
 竜人だって、そんなに長生きはできないのだ！",1,"Hey, are you still half asleep?
-Even Dragonborn can't live that long!"
+Even Dragonkin can't live that long!"
 "僕にもわからない……
 ただ、あの竜は自分のことをヴェカ・シュラーガの亡霊だって……|私にもわからない……
 ただ、あの竜は自分のことをヴェカ・シュラーガの亡霊だって……",1,"I don't know either...
@@ -72607,10 +72607,10 @@ The dragon just called itself the ghost of Veka Shuraga...|I don't know either..
 The dragon just called itself the ghost of Veka Shuraga..."
 "ヴェカ・シュラーガ……
 たしかに竜人らしい名前なのだ。",1,"Veka Shuraga...
-That does sound like a Dragonborn name."
+That does sound like a Dragonkin name."
 "だけど、そんなにすごい竜人がここに眠ってるなら、
 カルマだって無視できないほど強烈なはず……
-この大妖精が、なにも感じないなんてありえないのだ。",1,"But if a Dragonborn that powerful were sleeping here,
+この大妖精が、なにも感じないなんてありえないのだ。",1,"But if a Dragonkin that powerful were sleeping here,
 its Karma would be too strong to miss...
 There's no way this great fairy wouldn't sense it."
 "あの竜は陵墓で眠ってると言ってた。
@@ -74014,26 +74014,26 @@ The flames of calamity roared through the gaps in that armor."
 まるで太古の災厄そのもののようだった。",1,"It was a terrible sight, like nothing that belonged in this world...
 As if an ancient calamity had taken shape before us."
 鱗、角、それに刃のような尾……？それって……,1,"Scales, horns, and a blade-like tail...? That sounds like..."
-ルダリスは竜人なのか？|ルダリスは竜人なの？,1,Is Rudalis a Dragonborn?|Is Rudalis a Dragonborn?
+ルダリスは竜人なのか？|ルダリスは竜人なの？,1,Is Rudalis a Dragonkin?|Is Rudalis a Dragonkin?
 ルダリスは悪魔なのか？|ルダリスは悪魔なの？,1,Is Rudalis a demon?|Is Rudalis a demon?
 "悪魔？なんだそれは。
 聞いたことのない種族なのだ……",1,"A demon? What's that?
 I've never heard of a people by that name..."
 "ハイガーデンの文献にもルダリスの記録がある。
 村長の話と合わせると、たしかに竜人に似た凶獣なのだ。",1,"There's a record of Rudalis in Highgarden, too.
-Going by that and what the Village Chief said, it does sound like a fiendbeast that resembles a Dragonborn."
+Going by that and what the Village Chief said, it does sound like a fiendbeast that resembles a Dragonkin."
 "ヤツは凶獣の軍勢を率いて、
 大陸中を暴れまわったが……
 最後はこの谷に戻ってきたらしい。",1,"It led an army of fiendbeasts
 and rampaged across the continent...
 But it seems to have come back to this valley in the end."
 なにかこの地にこだわる理由でもあったのか……？,1,Was there some reason it clung to this land...?
-……竜人か。,1,"...So, the Dragonborn."
+……竜人か。,1,"...So, the Dragonkin."
 {playerName}さま？どうかしたのですか？,1,{playerName}? Is something the matter?
 このまえ調べた天道の塔って遺跡のこと、覚えてる？,1,"Remember the ruins we explored the other day, the Tower of the Heavenly Path?"
 "ええ、あの遺跡にはスーニヤを利用する不気味な設備がたくさんありましたね。
 それに、スーニヤに侵蝕された竜人の戦士も……",1,"Yes. The ruins were full of eerie devices that used Sunya.
-And there was that Dragonborn warrior affected by Sunya erosion..."
+And there was that Dragonkin warrior affected by Sunya erosion..."
 あのおかしな夢のこともある……,1,Then there's that strange dream I had...
 巨竜の夢のことか？,1,You mean the dream of the giant dragon?
 "うん、あの竜は谷の『陵墓』に囚われてるって言ってた……
@@ -74042,7 +74042,7 @@ Could it have meant that temple outside the forbidden zone?"
 "そういえば、あの遺跡のまわりは、スーニヤの渦が薄かったですね……
 遺跡から放たれる強大な力が、外にまで影響しているようでした。",1,"Come to think of it, the Sunya vortex was thinner around those ruins...
 They seemed to give off a powerful energy that reached all the way outside."
-もしかしたらこの谷は、竜人と深い関わりがあるのかもしれません。,1,This valley may have deep ties to the Dragonborn.
+もしかしたらこの谷は、竜人と深い関わりがあるのかもしれません。,1,This valley may have deep ties to the Dragonkin.
 "ふむ……おぬしらが言っている巨大な遺跡というのは、
 『ティナトゥム』のことかのう？",1,"Hmm... These enormous ruins you speak of,
 could you mean ""Tinatum""?"
@@ -74062,7 +74062,7 @@ Feels like someone's watching me the whole time..."
 "若者よ、おぬしは『ティナトゥム』に
 太古の巨竜がいまも眠っていると考えておるのか……？",1,"Do you think, young one, that ""Tinatum""
 still holds a sleeping dragon from ancient times...?"
-わからないけど……あの竜にもう一度会ってみたいんだ。ルダリスが竜人なら、対抗策が見つかるかもしれない。|わからないけど……あの竜にもう一度会ってみたいの。ルダリスが竜人なら、対抗策が見つかるかもしれない。,1,"I don't know... but I'd like to meet that dragon again. If Rudalis is a Dragonborn, we might find a way to fight it.|I don't know... but I'd like to meet that dragon again. If Rudalis is a Dragonborn, we might find a way to fight it."
+わからないけど……あの竜にもう一度会ってみたいんだ。ルダリスが竜人なら、対抗策が見つかるかもしれない。|わからないけど……あの竜にもう一度会ってみたいの。ルダリスが竜人なら、対抗策が見つかるかもしれない。,1,"I don't know... but I'd like to meet that dragon again. If Rudalis is a Dragonkin, we might find a way to fight it.|I don't know... but I'd like to meet that dragon again. If Rudalis is a Dragonkin, we might find a way to fight it."
 "不思議なものじゃな……
 これほど長く生きたいまになって、この谷のことがわからなくなるとは。",1,"Strange, isn't it...
 I've lived this long, and now I find there's still so much I don't know about this valley."
@@ -75217,7 +75217,7 @@ The battle will begin soon. Get some rest while you can."
 この神託の城、ヴェカ・シュラーガの執政官――,1,"Consul of Veka Shuraga, this citadel of prophecy—"
 シークリッドだ。,1,I am Seaclid.
 それが、きみの本当の姿だったんだね。|それが、あなたの本当の姿だったんだね。,1,So this is your true form.|So this is your true form.
-竜人を見るのははじめてではあるまい？,1,Surely this is not the first Dragonborn you have seen?
+竜人を見るのははじめてではあるまい？,1,Surely this is not the first Dragonkin you have seen?
 見たことはあるけど、きみとはまったく雰囲気が違うから……|見たことはあるけど、あなたとはまったく雰囲気が違うから……,1,"I've seen Dragonborn before, but none of them felt quite like you...|I've seen Dragonborn before, but none of them felt quite like you..."
 "ふん。まあよい。
 貴様を呼んだのは、このような話をするためではない。",1,"Hmph. Very well.
@@ -75248,8 +75248,8 @@ The Karma that burst out of you when you touched the scale had piqued my interes
 I had hoped you would remind me what I felt when I faced that foe...
 It seems I gave you too much credit."
 去れ。スーニヤとカルマの造物どものくだらぬ諍いなどどうでもよい。,1,Begone. I've no interest in the petty squabbles of creatures wrought from Sunya and Karma.
-待って！その『ルダリス』がきみと同じ竜人だとしても？|待ってよ！その『ルダリス』があなたと同じ竜人だとしても？,1,"Wait! Even if ""Rudalis"" is a Dragonborn like you?|Wait! Even if ""Rudalis"" is a Dragonborn like you?"
-竜人だと……？,1,"A Dragonborn, you say...?"
+待って！その『ルダリス』がきみと同じ竜人だとしても？|待ってよ！その『ルダリス』があなたと同じ竜人だとしても？,1,"Wait! Even if ""Rudalis"" is a Dragonkin like you?|Wait! Even if ""Rudalis"" is a Dragonkin like you?"
+竜人だと……？,1,"A Dragonkin, you say...?"
 シャルル村とルダリスとの過去をシークリッドに話した。,1,I told Seaclid about what happened between Charlulu Village and Rudalis.
 "ルダリスか……嘆かわしい。
 かつての配下に、そのような不浄な名が与えられるとはな。",1,"Rudalis... How woeful.
@@ -75264,7 +75264,7 @@ In the ancient age that lies buried here."
 この谷はかつて、時の栄光に浴した高貴なる名を冠していた。,1,"This valley once bore a noble name, renowned in its age."
 神託の地――ヴェカ・シュラーガ。,1,"Land of the Oracle, Veka Shuraga."
 "ここはかつて、竜人文明が最も栄えた都市のひとつであった。
-きらめく星砂が至るところに流れ、栄光ある戦歌が鳴り止まず……",1,"This was once one of the most prosperous cities of the Dragonborn.
+きらめく星砂が至るところに流れ、栄光ある戦歌が鳴り止まず……",1,"This was once one of the most prosperous cities of the Dragonkin.
 Shimmering Star Sand flowed everywhere, and glorious songs of war never ceased..."
 英雄はこぞってこの地に集い、輝かしい時代におのが足跡を刻んだ。,1,Heroes flocked here and left their mark on that glorious age.
 "科学、魔法、詩歌、図絵……
@@ -75279,7 +75279,7 @@ seeking a way to break through the heavens."
 and meant to force everyone who challenged it to crawl on the ground."
 大地のしがらみを打ち砕くため、我らは神々と激しい戦を開始した……,1,"To break the shackles of the land, we initiated a fierce war against the gods..."
 "だが、竜人の強さをもってしても、
-彼奴らに勝つことは叶わなかった。",1,"But even with all the strength of the Dragonborn,
+彼奴らに勝つことは叶わなかった。",1,"But even with all the strength of the Dragonkin,
 we could not prevail against them."
 "王朝は転覆し、天変地異に見舞われた。
 天より下された罰が、我らを呑み込んだのだ。",1,"Our dynasty fell, and calamities shook heaven and earth.
@@ -75305,7 +75305,7 @@ He gave in to Sunya's temptation and let it swallow him..."
 かつて余の民であったことに変わりはない。",1,"He may have fallen to Sunya,
 but that does not change that he was one of my people."
 "それに、言ったはずだ――竜人の時代はもう過去のもの。
-余は現世の事象に干渉するつもりはない。",1,"And as I told you, the age of the Dragonborn has passed.
+余は現世の事象に干渉するつもりはない。",1,"And as I told you, the age of the Dragonkin has passed.
 I will not meddle in the affairs of the living."
 "でも……きみは本当に、それでいいの？
 戦い、守り抜こうとした故郷が、スーニヤに侵されて、死の荒野に変わり果てるのを、
@@ -75362,7 +75362,7 @@ You must agree to one condition."
 For now, see to it that you survive."
 "竜人の力は、貴様ら凡庸なる種族が対抗できるものではない。
 多少、力を貸したところで……かつて余の誇りであった戦士を
-やすやすと倒せると思うな。",1,"The power of the Dragonborn is beyond what you lesser peoples can match.
+やすやすと倒せると思うな。",1,"The power of the Dragonkin is beyond what you lesser peoples can match.
 Even with a little of my power, do not expect to bring down
 a warrior who was once my pride and joy so easily."
 {playerName}、貴様の力を示してみせよ。,1,"{playerName}, show me your power."
@@ -76136,7 +76136,7 @@ A hundred cycles have passed, but I remember your scent."
 古き殻に用はない！進化の道を進むのだ――,1,I've no use for this old shell! Onward to evolution—
 スーニヤこそ、この世を終極に導くもの！,1,Sunya alone will usher this world to its final end!
 くぅ……これがスーニヤの力。なんて恐ろしい……,1,Ngh... So this is the power of Sunya. It's terrifying...
-見たか！これが竜人と貴様らの差だ！,1,You see? That's the difference between Dragonborn and the likes of you!
+見たか！これが竜人と貴様らの差だ！,1,You see? That's the difference between Dragonkin and the likes of you!
 さあ、あの蟻どもを踏み潰せ！,1,"Now, crush those ants!"
 もはや……ここまでなのでしょうか……,1,Is this... as far as we can go...?
 また、同じ結末に……,1,It'll end the same way again...
@@ -76240,7 +76240,7 @@ Do not follow in the footsteps of ""Veka Shuraga."""
 我が君……？,1,My lord...?
 これが貴様の選択か？穢れに満ちたおのれの姿を見るがいい……,1,"Was this your choice? Look at what you've become, corrupted and defiled..."
 "竜人の誇りを捨てたさきに、勝利を得たとしても、
-そこにもはや誉れなどない。",1,"You may find victory by casting away the pride of the Dragonborn,
+そこにもはや誉れなどない。",1,"You may find victory by casting away the pride of the Dragonkin,
 but no honor lies at the end of that path."
 お許しを、我が君……御名を汚してしまいました……,1,"Forgive me, my lord... I've disgraced your name..."
 いいや、貴様は十分に尽くしてくれた。,1,"No, you have served me well enough."
@@ -76259,7 +76259,7 @@ How'd you hold off his flames?!"
 シークリッドの鱗が助けてくれたんだ。|シークリッドの鱗が助けてくれたの。,1,Seaclid's scale helped me.|Seaclid's scale helped me.
 "シークリッド……聞いたことがあるのだ。
 たしか竜人の……まさか、実在したのか？",1,"Seaclid... I've heard that name before.
-A Dragonborn, if I remember right... Wait, Seaclid was real?"
+A Dragonkin, if I remember right... Wait, Seaclid was real?"
 {playerName}さま、わたしたち……勝ったのですか？,1,{playerName}-sama... Did we win?
 うん、ルダリスはもういない。,1,"Yeah, Rudalis is gone now."
 そうですか……本当によかった……です。,1,I see... I'm truly glad...
@@ -77577,7 +77577,7 @@ It's Terara and Mitty!"
 上を見るのだ！すっごく大きな剣があるぞ！,1,Look up! There's a really huge sword!
 "すごいな。滝まである……
 竜人の感性ってなんか圧倒されちゃうな。",1,"Whoa. There's even a waterfall in here...
-The Dragonborn sure knew how to make an impression."
+The Dragonkin sure knew how to make an impression."
 あの石の輪の装置は……,1,That stone ring device is...
 もしかして、操作する方法がわかるの？,1,Do you maybe know how to operate it?
 もっと近づけば、わかるかもしれません。,1,"If we get closer, we might be able to figure it out."
@@ -77593,7 +77593,7 @@ Mitty and I fixed all sorts of things with it underground.
 It might work here too!"
 "文献にもそう書いてあったな……
 竜王時代の竜人は星砂で時を操って、すべてをあるべき姿に修復したらしい。",1,"That's what the old records said...
-The Dragonborn of the Dragon King's era used Star Sand to manipulate time and restore things to their proper state."
+The Dragonkin of the Dragon King's era used Star Sand to manipulate time and restore things to their proper state."
 "だけど、特定の条件下でしか効果を発揮しないはずなのだ。
 近くで手がかりを探してみよう。",1,"But it should only work under certain conditions.
 Let's look nearby for clues."
@@ -77604,7 +77604,7 @@ This recess must be for something that gives off waves of Karma."
 うーん、だけど、これを起動させてなにに使うのだ？,1,Hmm. But what would it do if we got it working?
 "竜人の壁画が彫られた部屋に足を踏み入れた途端、
 一行は中に閉じ込められてしまった。
-あらゆる方法を試したが、扉の仕掛けはびくともしない。",1,"The moment I stepped into a room with a Dragonborn mural,
+あらゆる方法を試したが、扉の仕掛けはびくともしない。",1,"The moment I stepped into a room with a Dragonkin mural,
 the door shut, trapping us inside.
 I tried everything, but the door mechanism wouldn't budge."
 扉を開くスイッチを探す,1,Search for a switch to open the door
@@ -77631,7 +77631,7 @@ Maybe it's just decoration?"
 「敗北の荊の道は、勝利を切り開くために……」,1,"""The thorny road of defeat clears the way for victory..."""
 「永劫の砂は影を成し、道ゆく者を助ける……」,1,"""Eternal sand takes the shape of a shadow and aids those who walk the road..."""
 "竜人は壁画を使って歴史を記録してるのだ。
-たぶん、競技場で試合してる場面を記録したものだろう。",1,"The Dragonborn recorded their history in murals.
+たぶん、競技場で試合してる場面を記録したものだろう。",1,"The Dragonkin recorded their history in murals.
 I'd guess this one shows a match in an arena."
 "ここにいるヤツら、みんな同じ姿をしてないか。服も武器も顔も……
 ひょっとして、同じヤツがなんども敵に挑んだ物語なのかも。",1,"Don't all these people look the same? Same clothes, same weapons, same faces...
@@ -77650,7 +77650,7 @@ was the key to activating the hourglasses around us."
 なるほど、これは『封生のルーン』と言うんですね。,1,"I see. This is called a ""Life-Sealing Rune."""
 "フフーン、ルミィさまの言ったとおりなのだ～
 竜人は封生のルーンを使って、いろんな装置にカルマを供給してたらしい。",1,"Heh! Just like Lumi-sama said.
-It seems the Dragonborn used Life-Sealing Runes to supply Karma to all sorts of devices."
+It seems the Dragonkin used Life-Sealing Runes to supply Karma to all sorts of devices."
 "この3つの大きな砂時計はたぶんカルマを供給するためのコアで、
 満ちるとカルマを送って、なにかを育てることができるのだ。",1,"These three giant hourglasses are probably cores that supply Karma.
 Once they're full, they can channel it into something to make it grow."
@@ -77679,7 +77679,7 @@ One underground was way smaller, and the other was way bigger..."
 噴泉で地下と地表をつなぐ通路の扉を開けられる！",1,"And the big one was about this huge.
 It could open the way from the underground cavern to the surface through a geyser!"
 "おーげさなのだ。数千朔も前の竜人が作った装置が、
-いまもそんな大きなエネルギーを放出できるわけないだろう。",1,"You're exaggerating. Something the Dragonborn made thousands of cycles ago
+いまもそんな大きなエネルギーを放出できるわけないだろう。",1,"You're exaggerating. Something the Dragonkin made thousands of cycles ago
 couldn't still put out that much energy."
 たぶん、キミたちがたまたま、地下水に流されただけなのだ。,1,You probably just happened to get washed along by the underground water.
 "違うって！この3つの砂時計を起動してみればわかる！
@@ -77696,7 +77696,7 @@ Then let's quit standing around and look for the other runes!"
 A Kibo from that family with ties to Sunya... That sounds familiar..."
 スパイトホーンだね。,1,Spithorn.
 "びっくりなのだ。誇り高い竜人がこんな実験をするなんて。
-頭がおかしくなっちゃったのか？",1,"I can't believe the proud Dragonborn would do experiments like this.
+頭がおかしくなっちゃったのか？",1,"I can't believe the proud Dragonkin would do experiments like this.
 Had they lost their minds?"
 "アタシたちが見たあの爪痕と羽根は、
 ぜんぶあのでっかい鳥のものだったってことか……？",1,"So all those claw marks and feathers we saw
@@ -77705,10 +77705,10 @@ came from that huge bird...?"
 ミィティの父親、それに翼人のヤツらが経験したことは、
 ぜんぶ竜人のせいだったってことだよな……？",1,"B-but if that's true,
 then everything Mitty's father and the Wingfolk went through
-was because of the Dragonborn...?"
+was because of the Dragonkin...?"
 "「キボがスーニヤに耐えうるならば」、
 「竜人も同様に、あるべき姿を取り戻すことができるはず」……",1,"""If Kibo can withstand Sunya,""
-""the Dragonborn should be able to regain their rightful form in the same way""..."
+""the Dragonkin should be able to regain their rightful form in the same way""..."
 "ここで行われていた実験の真の目的は、
 自分自身にスーニヤを使うこと？",1,"So the real goal of the experiments here
 was for the Dragonborn to use Sunya on themselves?"
@@ -77743,7 +77743,7 @@ ARRRRR――！！,1,ARRRRR――!!
 げーむ……かせっと？なんだそれ？,1,Game... cartridge? What's that?
 "なるほど……竜人のあいだで流行ってたカードゲームの類か。
 小さな石板にすることで、
-持ち運んでいつでも遊べるようにしたんだろう！",1,"I see... Some kind of card game the Dragonborn liked.
+持ち運んでいつでも遊べるようにしたんだろう！",1,"I see... Some kind of card game the Dragonkin liked.
 They must've made the pieces as little stone tablets
 so they could take them anywhere and play whenever they wanted!"
 そんなことも知ってるのか！？,1,You even know about that?!
@@ -77757,7 +77757,7 @@ it could be a key to some hidden treasure!"
 星臨者、あとではめてみよう！,1,"Starborn, let's try fitting it in later!"
 "一行は、巨大な彫像とよく似た形をした、ひどく損傷した長槍を発見した。
 その傍らの壁には、竜人語で「かつては勝利を誇り、いまは生き恥を晒す……」と、乱れた文字で刻まれていた。",1,"I found a badly damaged spear that looked just like the one on the giant statue.
-On the wall beside it, someone had scrawled in Dragonborn script, ""Once we took pride in victory. Now we live in disgrace..."""
+On the wall beside it, someone had scrawled in Dragonkin script, ""Once we took pride in victory. Now we live in disgrace..."""
 "この長槍、完全に壊れてるのだ……
 星臨者、これは拾っても使えそうにないぞ。",1,"This spear's had it...
 It's no use picking it up, Starborn."
@@ -77766,7 +77766,7 @@ It's no use picking it up, Starborn."
 It looks as though someone snapped it in two."
 "見るのだ！このあたりの壁、傷だらけだぞ。
 これも竜人語か？",1,"Look! The wall around here is covered in scratches.
-Is this Dragonborn writing, too?"
+Is this Dragonkin writing, too?"
 かつては勝利を誇り、いまは生き恥を晒す……,1,Once we took pride in victory. Now we live in disgrace...
 あれ？この武器、真ん中のあのでっかいのに似てないか？,1,Huh? Doesn't this weapon look like that big one in the middle?
 "あの像はこの長槍をモデルにして作られたのかもしれません。
@@ -91862,7 +91862,7 @@ That pink-eared lady from the other day turns out to be a Fairy Fox!"
 "お前、知ってるか？
 仙狐はみんなベーグルを小さくちぎって、スープにつけて食べるんだそうだ。
 体によくて、美容にも効果があるらしいな！",1,"Hey, did you know?
-Apparently all Immortal Foxes tear their bagels into small pieces and dip them in soup.
+Apparently all Fairy Foxes tear their bagels into small pieces and dip them in soup.
 Supposedly it's healthy and good for your looks!"
 "ねえねえ、聞いた？
 本物の仙狐はしっぽが12本もあるんだって。",1,"Hey, did you hear?
@@ -92195,7 +92195,7 @@ So it was who severed who cut everyone's bonds!"
 クウゥーークオォー！？,1,Yip—yowww?!
 もはや人の姿すら保てまい。まだ抗うつもりか？,1,You can no longer even maintain a human form. Do you still intend to resist?
 仙狐を目指す修行の道も、ここで終わりだ！,1,Your path of training toward becoming a Fairy Fox ends here!
-そうそう……仙狐と言えば……,1,Oh yes... speaking of Immortal Foxes...
+そうそう……仙狐と言えば……,1,Oh yes... speaking of Fairy Foxes...
 "仙狐の名で、フリスの多くの者を助けてくれたこと、
 感謝しようぞ……",1,"For helping so many in Fleece in the name of the Fairy Fox,
 you have my thanks..."
@@ -95472,7 +95472,7 @@ The sun sure is bright today!"
 ちょっと待った、小玉。,1,"Hold on, Xiaoyu."
 <quake>わあっ！</quake>,1,<quake>Waah!</quake>
 狐に変身した！？,1,She turned into a fox!?
-きょ、侠客さん？どうやってうちの変装を見破ったの？,1,K-Knight-Errant? How did you see through my disguise?
+きょ、侠客さん？どうやってうちの変装を見破ったの？,1,W-Wanderer? How did you see through my disguise?
 『侠客』って言いかけたから。,1,"Because you started to say ""Knight-errant."""
 しっぽが出てるよ。,1,Your tail is showing.
 "世間は広いんだから、『侠』がつく名前だってあるはずだよ。
@@ -99274,7 +99274,7 @@ You'll need something sturdier once you start facing tougher enemies."
 おお～！まさか森の奥に、こんなに大きな竜王時代の遺跡があるなんて！,1,"Wow! Who knew there were ruins from the Dragon King's era this big, deep in the forest?"
 あれも、竜王時代の遺跡なの？,1,Is that also a ruin from the Dragon King era?
 "うむ……竜人文明の遺跡は各地に遺されているけど……
-あれほどの規模のものは、そう多くない。",1,"Hmm... The Dragonborn left ruins all over the world...
+あれほどの規模のものは、そう多くない。",1,"Hmm... The Dragonkin left ruins all over the world...
 But very few are anywhere near that big."
 "この遺跡付近の渓谷には、スーニヤが大量に集まってるのだ……
 あまり近づかないほうがよさそうだぞ。",1,"There's a lot of Sunya collecting in the ravine by those ruins...
@@ -100618,7 +100618,7 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 透明な器のなかでは、常にみなぎる力がうねっており、歳月が流れてもなお、いささかも失われることはない。,1,"Power surges ceaselessly inside the clear vessel, undiminished by the passing years."
 創流の契り,1,Pact of the First Current
 天道の円環を起動するための石板。,1,A stone tablet used to activate the Ring of the Heavenly Path.
-竜人の古語で『弱小』を意味する銘文が刻まれている。だが、この世のすべての強者の道は、最初の一歩からはじまるのだ。,1,"An inscription in the old language of the Dragonborn reads ""weakling."" Yet the path of everyone strong in this world began with a first step."
+竜人の古語で『弱小』を意味する銘文が刻まれている。だが、この世のすべての強者の道は、最初の一歩からはじまるのだ。,1,"An inscription in the old language of the Dragonkin reads ""weakling."" Yet the path of everyone strong in this world began with a first step."
 ネビュリオンが星臨者に残した不思議な晶石。そこには専属の印が刻まれており、ふたりの約束を象徴している。,1,A mysterious crystal Nebulion left for the Starborn. A unique mark etched into it symbolizes the promise they made to each other.
 「星臨者さんのおかげで、美術の宿題が終わったよ。しかもローザ先生も高い点数をつけてくれたんだ！また新しくスケッチを描いたから、気に入ってくれるといいな」――ポリーの感謝の手紙より,1,"""Thanks to you, Starborn, I finished my art homework. Ms. Rosa even gave me a high grade! I made another sketch. I hope you like it!"" From Polly's thank-you letter"
 110311,1,110311
@@ -101198,7 +101198,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 リーフォは自分の過ちを認めた。リーフォと一緒にルビッツの巣の入り口を修理しよう。,1,Leafo admitted the mistake. Help Leafo fix the entrance to Rubitz's nest.
 翌日まで待つ。,1,Wait until the next day.
 キャベッコが巣に保管していたエイプルがなくなってしまったようだ。近くにはリーフォの毛も落ちていた。どうしてまた君なんだ、リーフォ！,1,"The Aple that Birdling kept in the nest had gone missing. There was Leafo fur nearby, too. Why is it always you, Leafo?!"
-リーフォはエイプルが好きではないと言った。自分の疑いを晴らすため、一緒にこの件を調査する気だ！,1,"Leafho said he doesn't even like Aples. To clear his name, he's going to help investigate!"
+リーフォはエイプルが好きではないと言った。自分の疑いを晴らすため、一緒にこの件を調査する気だ！,1,"Leafo said he doesn't even like Aples. To clear his name, he's going to help investigate!"
 足跡を調べて、何が起こったのか突き止める。,1,Check the tracks and find out what happened.
 巣のなかを調べて、奇妙な毛を発見した……,1,A search of the nest turned up some strange fur...
 フィンヴォルフに頼んで、いったいだれの毛なのか調べてもらおう。,1,Ask Finwolf to find out whose fur it is.
@@ -106232,7 +106232,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 第1章 塩湖水中,1,Ch. 1: Salt Lake Depths
 聖地の花園,1,Sacred Site Garden
 飛空船の艦橋,1,Airship Bridge
-竜人遺跡アートシーン,1,Dragonborn Ruins Art
+竜人遺跡アートシーン,1,Dragonkin Ruins Art
 氷湖アートシーン,1,Ice Lake Art Scene
 間章サンドボックス,1,Interlude Sandbox
 翼人の里,1,Wingfolk Village
@@ -106251,12 +106251,12 @@ AOIモデルルーム,1,AOI Model Room
 共通洞窟の正式シーン,1,Shared Cave - Standard
 フリスキボ道場メインシーン,1,Fleece Kibo Dojo
 フリスキボ道場（ファイトシーン）,1,Fleece Kibo Dojo - Fight
-竜人遺跡-ランダムボス01,1,Dragonborn Ruins - Random Boss 01
-竜人遺跡-ランダムボス02,1,Dragonborn Ruins - Random Boss 02
-竜人遺跡-ランダムボス03,1,Dragonborn Ruins - Random Boss 03
-竜人遺跡-ランダムボス04,1,Dragonborn Ruins - Random Boss 04
-竜人遺跡-ランダムボス05,1,Dragonborn Ruins - Random Boss 05
-竜人遺跡-ランダムボス06,1,Dragonborn Ruins - Random Boss 06
+竜人遺跡-ランダムボス01,1,Dragonkin Ruins - Random Boss 01
+竜人遺跡-ランダムボス02,1,Dragonkin Ruins - Random Boss 02
+竜人遺跡-ランダムボス03,1,Dragonkin Ruins - Random Boss 03
+竜人遺跡-ランダムボス04,1,Dragonkin Ruins - Random Boss 04
+竜人遺跡-ランダムボス05,1,Dragonkin Ruins - Random Boss 05
+竜人遺跡-ランダムボス06,1,Dragonkin Ruins - Random Boss 06
 チュートリアル - ペイペイSSR1,1,Tutorial - Peipei SSR1
 寮‐メーツァ‐夜,1,Metsa Dorm - Night
 寮‐フリス共通‐夜,1,Fleece Dorm - Night
@@ -115700,7 +115700,7 @@ Well, Terara, who sneaks into the Wingfolk village, might be an exception."
 I'll try joining too!|
 That's a name that really makes you want to join.
 I'll try joining too!"
-塗山の一族？ふん、仙狐と自称する妖の集まりに過ぎん！,1,"The Tushan Clan? Hmph, nothing but a gathering of demons who call themselves Immortal Foxes!"
+塗山の一族？ふん、仙狐と自称する妖の集まりに過ぎん！,1,"The Tushan Clan? Hmph, nothing but a gathering of demons who call themselves Fairy Foxes!"
 貴様ーー覚えておけ！！,1,Youーーjust you remember this!!
 "天地万物は生まれながらに自由なのだ。
 妾は衆生のために『縁』という束縛を解いてーーな、なに！？",1,"All things in heaven and earth are born free.
