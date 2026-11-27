@@ -15,7 +15,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 キボファイト,319,Kibo Fight,0.99,,2,0.0,Kibo Duel,user pick (matches map datamine kibo_duel)
 シンフォーリア,319,Symphoria,0.89,Symphoria,57,0.67,Symphoria,theirs (reviewed/official)
 メーツァ,307,Meza,0.85,Metsa,61,0.62,Metsa,theirs (reviewed/official)
-ウル,291,Uru,0.76,Uru,42,0.88,Uru,theirs (reviewed/official)
+ウル,291,Uru,0.76,Uru,42,0.88,Ur,official (KiboTL glossary source; user pick 2026-11-27)
 獣人,235,,0.0,Furrians,45,0.67,Furrian,user pick (official per their notes)
 クエスト,222,Quest,0.72,,2,0.0,Quest,make ours consistent
 メイプル,215,Maple,0.85,,1,0.0,Maple,standalone (English-word name)
@@ -62,7 +62,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 シロロ,98,Shiroro,0.95,,1,0.0,Shiroro,keep (ours consistent)
 辰王朝,97,Chen Dynasty,0.82,Dynasty,3,1.0,Chen Dynasty,make ours consistent
 リーフォ,97,Leefo,0.74,,1,0.0,Leafo,torikushiii 1.7 reviewed (user pick 2026-11-27)
-モルフォーレ,95,Morphore,0.78,Morphore,6,0.83,Morphore,theirs (reviewed/official)
+モルフォーレ,95,Morphore,0.78,Morphore,6,0.83,Phantomfly,official (KiboTL glossary source; user pick 2026-11-27)
 フログーレ,95,Flogure,0.74,,0,0.0,Frogure,Lani + torikushiii agree
 ゲージ,91,Stance Gauge,0.92,,0,0.0,Gauge,keep (ours consistent)
 アニス,89,Anis,0.8,,0,0.0,Anais,official site (playpark SEA)
@@ -80,7 +80,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ラル,75,Ral,0.92,Ral,8,0.75,Ral,theirs (reviewed/official)
 モーキュン,74,Mokyun,0.68,,0,0.0,Mokyun,make ours consistent
 フィンヴォルフ,74,Finnwolf,0.61,Finwolves,14,0.57,Finwolf,theirs (reviewed lines)
-ティティ,74,Titi,0.89,Titi's Special,5,0.8,Titi,keep (ours consistent)
+ティティ,74,Titi,0.89,Titi's Special,5,0.8,Tiffy,official (KiboTL glossary source; user pick 2026-11-27)
 ルビッツ,73,Rubitz,0.59,,0,0.0,Rubitz,torikushiii 1.6.6 (reviewed name)
 フラミー,72,Flamy,0.5,Flammy,7,0.86,Flammy,theirs (reviewed/official)
 プレイヤー,72,Player,0.46,,0,0.0,Player,make ours consistent
@@ -140,7 +140,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 カメレウス,46,Chameleus,0.33,,0,0.0,Chameleus,make ours consistent
 ハーチャ,46,Hacha's,0.46,,0,0.0,Harcha,Lani + torikushiii agree
 アヴィーナ,45,Aveena,0.87,,0,0.0,Avina,torikushiii 1.6.7 (reviewed name)
-ブルル,45,Bururu's,0.47,,2,0.0,Bururu,make ours consistent
+ブルル,45,Bururu's,0.47,,2,0.0,Bunbun,official (KiboTL glossary source; user pick 2026-11-27)
 ギガンシャウラ,45,Giganshaura,0.69,,0,0.0,Giganshaula,torikushiii 1.6.6 (reviewed name)
 ハイディ,45,Heidi's,0.56,,0,0.0,Heidi,make ours consistent
 エヴァーガーデン,44,Evergarden,0.98,Garden of Evergreen,12,1.0,Garden of Evergreen,theirs (reviewed/official)
@@ -653,3 +653,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 リィフ,,,,,,,Lief,torikushiii 1.6.8 (reviewed name)
 試験,,,,,,,Trial,user pick 2026-11-26 (fox-spirit trial; was exam/test)
 図鑑,,,,,,,Codex,user/tori 1.6.9 2026-11-26 (was Compendium)
+桃海月,,,,,,,Jellypeach,official (KiboTL glossary source; user pick 2026-11-27)
+御霊,,,,,,,Elder Spirits,official (KiboTL glossary source; user pick 2026-11-27)
+成熟期,,,,,,,Mature Form,official (KiboTL glossary source; user pick 2026-11-27)
+大妖精,,,,,,,Great Fairy,official (KiboTL glossary source; user pick 2026-11-27)
