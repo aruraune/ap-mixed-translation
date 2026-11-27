@@ -3038,7 +3038,7 @@ Used to enhance gear."
 ワァワァ～,7,Waa waa~
 モーキュン！,7,Mokyun!
 実は……,7,Actually...
-『エイプルパイ』,7,"""Apple Pie"""
+『エイプルパイ』,7,"""Aple Pie"""
 謎の来訪者,7,Mysterious Visitor
 星臨者……,7,Starborn...
 アサム,7,Asamu
@@ -15714,11 +15714,11 @@ to craft a fragrance worthy of you."
 あまりなじめてないかも。,2,I might not be quite used to it yet.
 "それは結構。ちょうどいい時期に来てくれた。
 存分に金麦穂カーニバルを楽しむといい。",2,"Splendid. You've come at just the right time.
-Enjoy the Golden Wheat Ear Carnival to your heart's content."
+Enjoy the Golden Wheat Carnival to your heart's content."
 私はスペシャルオークションの準備があるから、同行できないが。,2,"I have preparations to make for the special auction, so I cannot accompany you."
 "そうか、いまはまさに金麦穂カーニバルの最中だからな。
 いささか賑やかすぎるのかもしれない。",2,"I see.
-The Golden Wheat Ear Carnival is in full swing right now, so perhaps it is a little too lively."
+The Golden Wheat Carnival is in full swing right now, so perhaps it is a little too lively."
 貴方のいた土地は、もっと静かで穏やかな場所だったのだろうが。,2,"I imagine the land you came from was a much quieter, more peaceful place."
 "ここの空気に慣れてしまえば、
 きっとこの賑わいも楽しめるようになるはずだ。",2,"Once you've grown used to the air here,
@@ -57027,7 +57027,7 @@ It seems I overestimated my own stamina..."
 ありがとう、お若い方。無理はできないね……,1,"Thank you, young one. I really shouldn't overexert myself..."
 家はどこ？一緒に持っていくよ。,1,Where's your home? I'll carry them there with you.
 すぐそこよ。本当にありがとうね。,1,"It's just right there. Thank you so much, truly."
-あの……あなたはローザおばあさんの昔の生徒ですか？,1,Um... are you one of Grandma Rosa’s former students?
+あの……あなたはローザおばあさんの昔の生徒ですか？,1,Um... are you one of Granny Rosa’s former students?
 "え？ううん。僕は{playerName}。
 おばあさんをちょっと手伝っただけだよ。|え？ううん。私は{playerName}。
 おばあさんをちょっと手伝っただけだよ。",1,"Huh? No. I'm {playerName}.
@@ -57035,12 +57035,12 @@ I just helped the old lady a little.|Huh? No. I'm {playerName}.
 I just helped the old lady a little."
 あれ……また間違えてしまいました……,1,Oh... I made a mistake again...
 "すみません……ローザおばあさんと一緒に帰ってきたので、
-てっきり昔の生徒かと……",1,"I'm sorry... Since you came back together with Grandma Rosa,
+てっきり昔の生徒かと……",1,"I'm sorry... Since you came back together with Granny Rosa,
 I just assumed you were a former student..."
 生徒を探したいなら、どうして直接おばあさんに聞かないの？,1,"If you want to find her students, why don't you just ask her directly?"
 "ええと……実は、わたしも
 ローザおばあさんの生徒のひとりなんです。名前はポリー。",1,"Well... actually, I'm one of
-Grandma Rosa's students too. My name is Polly."
+Granny Rosa's students too. My name is Polly."
 "今日はおばあさんの誕生日なので、サプライズを用意したくて。
 昔の生徒たちに来てもらって、おばあさんに会ってもらおうと思っているんです。",1,"Today is Granny's birthday, so I wanted to prepare a surprise.
 I'm hoping to have her former students come and see her."
@@ -57139,12 +57139,12 @@ would you like to come to my birthday party, too?"
 "よかった！こんなにたくさん手伝ってくれて、
 ローザおばあさんのことも助けてくれましたし。
 きっとおばあさんも、あなたに会えたら喜びます！",1,"I’m so glad! You’ve helped with so much,
-and you even helped Grandma Rosa out.
+and you even helped Granny Rosa out.
 I’m sure Grandma will be happy to see you, too!"
 "いえいえ！こんなにたくさん手伝ってくれて、
 ローザおばあさんのことも助けてくれましたし。
 きっとおばあさんも、あなたに会えたら喜びます！",1,"Not at all! You’ve helped with so much,
-and you even helped Grandma Rosa out.
+and you even helped Granny Rosa out.
 I’m sure Grandma will be happy to see you, too!"
 ごちそうを取っておきますから！,1,I’ll save some food for you!
 "{playerName}さん、来てくれてうれしいです！
@@ -57339,7 +57339,7 @@ it looks like I'll need to ask the people around here too...)"
 書店のほうで、なにか物音を聞かなかった、って？,1,"Did I hear any noise from the bookstore, you ask?"
 "うーん、残念だけど、なにも見てないわ。
 金麦穂カーニバルの花束を準備するために、ロスクたちの店じまいよりはやく帰ったから。",1,"Hmm, sorry, but I didn't see anything.
-I went home earlier than Rosk and the others closed up, to prepare the bouquets for the Golden Wheat Ear Carnival."
+I went home earlier than Rosk and the others closed up, to prepare the bouquets for the Golden Wheat Carnival."
 "フランシスコのところに行ってみたら？
 最近は毛布の在庫整理で忙しくて、かなり遅くまでいるから。",1,"Why don't you go see Francisco?
 He's been busy sorting the blanket inventory lately, so he stays until quite late."
@@ -62977,7 +62977,7 @@ Our first destination is Fleece Central Plaza.
 It's the busiest place in Fleece, so it's also where trouble is most likely to happen."
 広場のほうは賑わってるみたいなのだ。,1,The plaza seems to be bustling.
 "金麦穂カーニバルも間近ですから。
-気を引き締めて、巡回しましょう。",1,"The Golden Wheat Ear Carnival is just around the corner, after all.
+気を引き締めて、巡回しましょう。",1,"The Golden Wheat Carnival is just around the corner, after all.
 Let's stay alert as we patrol."
 "ご安心を。金麦穂カーニバル期間中はセキュリティチェックを徹底しています。
 搭乗券は一名につき一枚。密入国なんて絶対にさせません！",1,"Rest assured. We enforce thorough security checks during the Golden Wheat Carnival.
@@ -90181,7 +90181,7 @@ Is that why they were able to emerge so confidently and gracefully...?"
 {playerName}さま？これは、ちょうどいいところにいらっしゃいました……！,1,{playerName}? You've come at just the right time...!
 "実はこのトランゴの具合が悪そうで……
 きっとあの行商が、食べてはいけないものを与えたからだと思うんです！",1,"Actually, this Trango looks unwell...
-I'm sure it's because that Merchant fed it something it shouldn't eat!"
+I'm sure it's because that merchant fed it something it shouldn't eat!"
 "トランゴは魚や野菜、それから果物を食べますが、
 生乳を飲むなんて聞いたことがありません！",1,"Trango eats fish, vegetables, and fruit, but
 I've never heard of one drinking raw milk!"
@@ -90217,8 +90217,8 @@ If you hadn't been here, I think I'd still have it all wrong..."
 通りかかったのは偶然じゃなくてね……,1,It wasn't by chance that I passed by...
 実はポリーを探しに来たんだよ。,1,"Actually, I came looking for Polly."
 "ローザさんから、ポリーを探してほしいと頼まれてね。
-もう何日もポリーを見てないって、とても心配していたよ。",1,"Rosa asked me to look for Polly.%
-They haven't seen Polly for days and are very worried."
+もう何日もポリーを見てないって、とても心配していたよ。",1,"Rosa asked me to look for you, Polly.
+She hasn't seen you for days and is very worried."
 "あっ、たしかに！言われてみれば、
 もう5日もローザおばあさんのところに行ってませんでした……",1,"Oh, that's right!
 Now that you mention it, I haven't been to Granny Rosa's for five days already..."
@@ -90239,7 +90239,7 @@ And what matters to both is the transport of goods."
 この都市国家の象徴のひとつと言っても過言ではありません。",1,"That's why Trango can be seen everywhere in Fleece.
 You could even say it's one of the symbols of this city-state."
 "しかし、金麦穂カーニバルが近づくにつれ、とても気になることがあり、調査をはじめました。
-街にいるトランゴたちが、適切な生活環境を与えられていないのではないかと……",1,"But as the Golden Wheat Ear Carnival draws near, something has been troubling me a great deal, so I began my research.
+街にいるトランゴたちが、適切な生活環境を与えられていないのではないかと……",1,"But as the Golden Wheat Carnival draws near, something has been troubling me a great deal, so I began my research.
 I worry the Trango in the city aren't being given proper living conditions..."
 "つまり、カーニバルが近づいたから、
 過度な労働が強いられている……そういうこと？",1,"So, because the Carnival is coming up,
@@ -90260,7 +90260,7 @@ The sooner the research is done, the sooner we can go see Granny Rosa too."
 あ、あのトランゴ……とてもかわいそうなんだ……,1,Th-That Trango... It's so pitiful...
 とても疲れているように見えますが……なにか知っていますか？,1,It looks very tired... do you know anything about it?
 "もうすぐ金麦穂カーニバルだから、
-きっといつもよりたくさん働かされてるんだよ……",1,"The Golden Wheat Ear Carnival is coming soon,
+きっといつもよりたくさん働かされてるんだよ……",1,"The Golden Wheat Carnival is coming soon,
 so I bet it's being worked a lot harder than usual..."
 昨日、僕が寝ようとしたときもずっと荷物を運んでいたんだ……,1,"Yesterday, even when I was going to bed, it was still hauling cargo..."
 あの子、休む間もなくずっと働いているのですか……？,1,Is that child working non-stop without any time to rest...?
@@ -90268,9 +90268,9 @@ so I bet it's being worked a lot harder than usual..."
 ここ2日間は、荷物をずっと運んでいるよ……",1,"Probably... I can't say for sure since I'm not watching all the time...
 But for the past two days, it's been carrying luggage the whole time..."
 "あ、あの怖い行商が帰ってきた……
-お姉さん、いま僕が話したことはあのひとに言わないでね！",1,"Ah, that scary Merchant is back...
+お姉さん、いま僕が話したことはあのひとに言わないでね！",1,"Ah, that scary merchant is back...
 Miss, please don't tell that person what I just said!"
-トランゴ、本当にかわいそうです……あの行商と話をしないといけませんね。,1,Those poor Trango... I really must talk to that Merchant.
+トランゴ、本当にかわいそうです……あの行商と話をしないといけませんね。,1,Those poor Trango... I really must talk to that merchant.
 "ポリー、落ち着いて。もうすこし調べてから動こうよ。
 さっきの少年も「とても怖いひとだ」って言っていたしね。",1,"Polly, calm down. Let's look into it a bit more before we act.
 That boy just now said he's ""a very scary man"", after all."
@@ -90319,11 +90319,11 @@ Trango are born to work. It's perfectly normal."
 お前らは見せしめだ！俺にケチをつけようとする連中への、な。,1,I'll make an example of you! For anyone else who tries to find fault with me.
 ついに夜が訪れた……,1,Night has finally come...
 ギュップ……！,1,Gyupp...!
-かわいそうなトランゴ……でももう大丈夫、大丈夫……いい子ね……,1,"Poor Trango... But it's all right now, it's all right... Good boy..."
+かわいそうなトランゴ……でももう大丈夫、大丈夫……いい子ね……,1,"Poor Trango... But it's all right now, it's all right... There's a good one..."
 "{playerName}さま、なにか食べものを持ってませんか？
 この子、とても衰弱していて、きっとお腹を空かせています……",1,"{playerName}, do you have any food on you?
 This little one is very weak and must be hungry..."
-{playerName}さま、おはようございます！,1,"{playerName}-sama, good morning!"
+{playerName}さま、おはようございます！,1,"Good morning, {playerName}!"
 "実は私、ちょっと緊張しています……
 領主さまに報告をするなんて、これがはじめてですから……",1,"Actually, I'm a little nervous...
 This is my first time reporting to the lord..."
@@ -90344,7 +90344,7 @@ and the fact that a small number of Trango were being forced into excessive labo
 都市の繁栄と調和のために尽力してくださり、心より感謝します。",1,"I see.
 Thank you from the bottom of my heart for working so hard for the city's prosperity and harmony."
 "この件については、ありのまま領主さまに報告いたします。
-必ずや、トランゴの環境を改善するための適切な措置を講じてくださるはずです。",1,"I will report this matter to the Lord exactly as it is.
+必ずや、トランゴの環境を改善するための適切な措置を講じてくださるはずです。",1,"I will report this matter to the lord exactly as it is.
 She will surely take appropriate measures to improve the Trango's conditions."
 それでは、これにて失礼いたします。,1,"Well then, I shall take my leave now."
 ポリー、すこしは安心できたかな？,1,"Polly, do you feel a little more at ease now?"
@@ -90358,13 +90358,13 @@ We've done everything we can."
 ……ですが、なにかを忘れてしまったような気が……",1,"Yes... Now I can finally catch my breath!
 ...But I feel as though I've forgotten something..."
 "そうそう。ローザおばあさんに会いに行ってあげてね。
-ポリーのことをすごく心配していたから。",1,"Oh, right. Go and visit Grandma Rosa.
+ポリーのことをすごく心配していたから。",1,"Oh, right. Go and visit Granny Rosa.
 She was terribly worried about you, Polly."
 ああ、そのことでしたね！,1,"Oh, that's what it was!"
 "{playerName}さま、本当にありがとうございました！
 いまからローザおばあさんのところへ行ってきます！
 この嬉しいニュースも伝えてきますから！",1,"{playerName}, thank you so much!
-I'm going to Grandma Rosa's place right now!
+I'm going to Granny Rosa's place right now!
 I'll tell her the good news too!"
 『ダダ』……,1,Dada...
 きみはひとり？どうしてここに立ってるの？,1,Are you alone? Why are you standing here?
@@ -90400,7 +90400,7 @@ So, are you two here to buy something?"
 ……はあ、だめね、いまちょっと頭のなかがぐちゃぐちゃで……",1,"Huh, ah, that's right!
 ...Sigh, I'm hopeless, my head is all jumbled right now..."
 ずいぶん困ってるみたいだけど、なにかあったの？,1,You seem pretty troubled. Did something happen?
-実はね、私の相棒の『エイプルパイ』が、急に手綱を引きちぎって逃げちゃったのよ……,1,"You see, my partner 'Apple Pie' suddenly snapped its reins and ran off..."
+実はね、私の相棒の『エイプルパイ』が、急に手綱を引きちぎって逃げちゃったのよ……,1,"You see, my partner 'Aple Pie' suddenly snapped its reins and ran off..."
 "本当は自分で探したいけど……
 一緒に馬車を見てくれる友達もいないから、荷物を置いてここを離れることもできなくて……",1,"I'd really like to look for it myself...
 but I don't have a friend to watch the wagon with me, so I can't leave my cargo and walk away from here..."
@@ -90411,20 +90411,20 @@ but I don't have a friend to watch the wagon with me, so I can't leave my cargo 
 "そうだね。
 ねえ、『エイプルパイ』はどっちに逃げたの？僕たちが見に行ってくるよ。|そうだね。
 ねえ、『エイプルパイ』はどっちに逃げたの？私たちが見に行ってくるよ。",1,"Good idea.
-Say, which way did 'Apple Pie' run? We'll go take a look.|Good idea.
-Say, which way did 'Apple Pie' run? We'll go take a look."
+Say, which way did 'Aple Pie' run? We'll go take a look.|Good idea.
+Say, which way did 'Aple Pie' run? We'll go take a look."
 え、本当に？ふたりともありがとう！,1,"Oh, really? Thank you both!"
 "『エイプルパイ』は迷跡の森の方へ走っていったわ。あっちの方向よ！
 ちなみにあの子はヘヴィーロだからね。",1,"""Aple Pie"" ran toward the maze forest. It's in that direction!
 By the way, that girl is Heavylo, you know."
 ヘヴィーロがいるなの！,1,Heavylo is here!
-ブルル、ブルル……,1,"Bunbun, bururu..."
+ブルル、ブルル……,1,"Brr, brr..."
 "とってもおいしそうに食べてるの。
 きっと、こっそり抜け出して、ごはんを食べに来てたんだ。",1,"She's eating so deliciously.
 She must have sneaked out to come eat."
-ねえ、『エイプルパイ』。エルフのお姉ちゃんが、あなたのことを探しているなの。,1,"Hey, 'Apple Pie'. The elf lady is looking for you."
+ねえ、『エイプルパイ』。エルフのお姉ちゃんが、あなたのことを探しているなの。,1,"Hey, 'Aple Pie'. The elf lady is looking for you."
 ブル？,1,Buru?
-ブルルー！ブルル、ブルルルルー！,1,"Bunbun! Bunbun, bururururuu!"
+ブルルー！ブルル、ブルルルルー！,1,"Brrr! Brrr, brrrrrr!"
 えっ？逃げちゃったの！,1,Huh? She ran off!
 "僕たちが来た道を走っていったね。
 たぶん、エルフさんのところへ戻ったんだと思うよ。|私たちが来た道を走っていったね。
@@ -90443,9 +90443,9 @@ That grass alone probably isn't enough."
 見つけたとき、「ブルル、ブルル」って草を食べてたから、私たちで集めたの！",1,"It's a fruit that Heavylo loves!
 When we found it, they were eating grass called 'Bunbun, Bunbun,' so we collected it ourselves!"
 それじゃあ、あの子が逃げたのは……お腹が空いてたからなの？,1,Then the reason it ran away... was that it was hungry?
-いま、『エイプルパイ』のお腹が「そうだ」って答えたの。,1,"'Apple Pie's' tummy just answered ""that's right""."
+いま、『エイプルパイ』のお腹が「そうだ」って答えたの。,1,"'Aple Pie's' tummy just answered ""that's right""."
 そうだったのね……って、よく考えたらお腹が減ってたのは私のせいだわ！,1,"I see... and now that I think about it, it being hungry was my fault!"
-この『エイプルパイ』なんだけど、ポニーロからヘヴィーロに成長したのって、つい最近だったの。もちろん餌はすこし増やしてはいたけど、まだ足りなかったみたいね。,1,"This 'Apple Pie' only grew from a Poniro into a Heavylo quite recently. I did increase its feed a little, of course, but it seems it still wasn't enough."
+この『エイプルパイ』なんだけど、ポニーロからヘヴィーロに成長したのって、つい最近だったの。もちろん餌はすこし増やしてはいたけど、まだ足りなかったみたいね。,1,"This 'Aple Pie' only grew from a Poniro into a Heavylo quite recently. I did increase its feed a little, of course, but it seems it still wasn't enough."
 "この子ったら、急に恥ずかしがってどうしたのよ。
 お腹が空いてただけなんだから、後ろめたいことなんてないわ。
 あとでまた、一緒に食べものを探しに行きましょ！",1,"What's gotten into this one, getting all shy all of a sudden?
@@ -90470,12 +90470,12 @@ The Autamit will love it for sure!"
 どうしたの、リビー？なにを考えてるの？,1,"What is it, Libby? What are you thinking about?"
 笑顔って、やっぱりすごくあったかいものなんだなって思ったの。,1,I was thinking that smiles really are very warm.
 "『エイプルパイ』とエルフのお姉ちゃんが仲直りして、
-口がニコニコッてなったら、私の心もぽかぽかしてきたの。",1,"When 『Aipuru Pie』 and the elf big sister made up,
+口がニコニコッてなったら、私の心もぽかぽかしてきたの。",1,"When Aple Pie and the elf lady made up,
 and her mouth curled into a smile, my heart felt all warm and fuzzy too."
 『ダダ』がまた笑顔になったときの顔も、目に浮かぶの。,1,I can picture the look on 'Dada's face when he smiles again.
 "いままでにいろんなことしてきたけど、
-『ダダ』の笑顔を取り戻すって決めたことは、これまでで一番正しいの！",1,"I've done a lot of things up until now, but deciding to bring back 'Dada's' smile is the best thing I've ever done!
-"
+『ダダ』の笑顔を取り戻すって決めたことは、これまでで一番正しいの！",1,"I've done a lot of things up until now,
+but deciding to bring back 'Dada's' smile is the best thing I've ever done!"
 つぎは、『ダダ』の鎌をお手入れする錆び止め油を買いに行くの！,1,"Next, I’m going to go buy some rust-preventative oil to maintain ""Dada’s"" scythe!"
 錆び止め油が2本もある。『ダダ』もきっと喜んでくれるの。,1,We've got two whole bottles of rust-proof oil. 'Dada' will be happy for sure.
 "でも、ただお買い物をしただけなのに、
@@ -90545,7 +90545,7 @@ We'll be happy friends for life... and if that's what it takes, I don't have to 
 でも、『ダダ』の姿が変わって、私たちもお互いが遠くなっちゃって……『ダダ』も笑わなくなったの。,1,"But 'Dada's appearance changed, and we grew distant from each other... and 'Dada' stopped smiling too."
 リビー……,1,Libby...
 あの……ありがとうなの。悲しい顔で今日を終わらせちゃだめなの。,1,Um...thank you. You mustn't let today end with a sad face.
-今日はあなたと一緒にいられて、リビー、とっても、とっても楽しかったの！,1,"Being with you today, Libby, was so, so much fun!"
+今日はあなたと一緒にいられて、リビー、とっても、とっても楽しかったの！,1,"Libby had so, so much fun being with you today!"
 リビー！,1,Libby!
 あっ、いまの声は！,1,"Ah, that voice just now!"
 お母さんが迎えに来たのかな？,1,Did your mom come to pick you up?
@@ -90614,7 +90614,7 @@ I thought I was hiding it so well..."
 ……ちなみにいまは、すごく嬉しいみたいね。",1,"Unlike 'Dada' and the others, your feelings show all over your face.
 ...By the way, right now you look very happy."
 "うん！だって今日、やっと『ダダ』のことがわかったし……
-それに、{playerName}っていう素敵なお友達にも出会えたの！",1,"Yeah! Because today I finally figured out what 『Dada』 is...
+それに、{playerName}っていう素敵なお友達にも出会えたの！",1,"Yeah! Because today I finally figured out what 'Dada' is...
 And on top of that, I got to meet a wonderful friend named {playerName}!"
 ふう――これでやっと、笑えるの！,1,Phew—now I can finally smile!
 たぶんこの辺りにあるはずなんですが……うーん……,1,It should be around here somewhere... Hmm...
@@ -112465,7 +112465,7 @@ Log record: Confirmed that guard Livy is missing. Future duties will be handled 
 4．お忘れものがありましたら、現場スタッフまでお知らせください。作業区域への立ち入りを防ぐため、ご自身での捜索はお控えください
 5．公演終了後、チケットをご提示いただくとパミー占いの館で占いを体験できます。20％割引が適用されます
 6．キャンプ内の屋台では世界各国のグルメをご用意しております。チケットをご提示いただくと無料試食が可能ですので、どうぞお楽しみください
-7．本イベントの最終的な解釈権は主催者に帰属します",1,"Welcome, everyone who has come from afar. ""Colorful Dream Night,"" the grand festive event hosted by the Colorful Parade Troupe, opens on the final day of the Golden Wheat Ear Carnival. We hope you all have a wonderful time at ""Colorful Dream Night""! The program is as follows:
+7．本イベントの最終的な解釈権は主催者に帰属します",1,"Welcome, everyone who has come from afar. ""Colorful Dream Night,"" the grand festive event hosted by the Colorful Parade Troupe, opens on the final day of the Golden Wheat Carnival. We hope you all have a wonderful time at ""Colorful Dream Night""! The program is as follows:
 
 <lbcenterDesc><b>Program:</b></lbcenterDesc>
 1. ""Storm Tide Concerto"" - Fullnefi Ensemble
@@ -115179,7 +115179,7 @@ We don't even know what language this book is in..."
 ……ロスクさんが分からないとなると、だれに頼めばいいのかしら……,1,"...If Rosk doesn't know, who should we ask..."
 "エルフ語といえば……最近、金麦穂カーニバルのために
 ハイエルフがたくさん街へ来ているいるじゃないか。",1,"Speaking of the Elvish language... lately, a lot of
-High Elves have been coming into town for the Golden Wheat Ear Carnival, haven't they?"
+High Elves have been coming into town for the Golden Wheat Carnival, haven't they?"
 ……ティティ,1,...Tiffy
 あっ……えへへ、ごめんなさい。面白そうな遺跡を見るとつい……,1,"Ah... ehehe, sorry. Whenever I see an interesting ruin, I just can't help myself..."
 "……宝箱を見つけたからって、許されると思ってら大間違いだぞ。
