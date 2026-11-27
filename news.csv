@@ -139,3 +139,31 @@ Yostar ID連携特典,Yostar ID Link Bonus
 また不具合の調査にご協力くださった皆さまに、,"and helped us investigate these issues,"
 心より感謝申し上げます。,thank you from the bottom of our hearts.
 『アズールプロミリア』運営チーム,"The ""Azur Promilia"" Operations Team"
+11月27日,November 27
+23:25 に、データ更新を実施いたしました。,"At 23:25, we released a data update."
+本更新に伴うメンテナンスはございません。,There is no maintenance for this update.
+ゲームを再起動のうえ、更新データのダウンロードをお願いいたします。,Please restart the game and download the update data.
+■ 更新内容,■ Update Details
+① 不具合の修正,① Bug Fixes
+【チュートリアル】,[Tutorial]
+・キボを先に上限数まで配置した場合、まれに同じ案内が繰り返される問題,・Fixed an issue where the same guide message could rarely repeat if you had already placed the maximum number of Kibo
+・無料のステラカードを先に購入すると、チュートリアルが正常に進まない問題,・Fixed an issue where the tutorial would not progress normally if you bought the free Stella Card first
+・乗りものを登録したホイールを開くと、乗りもの画面が先に表示され、チュートリアルが進まなくなる問題,・Fixed an issue where opening the wheel with a registered mount showed the Mounts screen first and stopped the tutorial from progressing
+【農園】,[Farm]
+・塗山小玉の専用寮で、待機中に体の一部が不自然に重なる問題,・Fixed an issue where parts of Tushan Xiaoyu's body unnaturally overlapped while idle in her Private Dorm
+・「天道の余塵」から退出後、農園本部でチームに編成したキボの職種を選ぶと、キボ一覧に空欄が表示される問題,"・Fixed an issue where, after leaving ""Heavenly Dust,"" choosing the Job of a Kibo in your team at the Farm HQ showed blank slots in the Kibo list"
+・メールでキボを受け取る際にボタンを連打すると、まれにキボ小屋の表示が崩れる問題,・Fixed an issue where repeatedly pressing the button when claiming Kibo from mail could rarely break the Kibo Hut display
+・モバイル版で、農園の未解放レシピを確認するボタンの位置がずれる問題,・Fixed an issue on mobile where the button for checking locked Farm recipes was out of position
+【キャラクター・戦闘】,[Characters & Combat]
+・戦闘中、特定の条件で蘭香子の姿が正しく表示されない問題,・Fixed an issue where Lan Xiangzi was not displayed correctly under certain conditions in combat
+・キャラクターのレベルアップ時にエフェクトが表示されない問題,・Fixed an issue where the effect did not appear when a character leveled up
+【画面表示・テキスト】,[Display & Text]
+・ヘルプ「星極連撃」の2ページ目で、説明文の一部が見切れる問題,"・Fixed an issue where part of the description was cut off on page 2 of the ""Star Apex Combo"" Help"
+・iPadでキボ図鑑が正しく表示されない問題,・Fixed an issue where the Kibo Codex was not displayed correctly on iPad
+・活躍度クエストで、移動ボタンの文字と矢印が重なる問題,・Fixed an issue where the Go button's text overlapped its arrow in Activity Quests
+・一部のキボ因子のテキストが見切れる問題,・Fixed an issue where the text of some Kibo Factors was cut off
+・一部のクエスト名の表示位置がずれる問題,・Fixed an issue where some quest names were displayed out of position
+・メールの差出人欄で文字が重なる問題,・Fixed an issue where text overlapped in the mail's sender field
+② テキスト更新,② Text Updates
+・一部テキストの修正,・Corrected some text
+このたびは、ご不便をおかけしましたことをお詫び申し上げます。,We apologize for any inconvenience this may have caused.
