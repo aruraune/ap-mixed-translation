@@ -28,7 +28,7 @@ HP Potion"
 It supplies local construction and infrastructure with safe, efficient stone extraction, protects the environment, and restores habitats."
 0A918992,マッチング,Matchmaking
 0B0A2979,チュートリアルを閉じる,Close Tutorial
-0B8BC057,栗栗花には大きな計画がある。自分の農産物展に新芽の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！　そのために販売用の農産物を懸命に集め始めたが、成果はあまり上がっていない…,"Lilica plans to showcase all of Sprout Valley's best produce and sell it on the spot. She's been working hard to collect stock, with little to show for it..."
+0B8BC057,リリカには大きな計画がある。自分の農産物展に芽吹の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！ そのために販売用の農産物を懸命に集め始めたが、成果はあまり上がっていない…,"Lilica plans to showcase all of Sprout Valley's best produce and sell it on the spot. She's been working hard to collect stock, with little to show for it..."
 0BCE96DE,星識レベル30で解放,Unlocks at Star Sense Lv. 30
 0C30262F,受け取る,Claim
 0CBA8490,工業,Industry
@@ -51,7 +51,7 @@ Adjust bottom height for 3 lines. Hide after claiming."
 11B3B819,キボが自由に作業中,Kibo working independently
 125B8576,1111111111111111111111111111111111111111111111111111,1111111111111111111111111111111111111111111111111111
 12D317C1,メインストーリーを進め、星識レベルを上げると、より高いマップレベルが解放されます,Advance the story and raise Star Sense to unlock higher map levels.
-12E9FC0E,ホームレベル2に到達,Reach Home Lv. 2
+12E9FC0E,農園レベル2に到達,Reach Farm Lv. 2
 13821AA4,観測回数,Pull Count
 13A0AC07,編成可能なキボがいません,No Kibo Available
 13CBE1B8,章,Chapter
@@ -73,7 +73,7 @@ Stamina Potion x3"
 191E0942,試練開始,Start Trial
 19DC74FC,使用できるスタンプがありません,No Stamps Available
 1A872E1D,本日の残り2倍回数：,Double bonuses left today:
-1AB59815,星賜装備成功,Star Gift Equipped
+1AB59815,星祝装備成功,Star Blessing Equipped
 1B5ABF03,農牧,Farming & Ranching
 1F346D61,ステージジャンル1,Stage Type 1
 1F9CD81D,共鳴の鈴,Resonance Bell
@@ -83,8 +83,8 @@ Stamina Potion x3"
 20717C9D,空白部分をタップ,Tap an empty area
 215CAC64+1,LEVEL UP!!,LEVEL UP!!
 2336DAD3,/勝利,/Wins
-239C9FD0,リリカには大きな計画がある――自分の農産物展に新芽の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！　そのために販売用の農産物を懸命に集め始めたが、成果は、成果はほとんど上がっていない,"Lilica plans to showcase all of Sprout Valley's best produce and sell it on the spot. She's been working hard to collect stock, with little to show for it."
-23A2CAF5,初期聖器の選択,Choose Starting Sacred Gear
+239C9FD0,リリカには大きな計画がある――自分の農産物展に芽吹の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！ そのために販売用の農産物を懸命に集め始めたが、成果はほとんど上がっていない,"Lilica plans to showcase all of Sprout Valley's best produce and sell it on the spot. She's been working hard to collect stock, with little to show for it."
+23A2CAF5,初期祭器の選択,Choose Starting Sacred Gear
 249ABA76,日,Day
 25E45836,マッチング画面に戻る,Back to Matchmaking
 26F0741B,ストッキングの透明度,Stocking Transparency
@@ -92,13 +92,13 @@ Stamina Potion x3"
 27812F5D,キボまたはキャラクターを長押ししてドラッグできます,Hold and drag a Kibo or character.
 28818AC1,因子入れ替え,Swap Factors
 28AD6986,"使用すると<color=#EF903D>【カエル】</color>が
-<color=#EF903D>【新芽の谷】</color>に大量出現する","Use to spawn many <color=#EF903D>[Frogs]</color>
+<color=#EF903D>【芽吹の谷】</color>に大量出現する","Use to spawn many <color=#EF903D>[Frogs]</color>
 in <color=#EF903D>[Sprout Valley]</color>."
 296304F1,今日,Today
 2AABE28E,本日受け取り済み,Claimed Today
-2AEEB134,"リリカには大きな計画がある――自分の農産物展に新芽の
+2AEEB134,"リリカには大きな計画がある――自分の農産物展に芽吹の
 谷の良質な農産物をすべて並べるだけでなく、来場者が欲しい
-と思ったらすぐに買えるようにするのだ！　そのために販売用の
+と思ったらすぐに買えるようにするのだ！ そのために販売用の
 農産物を懸命に集め始めたが、成果はほとんど上がっていない","Lilica has big plans for her produce show.
 She'll feature all of Sprout Valley's best produce
 and sell it on the spot. She's been gathering stock,
@@ -115,8 +115,8 @@ with little to show for it."
 2E5017D4,先天因子変異：昇格！,Innate Factor Mutation: Upgrade!
 2E68DD97,花ノ舞,Flower Dance
 2EACA079,時の流れを停止,Stop Time
-2F114899,神獣\xB7霊蝶のタイトル,Divine Beast\xB7Spirit Butterfly Title
-2FD59848,孵化したキボが色違いになる確率が上昇,Boosts the chance of alternate-color Kibo hatching.
+2F114899,神獣·霊蝶のタイトル,Divine Beast\xB7Spirit Butterfly Title
+2FD59848,孵化時に輝くキボが生まれる確率が上昇,Boosts the chance of hatching a Glowing Kibo.
 2FF02A2E,すべてのスキルポイントをリセットしますか？,Reset all skill points?
 2FFAE7FA,キーワードを入力して心得ノードを検索,Search Mastery nodes by keyword
 3037E90A,イベント報酬キャラクター,Event Reward Character
@@ -134,12 +134,12 @@ with little to show for it."
 3318D100,今日のニュース,Today's News
 33232B0A,猫とケーキ,Cat and Cake
 333E6BAF,採集可能量＋100,Gathering Limit +100
-33642D1C,同名の未上限突破装備,Same Gear Without Limit Breaks
+33642D1C,同名の星ランク未強化装備,Same Gear Without Star Rank Upgrades
 34138884,購入へ,Buy
 342A65B5,チームリスト,Party List
 342DA47C,未所持,Not Owned
 3452B70A,ワールドレベルを上げて、新たなキボの仲間たちを見つけましょう。,Raise your World Level to find new Kibo companions.
-3489DDC5,プレビュー終了後に獲得可能,Available After Preview
+3489DDC5,お試しプレイ終了後に獲得可能,Available After Trial
 34958745,未定,TBD
 34AAC239,Lv.64モルフォーレ,Lv.64 Morphore
 34AE740E,ノーフランドの新たな旅人,New Traveler from Norfland
@@ -176,7 +176,7 @@ Stamina Potion x3"
 3F7D9322,★5キャラクターを選択,Select a ★5 Character
 3F82F690,★4キャラクターを1人選ぶ,Select One ★4 Character
 3FB7EA82_1,TRAMMELS,TRAMMELS
-4043C86A,聖器の聖紋,Sacred Gear Seal
+4043C86A,祭器の聖紋,Sacred Gear Seal
 408A6B0C,テストテキスト,Test Text
 41A45109,自然保護のしつけ,Conservation Training
 41D6B393,塔攻略モード,Tower Mode
@@ -195,7 +195,7 @@ Stamina Potion x3"
 484D1522,初回クリア,First Clear
 48F30A56,一括投入,Add All
 49733BD5,のうえん,Farm
-49D2E5A7,森彩霊蝶の縄張りに入りました,Entered the forest spirit butterfly's territory.
+49D2E5A7,モルフォーレの縄張りに入りました,Entered Morphore's territory.
 4A6CAB78,報告理由,Report Reason
 4A731954,導きの道,Path of Guidance
 4B387238,"【完璧な四喜丸子】指定した味方キャラクターのHPを最大HPの30%分回復し、さらにHPを300回復する。
@@ -213,13 +213,13 @@ Stamina Potion x3"
 4EE984F0,今回消費する追加報酬回数：1,Bonus Reward Uses Spent: 1
 51D0CD28,編成調整,Edit Party
 51D9A26D,食べ物をタップしてキボのおやつ袋に追加,Tap food to add it to the Kibo Treat Bag.
-5257E337,<color=#ffae3b>20</color>回観測すると、必ず5星キャラを獲得,Get a 5-star character within <color=#ffae3b>20</color> pulls.
+5257E337,<color=#ffae3b>20</color>回観測すると、必ず★5キャラクターを獲得,Get a 5-star character within <color=#ffae3b>20</color> pulls.
 52AB620A,アニマ名前,Anima Name
-52F699FC,もっと遠くへ！フリス都市国家を探索し、新たな景色を見届けよう。,Go farther! Explore Fleece City and see new sights.
+52F699FC,もっと遠くへ！都市国家フリスを探索し、新たな景色を見届けよう。,Go farther! Explore Fleece City and see new sights.
 53749B64,カスタマイズ,Customize
 53ADE37C,指定素材,Required Materials
 53DD48F9,2セット：装備者の防御力が15%上昇する。装備者の効果命中が,2-Piece: Wearer's DEF +15%. Wearer's Effect Hit Rate
-5406940D+1,プリセットに保存しました,Preset saved.
+5406940D+1,プリセットに保存,Save to Preset
 54DB644C,ツリフィ,Trifi
 54F9F5AE,切り替え,Switch
 5529C532,ガチャ,Banners
@@ -257,7 +257,7 @@ Stamina Potion x3"
 60233828+1,向かう,Go
 609B5F0A,時間,Time
 60CB1921,キボのタマゴ説明,Kibo Egg Info
-629CF468,小玉には大きな計画がある――自分の農産物展に新芽の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！　そのために販売用の農産物を懸命に集め始めたが、成果は、成果はほとんど上がっていない,"Xiaoyu has big plans for her produce fair: display the best of Sprout Valley and let visitors buy it on the spot! She's been hard at work gathering stock, but so far... she's made little progress."
+629CF468,小玉には大きな計画がある――自分の農産物展に芽吹の谷の良質な農産物をすべて並べるだけでなく、来場者が欲しいと思ったらすぐに買えるようにするのだ！ そのために販売用の農産物を懸命に集め始めたが、成果はほとんど上がっていない,"Xiaoyu has big plans for her produce fair: display the best of Sprout Valley and let visitors buy it on the spot! She's been hard at work gathering stock, but so far... she's made little progress."
 6327DCC7,新しい実績を解除しました！,Achievement unlocked!
 63818CCC,クエスト数,Quest Count
 63FDBFA7,未獲得,Unobtained
@@ -295,7 +295,7 @@ Stamina Potion x3"
 71A68348,BUILDING,BUILDING
 71FF7152,UI,UI
 72283B97,ステージやり直し,Restart Stage
-72699C60,キャラクターが臨階2に達すると解放,Unlocks at Character Ascension Tier 2
+72699C60,キャラクターが昇臨2に達すると解放,Unlocks at Character Ascension Tier 2
 72C1D458,対決スキル,Duel Skills
 72F87C63,少ない労力で大きな成果を。キボの仲間たちと充実したホームライフを楽しみましょう。,Do more with less effort. Make the most of life at home with your Kibo.
 731B1D60,完全成長に必要な水量  <color=#96f9ff>100</color>,Water to Full Growth: <color=#96f9ff>100</color>
@@ -344,7 +344,7 @@ Stamina Potion x3"
 81C287D5,Lv.100 名前テキスト,Lv.100 Name Text
 825A003B,因子を与えると、既存の因子と入れ替え可能,Use a factor to replace an existing one.
 82931AFC,59/60,59/60
-82CAD191,重撃ダメージが50%上昇。重撃発動後、キャラの属性に対応する刻印を1つ改行する,Heavy Attack DMG +50%. After a Heavy Attack: 1 mark matching the character's element.
+82CAD191,チャージ攻撃ダメージが50%上昇。チャージ攻撃発動後、キャラの属性に対応する刻印を1つ改行する,Heavy Attack DMG +50%. After a Heavy Attack: 1 mark matching the character's element.
 83D58828,建設時の消費,Construction Cost
 83ED310C_2,※現在のショップ交換アイテムはテスト期間限定のもので、正式版ではありません。,Shop exchanges are for testing only and may change at launch.
 8417C424,報酬の受け取りに必要：,Claim Requirements:
@@ -401,7 +401,7 @@ Stamina Potion x3"
 9BC16613,乗りものの効果：,Mount Effects:
 9C4D7B34,プレイヤーが見つかりませんでした,Player not found
 9D5E42C0,'''Up to seven characters ''','''Up to seven characters '''
-9D8EB4B2,成体期,Mature Form
+9D8EB4B2,成熟期,Mature Form
 9DC2CDD4,有効化済みポイント,Active Points
 9DCBF642,1111111111111,1111111111111
 9EA73A4A,冒険へ,Start Adventure
@@ -547,7 +547,7 @@ E491D911,確率,Rate
 E4DA3B7F,50,50
 E5BA806E,カラーカスタマイズ,Customize Colors
 E5FE3E9A,通常攻撃,Normal Attack
-E6EB7C49,ギフト名は最大九文字,Gift names can be up to nine characters.
+E6EB7C49,パック名は最大9文字,Pack names can be up to 9 characters.
 E76C4927,キボの因子の品質,Kibo Factor Quality
 E77B9028,勢中刀\xB7百斬一瞬,Shizhong Blade: Hundred Cuts in a Flash
 E87EFFDE,クリアで獲得,Clear to Obtain
@@ -932,7 +932,7 @@ chapter..."
 1B75BBE4,行商ノート,Peddling Log
 1B9ABF13,Browse,Browse
 1BCF60BE,おすすめ：,Recommended:
-1BDD992D,ウミーの流動性は、どんな隙間にも入り込めることを証明している。空の壺や瓶を長く放置しておくと、いつの間にかウミーが湧いていることもあるらしい。,"Fluid enough to slip through any gap, Umi sometimes appear inside jars or bottles left empty for too long."
+1BDD992D,ウミィの流動性は、どんな隙間にも入り込めることを証明している。空の壺や瓶を長く放置しておくと、いつの間にかウミィが湧いていることもあるらしい。,"Fluid enough to slip through any gap, Umi sometimes appear inside jars or bottles left empty for too long."
 1BF939BC,探索レベルアップ,Exploration Level Up
 1C0E36C8,定量モード,Fixed Amount Mode
 1C2E8612,対戦プリセットを設定,Set Battle Preset
@@ -961,7 +961,7 @@ chapter..."
 1E683531,未派遣,Not Dispatched
 1EAE4BD2,おすすめのセット案,Recommended Sets
 1ECAD0CA,クエストの進行状況,Quest Progress
-1ED61EBA,野生のキボの素質上限,Max Wild Kibo Aptitude
+1ED61EBA,野生のキボの資質上限,Max Wild Kibo Aptitude
 1EE506BF,地,Earth
 1F00D799,評判レベルが不足しています。,Reputation level too low.
 1F46AF1A,おすすめ家具,Recommended Furniture
@@ -1072,7 +1072,7 @@ Back later"
 28759B0E,スキル変更！,Skill changed!
 288F0C40,クリア,Clear
 2896411B,レベル上限,Level Cap
-28B9D22B,サーバー番号を入力,Enter server number
+28B9D22B,チャンネル番号を入力,Enter channel number
 28BBA6A2,エデンの樹,Tree of Eden
 28D32153,残り：,Left:
 28ED0957,SHENGJI,SHENGJI
@@ -1090,10 +1090,10 @@ Back later"
 2A7930D4,必要条件,Requirements
 2A95BBAA,輝く,Shining
 2AB01E41,一般,General
-2AB87EB1,通常攻撃が命中すると、自身の攻撃力が4.5%増加する（12秒間、最大1スタック）。,Basic attack hits raise own ATK by 4.5% for 12s. Max 1 stack.
+2AB87EB1,通常攻撃が命中すると、自身の攻撃力が4.5%上昇する（12秒間、最大1スタック）。,Basic attack hits raise own ATK by 4.5% for 12s. Max 1 stack.
 2AB8FC53,この特別な生き物はまだ見つかっていません,You haven't found this special creature yet.
 2AD8CB94,スタミナ回復,Restore Stamina
-2AE4D260,超レアな星雨の実,Ultra-Rare Starshower Fruit
+2AE4D260,超レアな星雨の果実,Ultra-Rare Starshower Fruit
 2B256866,才能,Talent
 2B30334A,出荷箱,Shipping Box
 2B61E0D5,Ctrl,Ctrl
@@ -1163,7 +1163,7 @@ Defeat in One Hit"
 30CF3873,派遣へ,Go to Dispatch
 30E2A471,ゲーム内で星臨者の外見を変更できます,Change the Starborn's appearance in-game.
 31878984,再挑戦,Retry
-31A24A4E,星の上限に到達,Star cap reached.
+31A24A4E,ランクMAX,Rank MAX
 31FF4649,［長押し］,[Hold]
 31FFB42A,10分以内に敵の領域を占領する,Capture enemy territory within 10 minutes.
 320A2EC8,プロローグを開始,Start Prologue
@@ -1236,7 +1236,7 @@ Defeat in One Hit"
 39459F87,54秒,54s
 396BC9F1,ロールが<color=#ff8c04>[増幅]</color>のキャラクターに有効,Applies to <color=#ff8c04>[Amplify]</color> characters.
 398B7EF0,プレイヤー同士の1対1対戦,1v1 PvP
-39996C7B,星識レベルが<color=ffa200>20</color>に達すると、レベル上限を解放できます,Reach Star Sense Lv. <color=ffa200>20</color> to raise the level cap.
+39996C7B,星識レベルが<color=#ffa200>20</color>に達すると、レベル上限を解放できます,Reach Star Sense Lv. <color=#ffa200>20</color> to raise the level cap.
 39CB8693,探索記録をあと1つ解放すると、次の段階の報酬を獲得できます,Unlock 1 more Exploration Log entry to earn the next tier's rewards.
 39F39A4F,装備中,Equipped
 3A3EA00C,E,E
@@ -1270,7 +1270,7 @@ Defeat in One Hit"
 3D4545D5,精算して退出,Claim and Exit
 3D5A3D5D,普通以上の彫像数は15個未満,Fewer than 15 statues of Normal quality or higher
 3D6CF024,80レベルで解放。10体の敵に、1ヒットごとに210%のダメージを与える。最大持続時間は8秒。持続時間と,Unlocks at Lv. 80. Deals 210% DMG per hit to 10 enemies. Lasts up to 8s. Duration and...
-3D720502,脱出中,Escaping
+3D720502,離脱中,Leaving
 3D904D5B,初対面Ⅱ,First Meeting II
 3DE44296,COMPLETE,COMPLETE
 3E13DAD9,名前を変更,Rename
@@ -1281,7 +1281,7 @@ Defeat in One Hit"
 3E4E5A8B,レベル3で解放,Unlocks at Lv. 3
 3EA36AD6,チャットを削除,Delete Chat
 3EB737ED,ガチャの種類,Banner Type
-3EBF595B,都市の吟遊詩家,City Bard
+3EBF595B,都市の吟遊詩人,City Bard
 3EC70002,MVP,MVP
 3EDDDD85,日,Day
 3EFBD3F5,キャラクターの満腹度自動回復設定,Character Auto-Feed Settings
@@ -1356,7 +1356,7 @@ Defeat in One Hit"
 467E812A,2分30秒,2m 30s
 469EB358,探,Explore
 46A06D23,「人の好みは自由だけど……」,"""Everyone has their own tastes, but..."""
-46B69033,受け取り可能,Claimable
+46B69033,受取可能,Claimable
 46C903F7,ファイトスキル,Fight Skill
 46CCCC09,元素タイプ,Element
 46D8921C,探索完了,Exploration Complete
@@ -1448,7 +1448,7 @@ Defeat in One Hit"
 4EE1202B,SNOWDLISUK,SNOWDLISUK
 4EEAF2E4,種まき,Sow Seeds
 4EEF8918,3P,3P
-4EF62A0D,先天因子変異·昇格,Innate Factor Mutation: Upgrade
+4EF62A0D,先天因子変異\xB7昇格,Innate Factor Mutation: Upgrade
 4EFE9AA0,バッグ,Bag
 4F199B62,星源の雫,Stardrop
 4F52DF6E,閉鎖中,Closed
@@ -1700,13 +1700,13 @@ CMD"
 68E5696C,APPVER:',APPVER:'
 68E69347,~作成~,~Create~
 68F414A8,"毎年恒例のフリスアマチュア低木剪定コンテストが予定通り開催されたが、今回は驚くべき出来事が起きた。駆け出しの新人記者である筆者にとって、この天から降ってきたようなスクープはまさに天からの恵みであり、筆者はフォローグが餌に飛びつくように、跳ねるように現場へ駆けつけた。
-ロージア帝国から来たパルムさんは、友人に誘われて今回のコンテストに参加し、作品『完璧な四角』で歴代最高得点を獲得し優勝を果たした。しかし祝福すべきだったその瞬間、彼は受賞直後、園芸ハサミを手に、二位作品の前に突進した。たった三回の剪定で、二位作品『踊るチモモ』が『つるつるの小玉』と化し、すべての枝が切り落とされ、低木は真ん丸な球体になってしまった。
+ロージア帝国から来たパルムさんは、友人に誘われて今回のコンテストに参加し、作品『完璧な四角』で歴代最高得点を獲得し優勝を果たした。しかし祝福すべきだったその瞬間、彼は受賞直後、園芸ハサミを手に、二位作品の前に突進した。たった三回の剪定で、二位作品『踊る小桃』が『つるつるの小玉』と化し、すべての枝が切り落とされ、低木は真ん丸な球体になってしまった。
 結果、パルムさんは他者作品への故意の破壊行為により、出場資格と優勝資格が剥奪された。
 大会後、本人にその動機を尋ねると、実はちょっと神経質で……と答えてくれた。
 「友人に誘われて出場したんだ。『あれを四角に刈ればユニが稼げる』と言われた。そう難しくないからすぐに終わったけど、隣の人が切ったものがね、どうしても我慢できなくて。余計な枝を見てモヤモヤしないのか？ああ、こっちは冷や汗が止まらないほど不快だった……」
 「黙れ！」
-インタビューの合間に、『踊るチモモ』の作者が駆け寄ってきて、
-「あれは小玉じゃなくてチモモだ！あの枝も余分なものじゃない！チモモの触手を抽象的に表現したものなんだ！」
+インタビューの合間に、『踊る小桃』の作者が駆け寄ってきて、
+「あれは小玉じゃなくて小桃だ！あの枝も余分なものじゃない！小桃の触手を抽象的に表現したものなんだ！」
 激しい言い争いに、周囲のほかの選手とコンテストを見に来た観客たちが次々と振り返った。おっと、また殴り合いが始まったようだ。これなら次号のネタには困らなそうだ。
 とにかく、優勝は実質三位だった――フリス在住の少年ポールに決定した。彼の作品は『燃ゆる芸術』と題されて、非常に独創的で園芸ハサミを使わず、炎で低木を剪定するという手法で作り上げたもの。青々と茂った低木に点在する焦げ跡は、炎の中で植物が引き裂かれた傷跡で、傷と共に上へ伸びる残された枝葉は、不屈の生命力を示し、見る者に強い衝撃を与えた。この作品はまさに、成長の痛みを最も具体的に表現したものだ。","The annual Fleece amateur pruning contest went ahead as planned, until something extraordinary happened. For a rookie reporter like me, the scoop was a gift from above. I flew to the scene like a Followg pouncing on bait.
 Palm, from the Rosia Empire, entered at a friend's urging and won with a record score for ""Perfect Square."" The moment he got his prize, he rushed at the runner-up's entry with his shears. Three snips turned ""Dancing Chimomo"" into ""Smooth Little Ball."" Every branch was gone. The shrub was a perfect sphere.
@@ -1893,7 +1893,7 @@ Grants one extra festival entry."
 7981F150,ピックアップ対象,Rate-Up Characters
 798919DE,孤狼,Lone Wolf
 799E0C1D,キャラクターのレベル上限,Character Level Cap
-79AAF225,ボーナスを表示,Show Bonuses
+79AAF225,ボーナス,Bonuses
 79B5A656,回転,Rotate
 7A3D76DE,自由の輝き,Light of Freedom
 7A59753D,テストテキスト,Test Text
@@ -1924,7 +1924,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 7CDF8D27,ポイント獲得：,Points Earned: 
 7CE1606B,Lv.3%,Lv.3%
 7D35A453,大量,Large Amount
-7D9F2A61,I段：攻撃力が<color=#ffae3b>8%</color>アップし、敵のブレイク状態の継続時間が<color=#ffae3b>100%</color>増加する。該当状態の敵に会心ダメージを与えた時、隕石を召喚し攻撃力の<color=#ffae3b>1400%</color>のダメージを与える。クールタイムは<color=#ffae3b>6</color>秒。隕石を召喚し攻撃力の,Tier I: ATK +<color=#ffae3b>8%</color>. Enemy Break duration +<color=#ffae3b>100%</color>. A CRIT against a Broken enemy calls a meteor for <color=#ffae3b>1400%</color> ATK as DMG. Cooldown: <color=#ffae3b>6</color>s. Summons a meteor for
+7D9F2A61,I段：攻撃力が<color=#ffae3b>8%</color>上昇し、敵のブレイク状態の持続時間が<color=#ffae3b>100%</color>延長する。該当状態の敵に会心ダメージを与えた時、隕石を召喚し攻撃力の<color=#ffae3b>1400%</color>のダメージを与える。クールタイムは<color=#ffae3b>6</color>秒。,Tier I: ATK +<color=#ffae3b>8%</color>. Enemy Break duration +<color=#ffae3b>100%</color>. A CRIT against a Broken enemy calls a meteor for <color=#ffae3b>1400%</color> ATK as DMG. Cooldown: <color=#ffae3b>6</color>s.
 7DB1B67D,密林の小パンダ,Jungle Red Panda
 7DFCAB64,生産物,Products
 7E4CE49F,敵のキボを編集,Edit Enemy Kibo
@@ -2014,7 +2014,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 Build a base, Star-Link with Kibo, defeat tough foes, and uncover secrets.
 Follow the guide to explore this world bit by bit."
 86E4B169,全速重複,Full Speed Repeat
-86F18C80,キボを成長させる,Raise Kibo
+86F18C80,キボを進化させる,Evolve Kibo
 8736E1B0,09:50後に退出します。,Exiting in 09:50.
 8748BFB3,寮の装飾を獲得,Obtain Dorm Decor
 874B9368,ラズベリー x 5,Raspberry x 5
@@ -2342,7 +2342,7 @@ A53CB810,シャルル村,Charlulu Village
 A5636BCD,星祝\xB7攻撃\xB7Ⅳ,Star Blessing: ATK IV
 A56A24F0,ステージシミュレーター,Stage Simulator
 A5B02B88,鎌鼬の王（ボス）を倒す,Defeat the Sickle Weasel King (Boss)
-A5CB8EE1,通常攻撃時、10%の確率で自身の物理防御力が10%増加する。5秒間持続する。,Basic attacks have a 10% chance to raise own Physical DEF by 10% for 5s.
+A5CB8EE1,通常攻撃時、10%の確率で自身の物理防御力が10%上昇する。5秒間持続する。,Basic attacks have a 10% chance to raise own Physical DEF by 10% for 5s.
 A5FFBA77,ボーナスはありません,No bonuses.
 A620810B,アイテム名,Item Name
 A648F57B,アニマを装着していません,No Anima equipped.
@@ -2676,9 +2676,9 @@ C2086809,共通意志,Shared Will
 C224B5A5,マウントから降りる,Dismount
 C233A5FC,アニマ未装備,No Anima Equipped
 C247ADC7,未読メール,Unread Mail
-C25021DA,親密度▼,Affinity ▼
+C25021DA,好感度▼,Affinity ▼
 C27F0E6E,<size=50>Lv.</size><size=100>10</size>,<size=50>Lv.</size><size=100>10</size>
-C28CACC0,·先天因子は入れ替え不可,- Innate factors can't be replaced
+C28CACC0,\xB7先天因子は入れ替え不可,- Innate factors can't be replaced
 C29E4097,合成,Synthesize
 C2D06DF0,//通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。,//The third Normal Attack deals AoE Fire DMG and Burns targets hit for 30% ATK per second for 8s.
 C2D7F1AF,初めて,First Time
@@ -2815,7 +2815,7 @@ D065F8BC,クエストを受注,Accept Quest
 D0749AAB,SUCCESS,SUCCESS
 D076902B,同調,Sync
 D082B2D3,以下すべての報酬を獲得,Claim All Rewards Below
-D09075FB,MI_MI_MI_都市の吟遊詩家,MI_MI_MI_City Bard
+D09075FB,MI_MI_MI_都市の吟遊詩人,MI_MI_MI_City Bard
 D09154E4,モンスターを倒す-,Defeat monsters -
 D096E8AA,野菜サラダ,Vegetable Salad
 D09B367B,クエストへ向かう,Go to Quest
@@ -2826,7 +2826,7 @@ D16DED23,ADVENTURE,ADVENTURE
 D1805749,キャラクターとアニマ,Characters and Anima
 D18AC191,報酬の受け取りに必要な消費,Spend to Claim:
 D18FFC69,ブロックリストは空です,Blocklist is empty.
-D1AEB74F,出荷の追加増加幅,Extra Shipping Increase
+D1AEB74F,出荷時の追加上昇幅,Extra Shipping Increase
 D1B3623B,HereIsServer,HereIsServer
 D1D5F473,通常攻撃の3段目で範囲火炎ダメージを与え、命中したターゲットを炎上させる。毎秒攻撃力の30%のダメージを与える。効果時間8秒。,"The third basic attack deals area Fire DMG and inflicts Burn, dealing 30% ATK as DMG per second for 8s."
 D1F85D1E,今日の残り回数,Attempts Left Today
@@ -2883,7 +2883,7 @@ D81BB206,無,None
 D8217811,装備強化レベル,Gear Upgrade Level
 D83D5389,討伐\xB7キングラーガ,Hunt King Raga
 D84CE27F,在庫 156/600,Stock: 156/600
-D84FF70C,専用演出：,Exclusive Animation:
+D84FF70C,固有演出：,Unique Animation:
 D8592BD6,所持済み,Owned
 D8AABA03,装飾,Decorations
 D8C2E90D,-フィールドでこのキボとスターリンクすると、この図鑑が解放されます-,- Star-Link with this Kibo in the field to unlock its index entry -
@@ -3056,7 +3056,7 @@ E74BDA1E,テストテキスト,Test Text
 E74C1C9F,エンディングへ,Go to Ending
 E7574F0C,解放-芽吹の谷-飛行権限,Unlock Flight in Sprout Valley
 E774F642,建物をアップグレード,Upgrade Building
-E7BBA992,通常攻撃が命中した時、一定時間攻撃力がアップする。,Normal Attack hits briefly boost ATK.
+E7BBA992,通常攻撃が命中した時、一定時間攻撃力が上昇する。,Normal Attack hits briefly boost ATK.
 E7C23911,ライティングのパラメータ,Lighting Parameters
 E7CF0E00,過去の収入,Past Income
 E7E35CF1,MI_未建設,MI_Not Built
@@ -3082,7 +3082,7 @@ EA15AE2B,選択肢,Choices
 EA2E2D6C,チーム全員のHPを100回復する。,Restores 100 HP to all party members.
 EA328DC7,現在の段階,Current Tier
 EA35FE97,永久購入制限：1/1,Lifetime Purchase Limit: 1/1
-EA683A45,自動スタック済み,Auto-Stacked
+EA683A45,自動スタック機能,Auto-Stack
 EA8FAD39,所持済み：,Owned: 
 EAA2D12D,EYE,EYE
 EAB619FB,水,Water
@@ -3100,7 +3100,7 @@ EBB37CFF,パミー保護会,Pammy Protection Society
 EBBAC050,幻器コレクション,Phantom Gear Collection
 EBECF7F6,チェストアクセサリー,Chest Accessory
 EBF14411,名もなき指輪,Nameless Ring
-EBF7F167,ギフトパックショップ,Gift Pack Shop
+EBF7F167,パックショップ,Pack Shop
 EC02815D,名前変更,Rename
 EC02815D+1,名前変更,Rename
 EC211F7C,ADD,ADD
@@ -3211,7 +3211,7 @@ F4CDCD2E,ポインターを動かして時間を調整してください,Move th
 F4F85316,前のページ,Previous Page
 F5037012,今回の購入上限：2,Purchase Limit: 2
 F528DB39,メロウミーミーミーミーミーミーミーミーミーミーミーミーミーミーミーミー,Mellowmee mey mey mey mey mey mey mey mey mey mey mey mey
-F5391A8D,10体の敵に、一撃ごとに210%のダメージを与える。最大8秒間持続。持続時間に比例して、ダメージは最大900%までアップする。ボスを攻撃する時、攻撃力が30%アップする。,"Deals 210% DMG per hit to 10 enemies for up to 8s. Damage scales with duration, up to 900%. ATK +30% when attacking bosses."
+F5391A8D,10体の敵に、一撃ごとに210%のダメージを与える。最大8秒間持続。持続時間に比例して、ダメージは最大900%まで増加する。ボスを攻撃する時、攻撃力が30%上昇する。,"Deals 210% DMG per hit to 10 enemies for up to 8s. Damage scales with duration, up to 900%. ATK +30% when attacking bosses."
 F542E296,SSS,SSS
 F549FCCE,ステージ報酬,Stage Rewards
 F5F3468C,紫色のブルーベリー,Purple Blueberry
@@ -3225,8 +3225,8 @@ F684BF05,TAB,TAB
 F6891880,砕けた記憶の間,Chamber of Shattered Memories
 F68D5C7C,一括回収！,Collect All!
 F6924652,テストテキスト,Test Text
-F6A20A36,入手 - 叢雲村の名声クエストで交換,Source: Exchange via Congyun Village reputation quests.
-F6A2B0B0,操作ペット,Control Pet
+F6A20A36,入手 - 紫雲村の評判クエストで交換,Source: Exchange via Ziyun Village reputation quests.
+F6A2B0B0,キボ操作,Kibo Control
 F6A99DD8,昨日の収入,Yesterday's Income
 F6B5A813,安定レベル,Stability Level
 F6C2363E,スキップしますか？,Skip?
@@ -3245,7 +3245,7 @@ F760FF22,地元素の微粒子,Earth Particles
 F76C5B60,星閃,Starflash
 F79BC3E2,草タイプのキボを【3/20】体集める,Collect [3/20] Grass Kibo
 F7C8E349,水車小屋（建築済み）・【金麦】の種まき時,Watermill (Built): When sowing [Golden Wheat]
-F7DE3418,レアリティを引き継ぐ同名の装備を選択してください。,Select gear of the same name to inherit its rarity.
+F7DE3418,継承を行う同名装備を選択してください。,Select gear of the same name to inherit from.
 F7E68BDE,よく使う項目,Frequently Used
 F7EC2DCD,ラーガ剣,Raga Sword
 F7F86CFE,スキル一覧,Skills
@@ -3269,7 +3269,7 @@ F9259660,アイテムアイコンを長押しすると詳細を確認できま�
 F943BDD2,MI_未派遣,MI_Not Dispatched
 F970D027,消費,Cost
 F97EA3E7,MI_受取可能,MI_Claimable
-F9AB6596,物理防御,Physical DEF
+F9AB6596,物理防御力,Physical DEF
 F9B76169,レアな星雨の果実,Rare Starshower Fruit
 F9CF3914,エリートモンスター,Elite Monster
 FA112B5B,外見切り替え,Switch Appearance
@@ -3401,7 +3401,7 @@ B4E2D0C4,スターリンク後のキボLv.,Kibo Lv. After Star Link
 9659DCD0,効果を2行で比較表示,Compare effects in two lines
 98D8CCAC,雪晶石の聖剣<color=#3c749b>+3</color>,Snow Crystal Holy Sword<color=#3c749b>+3</color>
 AC7AF9BE,真夜中に騒鳥を撃退！！,Drive off the noisy birds at midnight!!
-ADF6C034,都市の吟遊詩家ルーキー,Rookie City Bard
+ADF6C034,都市の吟遊詩人ルーキー,Rookie City Bard
 B22E8C64,昨日の基礎収入,Yesterday's Base Earnings
 B43966BE,ポイントボス「鎌鼬の王」,"Point Boss ""Sickle Weasel King"""
 B59C67BF,1111,1111
