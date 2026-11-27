@@ -17284,9 +17284,9 @@ it disappeared while I looked away for a second."
 どうか見つけてください！",2,"The customer says they won't pay without the correct bill...
 Please find it!"
 （見つけた……でも半分しかないな。わざと破かれたみたいだ……）,2,(Found it... but it's only half. Looks like it was torn on purpose...)
-アイテム入手【破れた伝票】：破かれた伝票。いくつかのお酒の名前が記されている。,2,Item acquired 【Torn Receipt】: A torn receipt. Several drink names are written on it.
+アイテム入手【破れた伝票】：破かれた伝票。いくつかのお酒の名前が記されている。,2,Item acquired 【Torn Bill】: A torn bill. Several drink names are written on it.
 （これは……残りの半分か。合わせれば一枚の伝票になる）,2,"(This is... the other half. Put together, they make one bill.)"
-アイテム入手【完全な伝票】：ふたつに分かれていた伝票。合わせると一枚の明細になる。,2,"Item obtained [Complete Bill]: A bill that had been split in two. Put together, it forms a single itemized statement."
+アイテム入手【完全な伝票】：ふたつに分かれていた伝票。合わせると一枚の明細になる。,2,"Item acquired 【Complete Bill】: A bill that had been split in two. Put together, it forms a single itemized statement."
 間違いありません！これがあのお客さまの伝票です！,2,No doubt about it! This is that customer's bill!
 ふう……これで支払い拒否はもうできませんよ……！,2,Whew... now they can't refuse to pay anymore...!
 "私、もう『錬金秘術』に載ってるレシピは完全にマスターしたわ！
@@ -17315,7 +17315,7 @@ But what do we do about this lumber shortage..."
 困ってるみたいだね？,2,Looks like you're in trouble?
 "あっ、星臨者さん！実はさ、『バルニ号』の修理に資材が必要なのに、
 業者に出す注文書をなくしちゃって……",2,"Oh, Starborn!
-Actually, we need materials to repair Barni, but I lost the order form to send to the supplier..."
+Actually, we need materials to repair the Barni, but I lost the order form to send to the supplier..."
 "頼むよ、星臨者さん。
 もし資材を用意できるのなら、僕はなんだってする！",2,"Please, Starborn.
 If you can get the materials, I'll do anything!"
@@ -17324,7 +17324,7 @@ If you can get the materials, I'll do anything!"
 いち、にー、さん……うん、これで足りるよ！,2,"One, two, three... Yep, this should be enough!"
 "やった……これで助かった！
 星臨者さん、あなたは『バルニ号』の救世主だよ！",2,"We did it... That saves us!
-Starborn, you're the savior of the Varni!"
+Starborn, you're the savior of the Barni!"
 これはお礼だよ。もし不足があれば、遠慮なく僕のところへ来てくれ！,2,"This is a thank-you. If you ever need anything, don't hesitate to come to me!"
 うーん……なにを贈ればいいんでしょう……,2,Hmm... I wonder what I should give as a gift...
 贈りもののことで悩んでるの？,2,Are you worried about what gift to give?
@@ -17337,9 +17337,9 @@ But thanks to Reed taking notes for me, I didn't fall behind."
 それじゃ、植物標本を作って贈ったら喜んでくれるかもしれません。",2,"Reed likes gardening.
 Then maybe he'd be happy if I made him a pressed plant specimen."
 "それでは、ゴールドロップをいくつか集めてもらえないでしょうか？
-わたしは標本を作る道具を準備しておきますので！",2,"In that case, could you gather a few Goldrops for me?
+わたしは標本を作る道具を準備しておきますので！",2,"In that case, could you gather a few Gold Drops for me?
 I'll get the specimen-making tools ready!"
-うわぁ、きれいなゴールドロップです！ありがとう！,2,"Wow, what beautiful Goldrops! Thank you!"
+うわぁ、きれいなゴールドロップです！ありがとう！,2,"Wow, what beautiful Gold Drops! Thank you!"
 "よし、これで標本が作れます。
 リード、きっと喜んでくれるはずです！",2,"All right, now I can make the specimen.
 I'm sure Reed will be happy!"
@@ -17376,7 +17376,7 @@ Hm? There's an arrow stuck in its back!?)"
 星臨者！どうだった？,2,Starborn! How did it go?
 暴れていたファウンディは追い払った。でも、その背にこんなものが刺さっていたよ。,2,I chased off the Foundie that was rampaging. But this was stuck in its back.
 ……矢？やはり、またあいつらか。,2,...An arrow? So it was those guys again.
-赤蠍団め……キャラバンを襲うだけじゃなく、キボまで乱獲するなんて。,2,"Those Red Scorpions... Not content with attacking caravans, they're even poaching Kibo."
+赤蠍団め……キャラバンを襲うだけじゃなく、キボまで乱獲するなんて。,2,"The Red Scorpion Gang... Not content with attacking caravans, they're even poaching Kibo."
 だからあのファウンディは、無差別に旅人を襲うようになってしまったんだ。,2,That's why that Foundie has started attacking travelers indiscriminately.
 この件は隊長に報告する。本当に助かった、星臨者。,2,"I'll report this matter to the captain. You really saved us, Starborn."
 星臨者さま、ちょっと待ってください……取引の話をしたいんです。,2,"Starborn, please wait a moment... I'd like to discuss a deal."
@@ -99134,7 +99134,7 @@ so I meant to have a little celebration, but I ended up cooking this much."
 "森の防火は、みんなの責任です。
 日ごろからご理解とご協力をいただき、感謝いたします！",1,"Forest fire prevention is everyone's responsibility.
 Thank you for your understanding and cooperation as always!"
-（このハンマーの柄にパイパーの名前が……まさか自分がもう一本持ってること忘れてたのか？）,1,(Piper's name is on the handle of this hammer...did she forget she already has another one?)
+（このハンマーの柄にパイパーの名前が……まさか自分がもう一本持ってること忘れてたのか？）,1,(Piper's name is on the handle of this hammer... did she forget she already has another one?)
 "実は、いままで人に贈ったものって、自分ではあまり試したことがなかったんですよね。
 今度は、私の分も一緒に買って味わってみたいです……",1,"Actually, I've never really tried the things I've given to others myself.
 Next time, I'd like to buy some for myself too and taste them together..."
