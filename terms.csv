@@ -255,7 +255,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 サンディ,28,Sandy's,0.61,,0,0.0,Thundy,torikushiii 1.6.6 (reviewed name)
 フィドロ,28,Fidro's,0.79,,0,0.0,Fidro,make ours consistent
 フォーリー,28,Folly's,0.71,,0,0.0,Folly,make ours consistent
-青華郷,28,Qinghua Township,0.89,,0,0.0,Qinghua Township,keep (ours consistent)
+青華郷,28,Qinghua Township,0.89,,0,0.0,Qinghua Village,torikushiii 1.6.11 reviewed
 ウィンディ,28,Windy's,0.64,,0,0.0,Windy,make ours consistent
 ホーミーロウ,28,Hommyrow's,0.36,,0,0.0,Homiro,torikushiii 1.6.6 (reviewed name)
 イエローダ,28,Yellowda's,0.79,,0,0.0,Yellowda,make ours consistent
@@ -457,7 +457,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ワープポイント,6,Warp,1.0,,0,0.0,Warp Point,keep (ours consistent)
 マウロ,6,Mauro,0.83,,0,0.0,Mauro,make ours consistent
 閃硝鉱,6,Ore,0.67,,0,0.0,Flash Nitrate Ore,CPDD (user approved list)
-幽岐島,5,Yuki Island,0.8,,0,0.0,Yuki Island,make ours consistent
+幽岐島,5,Yuki Island,0.8,,0,0.0,Isle Yuki,torikushiii 1.6.11 reviewed
 モール,5,Mole,1.0,,1,0.0,Mol,torikushiii 1.6.7 (reviewed name)
 サララ,5,Sarara,1.0,,0,0.0,Sarara,keep (ours consistent)
 ネール,5,Neil,0.8,,0,0.0,Neil,make ours consistent
