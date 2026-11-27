@@ -449,7 +449,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エーファ,6,Efa,0.83,,0,0.0,Efa,make ours consistent
 セリンディ,6,Serindi,1.0,,1,0.0,Serindi,keep (ours consistent)
 閃錫鉱,6,Flash Tin Ore,0.67,,0,0.0,Flash Tin Ore,make ours consistent
-偽仙狐,6,who severed,0.33,,0,0.0,who severed,make ours consistent
+偽仙狐,6,False Fairy Fox,0.33,,0,0.0,False Fairy Fox,"fixed 2026-11-27 (was corrupted ""who severed"")"
 レオン,6,Leon,0.83,,0,0.0,Leon,make ours consistent
 ミドゥ,6,Midu,0.83,,0,0.0,Midu,make ours consistent
 ノオミ,6,Noomi,1.0,,1,0.0,Noomi,keep (ours consistent)
