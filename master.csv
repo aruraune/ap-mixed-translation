@@ -17397,13 +17397,13 @@ Why not join in and earn alongside me?"
 今回の仕事はなんなの？,2,What's the job this time?
 "ふふ、そう言ってくれると思いましたよ。
 今回の依頼は幽光の鱗の収集です。あなたにとっては簡単な仕事でしょう？",2,"Fufu, I knew you'd say that.
-This Request is to collect Ghost-Light Scales. It should be an easy job for you, no?"
+This request is to collect Ghost-Light Scales. It should be an easy job for you, no?"
 ああ、楽勝だね。,2,"Yeah, piece of cake."
 ほう、品質も申し分ない。依頼主もきっと満足してくれるでしょう。,2,"Oh, the quality is impeccable. The client is sure to be satisfied."
 では、これが報酬です。ぜんぶ揃っています。,2,Then here is your reward. It's all here.
 また機会があれば協力しましょう。お互いに利益になるはずですから。,2,Let's work together again if we get the chance. It should benefit us both.
 ふう……大体は片付いたが、残りの依頼は……いっそ、あの人に任せるべきでしょうか……,2,"Phew... I've mostly finished, but as for the remaining requests... perhaps I should leave them to that person..."
-僕のことを考えていたの？|私のことを考えていたの？,2,Were you thinking about me?
+僕のことを考えていたの？|私のことを考えていたの？,2,Were you thinking about me?|Were you thinking about me?
 "……こうもあっさり心中を見抜かれると、少々居心地が悪いですね。
 おっしゃるとおり、あなたに頼みたいことがあるんです。",2,"...Having my mind read so easily does make me a little uncomfortable.
 As you say, there is something I'd like to ask of you."
@@ -17446,8 +17446,8 @@ So this time, I'll deduct the cost of the help you received from your pay."
 父さんは「星空みたいにきれいだ」って言ってたけど……",2,"Is that so? To me, it just looks like a dull stone.
 Dad used to say it was 'as beautiful as the starry sky,' though..."
 それも「必ず帰る」なんて言葉と同じで、嘘だったのかもしれないな。,2,"Maybe that was a lie too, just like the words 'I'll definitely come back.'"
-磨かれていないだけで、くすんで見えるんだ。|磨かれていないだけで、くすんで見えるの。,2,It only looks dull because it hasn't been polished yet.
-もしよければ僕に預けてみない？それの本来の姿を見せてあげられるよ。|もしよければ私に預けてみない？それの本来の姿を見せてあげられるよ。,2,"If you don't mind, would you like to leave it with me? I can show you its true form."
+磨かれていないだけで、くすんで見えるんだ。|磨かれていないだけで、くすんで見えるの。,2,It only looks dull because it hasn't been polished yet.|It only looks dull because it hasn't been polished yet.
+もしよければ僕に預けてみない？それの本来の姿を見せてあげられるよ。|もしよければ私に預けてみない？それの本来の姿を見せてあげられるよ。,2,"If you don't mind, would you leave it with me? I can show you its true form.|If you don't mind, would you leave it with me? I can show you its true form."
 そうか……わかった。じゃあ任せるよ。,2,"I see... All right. I'll leave it to you, then."
 これが本当の姿だよ。,2,This is its true form.
 きれいだな……本当に星空みたいだ。,2,It's beautiful... It really is like a starry sky.
@@ -17507,7 +17507,7 @@ It looks easy to pull together, but it's actually hard."
 2. 火気管理につきましては、引き続き規定の厳守をお願いいたします。ご理解とご協力をお願いします。,2,"2. Regarding fire safety, please continue to strictly observe the regulations. Thank you for your understanding and cooperation."
 3. 余っている防寒衣料があれば、森番が有償で買い取ります。,2,"3. If you have spare cold-weather clothing, the Forest Wardens will buy it for pay."
 （すこしは力になれるかもしれない……）,2,(Maybe I can be of some help...)
-（あれ？掲示板の裏になにか置いてある……）,2,(Huh? There's something placed behind the Bulletin Board...)
+（あれ？掲示板の裏になにか置いてある……）,2,(Huh? There's something placed behind the bulletin board...)
 （『前渡し』の報酬ってこと？……ずいぶん素朴なやり方だな）,2,(Is this the 'advance' reward?... That's a pretty simple way of doing things.)
 どの？,2,Which one?
 なかなかやるな！,2,You're pretty good!
