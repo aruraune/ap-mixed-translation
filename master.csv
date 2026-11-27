@@ -7109,7 +7109,7 @@ Try the different camera features to take great photos!"
 それから、キボファイトには制限時間もあるんだ。,3,"There's a time limit in Kibo Duel, too."
 カウントダウンが終わった時、<color={highlight}>ファイトポイントの多いほう</color>が<color={highlight}>勝ち</color>だ！,3,"When time runs out, <color={highlight}>whoever has more Fight Points</color> <color={highlight}>wins</color>!"
 よし、じゃあアタシは<color={highlight}>氷属性のウル</color>を出すぞ。ウルはすっごく強いんだ！,3,"All right, I'll send out <color={highlight}>my Ice Kibo, Ur</color>. Ur's really strong!"
-だけど、弱点もある。,3,But even Uru has a weakness.
+だけど、弱点もある。,3,But even Ur has a weakness.
 有利に進めたいなら、<color={highlight}>風属性のハーチャ</color>を出撃させてみろ！,3,"Want the upper hand? Try sending out <color={highlight}>Harcha, a Wind Kibo</color>!"
 どーだ？カンタンだろ？,3,"See? Pretty easy, right?"
 ほら、<color={highlight}>つぎのキボ</color>も呼んでみろ！,3,"Go on, summon <color={highlight}>your next Kibo</color>!"
@@ -19168,7 +19168,7 @@ ErrCodeID,2,ErrCodeID
 長押し：,2,Hold:
 強化済み,2,Upgraded
 条件を満たすキボをすべて選択しました。,2,All eligible Kibo selected.
-キボ対戦編成,2,Kibo Fight Party
+キボ対戦編成,2,Kibo Duel Party
 チーム内,2,On the Team
 名前にスペースは使用できません。,2,Names can't contain spaces.
 240秒以内にチャレンジを完了,2,Complete the challenge within 240s
@@ -43833,7 +43833,7 @@ PrintScreenキー,1,Print Screen
 46,1,46
 強者の道は油断大敵,1,Stay Sharp
 47,1,47
-ファイトへの情熱,1,Passion for Kibo Fight
+ファイトへの情熱,1,Passion for Kibo Duel
 48,1,48
 大切なのは継続だ,1,Keep at It
 49,1,49
@@ -43884,7 +43884,7 @@ PrintScreenキー,1,Print Screen
 市井にひそむ実力者,1,Hidden Talent in Town
 74,1,74
 競売師の戦術観察,1,Auctioneer's Eye
-ファイトへの讃歌,1,Ode to Kibo Fight
+ファイトへの讃歌,1,Ode to Kibo Duel
 76,1,76
 貿易商に芽生えし戦意,1,A Merchant's New Resolve
 77,1,77
@@ -44660,11 +44660,11 @@ When the wind blows through, thou shalt hear the sounds of a distant age.
 種族を存続させ、意志を不朽のものとするため、
 たとえ旧き身体を捨て、旧き法を焼き払うことになろうとも、それは必要な代償なのだ。",1,"...
 ""The Winged Volume""
-Select a member of the Ancient Winged Family and subject it to Sunya transmutation in its earliest stage.
+Select a member of the Feather Family and subject it to Sunya transmutation in its earliest stage.
 ...
 As repeated trials have shown, contact invariably arrests hatching.
 ...
-At last, we obtained one specimen of the Ancient Winged Family that survived its first infusion and retained its vitality.
+At last, we obtained one specimen of the Feather Family that survived its first infusion and retained its vitality.
 Upon a second infusion, to our astonishment, it absorbed the power of Sunya.
 It eventually surpassed the limits of ordinary hatching. The adult was larger, with harder claws and keener vision. It surpassed the old breed in every respect.
 ...
@@ -65887,7 +65887,7 @@ From now on, you can ride Ur to get around!"
 "そんな、心配すんなって。
 ウルはだれかを乗せて、すごいはやさで走れるのが自慢なんだ。",1,"Aw, don't worry about that.
 Ur's proud of running super fast with a rider!"
-ほら、すっごく喜んでるだろ？,1,See? Uru's thrilled!
+ほら、すっごく喜んでるだろ？,1,See? Ur's thrilled!
 だけど、乗るまえに専用の『鞍』を用意しないとな。,1,"But before you ride, we'll need to make a ""Saddle"" that fits."
 ウルはふかふかしてるけど、『鞍』が必要なの？,1,"Ur's already so fluffy. Do I really need a ""Saddle""?"
 "もちろん。『鞍』ってのは、
@@ -69939,7 +69939,7 @@ I'll deal with you all at once!"
 ルルカ、ウルはどう？,1,"Luruka, how's Ur doing?"
 "止血はしました……
 ですが、傷が深くて……すぐに村に戻って治療しないと……",1,"I've stopped the bleeding...
-But the wound is deep. We need to get Uru back to the village for treatment right away..."
+But the wound is deep. We need to get Ur back to the village for treatment right away..."
 諸君、無事か！？,1,"Everyone, are you unharmed!?"
 ザンク……さっきはありがとう。,1,Zank... Thanks for earlier.
 つっ、翼もちの……えっと……星臨者さんの、知り合い？,1,A w-winged... um... someone the Starborn knows?
@@ -69985,7 +69985,7 @@ I'll explain everything to the villagers myself!"
 お手伝いします！,1,We'll help!
 "そうだな、そこのフィンヴォルフは俺とキリで運べそうだが……
 空中で安定させるのは難しいかもしれない。",1,"Kiri and I could probably carry that Finwolf...
-Might be hard to keep Uru steady in the air, though."
+Might be hard to keep Ur steady in the air, though."
 カタルの盾を使おう。,1,Let's use Katalua's shield.
 木で担架を作ろう。,1,Let's make a stretcher out of wood.
 いい考えなのだ！さっすが、星臨者！,1,Good thinking! That's our Starborn!
@@ -70050,7 +70050,7 @@ I imagine the hunting hasn't been easy for Charlulu Village either."
 むうう……噂ほど……怖くなかった、かな？,1,Hmm... I guess they weren't as scary as the rumors made them sound...?
 おい！ぼーっとすんな！はやくウルを村まで運ぼう！,1,Hey! Quit staring! We need to get Ur to the village!
 "手当ては終わりました。これで大丈夫なはず……
-ありがとうございました。",1,"I've finished treating Uru. That should do it...
+ありがとうございました。",1,"I've finished treating Ur. That should do it...
 Thank you, everyone."
 ルルカ……ウルは大丈夫そうか？,1,Luruka... Is Ur going to be all right?
 "大丈夫……治してみせる。
@@ -72675,7 +72675,7 @@ Its leaves can purify stagnant Sunya!"
 ふぅ……よかった……,1,Phew... thank goodness...
 ウォン。,1,Woof.
 すこし楽になったみたいだね。,1,Looks like you're feeling a little better.
-このまま体を休めれば、回復するはずです。,1,"With some rest, Uru should recover."
+このまま体を休めれば、回復するはずです。,1,"With some rest, Ur should recover."
 村長、戻ったよ。,1,"I'm back, Chief."
 よく帰ったのう。翼人との交渉は順調に進んだと聞いておる。,1,Welcome back. I hear the negotiations with the Wingfolk went well.
 ずっとここにいるのに、情報通なのだ！,1,You stay in here all day and still hear everything!
@@ -76302,7 +76302,7 @@ Sorry for spoiling all your fun."
 くうぅ、またあの悪いヤツを逃がしたのだ！,1,"Ngh, that villain got away again!"
 メーツァ、ウルは大丈夫ですか？,1,"Metsa, is Ur all right?"
 "ええ。体内のカルマに異常はないわ。
-すこし休めば回復するはずよ。",1,"Yes. There's nothing wrong with the Karma in Uru's body.
+すこし休めば回復するはずよ。",1,"Yes. There's nothing wrong with the Karma in Ur's body.
 A little rest should be enough."
 "でも……
 ウルに宿っていた<color=#fed196>大狼さまの力</color>がもう感じられない……",1,"But...
@@ -78363,8 +78363,8 @@ Do you have a Star Link with these little ones?"
 {playerName}, this is the first Furrian I've met outside the valley..."
 ウル？なんで拗ねてるんだ？,1,Ur? What are you sulking about?
 "この子、きっと自分を責めているんだわ。
-大きくて立派だから、トランゴたちを怖がらせてしまったって。",1,"I think Uru's blaming themself.
-Being so big and imposing, Uru thinks they scared the Trango."
+大きくて立派だから、トランゴたちを怖がらせてしまったって。",1,"I think Ur's blaming themself.
+Being so big and imposing, Ur thinks they scared the Trango."
 でも、この白いグリファのおかげで、トランゴも落ち着いたみたいよ。,1,But this white Griffa seems to have calmed them down.
 あー……えっと？,1,Ah... umm?
 もしかして……共通語はわからないかしら？,1,Oh... Do you speak the Common tongue?
