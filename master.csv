@@ -98257,10 +98257,10 @@ You see through everything!"
 is exactly what I'm looking for!"
 それで……お願いって？,1,So... what's the request?
 "コホン！あのね、悪縁を感じるの……
-それもとびっきり大きな……",1,"Ahem! Well, you see, I sense an ill omen...
+それもとびっきり大きな……",1,"Ahem! Well, you see, I sense an ill bond...
 And a really, really big one..."
 "すっごく悪い縁のこと。
-悪事をなす者か、悪いことのどちらかに紐づいてる！",1,"A truly terrible omen.
+悪事をなす者か、悪いことのどちらかに紐づいてる！",1,"A truly terrible bond.
 It's tied to either someone doing evil or some evil deed!"
 "だけど、まだその実態が見えないんだ。
 だから、{playerName}さんみたいな観察眼に優れた人が
@@ -98292,7 +98292,7 @@ And you had the nerve to bring these people along!"
 あっ！{playerName}さん、あれを見て！,1,"Ah! {playerName}, look at that!"
 あれは……キボかな？,1,Is that... Kibo?
 "うん、あの子たちはね、小桃と桃海月！
-鏡花州に住んでるキボだよ！",1,"Yeah, those kids are Xiaotao and Taohaiyue!
+鏡花州に住んでるキボだよ！",1,"Yeah, those kids are Xiaotao and Jellypeach!
 They're Kibo that live in Jinghua Cape!"
 "きっとあの子たちをフリスに密輸して、
 大儲けしようとしてたんだよね？",1,"You were going to smuggle them into Fleece
@@ -98342,7 +98342,7 @@ who noticed them first, Xiaoyu?"
 "だけど、{playerName}さんの助けがなければ
 どうなってたかわからないし。",1,"But without your help, {playerName},
 I don't know what would have happened."
-じゃあ、僕たちが力を合わせて助けたってことだね。|じゃあ、私たちが力を合わせて助けたってことだね。,1,Then I guess it means we saved them by working together.
+じゃあ、僕たちが力を合わせて助けたってことだね。|じゃあ、私たちが力を合わせて助けたってことだね。,1,Then I guess we saved them by working together.|Then I guess we saved them by working together.
 んー、言われてみると、たしかにそうかも？,1,"Hmm, now that you mention it, maybe so?"
 "そっか、うちと{playerName}さんが
 一緒にやり遂げたことなんだ……",1,"I see, so it's something {playerName} and I
@@ -98405,8 +98405,8 @@ Wait, uuugh... I said it..."
 Just wishes for good health and stuff like that..."
 あっ、だめだめ！御札が風で――,1,"Ah, no, no! The talisman, the wind is――"
 "さっと風が吹くと、桃色の御札が花びらとともに舞い落ち――
-ひらりひらりとこちらにやってきて、服の裾に引っかかった。",1,"A sudden gust blew, and the pink talismans fluttered down together with the petals——
-They drifted lightly, lightly toward me, and caught on the hem of my clothes."
+ひらりひらりとこちらにやってきて、服の裾に引っかかった。",1,"A sudden gust blew, and the pink talismans fluttered down together with the petals――
+They drifted lightly toward me and caught on the hem of my clothes."
 ……ほら、うちらの縁、もうこんなに深く結ばれてるよ。,1,...See? Our bond is already tied this deeply.
 な、なによ！こんなに堅苦しくする必要ある……？,1,W-What?! Do we really need to be this formal...?
 夕陽を見上げて誓うなんて……大げさすぎるわ！,1,Swearing an oath while looking at the sunset... that's way too dramatic!
@@ -98438,7 +98438,7 @@ They drifted lightly, lightly toward me, and caught on the hem of my clothes."
 心なしか、いつもより素直になっている気がした。,1,"Maybe it was just my imagination, but she seemed more honest than usual."
 おや……？,1,Oh my...?
 "……だれかの部屋を勝手に覗くようなお歳は、
-とうに過ぎたと思っておりました。",1,"...I had thought I was long past the age of
+とうに過ぎたと思っておりました。",1,"...I had thought you were long past the age of
 peeking into someone's room without permission."
 ごめん。薬を届けにきたんだ……すぐ出るね。|ごめん。薬を届けにきたの……すぐ出るね。,1,Sorry. Brought your meds. I'll go.|Sorry. Brought your meds. I'll go.
 着替えが終わるまで外にいるよ。,1,I'll wait out here while you change.
@@ -98465,17 +98465,17 @@ Though that clueless manner of yours does give me a headache."
 ありがとうございます、{playerName}さま。,1,"Thank you very much, {playerName}."
 "窓の外で風がそっと吹き抜ける。キャスベルは薬湯を手に取り、
 ゆっくりと飲みほした。薬は苦いはずだが、キャスベルの顔にはなぜか――
-穏やかな微笑みが浮かんでいた。",1,"Outside the window, a wind passes gently by.
+穏やかな微笑みが浮かんでいた。",1,"Outside the window, a wind passed gently by.
 Cathbelle picked up the medicinal tea and slowly drank it down.
 The medicine should have been bitter, yet somehow a gentle smile rested on Cathbelle's face."
 うん……？なんの音かしら……,1,Hm...? What's that sound...?
 あら、星臨者……？こんなところでなにをしているの？,1,"Oh, Starborn...? What are you doing in a place like this?"
 子どもたちが遠慮してるから代わりに……,1,"The children were too shy, so I came instead..."
 子どもたちからのお礼を預かってきたよ。,1,I've brought a thank-you from the children.
-もしかして、さっき迷子になったモフンガを見つけたお礼かしら？,1,Could this be a thank-you for finding Mohunga when they got lost earlier?
+もしかして、さっき迷子になったモフンガを見つけたお礼かしら？,1,Could this be a thank-you for finding the lost Mohunga earlier?
 "つまり……子どもたちがモフンガを村の外に連れ出して、
 目を離してしまった。そういうことだったのね？",1,"So that means... the children took Mohunga outside the village,
-and then lost sight of them. Is that what happened?"
+and then lost sight of it. Is that what happened?"
 うん、よくわかったね。,1,"Yeah, you figured it out well."
 あの子たちは悪くないよ。,1,Those kids aren't to blame.
 "甘やかしすぎると成長の機会を摘んでしまうわ……
@@ -98503,7 +98503,7 @@ that what matters most isn't in my memories, but right beside me."
 だから……もうすこしだけ、そばにいて。,1,"So... please, stay by my side a little longer."
 よければ、一緒に散歩なんてどうかしら？,1,"If you'd like, how about we go for a walk together?"
 "ふたりで森を歩きながら、穏やかな時間を過ごした。
-集まってくるキボたちは、みんなメーツァにすっかり懐いているようだ。",1,"The two of you spent a peaceful time walking through the forest.
+集まってくるキボたちは、みんなメーツァにすっかり懐いているようだ。",1,"We spent a peaceful time walking through the forest together.
 The Kibo that gathered around all seemed thoroughly attached to Metsa."
 "メーツァは穏やかに微笑んでいた。
 彼女にとってなにより大切な時間は、きっといまこのときに違いない。",1,"Metsa was smiling gently.
