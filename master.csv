@@ -5370,7 +5370,7 @@ Born from the Star Vessel, this pure life bears the blessing of Lightning and wa
 470ユニだ。,4,It's 470 Uni.
 グワ……,4,Gwa...
 どういうこと？,4,What do you mean?
-僕が手伝おうか？|私が手伝おうか？,4,Shall I help you?
+僕が手伝おうか？|私が手伝おうか？,4,Shall I help you?|Shall I help you?
 シュカー……,4,Skree...
 エルロ,4,Elro
 ほっほ……体を動かすと、若返った気分になるのう。,4,Ho ho... Moving my body makes me feel young again.
@@ -15867,7 +15867,7 @@ Let's tell Metsa and put her mind at ease."
 どうかしたの？元気なさそうだよ。,2,What's wrong? You seem a little down.
 "一緒にかくれんぼしてくれる人が見つからないの……
 わたし、本当にかくれんぼしたいのに……うぅ……",2,"I can't find anyone to play hide-and-seek with me...
-And I really want to play hide-and-seek... Uuu..."
+And I really want to play hide-and-seek... *sniff*..."
 それなら、一緒に遊んであげるよ。,2,Then I'll play with you.
 本当？じゃあわたし、隠れるからね！絶対にのぞいちゃダメだよ！,2,"Really? Then I'm going to hide! No peeking, no matter what!"
 ここにはいない、ここにはいないよ……,2,"Not here, not here..."
@@ -15893,17 +15893,17 @@ Look over there. It's still eating..."
 "あれは……キャバード！？
 泥棒め……お願い星臨者、一緒に捕まえて！",2,"That's... a Cabbird!?
 The little thief... Please, Starborn, catch it with me!"
-こいつら、結構すばしっこいな……やっと全部捕まえた！|こいつら、結構すばしっこいね……やっと全部捕まえた！,2,These guys are pretty quick... finally caught them all!
+こいつら、結構すばしっこいな……やっと全部捕まえた！|こいつら、結構すばしっこいね……やっと全部捕まえた！,2,These guys are pretty quick... finally caught them all!|These guys are pretty quick... finally caught them all!
 ありがとう、星臨者！,2,"Thanks, Starborn!"
 "たぶんこのキャバード、家畜小屋から抜け出してきたんだね。
 もしかしたら、獣舎のどこかが緩んでるのかも……",2,"This Cabbird probably slipped out of the livestock shed.
-Maybe something in the Beast Pen has come loose..."
+Maybe something in the beast pen has come loose..."
 ふう……また盗み食いされないように、ちゃんと小屋を点検しなくちゃ！,2,Phew... I'd better inspect the shed properly so they can't steal food again!
 "さっき顔を出したのはユラナゴかな？……
 でも、もう姿が見えない。",2,"Was that a Yuranago that just showed its face?...
 But it's already out of sight."
 まだ近くにいるはず。探してみよう。,2,It should still be nearby. Let's look for it.
-まだ波紋が残ってる……泳いで去ったばかりみたいだな。|まだ波紋が残ってる……泳いで去ったばかりみたいだね。,2,There are still ripples left... it looks like it just swam away.
+まだ波紋が残ってる……泳いで去ったばかりみたいだな。|まだ波紋が残ってる……泳いで去ったばかりみたいだね。,2,There are still ripples... it looks like it just swam away.|There are still ripples... it looks like it just swam away.
 尾びれが見えた気がする……右の方に泳いでったな。|尾びれが見えた気がする……右の方に泳いでったね。,2,I think I saw a tail fin... It swam off to the right.|I think I saw a tail fin... It swam off to the right.
 ここにいたんだね……やっと見つけたよ。,2,So you were here... I finally found you.
 "もしかしてユニの群れまで案内してくれたのか？
@@ -15912,14 +15912,14 @@ But it's already out of sight."
 What a thoughtful, good Yuranago.|Did you lead me all the way to the school of Uni?
 What a thoughtful, good Yuranago."
 この茂み、ガサゴソ動いてる……なかになにがいるんだろう？,2,This bush is rustling... I wonder what's inside?
-なんだ、きみだったのか。|なんだ、きみだったんだ。,2,"Oh, it was you."
+なんだ、きみだったのか。|なんだ、きみだったんだ。,2,"Oh, it was you.|Oh, it was you."
 ……！……！,2,...!...!
 "エイプルを置いて行ってる？
 はは……そんなのなくても、傷つけたりはしないのに。|エイプルを置いて行ってる？
 ふふ……そんなのなくても、傷つけたりはしないのに。",2,"They're leaving Aple behind?
 Haha... I wouldn't hurt them even without that.|They're leaving Aple behind?
 Hehe... I wouldn't hurt them even without that."
-どうして暴走したボアラーガが急に現れたんだ？|どうして暴走したボアラーガが急に現れたの？,2,Why did a rampaging Boaraga suddenly appear?|Why did a rampaging Boaraga suddenly show up?
+どうして暴走したボアラーガが急に現れたんだ？|どうして暴走したボアラーガが急に現れたの？,2,Why did a rampaging Boaraga suddenly show up?|Why did a rampaging Boaraga suddenly show up?
 安全のために、あいつらを道から追い払わないと。|安全のために、あの子たちを道から遠ざけなきゃ。,2,I need to chase them off the path for safety's sake.|I need to keep those little ones away from the path for safety's sake.
 ふぅ……これでもう安全だ。|ふぅ……これでもう安全ね。,2,Phew... it's safe now.|Phew... it's safe now.
 "この声……どこかで聞いたことある気がする。
@@ -15929,7 +15929,7 @@ Hehe... I wouldn't hurt them even without that."
 ...Could it be Rock?"
 もうすこし奥に進んでたしかめてみよう。,2,Let's go a little farther in and check.
 助けてくれ――！なんでまだこんなにたくさんいるんだ！,2,Help meee! Why are there still so many of them!
-やっぱりロックだ。助けてあげよう。,2,It really is Lock. Let's go help him.
+やっぱりロックだ。助けてあげよう。,2,It really is Rock. Let's go help him.
 "本当にありがとう、星臨者！
 来てくれなかったら、ずっと絡まれてたよ！",2,"Thanks a lot, Starborn!
 If you hadn't come, they'd have kept bothering me!"
@@ -15949,19 +15949,19 @@ and then I ran into these guys."
 Akuri will get worried if you're late."
 "このファイエルたち、すごく怒ってるみたい……
 それにますます凶暴さが増してる。とにかく一度落ち着かせないと。|ファイエルたち、すごく怒ってるみたい……
-それにますます凶暴さが増してる。とにかく一度落ち着かせないと。",2,"These Fiyels seem really angry...
-And they're getting more and more ferocious. We need to calm them down first.|The Fiyels seem really angry...
-And they're getting even more ferocious. Anyway, we have to calm them down once."
+それにますます凶暴さが増してる。とにかく一度落ち着かせないと。",2,"These Firels seem really angry...
+And they're getting more and more ferocious. We need to calm them down first.|The Firels seem really angry...
+And they're getting more and more ferocious. We need to calm them down first."
 よしよし、これからはいい子にして、暴れないようにね。,2,"There, there. You be good from now on and don't go rampaging, okay?"
 すごく古い遺跡だな……んっ？なんの音！？|すごく古い遺跡ね……んっ？なんの音！？,2,These ruins are really old... Hm? What's that sound!?|These ruins are really old... Hm? What's that sound!?
 おかしい、なんでこんな場所にダルクの群れが？,2,Strange. Why is there a pack of Dalcs in a place like this?
-うーん……なにかを守っているみたいだが……もしかして、宝箱でもあるのか？|うーん……なにかを守っているみたいだけど……もしかして、宝箱でもあるの？,2,Hmm... it looks like they're guarding something... could there be a treasure chest?
+うーん……なにかを守っているみたいだが……もしかして、宝箱でもあるのか？|うーん……なにかを守っているみたいだけど……もしかして、宝箱でもあるの？,2,Hmm... it looks like they're guarding something... could there be a treasure chest?|Hmm... it looks like they're guarding something... could there be a treasure chest?
 この薬草……村の人たちの役に立ちそうだ。すこし摘んでいくか。|この薬草……村の人たちの役に立ちそうね。すこし摘んでいこうかな。,2,These medicinal herbs... they look useful to the villagers. I'll pick some.|These medicinal herbs... they look useful to the villagers. Maybe I'll pick some.
 えっ、なんで攻撃してくるんだ？まさかこの薬草は、きみたちが育ててたのか――|ええっ、なんで攻撃してくるの！？もしかしてこの薬草は、きみたちが育ててたの？――,2,"Huh? Why are you attacking me? Wait, did you grow this herb—|Whoa! Why are you attacking me?! Did you grow this herb—"
 "やっぱりきみたちのだったのか……悪いことをしたな……
 でも、いきなり手を出さなくてもいいのに。|やっぱりきみたちのだったんだね……悪いことをしたね……
-でも、いきなり手を出さなくてもいいのに。",2,"So they were yours after all... My bad...
-Still, you didn't have to come at me out of nowhere.|So they were yours after all... I'm sorry...
+でも、いきなり手を出さなくてもいいのに。",2,"So they were yours after all... Sorry about that...
+Still, you didn't have to come at me out of nowhere.|So they were yours after all... Sorry about that...
 Still, you didn't have to come at me out of nowhere."
 "あのタイダレストたち、まだ水遊びしてるけど……
 ねぇ星臨者、空がちょっと曇ってきたと思わない？",2,"Those Tidalests are still playing in the water, but...
@@ -15985,11 +15985,11 @@ Thanks to you, Charlulu Village was saved."
 なにと比べるかによるかな……,2,"Depends on what you compare it to, I guess..."
 えっとね、ガヤック。,2,"Um, Gayak."
 "あっちに、腹を空かせすぎたガヤックの群れがいるんだ。
-ほら、あいつらって食べはじめると木の皮だって残らないでしょ？",2,"There's a herd of really starving Gayaks over there.
+ほら、あいつらって食べはじめると木の皮だって残らないでしょ？",2,"There's a herd of really starving Gayak over there.
 You know how once they start eating, they don't even leave the bark on the trees?"
 もしこのままほっといたら、遠吠え平原そのものがなくなっちゃうかも……,2,"If we just leave them be, the Howling Plains themselves might disappear..."
 （普通、おなかいっぱいになったら食べないものだけど……）|（普通、おなかいっぱいになったら食べないものだけど……）,2,"(Normally, you don't eat once you're full, though...)|(Normally, you don't eat once you're full, though...)"
-これでポーヤの悩みもすこしは減っただろう。|これでポーヤの悩みもすこしは減ったはず。,2,That should lighten Poya's worries a little bit.
+これでポーヤの悩みもすこしは減っただろう。|これでポーヤの悩みもすこしは減ったはず。,2,That should lighten Poya's worries a little bit.|That should lighten Poya's worries a little bit.
 周りがやけに静かだな……キボの姿がまったく見えない……|周りがすごく静か……キボの姿がまったく見えない……,2,It's awfully quiet around here... Not a single Kibo in sight...|It's so quiet around here... Not a single Kibo in sight...
 背中の方から冷たい風……？,2,A cold wind from behind me...?
 ガオォーー！,2,Grawrrr!
@@ -16021,7 +16021,7 @@ Then they should stop causing trouble!"
 よかったら、ちょっとお願いを聞いてくれないかい？",2,"Oh, Starborn...
 If you don't mind, could you do me a small favor?"
 "アクリがね、最近民兵隊に入ったんだ。
-とても熱心で、よく自分から巡回に出たりしてるんだけど……",2,"Akuri recently joined the Militia, you see.
+とても熱心で、よく自分から巡回に出たりしてるんだけど……",2,"Akuri recently joined the militia, you see.
 She's very dedicated, and often volunteers for patrols, but..."
 "あの子は忙しくなると、食事を疎かにしちゃうんだよ。
 おかげで全然家に帰ってこなくてね。",2,"When she gets busy, she neglects her meals.
@@ -16041,7 +16041,7 @@ Sorry to ask, but I'm counting on you."
 that you're forgetting to eat.|Granny Gumina asked me to come. She thinks you're so wrapped up in work
 that you're forgetting to eat."
 夕飯を用意して待ってるから、夜は必ず家に帰って食べてほしいって。,2,"She said she's preparing dinner and waiting for you, so she wants you to come home and eat tonight no matter what."
-……実はアタシも、ばーばの料理が恋しいんだ。ただ、民兵隊の仕事が本当に忙しいんだよ。,2,"...Honestly, I miss Grandma's cooking too. It's just that Militia work is really busy."
+……実はアタシも、ばーばの料理が恋しいんだ。ただ、民兵隊の仕事が本当に忙しいんだよ。,2,"...Honestly, I miss Grandma's cooking too. It's just that militia work is really busy."
 婆さんはきみのことをすごく心配してるよ。,2,Granny's really worried about you.
 "……そうだね。心配かけちゃだめだよね。
 できるだけ仕事を調整して、夜は帰るようにするよ。",2,"...You're right. I shouldn't make her worry.
@@ -16081,9 +16081,9 @@ I'd better get lots of bread and sweets ready!"
 ちゃんと渡しておくよ。,2,I'll make sure to deliver it.
 "ロンク、レイルは一緒にピクニックに行くって。
 パンとお菓子も準備してくれるって。|ロンク、レイルは行くって言ってたよ。
-パンとお菓子も準備してくれるって。",2,"Ronk, Rail said she'd go on the picnic with you. She said she'll prepare some bread and sweets, too.
-
-"
+パンとお菓子も準備してくれるって。",2,"Ronk, Rail said she'll go on the picnic with you.
+She'll bring bread and sweets too.|Ronk, Rail said she's coming.
+She'll bring bread and sweets too."
 本当に？……レイルはもう怒ってないの？,2,Really? ...Is Rail not angry anymore?
 これをきみに渡してくれって頼まれた。もう気にしなくていいって。,2,She asked me to give this to you. She said there's no need to worry about it anymore.
 えっ？……あぁ、これは私の一番好きな花だ……,2,"Huh? ...Oh, this is my favorite flower..."
@@ -16095,7 +16095,7 @@ Thanks to you, I feel so much lighter somehow..."
 Ah, Starborn! You're just in time!"
 え、どうしたの？,2,"Huh, what's wrong?"
 "シールに伝えてくれませんか？
-シールのところにいる魚は食いつきが悪そうです、と。どうやら魚がなにかに驚いてるみたいで……",2,"Could you pass a message to Seal?
+シールのところにいる魚は食いつきが悪そうです、と。どうやら魚がなにかに驚いてるみたいで……",2,"Could you pass a message to Shiel?
 Tell her the fish over at her spot don't look like they're biting. Something seems to have spooked them..."
 状況によっては、こちらに来て釣りをすればいいですしね。,2,"Depending on how things go, she could just come over here and fish."
 "こんにちは、星臨者さん。よかったら一緒に釣りをしませんか？
@@ -16113,7 +16113,7 @@ It's nice to spend quiet time here, and the fish that want to be caught will com
 "実はね、ルマおばあさんに渡したいものがあるんだけど、いまは手が離せなくて……
 代わりに届けてもらえない？",2,"Actually, I have something I want to give Granny Luma, but I can't get away right now...
 Could you deliver it for me?"
-これは……？すごくいい匂いがするな。|これって……？すごくいい香りがするね。,2,What's this? It smells wonderful.
+これは……？すごくいい匂いがするな。|これって……？すごくいい香りがするね。,2,What's this? It smells wonderful.|What's this? It smells wonderful.
 "特製の調味料よ。珍しい食材をいくつも使ったの。
 ルマおばあさんが新しい料理を研究してるって聞いたから、きっと役に立つと思って。",2,"It's a special seasoning. I used several rare ingredients.
 I heard Granny Luma is researching new dishes, so I thought it would be useful."
@@ -16140,7 +16140,7 @@ Once the new dish is ready, please come and try it."
 "あの人、なにを交換したのか忘れちゃってるのかもしれない……
 このまえなんて、同じものを二度交換しそうになってたしね！",2,"Maybe he's forgotten what he even traded...
 The other day, he almost traded the same thing twice!"
-村長にそんな一面があったんだ……,2,I never knew the village chief had that side to him...
+村長にそんな一面があったんだ……,2,I never knew the Village Chief had that side to him...
 "村長はいつも忙しいから、ときどき忘れるのも仕方ないよ。
 だからお願い、これを村長に届けて！",2,"The Village Chief is always busy, so it's only natural he forgets sometimes.
 So please, deliver this to him!"
@@ -16174,7 +16174,7 @@ You've been looking at those kids with a troubled face this whole time, haven't 
 I'd just added the last material in the forest and finally finished it..."
 "帰ろうとした瞬間、ウッデルたちが飛び出してきて、
 その胸飾りを奪っていったの！",2,"Just as I was about to head back, Wuddel and the others jumped out,
-and they snatched away my chest ornament!"
+and they snatched away my brooch!"
 きっと本物の花だと思っちゃったんじゃないかな？,2,Maybe they thought it was a real flower?
 "どうなんだろ……私にもわからない……
 星臨者、お願い、その胸飾りを取り返してきてくれない？
