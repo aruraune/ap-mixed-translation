@@ -14469,7 +14469,7 @@ if you'd like, would you care to join me?"
 では、こちらへ。,2,"This way, please."
 凶獣が……いったいいつのまに！？,2,Fiendbeasts...when did they get here!?
 気をつけて、この数はまずい！,2,Watch out—this many is trouble!
-ルミィさま、凶潮とはなんですか？,2,"Lumi-sama, what is a fiendbeast tide?"
+ルミィさま、凶潮とはなんですか？,2,"Lumi-sama, what is a Fiend Tide?"
 そんな……！このままでは、村が危険です！,2,"No way...! At this rate, the village is in danger!"
 ルミィ、さきに行って！シンフォーリアと合流して、村を守るんだ！|ルミィ、さきに行って！シンフォーリアと合流して、村を守って！,2,"Lumi, go on ahead! Join up with Symphoria and defend the village!|Lumi, go on ahead! Join up with Symphoria and protect the village!"
 わかったのだ！ふたりも無理はするんじゃないぞ！,2,"Got it! You two don't overdo it, okay?"
@@ -14546,8 +14546,8 @@ Since we have the chance, would you mind if I watched?"
 そこに向かってカルマを導く……",2,"Set up a ""Sacred Tree Wedge"" in the area eroded by Sunya, and
 guide Karma toward it..."
 "するとイグドラシルの根が侵蝕された土地に伸びる。
-スーニヤが広がるのを止めて、浄化することができるの。",2,"Then Yggdrasil's roots will extend into the eroded land. We can stop
-Sunya from spreading and purify it."
+スーニヤが広がるのを止めて、浄化することができるの。",2,"Then Yggdrasil's roots will extend into the eroded land.
+We can stop Sunya from spreading and purify it."
 "これが<color=#fed196>『聖樹の楔』</color>の作り方よ。ぜんぶで<color=#fed196>3本</color>必要になるわ。
 星臨者、このとおりにやってみてもらえるかしら。",2,"This is how you make the <color=#fed196>""Sacred Tree Wedge""</color>. You'll need <color=#fed196>3</color> in total.
 Starborn, could you try doing it just like this?"
@@ -55042,7 +55042,7 @@ Rudalis had already broken free of the cocoon. What awaited ahead was undoubtedl
 "星臨者と仲間たちは励まし合い、ルルカに誓いを立てた。ルルカもまた、みずからの命を星臨者に託す。
 みんなは心を結ぶ儀式で信念をひとつにし、最後の決戦に備えた。",1,"The Starborn and their companions encouraged one another and made a vow to Luruka. Luruka, too, entrusted her life to the Starborn.
 Through a ritual of joined hearts, they united their resolve and prepared for the final battle."
-激闘の最中、ルダリスは激昂した。体内からスーニヤが噴き出し、その姿までもが変わりはじめる……,1,"In the midst of the fierce battle, Rudalis flew into a rage. Sunya erupted from within her body, and her very form began to change..."
+激闘の最中、ルダリスは激昂した。体内からスーニヤが噴き出し、その姿までもが変わりはじめる……,1,"In the midst of the fierce battle, Rudalis flew into a rage. Sunya erupted from within his body, and his very form began to change..."
 "ルダリスに抑え込まれながら、ルルカはタナの姿を見た。悔いの涙、出会いと別れ、谷に生きる命……
 無数の記憶が闘志となり、束縛を破る力を与えた。ルルカは再び大狼を呼ぶ……
 そして今度こそ、シャーマンの祈りは届いた。",1,"While being held down by Rudalis, Luruka saw Tana. Tears of regret, meetings and partings, the lives that dwell in the valley...
@@ -61990,7 +61990,7 @@ and found you and Luruka collapsed near the high ground."
 昨晩戦ってるとき、黒衣の女を見なかった？",1,"That's right, Ral.
 When we were fighting last night, did you see a woman in black?"
 "黒衣の女……？それは進化教団の者か？
-凶獣の群れに混ざって数名の指揮官がいたが、そのような者を見た覚えはない。",1,"A Woman in Black...? Was she one of the Evolutionary Order?
+凶獣の群れに混ざって数名の指揮官がいたが、そのような者を見た覚えはない。",1,"A woman in black...? Was she one of the Evolutionary Order?
 There were a few commanders mixed in with the Fiendbeast horde, but I don't recall seeing anyone like that."
 村の者にも聞いてみるといい。だれか見た者がいるかもしれん。,1,You should ask the villagers too. Someone may have seen her.
 うん、そうしてみる。,1,"Yeah, I'll do that."
@@ -62002,7 +62002,7 @@ Zip-zip-zip with those cards! She made a fool of me!"
 とにかくあの女を見つけ出さなきゃ。|目的……つまり、最初から狙いはルルカだったってこと？
 とにかくあの女を見つけ出さなきゃ。",1,"What they came to do... Was Luruka their target all along? Either way, I've got to find that woman.|What they came to do... Was Luruka their target all along? Either way, I've got to find that woman."
 凶獣！,1,Fiendbeast!
-スーニヤの侵蝕が広がっています……急ぎましょう！,1,Sunya's Erosion is spreading... Let's hurry!
+スーニヤの侵蝕が広がっています……急ぎましょう！,1,The Sunya Erosion is spreading... Let's hurry!
 放っておくと、谷全体が侵蝕されちゃうなんて……,1,"If we leave it alone, the whole valley will be eroded..."
 そんなことが……ホントに起こるのか？,1,Could that really happen?
 "あたしはここよりもずっと広い場所が、
@@ -62038,7 +62038,7 @@ We have to get back to the village and warn everyone!"
 だいぶ素直になったのだ。,1,"You've gotten quite honest, haven't you."
 まずは一番シンプルなところからだ。,1,Let's start with the simplest part.
 "凶獣と進化教団が攻めてきそうな道に<color=#fed196>防衛柵</color>を設置する。
-それで陣地の礎を作るんだ。",1,"Set up <color=#fed196>defensive fences</color> on the paths where Fiendbeast and the Evolutionary Order are likely to attack.
+それで陣地の礎を作るんだ。",1,"Set up <color=#fed196>defensive fences</color> on the paths where Fiendbeasts and the Evolutionary Order are likely to attack.
 That will form the foundation of our camp."
 罠を仕掛けるのは、僕に任せて！|罠を仕掛けるのは、私に任せて！,1,Leave setting the traps to me!|Leave setting the traps to me!
 "じっちゃんの若いころの話
@@ -62188,7 +62188,7 @@ and stop any more Sunya from being poured into the seal..."
 "私も加えてもらえるかしら。
 戦うのは好きではない……けれど、エヴァーガーデンを守り、
 スーニヤに対抗するのは私の使命なの。",1,"Would you let me join as well?
-I don't like fighting... but protecting Garden of Evergreen
+I don't like fighting... but protecting the Garden of Evergreen
 and standing against Sunya is my mission."
 僕も全力でメーツァに協力するよ。|私も全力でメーツァに協力するよ。,1,"I'll help you with everything I've got too, Metsa.|I'll help you with everything I've got too, Metsa."
 "ふふ。ねぇ、星臨者。
@@ -62249,7 +62249,7 @@ Let us crush every enemy that threatens the valley and raise a victory cry."
 ケガはどこ！？,1,Where are you hurt?!
 "太ももに……
 血は止まったけど、スーニヤの侵蝕が……",1,"My thigh...
-The bleeding stopped, but Sunya's Erosion..."
+The bleeding stopped, but the Sunya Erosion..."
 "薬なら用意してあるよ。
 ラルを後方に連れて行って、治療してあげて。",1,"I've got medicine ready.
 Take Ral to the rear and treat him."
@@ -62284,7 +62284,7 @@ That way you'll be able to see the whole battle, too."
 そうそう！それなのだ！,1,Yeah yeah! That's the one!
 ちっがーう！いやそうだけど！,1,"Wrooong! Well, I mean, it's true, but still!"
 もっと偉大な名前があるのだ！,1,I've got an even greater name!
-あたしは！風の大・妖・精！ルミィさま！,1,I am! The Great! Wind! Fairy! Lady Lumi!
+あたしは！風の大・妖・精！ルミィさま！,1,I am! The Great! Wind! Fairy! Lumi-sama!
 なのだ！,1,That's right!
 えっと……それと探しものになんの関係が？,1,Um...what does that have to do with what we're looking for?
 "関係おおありなのだ！
@@ -62298,7 +62298,7 @@ but their link to Sprout Valley hasn't been completely severed."
 can draw power from it!"
 "フルパワーまではいかないだろうが……
 進化教団の雑魚どもや凶獣相手ならよゆーだぞ！",1,"It might not be full power...
-but against the riff-raff of the Evolutionary Order or Fiendbeast, it's a piece of cake!"
+but against the riff-raff of the Evolutionary Order or Fiendbeasts, it's a piece of cake!"
 それなら、探すのを手伝おうか？,1,"In that case, want me to help you look?"
 "いらんいらん！あたしみたいに偉大な風の大妖精じゃないと、
 微弱な風の星脈は感知できない。",1,"No need, no need! Only a great Wind Fairy like me
@@ -62308,7 +62308,7 @@ can sense such faint Wind Star Vessels."
 Oh, but! Be sure to come and get me before we set out."
 "待ってろ、星臨者！
 ルミィさまの本気を見せてやる！",1,"Just you wait, Starborn!
-I'll show you what Lady Lumi can really do!"
+I'll show you what Lumi-sama can really do!"
 "気をつけるのだ。
 手前にスーニヤに侵蝕された区域がある！",1,"Be careful.
 There's an area ahead corrupted by Sunya!"
