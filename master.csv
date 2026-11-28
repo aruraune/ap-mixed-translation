@@ -20237,7 +20237,7 @@ It will Cut,1,It will Cut
 芽吹の谷のキャバード守護神,1,Cabbird Guardian of Mebuki Valley
 芽吹の谷エリアのすべての「キャバードに変身」をクリアする,1,Clear all 'Transform into a Cabbird' in the Mebuki Valley area
 芽吹の谷のドゥル管理者,1,Dur Keeper of Sprout Valley
-芽吹の谷エリアのすべての「巣に帰るドゥル」をクリアする,1,"Clear all ""Duru Returning to the Nest"" challenges in the Sprout Valley area."
+芽吹の谷エリアのすべての「巣に帰るドゥル」をクリアする,1,"Clear all ""Dur Returning to the Nest"" challenges in the Sprout Valley area."
 芽吹の谷の竜王時代の遺産,1,Relics of the Dragon King Era in Sprout Valley
 芽吹の谷エリアのすべての輝印の祭壇をクリアする,1,Clear all Radiant Altars in the Sprout Valley area
 芽吹の谷のリズムマスター,1,Sprout Valley Rhythm Master
@@ -20253,7 +20253,7 @@ It will Cut,1,It will Cut
 フリスのキャバード守護神,1,Fleece Cabbird Guardian
 フリスエリアのすべての「キャバードに変身」をクリアする,1,"Clear all ""Transform into Cabbird"" challenges in the Fleece area."
 フリスのドゥル管理者,1,Fleece's Dur Manager
-フリスエリアのすべての「巣に帰るドゥル」をクリアする,1,"Clear all ""Duru Returning to the Nest"" in the Fleece area"
+フリスエリアのすべての「巣に帰るドゥル」をクリアする,1,"Clear all ""Dur Returning to the Nest"" in the Fleece area"
 フリスのリズムマスター,1,Fleece's Rhythm Master
 フリスエリアのすべてのリィフの演奏をクリアする,1,Clear all Riif's Performance challenges in the Fleece area.
 フリスの洞窟の主,1,Lord of Fleece's Cavern
@@ -20337,15 +20337,15 @@ It will Cut,1,It will Cut
 狂気のキボコレクター！,1,Crazy Kibo Collector!
 200種類のキボとスターリンクする,1,Star-Link with 200 species of Kibo.
 スターリンクでお宝ゲット,1,Get treasure through Star Link
-資質が「天賦の才」のキボとスターリンクする,1,"Star-Link with a Kibo whose aptitude is ""Natural Gift."""
+資質が「天賦の才」のキボとスターリンクする,1,"Star-Link with a Kibo whose aptitude is ""Natural Talent."""
 良材は林の如く,1,Good Timber Like a Forest
-資質が「天賦の才」のキボ10体とスターリンクする,1,"Star-Link with 10 Kibo whose aptitude is ""Natural Gift."""
+資質が「天賦の才」のキボ10体とスターリンクする,1,"Star-Link with 10 Kibo whose aptitude is ""Natural Talent."""
 上品は雲の如く,1,Fine Quality Like Clouds
 資質が「天賦の才」のキボ50体とスターリンクする,1,"Star-Link with 50 Kibo whose aptitude is ""Natural Talent"""
 強者集結,1,Gathering of the Strong
 編成に資質が「天賦の才」のキボを3体入れる,1,"Include 3 Kibo with the ""Natural Talent"" trait in your squad."
-異彩キボとスターリンクする,1,Star-Link with a Standout Kibo
-異彩キボ10体とスターリンクする,1,Star-Link with 10 Standout Kibo
+異彩キボとスターリンクする,1,Star-Link with a Variant Kibo
+異彩キボ10体とスターリンクする,1,Star-Link with 10 Variant Kibo
 激激激レア,1,Super Super Super Rare
 異彩キボ50体とスターリンクする,1,Star-Link with 50 Variant Kibo.
 幸先がよい,1,A Good Omen
@@ -20377,11 +20377,11 @@ It will Cut,1,It will Cut
 希望はきみとともに,1,Hope Is with You
 キボ1体の好感度をレベル10にする,1,Raise the Affinity of 1 Kibo to Level 10
 立派に育ったね,1,You've grown up splendidly.
-キボ1体の源脈を最高段階にする,1,Raise 1 Kibo's Source Vein to the highest stage
+キボ1体の源脈を最高段階にする,1,Raise 1 Kibo's Wellspring to the highest stage
 育成マスター,1,Training Master
-キボ10体の源脈を最高段階にする,1,Bring 10 Kibo's Source Vein to the highest tier.
+キボ10体の源脈を最高段階にする,1,Bring 10 Kibo's Wellspring to the highest tier.
 真・育成マスター,1,True Training Master
-キボ100体の源脈を最高段階にする,1,Bring 100 Kibo's Source Vein to the highest tier.
+キボ100体の源脈を最高段階にする,1,Bring 100 Kibo's Wellspring to the highest tier.
 これぞ礎,1,This Is the Foundation
 キャベッコまたはキャバード30体とスターリンクする,1,Starlink with 30 Cabaco or Cabbirds
 キモかわいい,1,Creepy-Cute
@@ -20393,7 +20393,7 @@ It will Cut,1,It will Cut
 保護条約からの厳格警告,1,Strict Warning from the Protection Treaty
 うっかり輝くキボを1体倒してしまう,1,Accidentally defeat 1 Shining Kibo.
 うっかり？それともわざと？,1,Oops? Or on Purpose?
-うっかり輝く異彩キボを1体倒してしまう,1,Accidentally defeat 1 Variant Variant Kibo.
+うっかり輝く異彩キボを1体倒してしまう,1,Accidentally defeat 1 Shining Variant Kibo.
 わざと？それともうっかり？,1,On purpose? Or was it an accident?
 うっかり輝く星彩キボを1体倒してしまう,1,Accidentally defeat 1 Shining Prismatic Kibo.
 迎え撃つ！全軍、続け！,1,"Intercept Them! All Forces, Follow!"
@@ -20448,16 +20448,16 @@ Oh、アズールプロミリアショー,1,"Oh, Azur Promilia Show"
 180回の出逢い,1,180 Encounters
 180日ログインする,1,Log in for 180 days
 俗世の百景,1,A Hundred Views of the Mortal World
-イベント「花逢ひの縁契りて」で、すべてのエンディングを解放する,1,"Unlock all endings in the event ""Pledging Ties Where Flowers Meet"""
+イベント「花逢ひの縁契りて」で、すべてのエンディングを解放する,1,"Unlock all endings in the event ""Bonds in Bloom"""
 努力は実を結び、お菓子は身を滅ぼす,1,"Effort bears fruit, but sweets bring ruin."
-イベント「花逢ひの縁契りて」で、いずれかの属性がSSランク評価に到達する,1,"Reach an SS rank in any Element in the event ""Bonds Sworn Beneath Blossoms."""
+イベント「花逢ひの縁契りて」で、いずれかの属性がSSランク評価に到達する,1,"Reach an SS rank in any Element in the event ""Bonds in Bloom."""
 戯縁の仙狐,1,The Playful Fairy Fox
-イベント「花逢ひの縁契りて」で、「試練」のスコアランキング上位10%に入る,1,"Place in the top 10% of the ""Trial"" score ranking in the event ""Bonds Sworn Beneath Blossoms."""
+イベント「花逢ひの縁契りて」で、「試練」のスコアランキング上位10%に入る,1,"Place in the top 10% of the ""Trial"" score ranking in the event ""Bonds in Bloom."""
 車いっぱいのパン,1,A Cart Full of Pan
-イベント「花逢ひの縁契りて」で、1つのエンディング内で15人のサポート仲間を解放する,1,"Unlock 15 support companions within a single ending in the event ""Bonds Sworn Beneath Blossoms."""
+イベント「花逢ひの縁契りて」で、1つのエンディング内で15人のサポート仲間を解放する,1,"Unlock 15 support companions within a single ending in the event ""Bonds in Bloom."""
 合法の輝くキボ,1,The Legal Shining Kibo
-イベント「花逢ひの縁契りて」で、サポート仲間の輝くキボを1体解放する,1,"In the event ""Bonds Pledged Where Flowers Meet"", unlock 1 shiny Kibo for a support companion"
-これがラーガの覇者か,1,So This Is the Ruler of Raaga?
+イベント「花逢ひの縁契りて」で、サポート仲間の輝くキボを1体解放する,1,"In the event ""Bonds in Bloom"", unlock 1 shiny Kibo for a support companion"
+これがラーガの覇者か,1,So This Is the Ruler of Raga?
 フィールドでキングラーガを倒す,1,Defeat King Raga in the field
 きみはラーガの覇者じゃない,1,You are no ruler of the Raga.
 マップ難易度IIIでキングラーガを倒す,1,Defeat King Raga on Map Difficulty III
@@ -20554,7 +20554,7 @@ Oh、アズールプロミリアショー,1,"Oh, Azur Promilia Show"
 コスト管理をしなきゃ！,1,I need to manage my cost!
 奇携ポイントがすべて1のキボを8体編成してキボファイトの対戦を1回終える,1,Finish 1 Kibo Duel match with a formation of 8 Kibo whose Wonder-Link Points are all 1
 歯ごたえのあるやつがいない,1,No one here is a real challenge
-1回のキボファイトで、同じキボを使って敵のキボを8体倒す,1,"In a single Kibo Duel, use the same Kibo to defeat 8 enemy Kibos"
+1回のキボファイトで、同じキボを使って敵のキボを8体倒す,1,"In a single Kibo Duel, use the same Kibo to defeat 8 enemy Kibo"
 一夫関に当たるや、万夫も開くなし！,1,One man guards the pass; ten thousand cannot open it!
 キボファイトで、先発のキボが対決終了までフィールドに残る,1,Have your starting Kibo remain on the field until the end of a Kibo Duel match.
 next？,1,next?
@@ -20562,7 +20562,7 @@ next？,1,next?
 本気を出すまでもない,1,No need to get serious
 キボファイトで、召喚したキボが3体以下の状態で勝利する,1,Win a Kibo Duel with 3 or fewer summoned Kibo units.
 みんなの手柄だよ！,1,This is everyone's accomplishment!
-キボファイトで、味方のキボがすべて生存し、全員のHPが10%以下の状態で勝利する,1,"In Kibo Duel, win with all allied Kibos alive and all of them at 10% HP or less"
+キボファイトで、味方のキボがすべて生存し、全員のHPが10%以下の状態で勝利する,1,"In Kibo Duel, win with all allied Kibo alive and all of them at 10% HP or less"
 さすがのコンビネーション,1,What a perfect combination
 任意のモードのキボファイトで10回勝利する,1,Win 10 Kibo Duel matches in any mode
 すでに佳境に入った,1,Things are already at their climax
@@ -20570,23 +20570,23 @@ next？,1,next?
 勝者は常に勝つ！,1,Winners always win!
 任意のモードのキボファイトで100回勝利する,1,Win 100 Kibo Duel matches in any mode
 遠吠え平原の強者,1,Howling Plains Champion
-クエスト「芽吹の谷の強者対決・一」をクリアする,1,"Clear the Quest ""Sprout Valley Powerhouse Duel I""."
+クエスト「芽吹の谷の強者対決・一」をクリアする,1,"Clear the Quest ""Sprout Valley Showdown 1""."
 シャルル村のキボマスター,1,Kibo Master of Charlulu Village
-クエスト「芽吹の谷の強者対決・二」をクリアする,1,"Clear the Quest ""Sprout Valley Powerhouse Duel II""."
+クエスト「芽吹の谷の強者対決・二」をクリアする,1,"Clear the Quest ""Sprout Valley Showdown 2""."
 風隠れ岩の雛鷹,1,Fledgling Hawk of Windbreak Weir
-クエスト「芽吹の谷の強者対決・三」をクリアする,1,"Clear the Quest ""Sprout Valley Powerhouse Duel III""."
+クエスト「芽吹の谷の強者対決・三」をクリアする,1,"Clear the Quest ""Sprout Valley Showdown 3""."
 シャルル村の不敗伝説,1,The Undefeated Legend of Charlulu Village
-クエスト「芽吹の谷の強者対決・四」をクリアする,1,"Clear the quest ""Sprout Valley Strongest Rival Showdown: IV"""
+クエスト「芽吹の谷の強者対決・四」をクリアする,1,"Clear the quest ""Sprout Valley Showdown 4"""
 制覇！芽吹の谷,1,Conquest! Sprout Valley
-クエスト「芽吹の谷の強者対決・五」をクリアする,1,"Clear the quest ""Sprout Valley Strongest Rival Showdown: V"""
+クエスト「芽吹の谷の強者対決・五」をクリアする,1,"Clear the quest ""Sprout Valley Showdown 5"""
 フリスで頭角を現す,1,Making a Name in Fleece
-クエスト「フリスの強者対決・一」をクリアする,1,"Clear the quest ""Fleece Strongest Rival Showdown: I"""
+クエスト「フリスの強者対決・一」をクリアする,1,"Clear the quest ""Fleece Showdown 1"""
 ペガサスに勝つダークホース,1,The Dark Horse That Beats a Pegasus
-クエスト「フリスの強者対決・二」をクリアする,1,"Clear the quest ""Fleece Strongest Rival Showdown: II"""
+クエスト「フリスの強者対決・二」をクリアする,1,"Clear the quest ""Fleece Showdown 2"""
 フリスのキボファイト狂,1,Kibo Duel Fanatic of Fleece
-クエスト「フリスの強者対決・三」をクリアする,1,"Clear the quest ""Fleece Strongest Rival Showdown: III"""
+クエスト「フリスの強者対決・三」をクリアする,1,"Clear the quest ""Fleece Showdown 3"""
 フリスキボファイト大使,1,Fleece Kibo Duel Ambassador
-クエスト「フリスの強者対決・四」をクリアする,1,"Clear the quest ""Fleece Strongest Rival Showdown: IV"""
+クエスト「フリスの強者対決・四」をクリアする,1,"Clear the quest ""Fleece Showdown 4"""
 フリスのファイトアイドル,1,Fleece's Fight Idol
 クエスト「キボファイトセンターの挑戦」をクリアする,1,"Clear the quest ""Kibo Duel Center Challenge"""
 ほかの人にできるかな？,1,Can Anyone Else Do It?
@@ -58099,7 +58099,7 @@ Would you take this letter to the Pammy Post Office, po? The inn's work is pilin
 （枝はこれでよし。約束どおり、釣り場にむかおう）,1,(That takes care of the branches. Time to head to the fishing spot as promised.)
 ここがツリィフの生息地か？,1,So this is the Tsulief habitat?
 一匹も見当たらないけど……奥に進んで探してみようか。,1,I don't see a single one... Shall we look deeper in?
-ここにも凶暴化したキボがいるか！,1,So there are feral Kibos here too!
+ここにも凶暴化したキボがいるか！,1,So there are feral Kibo here too!
 どうやらスーニヤは谷の奥深くまで広がってるようだ……,1,It seems Sunya spreads deep into the valley...
 あれは……凶獣！,1,That's... a fiendbeast!
 "まずい！ツリィフが凶獣に襲われてる！
@@ -59803,7 +59803,7 @@ Routes that once led everywhere have, for some reason, shrunk to a single round-
 なあ、聞こえたか？昨晩の――,1,"Hey, did you hear that? Last night's——"
 聞こえたよ！町のすぐ外だったろ。怖くて一晩中ろくに眠れなかった！,1,I heard it! It was right outside town. I was so scared I barely slept all night!
 まさか、魔女の噂は本当なのか？,1,Could the rumor about the witch be true?
-わあ！キボがいっぱいいるぞ！すっごく楽しそうなのだ！,1,Wow! There are so many Kibos! They look like they're having so much fun!
+わあ！キボがいっぱいいるぞ！すっごく楽しそうなのだ！,1,Wow! There are so many Kibo! They look like they're having so much fun!
 『カラフルパレード団』……パミーたちが開いた、キボと一緒に遊べる遊園地なんだって。,1,"""Colorful Parade Troupe""... It's an amusement park where you can play with Kibo, opened by Pammy and the others."
 そんなの楽しいに決まってるのだ！はやく見に行こう！,1,That's bound to be fun! Let's hurry and go see it!
 竜王時代に造られた祭壇のようだ。,1,It looks like an altar built during the Dragon King era.
@@ -60212,7 +60212,7 @@ Look, Almaro brought you a gift as a token of appreciation!"
 There's something else I'd like your help with..."
 キャバードの王の依頼だったりする？,1,Was it a request from the King of Cabbirds?
 "はい、このあたりのドゥルがあちこちに出没して、
-ほかのキボたちに迷惑をかけているのです……",1,"Yes, the Duru around here keep showing up all over
+ほかのキボたちに迷惑をかけているのです……",1,"Yes, the Dur around here keep showing up all over
 and causing trouble for the other Kibo..."
 "よろしければ、散歩中のドゥルを囲いのなかに
 戻していただけないでしょうか？",1,"If you don't mind, could you herd the wandering Dur
@@ -60223,7 +60223,7 @@ back into their pen?"
 ほかの用事を済ませたら、また来るよ。,1,I'll come back once I've finished my other errands.
 "さすが、星臨者さまです。
 こんなにはやくドゥルたちを連れ戻してくださるなんて。",1,"As expected of you, Starborn.
-To think you'd bring the Duru back so quickly."
+To think you'd bring the Dur back so quickly."
 "これはキャバードの王に助けを求めたキボたちからの感謝の印です。
 どうぞお受け取りください。",1,"This is a token of gratitude from the Kibos who sought help from the Cabbird King.
 Please receive it."
@@ -61494,9 +61494,9 @@ and adapt to this world as quickly as I can..."
 So please, Lord Starborn, don't trouble yourself."
 あなたさまがお帰りになったのを見て、安心できました……,1,Seeing that you had returned put my mind at ease...
 "星臨大人の農園にはたくさんのキボがいるのですね……
-これほどの数のキボを見たのははじめてです。",1,"There are so many Kibos on your farm, Lord Xinglin...
-I've never seen this many Kibos before."
-キボが好きなの？,1,Do you like Kibos?
+これほどの数のキボを見たのははじめてです。",1,"There are so many Kibo on your farm, Lord Xinglin...
+I've never seen this many Kibo before."
+キボが好きなの？,1,Do you like Kibo?
 "そう、ですね……なんと言えばよいのでしょうか。
 これまではあまり身近な存在ではなかったのです。",1,"Well... How should I put it?
 Until now, they weren't really a familiar presence to me."
@@ -61635,7 +61635,7 @@ Honestly, I feel like I came out ahead! This is my thanks, so please take it!"
 【実装対象外／新芽山谷随机任务CBS041-CBS050.xlsx】,1,【Not for implementation / New Sprout Valley Random Quest CBS041-CBS050.xlsx】
 "ピーチィの羽ですか？それはたしかによい考えですね！
 以前、鷹の連峰で飛んでいるのを見ましたが、本当に綺麗なキボでした。",1,"Feathers from a Peachy? That is indeed a great idea!
-I saw them flying in Hawk Range before, and they truly were beautiful Kibos."
+I saw them flying in Hawk Range before, and they truly were beautiful Kibo."
 すごく質のいい鱗です……翼人の力添えに感謝いたします。,1,These scales are of excellent quality... I am grateful for the assistance of the Wingfolk.
 よくわかるよ。僕も優柔不断になって「だれかが食べるものを決めてくれればいいのに」って思うときがあるんだ。|わかるなぁ。私も優柔不断になって「だれかが食べるものを決めてくれればいいのに」って思うときがあるよ。,1,"I know just what you mean. I get indecisive too and sometimes think, ""I wish someone would just decide what I eat.""|I get that. I get indecisive too and sometimes think, ""I wish someone would just decide what I eat."""
 "花や草って見てくれにこだわってるだろ。
@@ -64194,7 +64194,7 @@ The rune might be further inside the room."
 どんなキボだったんだろうな？",1,"I wonder what kind of Kibo lived in a nest this huge?
 "
 "イグドラシルにも大型キボがいっぱい棲んでる。
-アズドラーンとか……あの子たちの巣はだいたいこのくらいなのだ。",1,"Yggdrasil is home to plenty of large Kibos too.
+アズドラーンとか……あの子たちの巣はだいたいこのくらいなのだ。",1,"Yggdrasil is home to plenty of large Kibo too.
 Like Azdran and the others... their nests are about this size."
 うわぁ……いつか見てみたいな……,1,Wow... I'd love to see that someday...
 "世界中を旅してると、いつも違う景色に出会えるのだ。
@@ -65146,7 +65146,7 @@ you've proven yourself a mighty fighter."
 フリスのキボファイトセンターのマスターが待っておる。",1,"Go on ahead, young one.
 The master of Fleece's Kibo Duel Center awaits you."
 キボファイトセンター、フリス支部へようこそ！ファイターさん！,1,"Welcome to the Fleece branch of the Kibo Duel Center, Fighter!"
-キボたちの調子は万全ですか？バトルの作戦はしっかり練りましたか？,1,Are your Kibos in top form? Have you worked out your battle strategy?
+キボたちの調子は万全ですか？バトルの作戦はしっかり練りましたか？,1,Are your Kibo in top form? Have you worked out your battle strategy?
 肩の力を抜いて、思いきりキボファイトを楽しんでください！,1,"Relax, and enjoy Kibo Duel to the fullest!"
 "ここはフリスのキボファイトセンターですが……
 『フリス農業協会』と呼ぶ人もいるんです。",1,"This is the Fleece Kibo Duel Center, but...
@@ -65693,7 +65693,7 @@ of excellent quality. You did well."
 Not only did you gather Mistshroom, you even mediated between the Kibo. Quite a feat."
 "そういえば、霧隠れの森の奇妙な音もしなくなったようじゃ。
 これも、おぬしらがキボの仲裁をしたおかげじゃろう。",1,"Come to think of it, the strange noises in Mist-Veiled Forest seem to have stopped.
-I suppose this is also thanks to you all mediating for the Kibos."
+I suppose this is also thanks to you all mediating for the Kibo."
 "なるほど……あれは睡眠を邪魔されたニィバットたちが立てた音だったのか。
 偶然だったけど解決できてよかったよ。|なるほど……あれは睡眠を邪魔されたニィバットたちが立てた音だったんだね。
 偶然だったけど解決できてよかった。",1,"I see... So that was the noise the Niibats made when their sleep was disturbed.
@@ -85951,7 +85951,7 @@ Oh, right, I felt like something was kicking me...!)"
 えっと……もう……巣の形をしてないみたいだね。,1,Um... it doesn't really look like a nest anymore.
 "コホン。いい、リーフォ？とにかくチィルに謝らないと。
 それと、これからはほかのキボの巣を踏み荒らしちゃだめ。わかった？",1,"Ahem. Listen, Leafo? Anyway, you need to apologize to Chil.
-And from now on, don't go trampling through other Kibos' nests. Understood?"
+And from now on, don't go trampling through other Kibo' nests. Understood?"
 "キュウ……キュウ？
 （えっ、これってキミの巣だったの？……ごめんなさい……）",1,"Kyuu... Kyuu?
 (Huh, this was your nest?... I'm sorry...)"
@@ -107530,8 +107530,8 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 うっかり輝く異彩キボを1匹倒してしまう,1,Accidentally defeat 1 Shining Uniquely Colored Kibo
 うっかり輝く星彩キボを1匹倒してしまう,1,Accidentally defeat 1 Shining Prismatic Kibo
 キボを1匹、進化させずにレベル100までレベルアップさせる,1,Level up 1 Kibo to Level 100 without evolving it
-イベント「花逢ひの縁契りて」で、1つのエンディング内で15人の修行協力者を解放する,1,"In the event ""Blossom-Fated Ties,"" unlock 15 training collaborators within a single ending"
-イベント「花逢ひの縁契りて」で、協力者の輝くキボを1匹解放する,1,"In the event ""Blossom-Fated Ties,"" unlock 1 collaborator's Shining Kibo"
+イベント「花逢ひの縁契りて」で、1つのエンディング内で15人の修行協力者を解放する,1,"In the event ""Bonds in Bloom,"" unlock 15 training collaborators within a single ending"
+イベント「花逢ひの縁契りて」で、協力者の輝くキボを1匹解放する,1,"In the event ""Bonds in Bloom,"" unlock 1 collaborator's Shining Kibo"
 同属性のキボを8匹編成してキボファイトの対戦を1回終える,1,Form a team of 8 Kibo of the same attribute and finish 1 Kibo Duel match
 すべて異なる属性のキボを8匹編成してキボファイトの対戦を1回終える,1,Field 8 Kibo that all have different Elements and finish 1 Kibo Duel match
 キボファイトで、味方のキボが1匹も倒されずに勝利する,1,Win a Kibo Duel without any of your Kibo being defeated
@@ -107543,8 +107543,8 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 クエスト「キボファイトセンターの強者対決」をクリアする,1,"Clear the quest ""Showdown of the Strong at the Kibo Duel Center"""
 キボ1匹とスターリンクする,1,Star-Link with 1 Kibo
 ボスまたは特異体キボを1匹、倒すかスターリンクする,1,Defeat or Star-Link with 1 Boss or Anomaly Kibo
-キボ10匹とスターリンクする,1,Star-Link with 10 Kibos
-ボスまたは特異体キボを3匹、倒すかスターリンクする,1,Defeat or Star-Link with 3 Bosses or Special Kibos
+キボ10匹とスターリンクする,1,Star-Link with 10 Kibo
+ボスまたは特異体キボを3匹、倒すかスターリンクする,1,Defeat or Star-Link with 3 Bosses or Special Kibo
 ロックフレイ-シールド,1,Lockflare-Shield
 ラヴァガード-シールド,1,Lavaguard-Shield
 アイテム購入割引,1,Item Purchase Discount
@@ -107552,8 +107552,8 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 インフォストリーム獲得調整値,1,Infostream Gain Adjustment
 インフォストリーム量,1,Infostream Amount
 プレミアム漫遊記のすべての内容が含まれています。,1,Includes everything in the Premium Travelogue.
-キボ20匹とスターリンクする,1,Star-Link with 20 Kibos
-特異体のキボを3匹、倒すかスターリンクする,1,Defeat or Star-Link with 3 Special Kibos
+キボ20匹とスターリンクする,1,Star-Link with 20 Kibo
+特異体のキボを3匹、倒すかスターリンクする,1,Defeat or Star-Link with 3 Special Kibo
 "「流光の稜片」を20,000個消費する",1,"Consume 20,000 ""Flowing Light Prisms"""
 防御貫通が上昇する。,1,Increases DEF Penetration.
 アビィぐるぐる,1,Abby Spin-Spin
@@ -108692,16 +108692,16 @@ buff建築のbuild設定が見つかりません。,1,The build setting for the 
 クールタイムが終わるまで薬剤を使用できません。,1,Medicine cannot be used until the cooldown ends.
 ターゲットが戦闘不能の状態でないと薬剤を使用できません。,1,Medicine can only be used on a target that has been knocked out.
 少なくとも1匹のキボを旅行に出してください。,1,Send at least 1 Kibo on a trip.
-花逢ひの縁契りての設定が無効です。,1,Bonds Sworn Beneath Blossoms settings are invalid.
-花逢ひの縁契りての条件を満たしていません。,1,The conditions for Bonds Sworn Beneath Blossoms have not been met.
-花逢ひの縁契りてイベントは未開催です。,1,The Bonds Sworn Beneath Blossoms event is not currently running.
-花逢ひの縁契りての段階に誤りがあります。,1,The stage for Bonds Sworn Beneath Blossoms is incorrect.
-花逢ひの縁契りてに必要な経験値が足りません。,1,Not enough EXP for Bonds Sworn Beneath Blossoms.
+花逢ひの縁契りての設定が無効です。,1,Bonds in Bloom settings are invalid.
+花逢ひの縁契りての条件を満たしていません。,1,The conditions for Bonds in Bloom have not been met.
+花逢ひの縁契りてイベントは未開催です。,1,The Bonds in Bloom event is not currently running.
+花逢ひの縁契りての段階に誤りがあります。,1,The stage for Bonds in Bloom is incorrect.
+花逢ひの縁契りてに必要な経験値が足りません。,1,Not enough EXP for Bonds in Bloom.
 サポートキャラクターは未解放です。,1,This support character is not yet unlocked.
-花逢ひの縁契りての効果選択が不正です。,1,The effect selection for Bonds Sworn Beneath Blossoms is invalid.
+花逢ひの縁契りての効果選択が不正です。,1,The effect selection for Bonds in Bloom is invalid.
 縁の結びが不足しています。エンディングを迎えて縁結びの飾りを獲得してください。,1,You don't have enough Fate Knots. Reach an ending to obtain Fate Knots ornaments.
 まだこのキャラクターと縁結びしていません。,1,You have not yet formed a bond with this character.
-花逢ひの縁契りてのパラメータに誤りがあります。,1,The parameters for Bonds Sworn Beneath Blossoms are incorrect.
+花逢ひの縁契りてのパラメータに誤りがあります。,1,The parameters for Bonds in Bloom are incorrect.
 千代商店での購入に必要な頭金が不足しています。,1,Not enough down payment to purchase at Chiyo's Shop.
 千代商店での本日の残り購入回数が不足しています。,1,Not enough remaining purchases today at Chiyo's Shop.
 育成コンテンツの訓練費用が不足しています。,1,Not enough training funds for the training content.
@@ -108979,7 +108979,7 @@ Endless thoughts still flow through this land.
 The pack of wolves that remains here waits for the moment to set forth once more."
 「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「星魂の凝晶」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Record"" period, clearing the designated journey log entries earns you important rewards such as ""Vow of Woven Time"" and ""Star Soul Crystals."" These entries also accumulate ""Star Revelation EXP,"" an important bridge to understanding the world."
 メインストーリー「嵐の暗雲の下で」をクリア,1,"Clear the Main Story ""Beneath the Storm's Dark Clouds"""
-野原を漂う午後の美しい夢のように、いろいろなキボとスターリンクして、さまざまな乗り物『ウミィカー』を手に入れよう！,1,"Like a beautiful afternoon dream drifting across the fields, Star-Link with various Kibos and obtain various rides, the ""Umi Car""!"
+野原を漂う午後の美しい夢のように、いろいろなキボとスターリンクして、さまざまな乗り物『ウミィカー』を手に入れよう！,1,"Like a beautiful afternoon dream drifting across the fields, Star-Link with various Kibo and obtain various rides, the ""Umi Car""!"
 "朝の光が木の葉の隙間から差し込み、葉の上にはきらめく朝露が結ばれます。
 コロコロはスケッチボードを手に、ポケットいっぱいのサプライズを携えて、旅がくれたこの贈り物を描き留めます。
 毎日ログインして、露の雫のようにささやかな贈り物を受け取りましょう。",1,"Morning light streams through the gaps in the leaves, and sparkling morning dew forms upon them.
@@ -110636,7 +110636,7 @@ If your Link Power is insufficient, aiming at the Kibo will display a <color={hi
 Only after the Starborn <color={highlight}>increases their Link Power</color> can the Kibo be <color={highlight}>restored to full condition</color>."
 操作キャラの星閃スキルが持続型で、切り替え後のキャラの星閃スキルが入場型の場合、かつ両方の星閃スキルのクールタイムが完了している状態でキャラクター切替を行うと、入場型の星閃スキルと持続型の星閃スキルを発動できます。,1,"If the controlled character's Star Flash Skill is the sustained type and the Star Flash Skill of the character switched in is the entry type, and you switch characters while both Star Flash Skills are off cooldown, you can activate both the entry-type and sustained-type Star Flash Skills."
 "ステラカードを所持していると、<color={highlight}>スターリンク状態</color>になり、キボと<color={highlight}>スターリンク</color>することができます。
-品質の異なるステラカードを使うこと、キボのHPを削ること、自身のリンクの力を高めることは、いずれもスターリンクの成功率をアップさせるために有効です。",1,"Possessing a Stella Card puts you in a <color={highlight}>Star Link state</color>, allowing you to <color={highlight}>Star Link</color> with Kibos.
+品質の異なるステラカードを使うこと、キボのHPを削ること、自身のリンクの力を高めることは、いずれもスターリンクの成功率をアップさせるために有効です。",1,"Possessing a Stella Card puts you in a <color={highlight}>Star Link state</color>, allowing you to <color={highlight}>Star Link</color> with Kibo.
 Using Stella Cards of different qualities, reducing the Kibo's HP, and increasing your own Link Power are all effective ways to raise the success rate of a Star Link."
 "リンクの力が不足している場合、スターリンクした高レベルのキボのレベルは一時的にダウンします。リンクの力が向上すると、本来のレベルに戻ります。
 リンクの力は、星識レベルの上昇や農園の心得などで上げることができます。",1,"If your Link Power is insufficient, the level of a high-level Kibo you Star-Link with will temporarily decrease. When your Link Power improves, it will return to its original level.
@@ -110664,8 +110664,8 @@ Opening a treasure chest lets you obtain the <color={highlight}>precious treasur
 フィールドを探索していると、時折散らばった<color={highlight}>星律</color>を見つけることがあります。,1,"While exploring the field, you will occasionally find scattered <color={highlight}>Star Rhythms</color>."
 各地の星律を集めて<color={highlight}>融合</color>させると、<color={highlight}>星律レベルをアップ</color>させ、対応したレベルの報酬を受け取ることができます。,1,"By collecting Star Rhythms from various regions and <color={highlight}>fusing</color> them, you can <color={highlight}>raise your Star Rhythm level</color> and receive rewards for the corresponding level."
 "遮られていない<color={highlight}>同じキボ</color>を2匹選ぶと、ペアにすることができます。ペアになったキボは、一緒に去っていきます。
-すべてのキボがパートナーを見つけられるよう手助けすれば、チャレンジ達成となります。",1,"Select two <color={highlight}>identical Kibos</color> that are not blocked to pair them up. Paired Kibos leave together.
-Help all the Kibos find a Partner to complete the challenge."
+すべてのキボがパートナーを見つけられるよう手助けすれば、チャレンジ達成となります。",1,"Select two <color={highlight}>identical Kibo</color> that are not blocked to pair them up. Paired Kibo leave together.
+Help all the Kibo find a Partner to complete the challenge."
 珍跡キボ,1,Rare Trace Kibo
 林果園と採集所は採集設備です。資源を獲得するには、対応するキボを派遣して作業させる必要があります。,1,"The Orchard and Gathering Post are Gathering Facilities. To obtain resources, you must Dispatch the corresponding Kibo to work there."
 源千代がチャージ攻撃/星響スキル/星閃スキル/星極スキルを発動すると、『業火』を獲得する（最大8スタック）。,1,"When Minamoto Chiyo uses a Charged Attack, Star Echo Skill, Star Flash Skill, or Star Apex Skill, she gains ""Hellfire"" (max 8 stacks)."
@@ -110681,7 +110681,7 @@ If you fail to destroy all the energy balls within a certain time, Shadow Blaze 
 "武器工房では指定したセットの装備を鍛造できます。鍛造結果は、対象セットの中から<color={highlight}>ランダム</color>で1つ産出されます。
 また、<color={highlight}>織造図譜</color>を消費することで、特定の装備を鍛造することも可能です。",1,"At the Weapon Workshop, you can forge Equipment from a specified set. The forging result is <color={highlight}>randomly</color> selected from one item of the target set.
 You can also forge specific Equipment by consuming a <color={highlight}>Weaving Blueprint</color>."
-さらに、マップレベルが上昇すると、フィールドに<color={highlight}>ランダムなボスキボ</color>が出現するようになります。,1,"Furthermore, as the map level increases, <color={highlight}>random boss Kibos</color> will begin to appear in the field."
+さらに、マップレベルが上昇すると、フィールドに<color={highlight}>ランダムなボスキボ</color>が出現するようになります。,1,"Furthermore, as the map level increases, <color={highlight}>random boss Kibo</color> will begin to appear in the field."
 ただし、<color={highlight}>専用衣装</color>は<color={highlight}>指定されたキャラクターにのみ使用</color>できます。さっそく試してみましょう。,1,"However, <color={highlight}>exclusive outfits</color> can only be <color={highlight}>used on the designated character</color>. Let's try it right away."
 "ヘルプの項目は世界を探索するにつれて<color={highlight}>徐々に増えていきます。</color>
 忘れずに定期的に確認してください。",1,"Help entries <color={highlight}>gradually increase</color> as you explore the world.
@@ -110690,7 +110690,7 @@ Be sure to check them regularly."
 <color={highlight}>使用確認</color>を押してください,1,Press <color={highlight}>Confirm Use</color>
 持ってるカードから最初のキボを選んで出撃させてみろ！,1,Pick the first Kibo from your cards and send it into battle!
 キボが<color={highlight}>戦闘不能になる</color>と、ファイトポイントが引かれていく……,1,"When a Kibo <color={highlight}>becomes unable to fight</color>, Fight Points are deducted..."
-<color={highlight}>片方の陣営のキボだけがフィールドにいる場合</color>、時間の経過とともにすこしずつファイトポイントが減少していくぞ。,1,"If <color={highlight}>only one side's Kibos are on the field</color>, their Fight Points will gradually decrease over time."
+<color={highlight}>片方の陣営のキボだけがフィールドにいる場合</color>、時間の経過とともにすこしずつファイトポイントが減少していくぞ。,1,"If <color={highlight}>only one side's Kibo are on the field</color>, their Fight Points will gradually decrease over time."
 <color={highlight}>ファイトポイントが0になった</color>陣営は、<color={highlight}>ファイト失敗</color>になるからな！,1,The side whose <color={highlight}>Fight Points reach 0</color> will <color={highlight}>lose the fight</color>!
 それから、キボファイトには時間制限もあるんだ。,1,"On top of that, Kibo Duel has a time limit too."
 カウントダウン終了時、<color={highlight}>ファイトポイントが多いほう</color>が<color={highlight}>勝ち</color>！,1,"When the countdown ends, <color={highlight}>the side with more Fight Points</color> <color={highlight}>wins</color>!"
@@ -110698,7 +110698,7 @@ Be sure to check them regularly."
 <color=#91fff9>キボをドラッグ</color>して配置エリアに置いて,1,<color=#91fff9>Drag a Kibo</color> and place it in the deployment area
 <color={highlight}>視点切り替え</color>を押すんだ,1,Press <color={highlight}>Switch View</color>
 ほら、<color={highlight}>つぎキボ</color>も配置してみろ！,1,"Come on, try deploying a <color={highlight}>next Kibo</color> too!"
-同時にフィールドに出せるキボの数には数の限りがある。,1,There is a limit to the number of Kibos you can have on the field at once.
+同時にフィールドに出せるキボの数には数の限りがある。,1,There is a limit to the number of Kibo you can have on the field at once.
 フィールドのキボが上限に達した場合、呼び出すにはカードのなかから一体を選んで入れ替える必要があるんだ。,1,"When the field reaches its limit, you must choose one from your cards to swap in order to summon another."
 試してみろ！,1,Give it a try!
 <color={highlight}>キボ入れ替え</color>を押すんだ,1,Press <color={highlight}>Swap Kibo</color>
@@ -111323,10 +111323,10 @@ When the current Promilia Travelogue ends, any unclaimed Travelogue level reward
 <size=24>Clear ""Proceed"" in the Quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event period of ""Kibo Scout Team"", Starborns can earn points by Star-Linking with designated Kibos. When your daily target points reach a certain amount, you can receive the corresponding rewards.
-The event content will be released and updated sequentially over 7 days. Kibos that a Starborn has already Star-Linked with before the event content is released will also count toward points.
+<size=24>During the event period of ""Kibo Scout Team"", Starborns can earn points by Star-Linking with designated Kibo. When your daily target points reach a certain amount, you can receive the corresponding rewards.
+The event content will be released and updated sequentially over 7 days. Kibo that a Starborn has already Star-Linked with before the event content is released will also count toward points.
 
-Find the Kibos on the list and Star-Link with them, organize your reports, and receive your rewards!</size>"
+Find the Kibo on the list and Star-Link with them, organize your reports, and receive your rewards!</size>"
 "<size=26><b>◆イベント期間◆</b></size>
 <size=24>常設</size>
 
@@ -111508,7 +111508,7 @@ and may also grant long-term ""Opportunities"".</size>"
 農園の交易所での注文を2件完了する,1,Complete 2 orders at the Farm's Trading Post
 チーム編成にレベル50のキボを3匹入れる,1,Put 3 Level 50 Kibo in your team
 天道の余塵・塑流圜影Iをクリアする,1,Clear Echoes of the Heavenly Way: Suliu Yuanying I
-牧場にキボを10匹配置する,1,Place 10 Kibos in the Ranch
+牧場にキボを10匹配置する,1,Place 10 Kibo in the Ranch
 農園本部に作業のキボを12匹派遣する,1,Dispatch 12 Kibo to work at the Farm Headquarters
 農園本部に作業のキボを20匹派遣する,1,Dispatch 20 Kibo to work at the Farm Headquarters
 農園に職種【点火】のキボを1匹派遣する,1,Dispatch 1 Kibo with the job 【Ignition】 to the Farm
@@ -111565,12 +111565,12 @@ and may also grant long-term ""Opportunities"".</size>"
 レベル100のキボを1匹所持する,1,Own 1 Kibo at level 100
 チーム編成にレベル100のキボを3匹入れる,1,Place 3 Kibo at level 100 in your team
 レベル100のキボを6匹所持する,1,Own 6 Kibo at level 100
-2匹のキボの源脈を段階IIにする,1,Bring the Source Vein of 2 Kibo to Stage II
-2匹のキボの源脈を段階IIIにする,1,Bring the Source Vein of 2 Kibo to Stage III
+2匹のキボの源脈を段階IIにする,1,Bring the Wellspring of 2 Kibo to Stage II
+2匹のキボの源脈を段階IIIにする,1,Bring the Wellspring of 2 Kibo to Stage III
 2匹のキボの源脈を段階IVにする,1,Raise the Sourcevein of 2 Kibo to Stage IV
 2匹のキボの源脈を段階Vにする,1,Raise the Sourcevein of 2 Kibo to Stage V
 2匹のキボの源脈を最大まで強化する,1,Max out the Sourcevein of 2 Kibo
-3匹のキボの源脈を最大まで強化する,1,Max out the Source Vein of 3 Kibo
+3匹のキボの源脈を最大まで強化する,1,Max out the Wellspring of 3 Kibo
 資質が「秀才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo whose aptitude is ""Gifted"""
 資質が「逸才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo whose aptitude is ""Prodigy"""
 資質が「天賦の才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo with the aptitude ""Natural Talent"""
@@ -111953,16 +111953,16 @@ If you want to set off for Fleece right now, please send your application form t
 ファウンディはまばたきしながら、ひとつの計画を提案しました。「まずはあの招かれざる者を観察し、本当にこの地に繁栄をもたらすかどうかたしかめましょう」
 しばらくの間、観察と探り合いが続いたあと、三匹のキボは気付きました。あの外来者であるキボは、力と野心を持ってはいるものの、同時に「尊重されたい」「受け入れられたい」という気持ちも持っていることを。そこでみんなはこの地の一員になる機会を与えることに決めました。ファウンディはこう告げました。「ここに住んでもいいけど、私たちの決まりを守ってください。すべてのキボが自由で幸せに暮らせるように」
 外来のキボはそれを聞いて、長い間考え込むと、ついにその提案を受け入れました。外来のキボは決まりを守り、ほかのキボと一緒に平和に暮らすと約束したのです。
-こうして森に王国が生まれましたが、これは特定のキボの王国ではありません。この王国には身分の上下はなく、どのキボも進んでこの地に自分の力を捧げました。みんなでこの美しい森を守ったおかげで、この地はますます繁栄し、すばらしい場所になったのです。",1,"【The Tale of the Three Kibos】
-Deep in a distant forest lived three cute Kibos. Foundie, Skrein, and Gurumonk—these three Kibos were the guardians of this land, each possessing special wisdom and power.
-Foundie had a gentle nature and was a friend to all the Kibos of the forest. Skrein was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
-One day, a powerful Kibo suddenly came to the forest and loudly declared: ""I will build a kingdom in this forest. All Kibos shall live in this kingdom. This kingdom is a land of 99 steps. The Kibo on the 99th step shall clean, the Kibo on the 63rd step shall tend the fire, and the Kibo on the 24th step shall paint portraits. I shall sit on the 1st step upon a feather quilt and watch the kingdom flourish ever more.""
-Hearing this, the Kibos of the forest grew anxious and sought help from Foundie, Skrein, and Gurumonk. The three gathered Kibos began a strategy meeting.
+こうして森に王国が生まれましたが、これは特定のキボの王国ではありません。この王国には身分の上下はなく、どのキボも進んでこの地に自分の力を捧げました。みんなでこの美しい森を守ったおかげで、この地はますます繁栄し、すばらしい場所になったのです。",1,"【The Tale of the Three Kibo】
+Deep in a distant forest lived three cute Kibo. Foundie, Skrein, and Gurumonk—these three Kibo were the guardians of this land, each possessing special wisdom and power.
+Foundie had a gentle nature and was a friend to all the Kibo of the forest. Skrein was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
+One day, a powerful Kibo suddenly came to the forest and loudly declared: ""I will build a kingdom in this forest. All Kibo shall live in this kingdom. This kingdom is a land of 99 steps. The Kibo on the 99th step shall clean, the Kibo on the 63rd step shall tend the fire, and the Kibo on the 24th step shall paint portraits. I shall sit on the 1st step upon a feather quilt and watch the kingdom flourish ever more.""
+Hearing this, the Kibo of the forest grew anxious and sought help from Foundie, Skrein, and Gurumonk. The three gathered Kibo began a strategy meeting.
 Skrein gave a little flick of the tail and said, ""Let us make our nests sturdy and create a place where everyone can live safely.""
-Gurumonk struck his chest and said, ""With this strength, I will protect all Kibos!""
+Gurumonk struck his chest and said, ""With this strength, I will protect all Kibo!""
 Foundie blinked and proposed a plan. ""First, let us observe that uninvited one and see whether they truly bring prosperity to this land.""
-After a period of observation and probing, the three Kibos realized that although the outsider Kibo possessed power and ambition, they also held the desire to be ""respected"" and ""accepted."" So everyone decided to give them a chance to become part of this land. Foundie said, ""You may live here, but you must follow our rules, so that all Kibos may live freely and happily.""
-Hearing this, the outsider Kibo thought for a long while and finally accepted the proposal. The outsider Kibo promised to follow the rules and live peacefully alongside the other Kibos.
+After a period of observation and probing, the three Kibo realized that although the outsider Kibo possessed power and ambition, they also held the desire to be ""respected"" and ""accepted."" So everyone decided to give them a chance to become part of this land. Foundie said, ""You may live here, but you must follow our rules, so that all Kibo may live freely and happily.""
+Hearing this, the outsider Kibo thought for a long while and finally accepted the proposal. The outsider Kibo promised to follow the rules and live peacefully alongside the other Kibo.
 Thus a kingdom was born in the forest, but it was not the kingdom of any particular Kibo. In this kingdom there is no rank or hierarchy; every Kibo willingly devoted their strength to this land. Thanks to everyone protecting this beautiful forest together, the land flourished ever more and became a wonderful place."
 "【メロの物語】
 遠い土地に、メロと呼ばれるメロウミーが住んでいました。真っ白な毛並みに大きな瞳が特徴で、いつも周りのことに興味津々な子でした。
@@ -113275,7 +113275,7 @@ An old hunter of the village said: in the deepest part of the jungle there is a 
 When she gently waves her hand, a blessed rain falls on the grasses and flowers. It is said she talks with the Chichi and can even make an injured Chameleus stand again.
 All the Kibo longed to meet her and wished to win her favor.
 
-The first was a Duru. It thought that if it could run fastest of all, the goddess would surely like it best.
+The first was a Dur. It thought that if it could run fastest of all, the goddess would surely like it best.
 So it practiced running every day, sometimes even coming to Charlulu Village to steal fish and train its getaway speed.
 As a result, on the day it ran toward the goddess's dwelling, it ran so fast that it shot right out of the valley and never got to meet the goddess at all.
 
@@ -113803,7 +113803,7 @@ The wounds of the past still ache, but the time I spent with you, even if it exi
 It's as if I've come back to life—surely, this is what that feeling is like, isn't it?"
 あ！きみ、見覚えがあるにゃ。冒険者協会でもキボファイト組合でも見かけたはず。とっても積極的な新人さんにゃ！きたばかりで、きっとわからないこともあるはずにゃ。遠慮しないで、なんでも聞いてほしいにゃ！メイプルは冒険者協会の受付係で、キボファイト組合の案内人だから、新人さんを正しい道へ導くのが一番大事な仕事にゃ！,1,"Oh! You look familiar, nya. I'm sure I've seen you at both the Adventurers' Association and the Kibo Duel Guild. What an eager newcomer, nya! You've just arrived, so there must be things you don't know yet, nya. Don't hold back, ask me anything, nya! Maple is the receptionist at the Adventurers' Association and a guide at the Kibo Duel Guild, so guiding newcomers down the right path is my most important job, nya!"
 最近、冒険者協会やキボファイト組合でよく見かけるにゃ。情熱があるのはいいことだけど、体には気をつけて、しっかり休んでにゃ。体を壊しちゃったら、好きなこともできなくなっちゃうにゃ！なにか手伝ってほしいことがあったら、遠慮なくメイプルに言ってにゃ。みんなの困りごとを解決するのが、わたしの仕事だにゃ。,1,"I've been seeing you a lot at the Adventurers' Association and the Kibo Duel Guild lately, nya. Passion is a good thing, but take care of yourself and get plenty of rest, nya. If you get sick, you won't be able to do the things you love, nya! If there's anything you want help with, don't hesitate to ask Maple, nya. Solving everyone's troubles is my job, nya."
-きのうはメイプルを助けてくれて、あのしつこい悪いファイターたちを止めてくれてありがとうにゃ。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてたんだにゃ。冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。本当に頼りになるにゃ。冒険者さんも、いまじゃ冒険者協会やキボファイト組合にも、ファンがたくさんいるんだにゃ。これからもよく遊びにきてにゃ！,1,"Thanks for helping Maple yesterday and stopping those persistent bad fighters, meow. Actually, those guys are already notorious all over Fleece, meow. Lots of participants' Kibos were being bullied by them too, meow. Now that an adventurer has taught them a lesson, I'm sure they won't cause trouble for a while, meow. You're really reliable, meow. Adventurer, you've got lots of fans at the Adventurers' Guild and the Kibo Duel Association now too, meow. Keep coming by to play, meow!"
+きのうはメイプルを助けてくれて、あのしつこい悪いファイターたちを止めてくれてありがとうにゃ。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてたんだにゃ。冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。本当に頼りになるにゃ。冒険者さんも、いまじゃ冒険者協会やキボファイト組合にも、ファンがたくさんいるんだにゃ。これからもよく遊びにきてにゃ！,1,"Thanks for helping Maple yesterday and stopping those persistent bad fighters, meow. Actually, those guys are already notorious all over Fleece, meow. Lots of participants' Kibo were being bullied by them too, meow. Now that an adventurer has taught them a lesson, I'm sure they won't cause trouble for a while, meow. You're really reliable, meow. Adventurer, you've got lots of fans at the Adventurers' Guild and the Kibo Duel Association now too, meow. Keep coming by to play, meow!"
 "{playerName}さん、近頃はいかがお過ごしでしょうか？
 最近、私は書物に記された数多くの修行の法に目を通しているのですが、そのなかには気になる内容がすくなからずありました。そこからなにかひらめきを得ることができれば、伝説の大妖への挑戦にまた一歩近づけるかもしれません。
 もし今後貴方にお時間がありましたら、引き続きご指導いただければ幸いです。",1,"{playerName}, how have you been lately?
@@ -117691,8 +117691,8 @@ That's the ""Fleece Kibo Duel Ambassador"" for you!"
 From now on, you're Fleece's Grandmaster, nya!"
 <color=#3266b4>簡易クラフト</color>を押して、<color=#3266b4>ステラカード</color>を探してみろ！,1,Press <color=#3266b4>Quick Craft</color> and go look for <color=#3266b4>Stella Cards</color>!
 "お前さんはもう、かなりの数のキボとスターリンクしてるみたいだな。
-キボたちを設備に<color=#3266b4>派遣</color>して、お前さんの右腕として活躍してもらおう！",1,"Looks like you've already Star-Linked with quite a few Kibos.
-<color=#3266b4>Dispatch</color> the Kibos to facilities and have them serve as your right hand!"
+キボたちを設備に<color=#3266b4>派遣</color>して、お前さんの右腕として活躍してもらおう！",1,"Looks like you've already Star-Linked with quite a few Kibo.
+<color=#3266b4>Dispatch</color> the Kibo to facilities and have them serve as your right hand!"
 "キボにはそれぞれの才能があるんだ。
 得意じゃないことを無理にやらせるのはよくないぞ！",1,"Every Kibo has its own talents.
 Forcing them to do what they're not good at is no good!"
@@ -117932,7 +117932,7 @@ When I do, let's fly around this sky together!"
 「XX草」をいくつか採集してきてもらえませんか？,1,"Could you gather some ""XX Grass"" for me?"
 "特に穴居性、あるいは巣作りの習性を持つキボは、
 慣れた「避難場所」を失うと、ストレスのせいで
-目的もなく逃げ回るような常同行動を見せることが多いんだ……",1,"Especially Kibos with burrowing or nest-building habits—
+目的もなく逃げ回るような常同行動を見せることが多いんだ……",1,"Especially Kibo with burrowing or nest-building habits—
 when they lose a familiar ""shelter,"" stress often makes them
 show aimless, repetitive behaviors like running around..."
 どういたしまして。つぎに来たときは、調合したブルーヴィンジュースをごちそうするよ！,1,"You're welcome. Next time you come, I'll treat you to some Blue Vin juice I've blended!"
@@ -118904,7 +118904,7 @@ Complete one order on the Order Board."
 五十朔前の光景を映し出す幻境のはずが、今ある光景はまるで現実のように生き生きとしている。夜も更けたことだし、そろそろ休むとしよう。,1,"This should be an illusion reflecting the scene from fifty cycles ago, yet the scene before you is as vivid as reality. It's gotten late, so it's about time to rest."
 なに！？桃花餅は桃花で作られているわけではないのか！？いや、今は驚いている場合ではない。郭小宝が厨房に向かおうとしている。郭小宝についていき、このあとの展開を待とう。,1,"What?! Peach Blossom Cakes aren't made from peach blossoms?! No, now's not the time to be surprised. Guo Xiaobao is heading for the kitchen. Follow Guo Xiaobao and see what happens next."
 一日の冒険を終えて……そろそろ少し休もう。,1,After a day of adventure... it's about time to rest a little.
-農園本部に作業のキボを3匹派遣する,1,Dispatch 3 Kibos to work at the Farm Headquarters
+農園本部に作業のキボを3匹派遣する,1,Dispatch 3 Kibo to work at the Farm Headquarters
 クリア,1,Clear
 マルティナに目覚めの薬を飲ませる,1,Give Martina the medicine
 トーテムの篝火を製作する,1,Craft a Totem Bonfire
@@ -119081,7 +119081,7 @@ HPが高すぎます,1,HP is too high
 ボス級キボには1日の挑戦回数に上限があります。残り回数は翌日の04:00に更新されます,1,Boss-class Kibo have a daily challenge limit. Remaining attempts reset at 04:00 the next day.
 シーンを切り替える,1,Switch Scene
 突破の上限：,1,Breakthrough Limit:
-採集キボを派遣すると、収穫箱を使用できますよ～,1,Dispatch Gathering Kibos to use the Harvest Box~
+採集キボを派遣すると、収穫箱を使用できますよ～,1,Dispatch Gathering Kibo to use the Harvest Box~
 初期サポートキャラクターの人数が上限に達しました。,1,The number of initial support characters has reached the limit.
 縁の結びが不足しています。エンディングを迎えて縁の結びを獲得してください。,1,You don't have enough Fate Knots. Please reach an ending to obtain Fate Knots.
 アニマを1つ選んで指定観測を行う,1,Select 1 Anima to make a Targeted Observation
@@ -119108,7 +119108,7 @@ Over time, the Pammy Post Office developed steadily and earned everyone's trust,
 The neat-freak Tinana carefully wipes the fruits displayed at her stall over and over until they shine.
 Then, under the pretext of a ""special perk for lucky customers,"" Tinana finds customers for her gleaming fruits—most of the residents of Charlulu Village have been her lucky customers at some point."
 "奥深い森には神秘的なキボが数多く生息し、木々が生い茂っている。普通の者がむやみに足を踏み入れれば、すぐに迷ってしまう。
-森の中にはハイエルフの領地へと続く道があると言われているが、迷路を見分け、神秘を見極める力がないのであれば、エルフの国を探すのは難しいだろう。",1,"The deep forest is home to many mysterious Kibos, and the trees grow thickly. If ordinary people step in carelessly, they will soon get lost.
+森の中にはハイエルフの領地へと続く道があると言われているが、迷路を見分け、神秘を見極める力がないのであれば、エルフの国を探すのは難しいだろう。",1,"The deep forest is home to many mysterious Kibo, and the trees grow thickly. If ordinary people step in carelessly, they will soon get lost.
 It is said that within the forest lies a path leading to the High Elf territory, but without the ability to discern the maze and perceive the mysteries, finding the Elf kingdom would be difficult."
 "『豊穣の黄金郷』にのみ姿を現し、そこから一歩も離れることはない……そう噂されているが、実際は逆だ。セレーシャは黄金郷にしか生息できないのではなく、セレーシャの訪れる場所が黄金郷に変わるのである。それゆえ、自らの向かうさきについては非常に慎重な態度を保ち、溢れる豊穣によって土地や星脈エネルギーを疲弊させることのないようにしている。
 『恩寵の甘露』アマルテイアとはそれぞれ豊穣のふたつの側面である『潤い育むこと』と『絢爛たる輝き』を象徴しており、このふたつの組み合わせが、プロミリアの『豊朔』と『錦朔』の名前の由来となっている。",1,"It is rumored that they appear only in the ""Golden Land of Abundance"" and never leave it by even a step... but in truth, it is the opposite. It is not that Seresha can only inhabit the Golden Land; rather, wherever Seresha visits becomes the Golden Land. Therefore, Seresha maintains a very cautious attitude about where to go, so as not to exhaust the land and Star Vessel energy with overflowing abundance.
@@ -119283,7 +119283,7 @@ The reason Fleece's crops yield abundantly every new moon is mainly thanks to Am
 なんだか……機嫌がよさそうだな。,1,You seem... to be in a good mood.
 さっきまで考え事をしていた……でも、いまはようやく我に返った。,1,I was lost in thought until just now... but I've finally come back to my senses.
 そろそろ体を動かすとしよう……,1,"Time to get moving, I suppose..."
-村の至るところにかわいいキボがいる。それって、とても素晴らしいことだと思わないか？,1,There are cute Kibos all over the village. Don't you think that's a wonderful thing?
+村の至るところにかわいいキボがいる。それって、とても素晴らしいことだと思わないか？,1,There are cute Kibo all over the village. Don't you think that's a wonderful thing?
 物事を力任せに進めてはならない。状況を見極めてから行動するんだ。,1,"Never push things forward by brute force. Assess the situation first, then act."
 若いもんはみんな、ここには残りたがらなくてな……,1,None of the youngsters want to stay here anymore...
 最近、このあたりからよく物音が聞こえてきて……,1,"Lately, I keep hearing noises around here..."
@@ -119352,7 +119352,7 @@ To everyone's shock, a scrawny Pepperling has slipped into the line! Oh no... Gr
 ここでは、小玉さんの現在の<color={highlight}>「修行段階」</color>、<color={highlight}>「修行ステータス」</color>、発動中の<color={highlight}>「奇縁」</color>を確認できるよ。,1,"Here you can check Xiaoyu's current <color={highlight}>""Training Stage""</color>, <color={highlight}>""Training Stats""</color>, and active <color={highlight}>""Fated Bonds""</color>."
 「修行」で、小玉さんのステータスと<color={highlight}>「修行段階」</color>を高められるにゃ。,1,"Through ""Training"", you can raise Xiaoyu's stats and her <color={highlight}>""Training Stage""</color>, meow."
 修行中は、縁を結んだキャラクターやキボも小玉さんに手を貸して、修行を助けてくれるからね！,1,"During training, characters and Kibo you've bonded with will lend Xiaoyu a hand and help her train!"
-遊歴でたくさんのキャラクターやキボと縁を結んで、修行が順調に進むように力を貸してもらおう！,1,"Bond with lots of characters and Kibos through your travels, and have them lend their strength so your training goes smoothly!"
+遊歴でたくさんのキャラクターやキボと縁を結んで、修行が順調に進むように力を貸してもらおう！,1,"Bond with lots of characters and Kibo through your travels, and have them lend their strength so your training goes smoothly!"
 毎日の修行が終わると、フリスを遊歴して、いろんな<color={highlight}>「奇遇」</color>に出会えるの。,1,"Once each day's training is done, you can roam with Fleece and encounter all sorts of <color={highlight}>""Chance Encounters""</color>."
 小玉さんの<color={highlight}>法力</color>を高められそうな<color={highlight}>「巡り合わせ」</color>が目の前にあるね！,1,"There's a <color={highlight}>""Crossroads""</color> right in front of you that looks like it could raise Xiaoyu's <color={highlight}>Mana</color>!"
 ボタンを押して<color={highlight}>「巡り合わせ」に入って</color>みるにゃ！,1,"Press the button and <color={highlight}>enter the ""Crossroads""</color>, meow!"
@@ -119689,7 +119689,7 @@ One of them is this earring. Its form is simple, its color quiet as cold stone. 
 そのひとつがこの指輪である。全体に沈んだ色を帯び、山の岩を削り出したかのようで、縁にはわずかな稜線が起つ。古びて重いその佇まいは、山石の堅さと、風雪にも砕けぬ意志を映す。そこから『山骨』と名付けられた。",1,"There was once a collector who gathered countless masterpieces and cherished each one like his own child. One day, as he entered his storehouse alone as usual and raised his lamp to look over his treasures, he suddenly realized that all these riches lined up before him were only entrusted to his hands for a time.
 From then on, he grew pensive. He wished to make something with his own hands, something that would be treasured in later ages and passed down through generations. After long deliberation, he chose the hardest, most wear-resistant stone and began carving a set of ornaments. But Heaven granted him no more time, and he passed away before seeing them finished. His son, and then his grandson, carried on his wish and kept polishing, until at last the carving was done. It was not showy, but from then on it became a treasure handed down in the family.
 This ring is one of those pieces. Its whole body bears a deep, somber color, as if hewn from mountain rock, and faint ridges rise along its edge. Its aged, heavy presence reflects the hardness of mountain stone and a will that wind and snow cannot break. Hence it was named 'Mountain Bone'."
-イベント「花逢ひの縁契りて」で、協力者の輝くキボを1体解放する,1,"In the event ""Bonds Sworn Beneath Blossoms,"" free 1 Shining Kibo ally."
+イベント「花逢ひの縁契りて」で、協力者の輝くキボを1体解放する,1,"In the event ""Bonds in Bloom,"" free 1 Shining Kibo ally."
 ポンポンの技名はどれも勇壮かつ壮大で、とても強そうに聞こえる。だけど、『蛟龍戯珠』という技でポンポンの果たす役割が『珠』のほうだなんて、だれも想像できなかったはずだ！,1,"All of Pengpeng's move names are bold and grand, and sound incredibly powerful. But no one could have imagined that in the move ""Flood Dragon Plays with the Pearl,"" Pengpeng's role is actually the ""pearl""!"
 "玉璧の欠片の神力により、普通のひとの一生よりも長い歳月を経験しても、蘭香子の記憶は摩耗することなく、むしろますます鮮明になっている。
 辰王朝でからかい半分によく使われる「喉元過ぎれば熱さを忘れる」ということわざは、蘭香子にとって望むべくもない救いなのだ。",1,"Thanks to the divine power of the Jade Bi Fragment, even after experiencing years longer than an ordinary person's lifetime, Lan Xiangzi's memories have not worn away, and have only grown clearer.
@@ -120396,7 +120396,7 @@ Maybe it's only doing it to Batty? But if so, why on earth...?)"
 一緒に馬車を見てくれる友達もいないから、荷物を置いてここを離れられることもできなくて……",1,"I'd really like to look for it myself, but...
 I have no friends to watch the carriage with me, so I can't leave my luggage and go off..."
 サブクエスト『キボファイトをしよう！』をクリアする,1,"Clear the side quest ""Let's Have a Kibo Duel!"""
-キボたちが次々と災難に見舞われている。果たして、『黒幕』はいったい誰なのだろうか……？,1,The Kibos keep meeting with misfortune one after another. Just who is the 'mastermind'...?
+キボたちが次々と災難に見舞われている。果たして、『黒幕』はいったい誰なのだろうか……？,1,The Kibo keep meeting with misfortune one after another. Just who is the 'mastermind'...?
 『聖樹の楔』にカルマが満ちた。カルマーナ付近の星脈ノードへ向かい、1つ目の聖樹の楔を配置しよう。,1,The Sacred Tree Wedge has filled with karma. Head to the Star Vessel Node near Kalamana and place the first Sacred Tree Wedge.
 エインズの向こう見ずな行動が原因で、エインズとエリーナは言い争いを続けていた。星臨者は自分が領主と少し面識があることを伝え、兄妹3人のためにとりなすことを申し出る。思い悩んだ末、エリーナはその助けを受け入れることにしたのだった。,1,"Because of Ainz's reckless actions, Ainz and Elina had been arguing endlessly. The Starborn mentioned being somewhat acquainted with the lord and offered to mediate for the three siblings. After much deliberation, Elina decided to accept that help."
 効率アップ設備建設数,1,Efficiency-boosting facilities built
