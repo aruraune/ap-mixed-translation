@@ -58345,8 +58345,8 @@ Don't worry, though! It's nothing troublesome!"
 夜、関節が痛くて眠れないらしいんだ。",1,"Lately a kid in the village seems to be having a growth spurt.
 Apparently their joints hurt at night and they can't sleep."
 "で、ルルカに作った痛み止めを
-渡してきてほしいって頼まれて……",1,"So then I was asked to go deliver
-the painkillers made for Luruka..."
+渡してきてほしいって頼まれて……",1,"So Luruka asked me to deliver
+the painkillers she made..."
 いまなら、裏山の入口あたりで遊んでるはずだ。,1,"Right now, they should be playing near the entrance to the back hill."
 ほらほら！散歩ついでに体を動かすぞ！,1,"Come on, come on! Let's get some exercise while we walk!"
 しかたない、ひとりで行くか……,1,Guess I've got no choice. I'll go alone...
@@ -58407,7 +58407,7 @@ I might have to skip meals to get it done..."
 But it's heavy work, so it might take a while..."
 ふたりならはやく終わるはずだよ。,1,"With two of us, it should be done in no time."
 うん。助かるよ！,1,Yeah. That'd be a big help!
-フーキといっしょに荷物を整理した……,1,I sorted the luggage together with Fuki...
+フーキといっしょに荷物を整理した……,1,I sorted the cargo together with Fuki...
 "はは、さすが星臨者さん！
 二箱まとめて運ぶところなんて、テララみたいだよ……",1,"Haha, that's the Starborn for you!
 Carrying two crates at once, you're just like Terara..."
@@ -58495,13 +58495,13 @@ The view is lovely too, and the breeze carries the scent of the lake..."
 ここなら、キボファイトに最適ですね！,1,This is the perfect place for a Kibo Duel!
 ……キボファイト？,1,...Kibo Duel?
 "ええ、モフンガは遊ぶのが大好きですから。
-戦いの技術も、仲間とじゃれあうことで身につけていきますし……",1,"Yes, Mohunga love to play.
-They pick up fighting skills by roughhousing with their friends, too..."
+戦いの技術も、仲間とじゃれあうことで身につけていきますし……",1,"Yes, Mohunga loves to play.
+It picks up fighting skills by roughhousing with its friends, too..."
 キボファイトで遊ぶのは、あの子たちにとってごく自然なことです！,1,Playing at Kibo Duels is perfectly natural for them!
 それに……あの……,1,And... um...
 "{playerName}さまも、3頭の谷の守護者の像のまえで、
-キボファイトをしましたよね……？",1,"{playerName}, you also did
-Kibo Duel in front of the Guardian Statue of Three-Head Valley, didn't you...?"
+キボファイトをしましたよね……？",1,"{playerName}, you also had a Kibo Duel
+in front of the three Guardian of the Valley statues, didn't you...?"
 あのときは、お姉ちゃんと一緒に。,1,"That time, it was with my big sister."
 "だから、わたしも……キボファイトを通して、
 {playerName}さまのことをもっと知りたいのです！駄目でしょうか？",1,"So I too... would like to get to know you better
@@ -58556,7 +58556,7 @@ Well, that's only natural since her opponent is the Starborn..."
 木が喋ってる！,1,The tree is talking!
 ……キボの声かな？,1,...Is that Kibo's voice?
 ふふっ、木々の囁きに聞こえるなんて……光栄だわ。,1,"Hehe, to be mistaken for the whisper of the trees... I'm honored."
-あら、キボと思われてしまったのね。,1,"Oh my, so you thought I was Kibo."
+あら、キボと思われてしまったのね。,1,"Oh my, so you thought I was a Kibo."
 ……メーツァ？,1,...Metsa?
 "ええ。木を通じて言葉を伝えられないか試してみたの。
 本当に成功するとは思わなかったけれど……",1,"Yes. I tried to see whether I could convey words through the trees.
@@ -58771,8 +58771,8 @@ Are you watching Mitty practice too?"
 "あの子、本当は結構すごいんだけどね。訓練も頑張ってるし……
 ただちょっと捻くれてて、友達ができにくいんだ。|あの子、本当は結構すごいんだけどね。訓練も頑張ってるし……
 ただちょっと捻くれてて、友達ができにくいの。",1,"She's actually quite amazing, you know. She works really hard at her training...
-It's just that she's a bit twisted, so she has a hard time making friends.|She's actually quite amazing, you know. She works really hard at her training...
-It's just that she's a bit twisted, so she has a hard time making friends."
+It's just that she's a bit prickly, so she has a hard time making friends.|She's actually quite amazing, you know. She works really hard at her training...
+It's just that she's a bit prickly, so she has a hard time making friends."
 もっと素直になれたら、あんな苦労もしないんだろうけど。,1,"If she could just be more honest with herself, she wouldn't have to struggle like that."
 寝ちゃった……僕の声って催眠効果があったりする！？|寝ちゃった……私の声って催眠効果があったりする！？,1,She fell asleep... Does my voice have hypnotic effects or something!?|She fell asleep... Does my voice have hypnotic effects or something!?
 …………,1,...
@@ -58896,7 +58896,7 @@ Abby turned into a bad girl..."
 なにかあったの？村は平和そうだけど……,1,Did something happen? The village looks peaceful...
 さっきね、おなかぐーぐーして、ぼーっと座ってたの。,1,"Earlier, my tummy went grumble grumble, and I was sitting there spacing out."
 "そしたら、ウーチおじさんが、
-「食べものある、倉庫に」って……",1,"Then, Uncle Wuchi said,
+「食べものある、倉庫に」って……",1,"Then, Uncle Uchi said,
 ""There's food in the warehouse""..."
 "アビィ、いっぱいはむはむした！
 でも、気づいたら、倉庫……からっぽになってて……",1,"Abby munched and munched a lot!
@@ -58907,7 +58907,7 @@ but he ran off somewhere... I'm sorry..."
 "ウーチはアビィがたくさん食べるのを知らなかったし……
 まあ、しかたないよ。",1,"Uchi didn't know how much you eat, Abby...
 Well, it can't be helped."
-アビィ、どうしたらいい？,1,"Abby, what should I do?"
+アビィ、どうしたらいい？,1,What should Abby do?
 "倉庫が空になったんなら、また補充すればいいんだよ。
 なにを食べたか、覚えてるかな？",1,"If the storehouse is empty, we just need to restock it.
 Do you remember what you ate?"
@@ -58946,7 +58946,7 @@ Today, come along with Abby, okay?"
 "このまえ、村のみんなにキボと仲良くなる方法、教えてもらった。
 そのあと、新しい友だちできた！",1,"The other day, the village folks taught me how to become friends with Kibo.
 After that, I made a new friend!"
-せーりんしゃ連れてって、いっしょに遊びたい！,1,"Take me to the Starbon, I want to play together!"
+せーりんしゃ連れてって、いっしょに遊びたい！,1,Abby wants to take Starbon there and play together!
 アビィの新しい友だちはここにいるの？,1,Are Abby's new friends here?
 うん！でも、なんか変……みんな、出てこない？,1,Yeah! But something's weird... Why isn't anybody coming out?
 "しんとしてて……あの子たちの声、しない。
@@ -58999,9 +58999,9 @@ Let's go on the picnic right now."
 often play in the forest while munching yummy things."
 それが『ピクニック』。心が落ち着くんだって。,1,"That's a ""picnic"". They say it soothes the heart."
 せーりんしゃ、さいきん忙しくて、疲れてる……,1,"Starbon has been busy lately, and tired..."
-だから、アビィ、ピクニックして休ませる！,1,"So, Abby, I'm going to have a picnic and help you rest!"
+だから、アビィ、ピクニックして休ませる！,1,So Abby will have a picnic and help Starbon rest!
 せーりんしゃ驚かせるために、ひとりで準備した！,1,I got everything ready all by myself to surprise Starbon!
-いっぱいたのしんで、アビィなでなでしてほしい！,1,"I want to have lots of fun and have you, Abby, pet me!"
+いっぱいたのしんで、アビィなでなでしてほしい！,1,"Abby wants Starbon to have lots of fun, and pet Abby!"
 "そうだったんだ。ありがとう、すごく楽しみだよ。
 それじゃ、行こうか！",1,"So that's what it was. Thank you, I'm really looking forward to it.
 All right, let's go!"
