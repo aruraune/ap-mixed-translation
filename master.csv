@@ -2428,7 +2428,7 @@ HP上限が{0}変化し、防御貫通が{1}上昇する。,10,Changes Max HP by
 装着者が星響スキルを発動した後、チーム全体の攻撃力が<color=#4d92e7>{0}</color>上昇する（効果時間：15秒）。効果時間中に星極スキルを発動した時、チーム全体の与ダメージが<color=#4d92e7>{1}</color>増加する（効果時間：15秒）。,10,"After the wearer uses a Star Echo Skill, increases party ATK by <color=#4d92e7>{0}</color> for 15s. Using a Star Apex Skill while this effect is active increases party DMG dealt by <color=#4d92e7>{1}</color> for 15s."
 "自身の周囲に援護エリアを展開し、範囲内の味方の防御力を{0}上昇させる。このキボの基礎防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する（効果時間：15秒）。さらに味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。",10,"Creates a support field around itself that increases nearby allies' DEF by {0}, plus {1} for every 100 base DEF this Kibo has, up to {2}, for 15s. Also grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link>."
 エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、1個につき攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,10,"Fires 3 small bubbles that drift slowly toward the enemy. Deals {0} of ATK as <color=#02a0e9>Water DMG</color> per 1 bubble. Inflicts ""ATK Down (S)"" on enemies, reducing their ATK by {1} for 16s."
-"火竜巻を放ち、竜巻とともに前方のエネミーを攻撃して最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。",10,"Launches a Fire Tornado and attacks enemies ahead alongside it, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color>. Also grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
+"火竜巻を放ち、竜巻とともに前方のエネミーを攻撃して最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。",10,"Launches a Fire Cyclone and attacks enemies ahead alongside it, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color>. Also grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
 "エネミーを攻撃して<color=#69c0bd>氷属性ダメージ</color>を与え、エネミーの氷属性被ダメージを増加させる。さらに味方全員に<img name=""tex_icon_skilldesc_ice"" /><link=explain#6><color=#69c0bd>氷の刻印</color></link>を1つ付与する。",10,"Attacks enemies for <color=#69c0bd>Ice DMG</color> and increases their Ice DMG Taken. Also grants all allies 1 <img name=""tex_icon_skilldesc_ice"" /><link=explain#6><color=#69c0bd>Ice Mark</color></link>."
 綿毛が舞い上がり続ける風のエリアを作る（効果時間：8秒）。2秒ごとにエリア内の味方が与える風属性ダメージを{0}増加させる。このキボの基礎EX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（最大3スタック、効果時間：4秒）。,10,"Creates a field of swirling down for 8s. Every 2s, increases Wind DMG dealt by allies inside by {0}. The increase rises by {1} per 100 of this Kibo's base EX Power, up to {2} (max 3 stacks, lasts 4s)."
 前方へ体当たりし、前方範囲内のエネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。,10,"Rams forward, dealing {0} of ATK as <color=#74bc74>Wood DMG</color> to enemies ahead."
@@ -4430,7 +4430,7 @@ Every 4 uses of this skill, fires 1 additional Charged Dark Star. It explodes an
 前方へ突進し、範囲内のエネミーに<color=#02a0e9>水属性ダメージ</color>を与える。,5,"Charges forward, dealing <color=#02a0e9>Water DMG</color> to enemies in range."
 前方へ勢いよく水流を放ち、<color=#02a0e9>水属性ダメージ</color>を与える。,5,"Fires a powerful jet of water ahead, dealing <color=#02a0e9>Water DMG</color>."
 対象地点の上空に落石を5個召喚し、1個につき範囲内のエネミーへ攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。落石はその場で短時間力を溜めて爆発し、爆発するたびに範囲内のエネミーに攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。,5,"Summons 5 falling rocks above the target location, dealing {0} of ATK as <color=#d58a6c>Earth DMG</color> per 1 rock to enemies in the area. The rocks briefly charge in place before exploding, dealing {1} of ATK as <color=#d58a6c>Earth DMG</color> to enemies in the area with each explosion."
-"エネミーへ突進して小さな火竜巻を放ち、最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。",5,"Charges at enemies and launches a small Fire Tornado, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color>. Also grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
+"エネミーへ突進して小さな火竜巻を放ち、最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。",5,"Charges at enemies and launches a small Fire Cyclone, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color>. Also grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
 "エネミーへ突進して雷の力を爆発させ、最大で攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに動き回る球電を5個放つ。球電は4秒ごとに近くのエネミーへ電流を放ち、1回につき攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える（効果時間：10秒）。<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を1つ消費するとEXダメージを1回与える。",5,"Charges the enemy and unleashes a burst of lightning, dealing up to {0} of ATK as <color=#6f75d4>Lightning DMG</color>. Also releases 5 roaming orbs of ball lightning. Every 4s for 10s, the orbs discharge at nearby enemies, dealing {1} of ATK as <color=#6f75d4>Lightning DMG</color> per 1 discharge. Consumes 1 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link> to deal EX DMG 1 time."
 麦の種を3粒放つ。拾った味方のエネルギーを{0}回復し、HPをこのキボのHP上限の{1}分回復する。,5,Fires 3 wheat seeds. An ally who picks one up recovers {0} Energy and HP equal to {1} of this Kibo's Max HP.
 対象へサンダーボールを1発放ち、進路上のエネミーに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。一定距離を飛んだ後、3発に分裂し、進路上のエネミーに攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに一定距離を飛んだ後、9発に分裂し、進路上のエネミーに攻撃力の{2}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,5,"Fires 1 Lightning Orb at the target, dealing {0} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies in its path. After traveling a set distance, splits into 3 orbs, dealing {1} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies in their path. After traveling farther, splits into 9 orbs, dealing {2} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies in their path."
@@ -6569,26 +6569,26 @@ You can stack up to 5 Marks per element. <color={highlight}>More stacks make the
 熱狂状態では火の刻印の数に応じて、チームの<color=#96f9ff>攻撃力（%）が少し上昇</color>します",3,"Gaining Fire Marks grants <color=#96f9ff>Fervor</color>.
 Each Fire Mark <color=#96f9ff>slightly raises the party's ATK (%)</color>."
 "特定のスキルを使用すると<color=#96f9ff>烈火</color>効果が発動し、対応する刻印を消費します
-烈火効果はターゲットに<color=#96f9ff>火属性EXダメージ</color>を1回与え、同時に一定時間<color=#96f9ff>持続的な火属性EX小ダメージ</color>を与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Wildfire</color>.
-Wildfire deals <color=#96f9ff>Fire EX Damage</color> to the target once, then <color=#96f9ff>a small amount of Fire EX Damage over time</color>."
+烈火効果はターゲットに<color=#96f9ff>火属性EXダメージ</color>を1回与え、同時に一定時間<color=#96f9ff>持続的な火属性EX小ダメージ</color>を与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Blast</color>.
+Blast deals <color=#96f9ff>Fire EX Damage</color> to the target once, then <color=#96f9ff>a small amount of Fire EX Damage over time</color>."
 "チームが水の刻印を獲得すると、<color=#96f9ff>泉涌</color>状態になります
 水の刻印の数に応じて、チームの<color=#96f9ff>ダメージ増幅が少し上昇</color>します",3,"Gaining Water Marks grants <color=#96f9ff>Wellsurge</color>.
 Each Water Mark <color=#96f9ff>slightly raises the party's Damage Amplification</color>."
 "特定のスキルを使用すると<color=#96f9ff>浸没</color>効果が発動し、対応する刻印を消費します
-浸没効果はターゲットに<color=#96f9ff>水属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>防御力</color>を低下させます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Submersion</color>.
-Submersion deals <color=#96f9ff>Water EX Damage</color> to the target once and temporarily lowers its <color=#96f9ff>DEF</color>."
+浸没効果はターゲットに<color=#96f9ff>水属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>防御力</color>を低下させます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Drown</color>.
+Drown deals <color=#96f9ff>Water EX Damage</color> to the target once and temporarily lowers its <color=#96f9ff>DEF</color>."
 "チームが氷の刻印を獲得すると、<color=#96f9ff>氷澈</color>状態になります
 氷の刻印の数に応じて、チームの<color=#96f9ff>防御貫通が少し上昇</color>します",3,"Gaining Ice Marks grants <color=#96f9ff>Clear Frost</color>.
 Each Ice Mark <color=#96f9ff>slightly raises the party's Defense Penetration</color>."
 "特定のスキルを使用すると<color=#96f9ff>脆化</color>効果が発動し、対応する刻印を消費します
-脆化効果はターゲットに<color=#96f9ff>氷属性EXダメージ</color>を1回与え、同時に一定時間ターゲットを<color=#96f9ff>凍結</color>状態にします",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Brittleness</color>.
-Brittleness deals <color=#96f9ff>Ice EX Damage</color> to the target once and temporarily <color=#96f9ff>freezes</color> it."
+脆化効果はターゲットに<color=#96f9ff>氷属性EXダメージ</color>を1回与え、同時に一定時間ターゲットを<color=#96f9ff>凍結</color>状態にします",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Freeze</color>.
+Freeze deals <color=#96f9ff>Ice EX Damage</color> to the target once and temporarily <color=#96f9ff>freezes</color> it."
 "チームが風の刻印を獲得すると、<color=#96f9ff>疾風</color>状態になります
 風の刻印の数に応じて、チームの<color=#96f9ff>星極チャージ効率が少し上昇</color>します",3,"Gaining Wind Marks grants <color=#96f9ff>Tailwind</color>.
 Each Wind Mark <color=#96f9ff>slightly raises the party's Star Apex Charge efficiency</color>."
 "特定のスキルを使用すると<color=#96f9ff>竜巻</color>効果が発動し、対応する刻印を消費します
-竜巻効果はターゲットに<color=#96f9ff>風属性EXダメージ</color>を1回与え、同時に自身の<color=#96f9ff>星極チャージ</color>を少し回復します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Tornado</color>.
-Tornado deals <color=#96f9ff>Wind EX Damage</color> to the target once and restores some of the user's <color=#96f9ff>Star Apex Charge</color>."
+竜巻効果はターゲットに<color=#96f9ff>風属性EXダメージ</color>を1回与え、同時に自身の<color=#96f9ff>星極チャージ</color>を少し回復します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Cyclone</color>.
+Cyclone deals <color=#96f9ff>Wind EX Damage</color> to the target once and restores some of the user's <color=#96f9ff>Star Apex Charge</color>."
 "チームが木の刻印を獲得すると、<color=#96f9ff>萌芽</color>状態になります
 木の刻印の数に応じて、チームの<color=#96f9ff>EX会心が少し上昇</color>します",3,"Gaining Wood Marks grants <color=#96f9ff>Sprout</color>.
 Each Wood Mark <color=#96f9ff>slightly raises the party's EX CRIT</color>."
@@ -6599,26 +6599,26 @@ Bloom deals <color=#96f9ff>Wood EX Damage</color> once in the target area and sl
 地の刻印の数に応じて、チームの<color=#96f9ff>ブレイク効率が少し上昇</color>します",3,"Gaining Earth Marks grants <color=#96f9ff>Stand Firm</color>.
 Each Earth Mark <color=#96f9ff>slightly raises the party's Break efficiency</color>."
 "特定のスキルを使用すると<color=#96f9ff>極圧</color>効果が発動し、対応する刻印を消費します
-極圧効果は目標エリアに<color=#96f9ff>地属性EXダメージ</color>を1回与え、同時に一定時間、ターゲットを<color=#96f9ff>少しブレイクしやすくします</color>",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Crush</color>.
-Crush deals <color=#96f9ff>Earth EX Damage</color> once in the target area and temporarily makes targets <color=#96f9ff>slightly easier to Break</color>."
+極圧効果は目標エリアに<color=#96f9ff>地属性EXダメージ</color>を1回与え、同時に一定時間、ターゲットを<color=#96f9ff>少しブレイクしやすくします</color>",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Excess</color>.
+Excess deals <color=#96f9ff>Earth EX Damage</color> once in the target area and temporarily makes targets <color=#96f9ff>slightly easier to Break</color>."
 "チームが雷の刻印を獲得すると、<color=#96f9ff>充盈</color>状態になります
 雷の刻印の数に応じて、チームの<color=#96f9ff>会心率、会心ダメージが少し上昇</color>します",3,"Gaining Lightning Marks grants <color=#96f9ff>Overcharge</color>.
 Each Lightning Mark <color=#96f9ff>slightly raises the party's CRIT Rate and CRIT DMG</color>."
 "特定のスキルを使用すると<color=#96f9ff>雷嵐</color>効果が発動し、対応する刻印を消費します
-雷嵐効果は目標エリアに<color=#96f9ff>雷属性EXダメージ</color>を1回与え、同時に自身の<color=#96f9ff>防御貫通が上昇</color>します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Thunderstorm</color>.
-Thunderstorm deals <color=#96f9ff>Lightning EX Damage</color> once in the target area and raises the user's <color=#96f9ff>Defense Penetration</color>."
+雷嵐効果は目標エリアに<color=#96f9ff>雷属性EXダメージ</color>を1回与え、同時に自身の<color=#96f9ff>防御貫通が上昇</color>します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Shock</color>.
+Shock deals <color=#96f9ff>Lightning EX Damage</color> once in the target area and raises the user's <color=#96f9ff>Defense Penetration</color>."
 "チームが光の刻印を獲得すると、<color=#96f9ff>平和</color>状態になります
 光の刻印の数に応じて、5秒ごとに次の攻撃に<color=#96f9ff>少量の光属性EXダメージ</color>が1回追加されます",3,"Gaining Light Marks grants <color=#96f9ff>Tranquility</color>.
 Every 5s, your next attack deals <color=#96f9ff>a small amount of extra Light EX Damage</color> based on your Light Mark count."
 "特定のスキルを使用すると<color=#96f9ff>灼光</color>効果が発動し、対応する刻印を消費します
-灼光効果はターゲットに<color=#96f9ff>光属性EXダメージ</color>を1回与え、同時に追加で<color=#96f9ff>少量の固定ダメージ</color>を1回与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Searing Light</color>.
-Searing Light deals <color=#96f9ff>Light EX Damage</color> to the target once, plus <color=#96f9ff>a small amount of fixed damage</color>."
+灼光効果はターゲットに<color=#96f9ff>光属性EXダメージ</color>を1回与え、同時に追加で<color=#96f9ff>少量の固定ダメージ</color>を1回与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Expose</color>.
+Expose deals <color=#96f9ff>Light EX Damage</color> to the target once, plus <color=#96f9ff>a small amount of fixed damage</color>."
 "チームが闇の刻印を獲得すると、<color=#96f9ff>神秘</color>状態になります
 闇の刻印の数に応じて、チームの<color=#96f9ff>全属性ダメージが少し上昇</color>します",3,"Gaining Dark Marks grants <color=#96f9ff>Mystique</color>.
 Each Dark Mark <color=#96f9ff>slightly raises the party's damage with all elements</color>."
 "特定のスキルを使用すると<color=#96f9ff>崩壊</color>効果が発動し、対応する刻印を消費します
-崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全属性ダメージが少し増加</color>します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Collapse</color>.
-Collapse deals <color=#96f9ff>Dark EX Damage</color> to the target once and temporarily <color=#96f9ff>slightly increases damage it takes from all elements</color>."
+崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全属性ダメージが少し増加</color>します",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Shatter</color>.
+Shatter deals <color=#96f9ff>Dark EX Damage</color> to the target once and temporarily <color=#96f9ff>slightly increases damage it takes from all elements</color>."
 アウラのゲーム,3,Aura Games
 "花や切り株……フィールドで時折、違和感がありながらも規則性を感じさせる風景に出会うことがあります。
 それらに触れると、アウラが現れて、あなたを遊びに誘ってきます。",3,"As you explore, you might notice odd patterns among flowers, stumps, or other objects.
@@ -53918,7 +53918,7 @@ While off-field, continuously restores this Kibo's Energy."
 待機状態の時、自身のエネルギーを継続的に回復する。戦闘開始時、追加で自身のエネルギーを継続回復する。",1,"Increases this Kibo's ATK.
 Continuously restores this Kibo's Energy while off-field. At the start of battle, gains additional continuous Energy recovery."
 限界を超えろ！この剣で、すべての束縛を断ち切る！,1,Push past your limits! This sword will cut through every restraint!
-火竜巻を起こし、ともに前方へ進んで、エネミーに最大で攻撃力の555%分の<color=#d25556>火属性ダメージ</color>を与える。,1,"Creates a Fire Tornado and advances with it, dealing up to 555% of ATK as <color=#d25556>Fire DMG</color> to enemies."
+火竜巻を起こし、ともに前方へ進んで、エネミーに最大で攻撃力の555%分の<color=#d25556>火属性ダメージ</color>を与える。,1,"Creates a Fire Cyclone and advances with it, dealing up to 555% of ATK as <color=#d25556>Fire DMG</color> to enemies."
 "敵に向かって突進し、連続で爪攻撃を行い、<color=#7d5bbc>闇属性ダメージ</color>を与える。双方が持つ「腐食」のスタック数に応じて、自身のHPを回復する。
 「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える（スタック可）。",1,"Charges at enemies and claws them repeatedly, dealing <color=#7d5bbc>Dark DMG</color>. Restores this Kibo's HP based on the number of ""Corrosion"" stacks on both sides.
 ""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Stacks."
@@ -110655,8 +110655,8 @@ Using Stella Cards of different qualities, reducing the Kibo's HP, and increasin
 リンクの力は、星識レベルの上昇や農園の心得などで上げることができます。",1,"If your Link Power is insufficient, the level of a high-level Kibo you Star-Link with will temporarily decrease. When your Link Power improves, it will return to its original level.
 Link Power can be increased by raising your Star Sense level, through Farm insights, and other means."
 "特定のスキルを使用すると<color=#96f9ff>崩壊</color>効果が発動し、対応する刻印を消費します
-崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全元素ダメージが少し増加</color>します",1,"Using certain Skills triggers the <color=#96f9ff>Collapse</color> effect and consumes the corresponding Sigil.
-The Collapse effect deals <color=#96f9ff>Dark EX Damage</color> to the target once, and at the same time <color=#96f9ff>slightly increases all Elemental Damage the target receives</color> for a certain duration."
+崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全元素ダメージが少し増加</color>します",1,"Using certain Skills triggers the <color=#96f9ff>Shatter</color> effect and consumes the corresponding Sigil.
+The Shatter effect deals <color=#96f9ff>Dark EX Damage</color> to the target once, and at the same time <color=#96f9ff>slightly increases all Elemental Damage the target receives</color> for a certain duration."
 通常攻撃またはダッシュ攻撃が敵に命中すると、<color={highlight}>「風語」</color>効果を1スタック獲得します。10スタックに達すると、<color={highlight}>「風息」</color>効果を獲得します。,1,"When a Normal Attack or Dash Attack hits an enemy, gain 1 stack of the <color={highlight}>""Wind Whisper""</color> effect. Upon reaching 10 stacks, gain the <color={highlight}>""Wind Breath""</color> effect."
 <color={highlight}>「風息」</color>効果を獲得している間、チャージ攻撃が4回命中するたび、追加で1回の<color={highlight}>木属性範囲攻撃</color>を行います。,1,"While you have the <color={highlight}>""Wind Breath""</color> effect, every 4 hits from a Charged Attack will trigger an additional <color={highlight}>Wood Attribute AoE Attack</color>."
 "キボファイト中、同時に出撃できるキボは最大<color={highlight}>3匹まで</color>です。
@@ -121104,8 +121104,8 @@ Once placed, you can spend ""Shining Coins"" to boost those stats further."
 絆レベルを上げると、<color={highlight}>同行者のステータスが上昇</color>し、同時にキボが<color={highlight}>同行者のステータスをより多く継承する</color>ようになります。",3,"<color={highlight}>Feed your Kibo</color> or <color={highlight}>fight alongside them</color> to raise their <color={highlight}>Bond Level</color>.
 A higher Bond Level <color={highlight}>boosts the companion's stats</color> and lets the Kibo <color={highlight}>inherit more of the companion's stats</color>."
 "特定のスキルを使用すると<color=#96f9ff>烈火</color>効果が発動し、対応する刻印を消費します
-烈火効果はターゲットに<color=#96f9ff>火属性EXダメージ</color>を1回与え、同時に一定時間<color=#96f9ff>少量の火属性EX継続ダメージ</color>を与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Wildfire</color>.
-Wildfire deals <color=#96f9ff>Fire EX Damage</color> to the target once, then <color=#96f9ff>a small amount of Fire EX Damage over time</color>."
+烈火効果はターゲットに<color=#96f9ff>火属性EXダメージ</color>を1回与え、同時に一定時間<color=#96f9ff>少量の火属性EX継続ダメージ</color>を与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Blast</color>.
+Blast deals <color=#96f9ff>Fire EX Damage</color> to the target once, then <color=#96f9ff>a small amount of Fire EX Damage over time</color>."
 "チームが闇の刻印を獲得すると、<color=#96f9ff>神秘</color>状態になります
 闇の刻印の数に応じて、チームの<color=#96f9ff>全属性ダメージが少し増加</color>します",3,"Gaining Dark Marks grants <color=#96f9ff>Mystique</color>.
 Each Dark Mark <color=#96f9ff>slightly raises the party's damage with all elements</color>."
