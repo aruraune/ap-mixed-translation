@@ -3404,7 +3404,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 依頼-蒼雷の護りⅠ,5,Request - Azure Thunder Ward I
 依頼-烈炎の護りⅠ,5,Request - Blazing Ward I
 クールタイム短縮,5,Cooldown Reduction
-支援,5,Assist
+支援,5,Support
 星極チャージの回復速度アップ,5,Star Apex Charge Recovery Rate Up
 チャージ攻撃の会心率アップ,5,Charged Attack CRIT Rate Up
 全属性ダメージ増幅上昇,5,All Elemental DMG Amp Up
@@ -20974,7 +20974,7 @@ next？,1,"""Next?"""
 アタッカー,1,Attacker
 戦場に立ち続け、堅実な攻撃で着実に活躍する。,1,Stays in the fight and deals steady damage with dependable attacks.
 瞬間的な火力を発揮し、ここぞという時にエネミーへ大ダメージを与える。,1,Unleashes a burst of damage when it matters most.
-アシスト,1,Support
+アシスト,1,Assist
 味方と息を合わせ、そばで攻撃を支援する。,1,"Works in tandem with allies, supporting their attacks from nearby."
 刻印追加,1,Apply Mark
 チームの刻印を素早く蓄積する。,1,Quickly builds up the party's Marks.
