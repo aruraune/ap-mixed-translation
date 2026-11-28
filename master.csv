@@ -14346,7 +14346,7 @@ We didn't search it properly yesterday. We might've missed something."
 There's somewhere we can hide!"
 すこし待ってて。,2,Hold on a moment.
 つららに注意しろ！,2,Watch out for the icicles!
-鷹神の加護だ……加速するぞ！,2,With the Falcon God's blessing... we're accelerating!
+鷹神の加護だ……加速するぞ！,2,With the Hawk God's blessing... we're accelerating!
 ピシャアーッ！！,2,Screee!!
 感じる……風の力を！,2,I can feel... the power of the wind!
 パモーラ、上だ！,2,"Pamora, up there!"
@@ -14418,7 +14418,7 @@ If you ask her, she'll gladly teach you how to make them."
 "えと……トーテムの焚き火台の作り方に興味があるんですか？
 た、助かりました……ちょうど手が足りなくて困ってたんです。",2,"Um... are you interested in how to make totem fire pits?
 Th-that's a big help... I was just short-handed and in a bind."
-これ、トーテム焚き火台の設計図……ですが、すこし複雑かも……しれません。,2,This is the blueprint for the Totem brazier... but it might be a bit complicated...
+これ、トーテム焚き火台の設計図……ですが、すこし複雑かも……しれません。,2,This is the blueprint for the totem fire pit... but it might be a bit complicated...
 ふふ！美しいですね！こんなに精巧なかがり火ができるなんて！,2,Hehe! How beautiful! To think such an exquisite bonfire could be made!
 火祭りでたくさんのトーテムのかがり火が並んだら、きっとすごくきれいでしょうね！,2,"If lots of totem bonfires line up for the Fire Festival, I'm sure it will be incredibly beautiful!"
 "ふふっ……火祭りトーテムはもっといろいろな形がありますから……
@@ -14469,7 +14469,7 @@ if you'd like, would you care to join me?"
 では、こちらへ。,2,"This way, please."
 凶獣が……いったいいつのまに！？,2,Fiendbeasts...when did they get here!?
 気をつけて、この数はまずい！,2,Watch out—this many is trouble!
-ルミィさま、凶潮とはなんですか？,2,"Lady Lumi, what is the Dire Tide?"
+ルミィさま、凶潮とはなんですか？,2,"Lumi-sama, what is a fiendbeast tide?"
 そんな……！このままでは、村が危険です！,2,"No way...! At this rate, the village is in danger!"
 ルミィ、さきに行って！シンフォーリアと合流して、村を守るんだ！|ルミィ、さきに行って！シンフォーリアと合流して、村を守って！,2,"Lumi, go on ahead! Join up with Symphoria and defend the village!|Lumi, go on ahead! Join up with Symphoria and protect the village!"
 わかったのだ！ふたりも無理はするんじゃないぞ！,2,"Got it! You two don't overdo it, okay?"
@@ -14502,7 +14502,7 @@ She was the one flinging cards around!"
 もしかしてよぅ、星臨者も出くわしたのかぁ？",2,"She was a tough one...
 Say, did you run into her too, Starborn?"
 "そうだったのか。だけど、あの女はすぐに教団の連中を率いて退いたはずだ……
-「目的はすでに果たした」とか言って……",2,"I see. But that woman led the Cult members away right after, as I recall...
+「目的はすでに果たした」とか言って……",2,"I see. But that woman led the Order's people away right after, as I recall...
 Saying something like ""Our goal has already been achieved."""
 おぉ～！お見事！コアが壊れたぞ！,2,Whoa~! Nice! The core broke!
 "このあたりに、あと2ヶ所ほどスーニヤの濃い場所があります。
@@ -14527,7 +14527,7 @@ So I've got no choice but to take it out on these Fiendbeasts here!"
 すごく、悔しい……",2,"I feel... the same as Terara.
 It's so frustrating..."
 "シャルルさまと村長の約束なんて知らない……
-私が知っているのはルルカだけよ！",2,"I don't know anything about the promise between Lady Charlulu and the Village Chief...
+私が知っているのはルルカだけよ！",2,"I don't know anything about the promise between Charlulu-sama and the Village Chief...
 The only one I know is Luruka!"
 星臨者さん……ルルカを助けてもらえませんか……,2,Starborn... could you please help Luruka...?
 "無理を言ってるのはわかっています……
@@ -14538,7 +14538,7 @@ but with our strength..."
 ここはアタシたちの住み慣れた家なのに……,2,Even though this is the home we've grown so accustomed to...
 テララ、まずはできることをしましょう。,2,"Terara, let's start by doing what we can."
 "メーツァ姉さん、あの……実は以前から『ガーデナー』の仕事に興味があって。
-せっかくなので、見させていただいても構いませんか？",2,"Sister Metsa, um... actually, I've long been interested in the work of a Gardener.
+せっかくなので、見させていただいても構いませんか？",2,"Metsa-nee, um... actually, I've long been interested in the work of a Gardener.
 Since we have the chance, would you mind if I watched?"
 ええ。星臨者、またあなたの工房を貸してちょうだい。,2,"Of course. Starborn, lend me your workshop again, please."
 今回、作るのは<color=#fed196>『聖樹の楔』</color>と呼ばれる聖物よ。,2,"What we're making this time is a sacred object called the <color=#fed196>""Sacred Tree Wedge.""</color>"
@@ -14558,8 +14558,8 @@ For the ""Sacred Tree Wedge"" to unleash its true power, we must infuse it with 
 "星臨者、イグドラシルのまわりに
 さっき作った『聖樹の楔』を挿してちょうだい。",2,"Starborn, plant the ""Sacred Tree Wedges""
 you just made around the Yggdrasil."
-スーニヤの侵蝕なのだ！,2,It's Sunya's corruption!
-ここまで侵蝕が進んでいるなんて……！,2,To think the corruption has spread this far...!
+スーニヤの侵蝕なのだ！,2,It's Sunya Erosion!
+ここまで侵蝕が進んでいるなんて……！,2,To think the erosion has spread this far...!
 まずはここを浄化しましょう。,2,Let's purify this place first.
 "スーニヤに侵蝕された区域が消えた……
 これが星臨者の力なのね。",2,"The area eroded by Sunya has vanished...
@@ -14625,8 +14625,8 @@ Everyone, get fired up!"
 狙いは……矢塔でしょう！",2,"Frenzied Kibo are surging in!
 Their target... must be the arrow tower!"
 "フォーレにフォール！
-助けに来たよ！",2,"Coming to help you,
-Faure!"
+助けに来たよ！",2,"Fore, Fall!
+We came to help!"
 フフン！,2,Hmph!
 "「楽勝だから、助けはいらない」
 だと……？",2,"""It's a breeze, so we don't need help""...
@@ -14680,7 +14680,7 @@ Hold this ground!"
 Maintain formation!"
 "クカッマンチャチャ！
 来い、凶獣ども！",2,"Kukamanchacha!
-Come at us, you Fiendbeast!"
+Come at us, you Fiendbeasts!"
 "数が多すぎる！
 このままじゃ……",2,"There are too many of them!
 At this rate..."
@@ -14716,7 +14716,7 @@ There's no way we can hold this spot!"
 "このままでは包囲されます……
 星臨者さま、撤退しましょう！",2,"At this rate, we'll be surrounded...
 Starborn, we have to retreat!"
-ここまでなのか……？|ここまでなの……？,2,Is this as far as we go...?
+ここまでなのか……？|ここまでなの……？,2,Is this as far as we go...?|Is this as far as we go...?
 "いやだ！アタシは退かない！
 ここで諦めたら、ルルカが――",2,"No! I won't retreat!
 If we give up here, Luruka will—"
