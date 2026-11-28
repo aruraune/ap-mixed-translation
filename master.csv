@@ -115542,7 +115542,8 @@ Everyone in Fleece will miss you too when Amalteia is gone!|I don't know why you
 Everyone in Fleece will miss you too when Amalteia is gone!"
 もう、かくれた？……98、99、100！,1,"Have you hidden yet? ...98, 99, 100!"
 "（不純物の多い鉱石だったみたいだ）|
-（不純物の多い鉱石だったみたい）",1,(Looks like that ore had a lot of impurities.)|(Looks like that ore had a lot of impurities.)
+（不純物の多い鉱石だったみたい）",1,"(Looks like it was an ore full of impurities.)|
+(Looks like it was an ore full of impurities.)"
 "つまり、メーフィは餌なんて盗み食いなんてしてないし、
 むしろワオッキーからクロディーメたちを守っていた……？",1,"So Mephi never stole any food at all,
 and was actually protecting the Clodime from Waokey...?"
@@ -115624,9 +115625,11 @@ not being able to care for my aging mother is a regret I carry..."
 実はモモモ用のポポクッキーなのよ。",1,"Oh, right.
 What you just ate was actually a Popo Cookie for Momomo."
 "（おなかが空いてきたな……）|
- （おなかが空いてきた……）",1,(I'm getting hungry...)|(I'm getting hungry...)
+ （おなかが空いてきた……）",1,"(I'm getting hungry...)|
+(I'm getting hungry...)"
 "（路地裏のほうに向かったみたいだ……）|
-（路地裏のほうに向かったみたいね……）",1,(Looks like they headed toward the back alley...)|(Looks like they headed toward the back alley...)
+（路地裏のほうに向かったみたいね……）",1,"(Looks like they headed toward the back alley...)|
+(Looks like they headed toward the back alley...)"
 "『農場のマウロさんが、フリスの伝統的な家庭料理のレシピを知ってるよ。
 見逃さないよーに！』……とありますね。",1,"""Mauro-san at the farm knows the recipe for traditional Fleece home cooking.
 Don't miss out!"" ...it says here."
@@ -116235,7 +116238,7 @@ This is the first time I've ever seen a ""<ruby=Fairy>Shaamon</ruby>""."
 なんでもないぞ！さすが最強ハンター、カンペキな采配なのだ〜！,1,"It's nothing! As expected of the strongest hunter, a flawless command~!"
 こういうときだけ小さな妖精さん？,1,"You're only a little fairy when it suits you, huh?"
 ルミィに譲るよ。疲れてそうだし。,1,I'll give it to Lumi. She looks tired.
-野菜をウルの皿に避けるヤツが言っても、説得力がなぁ〜,1,Says the one who puts her vegetables on Ur's plate.
+野菜をウルの皿に避けるヤツが言っても、説得力がなぁ〜,1,"Coming from the one who sneaks her veggies onto Ur's plate, that's not very convincing~"
 やっぱり<color=#fed196>スーニヤ侵蝕</color>だ。まさかこんなところで起こるなんて……,1,It really is <color=#fed196>Sunya Erosion</color>. To think it would happen in a place like this...
 あーもう！噂をするとすーぐ出てくる〜！,1,"Ah, geez! Speak of the devil and they show right up~!"
 "大いなる神霊よ、恐れ多くもお尋ねします。
@@ -116265,7 +116268,7 @@ Which means the <color=#fed196>Gardener</color> is here as well...?"
 いつもなら、「アタシはシャルル村の最強ハンターだ！」とか言いそうなのにな～",1,"Huuuh~? Your voice got awfully quiet all of a sudden.
 Normally you'd say something like, ""I'm the strongest hunter in Charlulu Village!""~"
 ああ、助かる！すぐに皆に知らせよう！,1,"Ah, that helps! I'll let everyone know right away!"
-（せっかく肩に乗ったのにぃ〜！）,1,(And here I thought I'd get a rest on the Starborn's shoulder!)
+（せっかく肩に乗ったのにぃ〜！）,1,"(I finally got on your shoulder, and now this~!)"
 よっ、力持ち！頼れる〜,1,"Hey there, strong one! So reliable~"
 "よーし、いっくぞ〜！
 散々な一日も終わり！やっと休めるのだ！",1,"Alright, here we go~!
@@ -116382,8 +116385,8 @@ that I'm ""special,"" that I ""can change the world,"" but..."
 ルミィさまはもうくたくたなのだ！",1,"Phew, that should take care of the Wingfolk's food shortage for now!
 Lumi-sama is all tuckered out!"
 "限界だ～！もう休みたいのだ〜！
-この数日、ずっと飛び回ってたし……",1,"I'm beat! I just want to rest!
-I've been flying nonstop for days..."
+この数日、ずっと飛び回ってたし……",1,"I'm at my limit~! I want to rest already~
+I've been flying around nonstop these past few days..."
 はあ……ほんと〜に懲りたのか？,1,Sigh... Did you reeeally learn your lesson?
 ビィーー？,1,Biiii?
 "『ヤルハドーム』はイグドラシルの若木を守る防衛機構……
@@ -120515,7 +120518,7 @@ The words sewn into the blanket probably mean something like that."
 "闇のなかに響く物音が、少女の脆い神経を容赦なく揺さぶる。
 「だ、だれ……？で、出てきなさい！星臨大人には、指一本触れさせません！」",1,"A sound rings out in the dark, mercilessly rattling the girl's fragile nerves.
 ""W-who's there...? S-show yourself!
-I won't let you lay a finger on the Starborn!"""
+I won't let you lay a finger on the esteemed Starborn!"""
 "みんな気合十分！どっちを応援しようかな？
 公平に、出場する全選手をまとめて応援するとしよう！",1,"Everyone's fired up!
 Which side should I cheer for?
