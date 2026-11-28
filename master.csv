@@ -17826,7 +17826,7 @@ Do you know anything about that?"
 "ええ、わかりました。
 あなたはさきにここを出てください。",2,"Of course. We'll find him.
 You should get out of here first."
-<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……,2,<color=#fed196>The mechanism joins the six directions; those who meet life shall emerge.</color>...
+<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……,2,"<color=#fed196>""The mechanism links the Six Harmonies, and those who encounter life emerge.""</color>..."
 うう～そこらじゅうスーニヤの汚染でいっぱいなのだ……,2,Ugh... There's Sunya contamination everywhere...
 "自然に生み出されたスーニヤではなさそうですが……
 ここでなにがあったのでしょう……？",2,"I don't think this Sunya formed naturally...
@@ -63641,7 +63641,7 @@ They let one peer into life, death, and fate, and command spirits and gods."
 Father and Mother will always be by your side."
 うん、わかった……,1,"Yeah, I understand..."
 "これは辰皇帝より託されたもの。
-一族の命を賭して、守り切らねばならぬ。",1,"This was entrusted to us by the Emperor of Chen.
+一族の命を賭して、守り切らねばならぬ。",1,"This was entrusted to us by the Chen Emperor.
 We must guard it, even at the cost of our clan's lives."
 香子、これは蘭家が負う責務だ。,1,"Xiangzi, this is a duty borne by the Lan Family."
 "これのことはよくわからないけど……
@@ -63650,7 +63650,7 @@ Yeah, I'll protect this treasure along with you, Father!"
 ああ……その言葉を聞けて、父さまは安心したよ。,1,Ah... hearing you say that puts Father at ease.
 "さあ、行こうか！影絵芝居を見せてやろう。
 今日は辰皇帝と征服王の戦いのお話だ！",1,"Now, shall we go? I'll show you a shadow puppet play.
-Today's story is the battle between the Emperor of Chen and the Conqueror King!"
+Today's story is the battle between the Chen Emperor and the Conqueror King!"
 うん！香子、父さまのお芝居見るの大好き！,1,Yeah! Xiangzi loves watching Father's plays!
 辰皇帝から託されたもの……それが宝だったんだ。,1,The thing entrusted by the Chen Emperor... So that was the treasure.
 "このルミィさまとしたことが、油断したのだ！
@@ -63691,7 +63691,7 @@ I'll take a good, careful look at whether you're worth that much."
 so please try not to wander around too much."
 この森を抜けたら、アヴァリアンじゃないか？,1,"Once we're through this forest, isn't that Averian?"
 "ハイエルフは行商たちとやり取りが多いんだから
-案内板くらい置いておけばいいのに。",1,"The High Elves deal with the Merchants so often,
+案内板くらい置いておけばいいのに。",1,"The High Elves deal with the merchants so often,
 you'd think they'd at least put up a signboard."
 こんなに道が入り組んでたら、だーれも通れないのだ！,1,"With paths this tangled, nobody could get through!"
 "長いあいだ交易を続けてきましたから
@@ -63822,17 +63822,17 @@ She should be with Anais-san right now, but..."
 she did say she wanted us to let her know before we left town."
 "まあまあ、いまは救助が最優先なのだ！
 狼しっぽ娘だって、あたしたちを責めたりしないはずだぞ。",1,"Now, now, rescuing people comes first!
-Wolf-Tail Girl won't blame us, I'm sure."
+The wolf-tail girl won't blame us, I'm sure."
 ええ、戻ったら、きちんと謝りましょう。,1,"Yes, let's apologize properly when we return."
 機関術でその6つの部屋を繋げれば堂々巡りの空間ができあがってる。,1,Mechanism arts have linked those six rooms into a space that loops endlessly.
-<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……一目でわかる法則があるのかもしれない。,1,"<color=#fed196>""The mechanism joins the six directions, and one meets life""</color>... Perhaps there's a law that can be seen at a glance."
+<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……一目でわかる法則があるのかもしれない。,1,"<color=#fed196>""The mechanism links the Six Harmonies, and those who encounter life emerge""</color>... Perhaps there's a rule that can be seen at a glance."
 この迷宮はどうすれば破れるの？,1,How do we break this maze?
 "謎には解が用意されているもの。
 この手の迷宮は通常、味方のために正しい道を示してあるの。",1,"Every riddle comes with an answer.
 A maze like this usually marks the right path for allies."
 ここの部屋……ぜんぶ同じ見た目をしてるのだ。,1,These rooms... they all look exactly the same.
 "それも『迷魂連環陣』の一部なの。
- 侵入者の感覚を惑わせるためのものなんだよ……",1,"That's part of the Soul-Lost Chain Array too.
+ 侵入者の感覚を惑わせるためのものなんだよ……",1,"That's part of the Soul-Bewildering Chain Formation too.
 It's meant to confuse an intruder's senses..."
 "見えているものに惑わされないように、
  しっかり調べよう！",1,"Don't be fooled by what you see.
@@ -63849,7 +63849,7 @@ At this point, why not just leave it to me?"
 んん？どこかで音がしたな？,1,Hmm? Did I hear a sound somewhere?
 "仕掛けが動いた音だよ。
  ほら、『迷魂連環陣』の攻略成功！こんなの楽勝だって～",1,"That's the sound of the mechanism moving.
-There! Soul-Lost Chain Array, cleared! This is a piece of cake~"
+There! Soul-Bewildering Chain Formation, cleared! This is a piece of cake~"
 もう一度試したい,1,I want to try again
 これはなんなのだ？,1,What is this?
 "お嬢さまからの言いつけなんだ！
@@ -63879,9 +63879,9 @@ trying to scare us this whole time... right?"
 もしかしたら、それで誤解が解けるかも！",1,"I wish I could talk to that girl.
 Maybe that would clear up the misunderstanding!"
 『六合巧匣』が淡い光を放っている。,1,"The ""Six-Harmony Puzzle Box"" is giving off a faint glow."
-機関術でその6つの部屋を繋げれば、堂々巡りの空間ができあがっている。,1,Linking those six rooms with Mechanism Arts has created a space that loops endlessly.
+機関術でその6つの部屋を繋げれば、堂々巡りの空間ができあがっている。,1,Linking those six rooms with mechanism arts has created a space that loops endlessly.
 最初の部屋に戻ってきたんだ。,1,We've returned to the first room.
-<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……一目でわかるものがあるのかもしれない。,1,"<color=#fed196>""The mechanism joins the sixfold, and one who meets life shall emerge""</color>...maybe there's something obvious at a glance."
+<color=#fed196>「機は六合に連なり、生に逢う者出づ」</color>……一目でわかるものがあるのかもしれない。,1,"<color=#fed196>""The mechanism links the Six Harmonies, and those who encounter life emerge""</color>... maybe there's something obvious at a glance."
 生に逢う者だけが出られる。,1,Only those who meet life can leave.
 ここでは、なにをもって『生』とするのだろう？,1,"Here, what exactly counts as ""life""?"
 "もしかして、進化教団のヤツらが
@@ -63912,7 +63912,7 @@ fully understand the Wingfolk's strengths and weaknesses."
 achieve the best results with short, decisive battles and minimal casualties."
 "これは私たちの血に流れる本能であり、
 先達の百朔にわたる戦いから、得られた経験でもあります。",1,"This is an instinct flowing in our blood,
-and also experience gained from our ancestors' hundred generations of battle."
+and also experience gained from our ancestors' hundred cycles of battle."
 長老たちは大丈夫？,1,Are the elders all right?
 "あまり心配しなくていい。
 長老たちはただ、しばらく冷静に考える時間が必要なだけだ。",1,"Don't worry too much.
@@ -63934,8 +63934,8 @@ out on the Howling Plains."
 夜遅くにしか帰ってくるの。",1,"Starborn, lately Phil has been sneaking off to the Hawk Range
 and only coming back late at night."
 "今度は昨日出かけたきり、まったく連絡がなくて……
-悪いけれど、探すのを手伝ってもらえない？",1,"This time she left yesterday and there's been no word at all...
-Sorry to ask, but could you help me look for her?"
+悪いけれど、探すのを手伝ってもらえない？",1,"This time he left yesterday and there's been no word at all...
+Sorry to ask, but could you help me look for him?"
 いいよ、任せて！,1,"Sure, leave it to me!"
 ディレッタ、なにか悩みごと？,1,"Diletta, is something troubling you?"
 "うん。ソフィアおばあちゃんが領主邸に遊びに来たときに、
@@ -64087,15 +64087,15 @@ At this height... if you lose your footing, you'll fall all the way down."
 気を落とさずに、もう一度やってみましょう。",1,"Are you hurt?
 Don't be discouraged, let's try again."
 ふぅ～よし！渡れたな。思ったよりカンタンだった！,1,"Phew, all right! We made it across. It was easier than I thought!"
-油断なさらず。さきのほうにまだガーディアンがいます。,1,Stay on your guard. There are still Guardians ahead.
+油断なさらず。さきのほうにまだガーディアンがいます。,1,Stay on your guard. There are still guardians ahead.
 うわぁぁ！また炎が来たのだ！！,1,Uwaaah! The flames are coming again!!
 奥に避けられる空間があります！,1,There's a space further in where we can take cover!
 "まったく、意味わからないな！
 自分の縄張りにこんなにいっぱい罠を仕掛けるなんて！",1,"Seriously, this makes no sense!
 Who sets this many traps in their own territory?!"
 "要するに……この塔は
-竜人を鍛えるために建てられた訓練塔ってことか？",1,"In short... this tower was built as a training facility for the Dragonkin?
-"
+竜人を鍛えるために建てられた訓練塔ってことか？",1,"In short... this tower was
+built as a training facility for the Dragonkin?"
 なら、最下層にあったあの装置はまさか……,1,"If so, then that device we found on the lowest level, could it be..."
 この調子で行こう……！,1,Let's keep going like this...!
 "このさきに仕掛けの石板がある！
@@ -64124,7 +64124,7 @@ We'd have to go through that last trap again."
 if we manage to clear all of it, our combat skills should improve as well!"
 "アタシは訓練された竜人になんてなりたくないのだ……
 呑気でかわいい妖精でいれればそれで……",1,"I don't want to become a trained Dragonkin...
-If I can just stay a carefree, cute Fairy, that's all I need..."
+If I can just stay a carefree, cute fairy, that's all I need..."
 "フウ～やっと着いたのだ！
 こんなに遠回りすることになるなんてな！",1,"Phew~ We finally made it!
 I can't believe we had to take such a long detour!"
@@ -64165,7 +64165,7 @@ Now I'm curious! Let's go take a look!"
 However, traces of Sunya's presence remain in the vicinity."
 "どこも凶獣だらけですね……
 ここのスーニヤの侵蝕はかなり深刻です。",1,"It's full of Fiendbeasts everywhere...
-The Sunya's Erosion here is quite severe."
+The Sunya Erosion here is quite severe."
 "あいつらが囲んでるもの……
 かなり強いカルマを感じるのだ。",1,"What they're surrounding...
 I sense a very strong Karma from it."
@@ -64189,8 +64189,8 @@ We just ask the Fiendbeasts down there!"
 ルーンは部屋の奥にあるかもしれません。",1,"So many Fiendbeasts... They must have been lured by the Karma emitted by the rune.
 The rune might be further inside the room."
 "こんなでっかい巣に住んでたのは
-どんなキボだったんだろうな？",1,"I wonder what kind of Kibo lived in a nest this huge?
-"
+どんなキボだったんだろうな？",1,"I wonder what kind of Kibo
+lived in a nest this huge?"
 "イグドラシルにも大型キボがいっぱい棲んでる。
 アズドラーンとか……あの子たちの巣はだいたいこのくらいなのだ。",1,"Yggdrasil is home to plenty of large Kibo too.
 Like Azudran and the others... their nests are about this size."
@@ -64281,7 +64281,7 @@ It's as if it's guiding us upward."
 "まだ上があるなんて。
 どんだけ高い塔を建てようとしてたんだ……",1,"There's still more above?
 Just how tall a tower were they trying to build..."
-スーニヤの侵蝕が……どうしてこんなところに……,1,Sunya's Erosion... Why is it in a place like this...
+スーニヤの侵蝕が……どうしてこんなところに……,1,Sunya Erosion... Why is it in a place like this...
 ええ、行きましょう。,1,"Yeah, let's go."
 "災厄にあらず、選別なり。破滅にあらず、昇華なり。
 Nat Dehoken，faor selefaal
@@ -64300,7 +64300,7 @@ If you fell from here to the first floor, a crushed tail would be the least of y
 Let's go over to the statue in the middle and see what's there!"
 "完全に浄化されてる。
 さすがは星臨者なのだ！よーし――",1,"It's completely purified.
-As expected of a Starborn! All right—"
+As expected of the Starborn! All right—"
 <size=40>なんで1階に転送されちゃったのだ！？</size>,1,<size=40>Why did we get teleported to the first floor!?</size>
 "おそらく、塔が星臨者さまに浄化されたことで、
 なにか保護作用のある転送魔法が発動したのでしょう。",1,"Most likely, when the Starborn purified the tower,
@@ -64312,7 +64312,7 @@ so we came out ahead!"
 大丈夫。異常はないよ。,1,I'm fine. Nothing unusual.
 "よし！じゃあ出発するぞ！
 ルミィさまはおなかがすいたのだ！",1,"Alright! Then let's set off!
-Lady Lumi is hungry!"
+Lumi-sama is hungry!"
 だな、ルルカも待ってるはずだ。,1,"Right, Luruka should be waiting too."
 うん、帰ろう。,1,"Yeah, let's head back."
 おおっ！散らばってた星砂がまた流れ出したのか！,1,Oh! The scattered Star Sand has started flowing again!
@@ -64322,7 +64322,7 @@ Lady Lumi is hungry!"
 Starborn, let's go check the stone pedestal!"
 まさかこれは<color=#fed196>『天道の円環』</color>か……！？,1,"Could this be the <color=#fed196>""Ring of the Heavenly Path""</color>...?!"
 "『天道の円環』……たしか、大賢者の水鏡とすこし似ているのでしたね。
-カルマの情報を解析し、過去の場面を再現できる。",1,"The ""Ring of the Heavenly Way""... If I recall, it's somewhat similar to the Great Sage's Water Mirror.
+カルマの情報を解析し、過去の場面を再現できる。",1,"The ""Ring of the Heavenly Path""... If I recall, it's somewhat similar to the Great Sage's Water Mirror.
 It can analyze Karma information and recreate scenes from the past."
 "そのとーり！でも、『戦闘』に関する場面ばっかりみたいなのだ。
 竜人はこれを利用して、実戦訓練をしてたのか。",1,"That's right! But it seems to be all about ""combat"" scenes.
