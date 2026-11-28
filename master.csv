@@ -2248,7 +2248,7 @@ After using a Star Apex Skill, increases party EX Power by 24% for 15s."
 ツルネフィ,11,Tsurnefi
 ブルル,11,Bunbun
 ウィンデル,11,Windel
-ファウンディ,11,Foundie
+ファウンディ,11,Foundy
 ニャアホ,11,Nyahoo
 クロディーメ,11,Clodime
 片塵石,11,Shardstone
@@ -3109,7 +3109,7 @@ HP上限アップ,6,Max HP Up
 ハーチャ,6,Harcha
 ホーミィ,6,Homey
 ガドリ,6,Gadori
-メルッポ,6,Merppo
+メルッポ,6,Melppo
 チェシャバット,6,Cheshabat
 フラウ,6,Frau
 クック,6,Kuku
@@ -3459,10 +3459,10 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 キノカ,5,Kinoka
 モーニャ,5,Monya
 フルーフォウス,5,Flufous
-フラテール,5,Flater
+フラテール,5,Flattail
 レイジャーク,5,Rageshark
 クックル,5,Kukul
-フィアール,5,Fiarl
+フィアール,5,Fiar
 グレナード,5,Grenard
 ホーミーロウ,5,Homiro
 煌めく夜の誓い,5,Vow on a Glittering Night
@@ -4924,7 +4924,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 イグニープ,4,Igneep
 トリマンダ,4,Trimanda
 ハルウ,4,Halu
-ロッコロ,4,Rockoro
+ロッコロ,4,Roccolo
 ウィングリフ,4,Wingriff
 チョノコ,4,Chonoko
 ピョンルー,4,Pyonru
@@ -4932,7 +4932,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 バインデスト,4,Vindest
 ルリィフ,4,Rulief
 ルルネフィ,4,Rulnefi
-ラディーバ,4,Ladeeva
+ラディーバ,4,Radiva
 フレイモ,4,Flaimo
 ウェイバー,4,Waver
 クックルク,4,Kukulk
@@ -5976,12 +5976,12 @@ I get the feeling something wondrous will happen if we stay with them."
 スノウミー,3,Snowmy
 シャルビット,3,Sharbit
 ラズリン,3,Lazulin
-ラザドゥーナ,3,Lazadoona
+ラザドゥーナ,3,Lazaduna
 アイシィ,3,Icy
 フローゼスト,3,Frozest
 キラミィ,3,Kirami
 フーモ,3,Fumo
-フルネフィ,3,Fullnefi
+フルネフィ,3,Furnefi
 ウィンディ,3,Windy
 テンペスト,3,Tempest
 ブロン,3,Bron
@@ -5999,7 +5999,7 @@ I get the feeling something wondrous will happen if we stay with them."
 笑般若,3,Grinmask
 憤怨坊,3,Wrathmask
 獄鬼面,3,Hellmask
-シュラーク,3,Schlack
+シュラーク,3,Shurak
 フォーリー,3,Foley
 小黒小白,3,Inky & Chalky
 黒白無安,3,Inkchalk Haunt
@@ -6011,7 +6011,7 @@ I get the feeling something wondrous will happen if we stay with them."
 サピッツ,3,Sapitz
 サピーラス,3,Sapphiras
 カエア,3,Kaea
-ドラフィ,3,Draffy
+ドラフィ,3,Draphy
 ドラフォルグ,3,Draforg
 ジェイディオン,3,Jadeion
 蒜絨,3,Garlicfluff
@@ -11329,7 +11329,7 @@ Nightmit lets small Dark creatures make their homes on its body. It is always ge
 "カラベッコはカラバードの幼体期の形態であり、土のなかに潜るのが大好きで、性格は比較的穏やかである。たまに怒るとぶつかってくることもあるが、殺傷力は皆無である。
 カラベッコの頭の野菜は食べることができ、ほどよい辛さでとても好評だとか。そのため、カラバードと比べて、カラベッコは葉をむしられる頻度がずっと多い。",2,"Pepperling is the young form of Pepperbird. It loves burrowing in the soil and is fairly mild-mannered. If angered, it sometimes rams others, but it can't do any serious harm.
 The vegetable growing on its head is edible and said to be popular for its moderate kick. For that reason, Pepperling has its leaves plucked much more often than Pepperbird."
-ララティ,2,Laratty
+ララティ,2,Larati
 "ララティは通常、群れを作って夜間に活動し、体が放つ光で互いの位置を確認する。驚くと微弱な電撃を放ち、敵をすこしひるませる。
 またララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』でみずから弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。",2,"Larati usually gather in groups at night and keep track of one another by the light their bodies give off. When startled, they release a weak electric shock that makes enemies flinch.
 They're drawn to shiny things, from light reflected off water or raindrops to travelers' metal tools. Curiosity drives them close enough to touch. Usually the ""kickback from the shock"" sends them flying, leaving them flustered and crackling in quick bursts."
@@ -16750,10 +16750,10 @@ Of course, I will provide a reward."
 Only if you're not in a hurry, of course."
 "実は火打石がなくなってしまったのです。
 ただ、私は持ち場を勝手に離れられないので、代わりにメルッポの羽根を集めてきてもらえませんか？",2,"Actually, I've run out of flint.
-However, since I cannot leave my post on my own, would you mind collecting some Merppo feathers for me instead?"
+However, since I cannot leave my post on my own, would you mind collecting some Melppo feathers for me instead?"
 あの炎みたいな羽、火打石の代わりとしてちょうどいいんですよ！,2,Those flame-like feathers are perfect as a substitute for flint!
 この羽がほんとに火打石の代わりになるのか？不思議だな……|これが火打石の代わりになるなんて、不思議ね……,2,Can this feather really replace flint? How strange...|It's strange that this can replace flint...
-メルッポの羽根を持ってきたぞ。|メルッポの羽根を持ってきたよ。,2,I've brought Merppo feathers.|I've brought Merppo feathers.
+メルッポの羽根を持ってきたぞ。|メルッポの羽根を持ってきたよ。,2,I've brought Melppo feathers.|I've brought Melppo feathers.
 ああ、これで暗くなっても火を起こせます。,2,"Ah, now I can start a fire even after dark."
 ありがとうございます、星臨者さん！,2,"Thank you, Starborn!"
 ねえ、星臨者さん。ポカポカポトフを作ってくれないかな？,2,"Hey, Starborn, could you make some Cozy Pot-au-Feu for me?"
@@ -17361,9 +17361,9 @@ And I was just practicing how to call out to people so I could give them to ever
 ……すくなくとも食べものには見えるようになったね。,2,...At least they look like food now.
 よかった……！じゃあ、これをみんなに配ってくるよ！ありがとう！,2,Thank goodness...! Then I'll go hand these out to everyone! Thank you!
 （これですこしは友達ができるといいんだけど……）,2,(I hope this helps them make a few friends...)
-こんにちは。もし凶暴化したファウンディを見かけたら、すぐに知らせてほしい。,2,"Hello. If you happen to see a rampaging Foundie, please let me know immediately."
+こんにちは。もし凶暴化したファウンディを見かけたら、すぐに知らせてほしい。,2,"Hello. If you happen to see a rampaging Foundy, please let me know immediately."
 "ああ、神殿近くの郊外に、異常に凶暴なファウンディがいて、
-通りかかる旅人を襲うことがあるんだ。",2,"Yeah, there is an unusually violent Foundie in the suburbs near the temple, and
+通りかかる旅人を襲うことがあるんだ。",2,"Yeah, there is an unusually violent Foundy in the suburbs near the temple, and
 it sometimes attacks passing travelers."
 私たちもどうにか追い払おうと考えているが……,2,"We're trying to think of some way to drive it off, but..."
 星臨者、なにかいい考えはないか？,2,"Starborn, have you got any good ideas?"
@@ -17374,10 +17374,10 @@ Hm? There's an arrow stuck in its back!?)"
 メェェェ！！！！,2,Baaah!!!!
 （まずは落ち着かせないと！）,2,(I have to calm it down first!)
 星臨者！どうだった？,2,Starborn! How did it go?
-暴れていたファウンディは追い払った。でも、その背にこんなものが刺さっていたよ。,2,I chased off the Foundie that was rampaging. But this was stuck in its back.
+暴れていたファウンディは追い払った。でも、その背にこんなものが刺さっていたよ。,2,I chased off the Foundy that was rampaging. But this was stuck in its back.
 ……矢？やはり、またあいつらか。,2,...An arrow? So it was those guys again.
 赤蠍団め……キャラバンを襲うだけじゃなく、キボまで乱獲するなんて。,2,"The Red Scorpion Gang... Not content with attacking caravans, they're even poaching Kibo."
-だからあのファウンディは、無差別に旅人を襲うようになってしまったんだ。,2,That's why that Foundie has started attacking travelers indiscriminately.
+だからあのファウンディは、無差別に旅人を襲うようになってしまったんだ。,2,That's why that Foundy has started attacking travelers indiscriminately.
 この件は隊長に報告する。本当に助かった、星臨者。,2,"I'll report this matter to the captain. You really saved us, Starborn."
 星臨者さま、ちょっと待ってください……取引の話をしたいんです。,2,"Starborn, please wait a moment... I'd like to discuss a deal."
 どんな取引？,2,What kind of deal?
@@ -38813,24 +38813,24 @@ HPのトーテム3,1,HP Totem 3
 ツルネフィの6種の潜在能力をすべてランクBにする,1,Rank B for all six potential abilities of Tsurnefi.
 ツルネフィの6種の潜在能力をすべてランクAにする,1,Rank all six potential abilities of Tsurnefi.
 ツルネフィの6種の潜在能力をすべてランクSにする,1,Make all six potential abilities of Tsurnefi to rank S.
-ロッコロのアクティブスキルを3回発動する,1,Activate Rockoro's Active Skill 3 times
-ロッコロのアクティブスキルを10回発動する,1,Activate Rockoro's Active Skill 10 times
-ロッコロのアクティブスキルを15回発動する,1,Activate Rockoro's Active Skill 15 times
-ロッコロのアクティブスキルを25回発動する,1,Activate Rockoro's Active Skill 25 times
-ロッコロのアクティブスキルを50回発動する,1,Activate Rockoro's Active Skill 50 times
-ロッコロのレベルを30にする,1,Raise Rockoro's level to 30
-ロッコロのレベルを50にする,1,Raise Rockoro's level to 50
-ロッコロのレベルを60にする,1,Raise Rockoro's level to 60
-ロッコロのレベルを70にする,1,Raise Rockoro's level to 70
-ロッコロのレベルを80にする,1,Raise Rockoro's level to 80
-ロッコロのレベルを90にする,1,Raise Rockoro's level to 90
-ロッコロのレベルを100にする,1,Raise Rockoro's level to 100
-ロッコロの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Rockoro's latent abilities to Rank E
-ロッコロの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Rockoro's latent abilities to Rank D
-ロッコロの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Rockoro's latent abilities to Rank C
-ロッコロの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Rockoro's latent abilities to Rank B
-ロッコロの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Rockoro's latent abilities to Rank A
-ロッコロの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Rockoro's latent abilities to Rank S
+ロッコロのアクティブスキルを3回発動する,1,Activate Roccolo's Active Skill 3 times
+ロッコロのアクティブスキルを10回発動する,1,Activate Roccolo's Active Skill 10 times
+ロッコロのアクティブスキルを15回発動する,1,Activate Roccolo's Active Skill 15 times
+ロッコロのアクティブスキルを25回発動する,1,Activate Roccolo's Active Skill 25 times
+ロッコロのアクティブスキルを50回発動する,1,Activate Roccolo's Active Skill 50 times
+ロッコロのレベルを30にする,1,Raise Roccolo's level to 30
+ロッコロのレベルを50にする,1,Raise Roccolo's level to 50
+ロッコロのレベルを60にする,1,Raise Roccolo's level to 60
+ロッコロのレベルを70にする,1,Raise Roccolo's level to 70
+ロッコロのレベルを80にする,1,Raise Roccolo's level to 80
+ロッコロのレベルを90にする,1,Raise Roccolo's level to 90
+ロッコロのレベルを100にする,1,Raise Roccolo's level to 100
+ロッコロの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Roccolo's latent abilities to Rank E
+ロッコロの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Roccolo's latent abilities to Rank D
+ロッコロの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Roccolo's latent abilities to Rank C
+ロッコロの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Roccolo's latent abilities to Rank B
+ロッコロの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Roccolo's latent abilities to Rank A
+ロッコロの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Roccolo's latent abilities to Rank S
 センザロのアクティブスキルを3回発動する,1,Activate Senzaro's Active Skill 3 times
 センザロのアクティブスキルを10回発動する,1,Activate Senzaro's Active Skill 10 times
 センザロのアクティブスキルを15回発動する,1,Activate Senzaro's Active Skill 15 times
@@ -39047,24 +39047,24 @@ HPのトーテム3,1,HP Totem 3
 ドロゲコの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Drogeco's latent abilities to Rank B
 ドロゲコの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Drogeco's latent abilities to Rank A
 ドロゲコの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Drogeco's latent abilities to Rank S
-フォローグのアクティブスキルを3回発動する,1,Activate Followg's Active Skill 3 times
-フォローグのアクティブスキルを10回発動する,1,Activate Followg's Active Skill 10 times
-フォローグのアクティブスキルを15回発動する,1,Activate Followg's Active Skill 15 times
-フォローグのアクティブスキルを25回発動する,1,Activate Followg's Active Skill 25 times
-フォローグのアクティブスキルを50回発動する,1,Activate Followg's Active Skill 50 times
-フォローグのレベルを30にする,1,Raise Followg's level to 30
-フォローグのレベルを50にする,1,Raise Followg's level to 50
-フォローグのレベルを60にする,1,Raise Followg's level to 60
-フォローグのレベルを70にする,1,Raise Followg's level to 70
-フォローグのレベルを80にする,1,Raise Followg's level to 80
-フォローグのレベルを90にする,1,Raise Followg's level to 90
-フォローグのレベルを100にする,1,Raise Followg's level to 100
-フォローグの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Followg's latent abilities to Rank E
-フォローグの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Followg's latent abilities to Rank D
-フォローグの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Followg's latent abilities to Rank C
-フォローグの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Followg's latent abilities to Rank B
-フォローグの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Followg's latent abilities to Rank A
-フォローグの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Followg's latent abilities to Rank S
+フォローグのアクティブスキルを3回発動する,1,Activate Folrog's Active Skill 3 times
+フォローグのアクティブスキルを10回発動する,1,Activate Folrog's Active Skill 10 times
+フォローグのアクティブスキルを15回発動する,1,Activate Folrog's Active Skill 15 times
+フォローグのアクティブスキルを25回発動する,1,Activate Folrog's Active Skill 25 times
+フォローグのアクティブスキルを50回発動する,1,Activate Folrog's Active Skill 50 times
+フォローグのレベルを30にする,1,Raise Folrog's level to 30
+フォローグのレベルを50にする,1,Raise Folrog's level to 50
+フォローグのレベルを60にする,1,Raise Folrog's level to 60
+フォローグのレベルを70にする,1,Raise Folrog's level to 70
+フォローグのレベルを80にする,1,Raise Folrog's level to 80
+フォローグのレベルを90にする,1,Raise Folrog's level to 90
+フォローグのレベルを100にする,1,Raise Folrog's level to 100
+フォローグの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Folrog's latent abilities to Rank E
+フォローグの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Folrog's latent abilities to Rank D
+フォローグの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Folrog's latent abilities to Rank C
+フォローグの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Folrog's latent abilities to Rank B
+フォローグの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Folrog's latent abilities to Rank A
+フォローグの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Folrog's latent abilities to Rank S
 シードロのアクティブスキルを3回発動する,1,Activate Seadro's Active Skill 3 times
 シードロのアクティブスキルを10回発動する,1,Activate Seadro's Active Skill 10 times
 シードロのアクティブスキルを15回発動する,1,Activate Seadro's Active Skill 15 times
@@ -39227,24 +39227,24 @@ HPのトーテム3,1,HP Totem 3
 フリィフの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Fulief's latent abilities to Rank B
 フリィフの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Fulief's latent abilities to Rank A
 フリィフの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Fulief's latent abilities to Rank S
-フルネフィのアクティブスキルを3回発動する,1,Activate Fullnefi's Active Skill 3 times
-フルネフィのアクティブスキルを10回発動する,1,Activate Fullnefi's Active Skill 10 times
-フルネフィのアクティブスキルを15回発動する,1,Activate Fullnefi's Active Skill 15 times
-フルネフィのアクティブスキルを25回発動する,1,Activate Fullnefi's Active Skill 25 times
-フルネフィのアクティブスキルを50回発動する,1,Activate Fullnefi's Active Skill 50 times
-フルネフィのレベルを30にする,1,Raise Fullnefi's level to 30
-フルネフィのレベルを50にする,1,Raise Fullnefi's level to 50
-フルネフィのレベルを60にする,1,Raise Fullnefi's level to 60
-フルネフィのレベルを70にする,1,Raise Fullnefi's level to 70
-フルネフィのレベルを80にする,1,Raise Fullnefi's level to 80
-フルネフィのレベルを90にする,1,Raise Fullnefi's level to 90
-フルネフィのレベルを100にする,1,Raise Fullnefi's level to 100
-フルネフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Fullnefi's latent abilities to Rank E
-フルネフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Fullnefi's latent abilities to Rank D
-フルネフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Fullnefi's latent abilities to Rank C
-フルネフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Fullnefi's latent abilities to Rank B
-フルネフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Fullnefi's latent abilities to Rank A
-フルネフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Fullnefi's latent abilities to Rank S
+フルネフィのアクティブスキルを3回発動する,1,Activate Furnefi's Active Skill 3 times
+フルネフィのアクティブスキルを10回発動する,1,Activate Furnefi's Active Skill 10 times
+フルネフィのアクティブスキルを15回発動する,1,Activate Furnefi's Active Skill 15 times
+フルネフィのアクティブスキルを25回発動する,1,Activate Furnefi's Active Skill 25 times
+フルネフィのアクティブスキルを50回発動する,1,Activate Furnefi's Active Skill 50 times
+フルネフィのレベルを30にする,1,Raise Furnefi's level to 30
+フルネフィのレベルを50にする,1,Raise Furnefi's level to 50
+フルネフィのレベルを60にする,1,Raise Furnefi's level to 60
+フルネフィのレベルを70にする,1,Raise Furnefi's level to 70
+フルネフィのレベルを80にする,1,Raise Furnefi's level to 80
+フルネフィのレベルを90にする,1,Raise Furnefi's level to 90
+フルネフィのレベルを100にする,1,Raise Furnefi's level to 100
+フルネフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Furnefi's latent abilities to Rank E
+フルネフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Furnefi's latent abilities to Rank D
+フルネフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Furnefi's latent abilities to Rank C
+フルネフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Furnefi's latent abilities to Rank B
+フルネフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Furnefi's latent abilities to Rank A
+フルネフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Furnefi's latent abilities to Rank S
 ウィンディのアクティブスキルを3回発動する,1,Activate Windy's Active Skill 3 times
 ウィンディのアクティブスキルを10回発動する,1,Activate Windy's Active Skill 10 times
 ウィンディのアクティブスキルを15回発動する,1,Activate Windy's Active Skill 15 times
@@ -39461,24 +39461,24 @@ HPのトーテム3,1,HP Totem 3
 ピーチィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Peachy's latent abilities to Rank B
 ピーチィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Peachy's latent abilities to Rank A
 ピーチィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Peachy's latent abilities to Rank S
-メルッポのアクティブスキルを3回発動する,1,Activate Merppo's Active Skill 3 times
-メルッポのアクティブスキルを10回発動する,1,Activate Merppo's Active Skill 10 times
-メルッポのアクティブスキルを15回発動する,1,Activate Merppo's Active Skill 15 times
-メルッポのアクティブスキルを25回発動する,1,Activate Merppo's Active Skill 25 times
-メルッポのアクティブスキルを50回発動する,1,Activate Merppo's Active Skill 50 times
-メルッポのレベルを30にする,1,Raise Merppo's level to 30
-メルッポのレベルを50にする,1,Raise Merppo's level to 50
-メルッポのレベルを60にする,1,Raise Merppo's level to 60
-メルッポのレベルを70にする,1,Raise Merppo's level to 70
-メルッポのレベルを80にする,1,Raise Merppo's level to 80
-メルッポのレベルを90にする,1,Raise Merppo's level to 90
-メルッポのレベルを100にする,1,Raise Merppo's level to 100
-メルッポの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Merppo's latent abilities to Rank E
-メルッポの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Merppo's latent abilities to Rank D
-メルッポの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Merppo's latent abilities to Rank C
-メルッポの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Merppo's latent abilities to Rank B
-メルッポの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Merppo's latent abilities to Rank A
-メルッポの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Merppo's latent abilities to Rank S
+メルッポのアクティブスキルを3回発動する,1,Activate Melppo's Active Skill 3 times
+メルッポのアクティブスキルを10回発動する,1,Activate Melppo's Active Skill 10 times
+メルッポのアクティブスキルを15回発動する,1,Activate Melppo's Active Skill 15 times
+メルッポのアクティブスキルを25回発動する,1,Activate Melppo's Active Skill 25 times
+メルッポのアクティブスキルを50回発動する,1,Activate Melppo's Active Skill 50 times
+メルッポのレベルを30にする,1,Raise Melppo's level to 30
+メルッポのレベルを50にする,1,Raise Melppo's level to 50
+メルッポのレベルを60にする,1,Raise Melppo's level to 60
+メルッポのレベルを70にする,1,Raise Melppo's level to 70
+メルッポのレベルを80にする,1,Raise Melppo's level to 80
+メルッポのレベルを90にする,1,Raise Melppo's level to 90
+メルッポのレベルを100にする,1,Raise Melppo's level to 100
+メルッポの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Melppo's latent abilities to Rank E
+メルッポの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Melppo's latent abilities to Rank D
+メルッポの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Melppo's latent abilities to Rank C
+メルッポの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Melppo's latent abilities to Rank B
+メルッポの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Melppo's latent abilities to Rank A
+メルッポの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Melppo's latent abilities to Rank S
 スカーレックのアクティブスキルを3回発動する,1,Activate Scarleck's Active Skill 3 times
 スカーレックのアクティブスキルを10回発動する,1,Activate Scarleck's Active Skill 10 times
 スカーレックのアクティブスキルを15回発動する,1,Activate Scarleck's Active Skill 15 times
@@ -39623,24 +39623,24 @@ HPのトーテム3,1,HP Totem 3
 モルフォーレの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Phantomfly's latent abilities to Rank B
 モルフォーレの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Phantomfly's latent abilities to Rank A
 モルフォーレの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Phantomfly's latent abilities to Rank S
-ファウンディのアクティブスキルを3回発動する,1,Activate Foundie's Active Skill 3 times
-ファウンディのアクティブスキルを10回発動する,1,Activate Foundie's Active Skill 10 times
-ファウンディのアクティブスキルを15回発動する,1,Activate Foundie's Active Skill 15 times
-ファウンディのアクティブスキルを25回発動する,1,Activate Foundie's Active Skill 25 times
-ファウンディのアクティブスキルを50回発動する,1,Activate Foundie's Active Skill 50 times
-ファウンディのレベルを30にする,1,Raise Foundie's level to 30
-ファウンディのレベルを50にする,1,Raise Foundie's level to 50
-ファウンディのレベルを60にする,1,Raise Foundie's level to 60
-ファウンディのレベルを70にする,1,Raise Foundie's level to 70
-ファウンディのレベルを80にする,1,Raise Foundie's level to 80
-ファウンディのレベルを90にする,1,Raise Foundie's level to 90
-ファウンディのレベルを100にする,1,Raise Foundie's level to 100
-ファウンディの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Foundie's latent abilities to Rank E
-ファウンディの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Foundie's latent abilities to Rank D
-ファウンディの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Foundie's latent abilities to Rank C
-ファウンディの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Foundie's latent abilities to Rank B
-ファウンディの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Foundie's latent abilities to Rank A
-ファウンディの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Foundie's latent abilities to Rank S
+ファウンディのアクティブスキルを3回発動する,1,Activate Foundy's Active Skill 3 times
+ファウンディのアクティブスキルを10回発動する,1,Activate Foundy's Active Skill 10 times
+ファウンディのアクティブスキルを15回発動する,1,Activate Foundy's Active Skill 15 times
+ファウンディのアクティブスキルを25回発動する,1,Activate Foundy's Active Skill 25 times
+ファウンディのアクティブスキルを50回発動する,1,Activate Foundy's Active Skill 50 times
+ファウンディのレベルを30にする,1,Raise Foundy's level to 30
+ファウンディのレベルを50にする,1,Raise Foundy's level to 50
+ファウンディのレベルを60にする,1,Raise Foundy's level to 60
+ファウンディのレベルを70にする,1,Raise Foundy's level to 70
+ファウンディのレベルを80にする,1,Raise Foundy's level to 80
+ファウンディのレベルを90にする,1,Raise Foundy's level to 90
+ファウンディのレベルを100にする,1,Raise Foundy's level to 100
+ファウンディの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Foundy's latent abilities to Rank E
+ファウンディの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Foundy's latent abilities to Rank D
+ファウンディの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Foundy's latent abilities to Rank C
+ファウンディの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Foundy's latent abilities to Rank B
+ファウンディの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Foundy's latent abilities to Rank A
+ファウンディの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Foundy's latent abilities to Rank S
 グルルのアクティブスキルを3回発動する,1,Activate Gururu's Active Skill 3 times
 グルルのアクティブスキルを10回発動する,1,Activate Gururu's Active Skill 10 times
 グルルのアクティブスキルを15回発動する,1,Activate Gururu's Active Skill 15 times
@@ -39767,24 +39767,24 @@ HPのトーテム3,1,HP Totem 3
 リーフォの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Leafo's latent abilities to Rank B
 リーフォの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Leafo's latent abilities to Rank A
 リーフォの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Leafo's latent abilities to Rank S
-フラテールのアクティブスキルを3回発動する,1,Activate Flater's Active Skill 3 times
-フラテールのアクティブスキルを10回発動する,1,Activate Flater's Active Skill 10 times
-フラテールのアクティブスキルを15回発動する,1,Activate Flater's Active Skill 15 times
-フラテールのアクティブスキルを25回発動する,1,Activate Flater's Active Skill 25 times
-フラテールのアクティブスキルを50回発動する,1,Activate Flater's Active Skill 50 times
-フラテールのレベルを30にする,1,Raise Flater's level to 30
-フラテールのレベルを50にする,1,Raise Flater's level to 50
-フラテールのレベルを60にする,1,Raise Flater's level to 60
-フラテールのレベルを70にする,1,Raise Flater's level to 70
-フラテールのレベルを80にする,1,Raise Flater's level to 80
-フラテールのレベルを90にする,1,Raise Flater's level to 90
-フラテールのレベルを100にする,1,Raise Flater's level to 100
-フラテールの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Flater's latent abilities to Rank E
-フラテールの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Flater's latent abilities to Rank D
-フラテールの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Flater's latent abilities to Rank C
-フラテールの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Flater's latent abilities to Rank B
-フラテールの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Flater's latent abilities to Rank A
-フラテールの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Flater's latent abilities to Rank S
+フラテールのアクティブスキルを3回発動する,1,Activate Flattail's Active Skill 3 times
+フラテールのアクティブスキルを10回発動する,1,Activate Flattail's Active Skill 10 times
+フラテールのアクティブスキルを15回発動する,1,Activate Flattail's Active Skill 15 times
+フラテールのアクティブスキルを25回発動する,1,Activate Flattail's Active Skill 25 times
+フラテールのアクティブスキルを50回発動する,1,Activate Flattail's Active Skill 50 times
+フラテールのレベルを30にする,1,Raise Flattail's level to 30
+フラテールのレベルを50にする,1,Raise Flattail's level to 50
+フラテールのレベルを60にする,1,Raise Flattail's level to 60
+フラテールのレベルを70にする,1,Raise Flattail's level to 70
+フラテールのレベルを80にする,1,Raise Flattail's level to 80
+フラテールのレベルを90にする,1,Raise Flattail's level to 90
+フラテールのレベルを100にする,1,Raise Flattail's level to 100
+フラテールの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Flattail's latent abilities to Rank E
+フラテールの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Flattail's latent abilities to Rank D
+フラテールの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Flattail's latent abilities to Rank C
+フラテールの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Flattail's latent abilities to Rank B
+フラテールの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Flattail's latent abilities to Rank A
+フラテールの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Flattail's latent abilities to Rank S
 クローネックのアクティブスキルを3回発動する,1,Activate Kronek's Active Skill 3 times
 クローネックのアクティブスキルを10回発動する,1,Activate Kronek's Active Skill 10 times
 クローネックのアクティブスキルを15回発動する,1,Activate Kronek's Active Skill 15 times
@@ -40433,42 +40433,42 @@ HPのトーテム3,1,HP Totem 3
 フログレーミの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Frogremi's latent abilities to Rank B
 フログレーミの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Frogremi's latent abilities to Rank A
 フログレーミの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Frogremi's latent abilities to Rank S
-ラザドゥーナのアクティブスキルを3回発動する,1,Activate Lazadoona's Active Skill 3 times
-ラザドゥーナのアクティブスキルを10回発動する,1,Activate Lazadoona's Active Skill 10 times
-ラザドゥーナのアクティブスキルを15回発動する,1,Activate Lazadoona's Active Skill 15 times
-ラザドゥーナのアクティブスキルを25回発動する,1,Activate Lazadoona's Active Skill 25 times
-ラザドゥーナのアクティブスキルを50回発動する,1,Activate Lazadoona's Active Skill 50 times
-ラザドゥーナのレベルを30にする,1,Raise Lazadoona's level to 30
-ラザドゥーナのレベルを50にする,1,Raise Lazadoona's level to 50
-ラザドゥーナのレベルを60にする,1,Raise Lazadoona's level to 60
-ラザドゥーナのレベルを70にする,1,Raise Lazadoona's level to 70
-ラザドゥーナのレベルを80にする,1,Raise Lazadoona's level to 80
-ラザドゥーナのレベルを90にする,1,Raise Lazadoona's level to 90
-ラザドゥーナのレベルを100にする,1,Raise Lazadoona's level to 100
-ラザドゥーナの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Lazadoona's latent abilities to Rank E
-ラザドゥーナの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Lazadoona's latent abilities to Rank D
-ラザドゥーナの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Lazadoona's latent abilities to Rank C
-ラザドゥーナの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Lazadoona's latent abilities to Rank B
-ラザドゥーナの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Lazadoona's latent abilities to Rank A
-ラザドゥーナの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Lazadoona's latent abilities to Rank S
-シュラークのアクティブスキルを3回発動する,1,Activate Schlack's Active Skill 3 times
-シュラークのアクティブスキルを10回発動する,1,Activate Schlack's Active Skill 10 times
-シュラークのアクティブスキルを15回発動する,1,Activate Schlack's Active Skill 15 times
-シュラークのアクティブスキルを25回発動する,1,Activate Schlack's Active Skill 25 times
-シュラークのアクティブスキルを50回発動する,1,Activate Schlack's Active Skill 50 times
-シュラークのレベルを30にする,1,Raise Schlack's level to 30
-シュラークのレベルを50にする,1,Raise Schlack's level to 50
-シュラークのレベルを60にする,1,Raise Schlack's level to 60
-シュラークのレベルを70にする,1,Raise Schlack's level to 70
-シュラークのレベルを80にする,1,Raise Schlack's level to 80
-シュラークのレベルを90にする,1,Raise Schlack's level to 90
-シュラークのレベルを100にする,1,Raise Schlack's level to 100
-シュラークの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Schlack's latent abilities to Rank E
-シュラークの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Schlack's latent abilities to Rank D
-シュラークの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Schlack's latent abilities to Rank C
-シュラークの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Schlack's latent abilities to Rank B
-シュラークの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Schlack's latent abilities to Rank A
-シュラークの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Schlack's latent abilities to Rank S
+ラザドゥーナのアクティブスキルを3回発動する,1,Activate Lazaduna's Active Skill 3 times
+ラザドゥーナのアクティブスキルを10回発動する,1,Activate Lazaduna's Active Skill 10 times
+ラザドゥーナのアクティブスキルを15回発動する,1,Activate Lazaduna's Active Skill 15 times
+ラザドゥーナのアクティブスキルを25回発動する,1,Activate Lazaduna's Active Skill 25 times
+ラザドゥーナのアクティブスキルを50回発動する,1,Activate Lazaduna's Active Skill 50 times
+ラザドゥーナのレベルを30にする,1,Raise Lazaduna's level to 30
+ラザドゥーナのレベルを50にする,1,Raise Lazaduna's level to 50
+ラザドゥーナのレベルを60にする,1,Raise Lazaduna's level to 60
+ラザドゥーナのレベルを70にする,1,Raise Lazaduna's level to 70
+ラザドゥーナのレベルを80にする,1,Raise Lazaduna's level to 80
+ラザドゥーナのレベルを90にする,1,Raise Lazaduna's level to 90
+ラザドゥーナのレベルを100にする,1,Raise Lazaduna's level to 100
+ラザドゥーナの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Lazaduna's latent abilities to Rank E
+ラザドゥーナの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Lazaduna's latent abilities to Rank D
+ラザドゥーナの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Lazaduna's latent abilities to Rank C
+ラザドゥーナの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Lazaduna's latent abilities to Rank B
+ラザドゥーナの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Lazaduna's latent abilities to Rank A
+ラザドゥーナの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Lazaduna's latent abilities to Rank S
+シュラークのアクティブスキルを3回発動する,1,Activate Shurak's Active Skill 3 times
+シュラークのアクティブスキルを10回発動する,1,Activate Shurak's Active Skill 10 times
+シュラークのアクティブスキルを15回発動する,1,Activate Shurak's Active Skill 15 times
+シュラークのアクティブスキルを25回発動する,1,Activate Shurak's Active Skill 25 times
+シュラークのアクティブスキルを50回発動する,1,Activate Shurak's Active Skill 50 times
+シュラークのレベルを30にする,1,Raise Shurak's level to 30
+シュラークのレベルを50にする,1,Raise Shurak's level to 50
+シュラークのレベルを60にする,1,Raise Shurak's level to 60
+シュラークのレベルを70にする,1,Raise Shurak's level to 70
+シュラークのレベルを80にする,1,Raise Shurak's level to 80
+シュラークのレベルを90にする,1,Raise Shurak's level to 90
+シュラークのレベルを100にする,1,Raise Shurak's level to 100
+シュラークの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Shurak's latent abilities to Rank E
+シュラークの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Shurak's latent abilities to Rank D
+シュラークの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Shurak's latent abilities to Rank C
+シュラークの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Shurak's latent abilities to Rank B
+シュラークの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Shurak's latent abilities to Rank A
+シュラークの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Shurak's latent abilities to Rank S
 モーニャのアクティブスキルを3回発動する,1,Activates Monya's Active Skill 3 times
 モーニャのアクティブスキルを10回発動する,1,Activates Monya's Active Skill 10 times
 モーニャのアクティブスキルを15回発動する,1,Activate Monya's Active Skill 15 times
@@ -40991,24 +40991,24 @@ HPのトーテム3,1,HP Totem 3
 ラファウの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Rafau's latent abilities to Rank B
 ラファウの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Rafau's latent abilities to Rank A
 ラファウの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Rafau's latent abilities to Rank S
-ラディーバのアクティブスキルを3回発動する,1,Activate Ladeeva's Active Skill 3 times
-ラディーバのアクティブスキルを10回発動する,1,Activate Ladeeva's Active Skill 10 times
-ラディーバのアクティブスキルを15回発動する,1,Activate Ladeeva's Active Skill 15 times
-ラディーバのアクティブスキルを25回発動する,1,Activate Ladeeva's Active Skill 25 times
-ラディーバのアクティブスキルを50回発動する,1,Activate Ladeeva's Active Skill 50 times
-ラディーバのレベルを30にする,1,Raise Ladeeva's level to 30
-ラディーバのレベルを50にする,1,Raise Ladeeva's level to 50
-ラディーバのレベルを60にする,1,Raise Ladeeva's level to 60
-ラディーバのレベルを70にする,1,Raise Ladeeva's level to 70
-ラディーバのレベルを80にする,1,Raise Ladeeva's level to 80
-ラディーバのレベルを90にする,1,Raise Ladeeva's level to 90
-ラディーバのレベルを100にする,1,Raise Ladeeva's level to 100
-ラディーバの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Ladeeva's latent abilities to Rank E
-ラディーバの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Ladeeva's latent abilities to Rank D
-ラディーバの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Ladeeva's latent abilities to Rank C
-ラディーバの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Ladeeva's latent abilities to Rank B
-ラディーバの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Ladeeva's latent abilities to Rank A
-ラディーバの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Ladeeva's latent abilities to Rank S
+ラディーバのアクティブスキルを3回発動する,1,Activate Radiva's Active Skill 3 times
+ラディーバのアクティブスキルを10回発動する,1,Activate Radiva's Active Skill 10 times
+ラディーバのアクティブスキルを15回発動する,1,Activate Radiva's Active Skill 15 times
+ラディーバのアクティブスキルを25回発動する,1,Activate Radiva's Active Skill 25 times
+ラディーバのアクティブスキルを50回発動する,1,Activate Radiva's Active Skill 50 times
+ラディーバのレベルを30にする,1,Raise Radiva's level to 30
+ラディーバのレベルを50にする,1,Raise Radiva's level to 50
+ラディーバのレベルを60にする,1,Raise Radiva's level to 60
+ラディーバのレベルを70にする,1,Raise Radiva's level to 70
+ラディーバのレベルを80にする,1,Raise Radiva's level to 80
+ラディーバのレベルを90にする,1,Raise Radiva's level to 90
+ラディーバのレベルを100にする,1,Raise Radiva's level to 100
+ラディーバの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Radiva's latent abilities to Rank E
+ラディーバの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Radiva's latent abilities to Rank D
+ラディーバの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Radiva's latent abilities to Rank C
+ラディーバの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Radiva's latent abilities to Rank B
+ラディーバの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Radiva's latent abilities to Rank A
+ラディーバの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Radiva's latent abilities to Rank S
 フラウのアクティブスキルを3回発動する,1,Activate Frau's Active Skill 3 times
 フラウのアクティブスキルを10回発動する,1,Activate Frau's Active Skill 10 times
 フラウのアクティブスキルを15回発動する,1,Activate Frau's Active Skill 15 times
@@ -41243,24 +41243,24 @@ HPのトーテム3,1,HP Totem 3
 ピカリンの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Picarin's latent abilities to Rank B
 ピカリンの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Picarin's latent abilities to Rank A
 ピカリンの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Picarin's latent abilities to Rank S
-フィアールのアクティブスキルを3回発動する,1,Activate Fiarl's Active Skill 3 times
-フィアールのアクティブスキルを10回発動する,1,Activate Fiarl's Active Skill 10 times
-フィアールのアクティブスキルを15回発動する,1,Activate Fiarl's Active Skill 15 times
-フィアールのアクティブスキルを25回発動する,1,Activate Fiarl's Active Skill 25 times
-フィアールのアクティブスキルを50回発動する,1,Activate Fiarl's Active Skill 50 times
-フィアールのレベルを30にする,1,Raise Fiarl's level to 30
-フィアールのレベルを50にする,1,Raise Fiarl's level to 50
-フィアールのレベルを60にする,1,Raise Fiarl's level to 60
-フィアールのレベルを70にする,1,Raise Fiarl's level to 70
-フィアールのレベルを80にする,1,Raise Fiarl's level to 80
-フィアールのレベルを90にする,1,Raise Fiarl's level to 90
-フィアールのレベルを100にする,1,Raise Fiarl's level to 100
-フィアールの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Fiarl's latent abilities to Rank E
-フィアールの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Fiarl's latent abilities to Rank D
-フィアールの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Fiarl's latent abilities to Rank C
-フィアールの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Fiarl's latent abilities to Rank B
-フィアールの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Fiarl's latent abilities to Rank A
-フィアールの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Fiarl's latent abilities to Rank S
+フィアールのアクティブスキルを3回発動する,1,Activate Fiar's Active Skill 3 times
+フィアールのアクティブスキルを10回発動する,1,Activate Fiar's Active Skill 10 times
+フィアールのアクティブスキルを15回発動する,1,Activate Fiar's Active Skill 15 times
+フィアールのアクティブスキルを25回発動する,1,Activate Fiar's Active Skill 25 times
+フィアールのアクティブスキルを50回発動する,1,Activate Fiar's Active Skill 50 times
+フィアールのレベルを30にする,1,Raise Fiar's level to 30
+フィアールのレベルを50にする,1,Raise Fiar's level to 50
+フィアールのレベルを60にする,1,Raise Fiar's level to 60
+フィアールのレベルを70にする,1,Raise Fiar's level to 70
+フィアールのレベルを80にする,1,Raise Fiar's level to 80
+フィアールのレベルを90にする,1,Raise Fiar's level to 90
+フィアールのレベルを100にする,1,Raise Fiar's level to 100
+フィアールの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Fiar's latent abilities to Rank E
+フィアールの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Fiar's latent abilities to Rank D
+フィアールの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Fiar's latent abilities to Rank C
+フィアールの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Fiar's latent abilities to Rank B
+フィアールの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Fiar's latent abilities to Rank A
+フィアールの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Fiar's latent abilities to Rank S
 メーフォンのアクティブスキルを3回発動する,1,Activates Maefon's Active Skill 3 times
 メーフォンのアクティブスキルを10回発動する,1,Activate Maefon's Active Skill 10 times
 メーフォンのアクティブスキルを15回発動する,1,Activate Maefon's Active Skill 15 times
@@ -41441,24 +41441,24 @@ HPのトーテム3,1,HP Totem 3
 夢華の九尾の6種の潜在能力をすべてランクBにする,1,Make all six potential abilities of Dreambloom Nine-Tail rank B
 夢華の九尾の6種の潜在能力をすべてランクAにする,1,Make all six potential abilities of Dreambloom Nine-Tail rank A.
 夢華の九尾の6種の潜在能力をすべてランクSにする,1,Make all six latent abilities of Dreambloom Nine-Tail Rank S
-ララティのアクティブスキルを3回発動する,1,Activate Laratty's Active Skill 3 times
-ララティのアクティブスキルを10回発動する,1,Activate Laratty's Active Skill 10 times
-ララティのアクティブスキルを15回発動する,1,Activate Laratty's Active Skill 15 times
-ララティのアクティブスキルを25回発動する,1,Activate Laratty's Active Skill 25 times
-ララティのアクティブスキルを50回発動する,1,Activate Laratty's Active Skill 50 times
-ララティのレベルを30にする,1,Raise Laratty's level to 30
-ララティのレベルを50にする,1,Raise Laratty's level to 50
-ララティのレベルを60にする,1,Raise Laratty's level to 60
-ララティのレベルを70にする,1,Raise Laratty's level to 70
-ララティのレベルを80にする,1,Raise Laratty's level to 80
-ララティのレベルを90にする,1,Raise Laratty's level to 90
-ララティのレベルを100にする,1,Raise Laratty's level to 100
-ララティの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Laratty's latent abilities to Rank E
-ララティの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Laratty's latent abilities to Rank D
-ララティの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Laratty's latent abilities to Rank C
-ララティの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Laratty's latent abilities to Rank B
-ララティの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Laratty's latent abilities to Rank A
-ララティの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Laratty's latent abilities to Rank S
+ララティのアクティブスキルを3回発動する,1,Activate Larati's Active Skill 3 times
+ララティのアクティブスキルを10回発動する,1,Activate Larati's Active Skill 10 times
+ララティのアクティブスキルを15回発動する,1,Activate Larati's Active Skill 15 times
+ララティのアクティブスキルを25回発動する,1,Activate Larati's Active Skill 25 times
+ララティのアクティブスキルを50回発動する,1,Activate Larati's Active Skill 50 times
+ララティのレベルを30にする,1,Raise Larati's level to 30
+ララティのレベルを50にする,1,Raise Larati's level to 50
+ララティのレベルを60にする,1,Raise Larati's level to 60
+ララティのレベルを70にする,1,Raise Larati's level to 70
+ララティのレベルを80にする,1,Raise Larati's level to 80
+ララティのレベルを90にする,1,Raise Larati's level to 90
+ララティのレベルを100にする,1,Raise Larati's level to 100
+ララティの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Larati's latent abilities to Rank E
+ララティの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Larati's latent abilities to Rank D
+ララティの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Larati's latent abilities to Rank C
+ララティの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Larati's latent abilities to Rank B
+ララティの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Larati's latent abilities to Rank A
+ララティの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Larati's latent abilities to Rank S
 ララッポのアクティブスキルを3回発動する,1,Activate Larappo's Active Skill 3 times
 ララッポのアクティブスキルを10回発動する,1,Activate Larappo's Active Skill 10 times
 ララッポのアクティブスキルを15回発動する,1,Activate Larappo's Active Skill 15 times
@@ -41477,24 +41477,24 @@ HPのトーテム3,1,HP Totem 3
 ララッポの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Larappo's latent abilities to Rank B
 ララッポの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Larappo's latent abilities to Rank A
 ララッポの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Larappo's latent abilities to Rank S
-ドラフィのアクティブスキルを3回発動する,1,Activate Draffy's Active Skill 3 times
-ドラフィのアクティブスキルを10回発動する,1,Activate Draffy's Active Skill 10 times
-ドラフィのアクティブスキルを15回発動する,1,Activate Draffy's Active Skill 15 times
-ドラフィのアクティブスキルを25回発動する,1,Activate Draffy's Active Skill 25 times
-ドラフィのアクティブスキルを50回発動する,1,Activate Draffy's Active Skill 50 times
-ドラフィのレベルを30にする,1,Raise Draffy's level to 30
-ドラフィのレベルを50にする,1,Raise Draffy's level to 50
-ドラフィのレベルを60にする,1,Raise Draffy's level to 60
-ドラフィのレベルを70にする,1,Raise Draffy's level to 70
-ドラフィのレベルを80にする,1,Raise Draffy's level to 80
-ドラフィのレベルを90にする,1,Raise Draffy's level to 90
-ドラフィのレベルを100にする,1,Raise Draffy's level to 100
-ドラフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Draffy's latent abilities to Rank E
-ドラフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Draffy's latent abilities to Rank D
-ドラフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Draffy's latent abilities to Rank C
-ドラフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Draffy's latent abilities to Rank B
-ドラフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Draffy's latent abilities to Rank A
-ドラフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Draffy's latent abilities to Rank S
+ドラフィのアクティブスキルを3回発動する,1,Activate Draphy's Active Skill 3 times
+ドラフィのアクティブスキルを10回発動する,1,Activate Draphy's Active Skill 10 times
+ドラフィのアクティブスキルを15回発動する,1,Activate Draphy's Active Skill 15 times
+ドラフィのアクティブスキルを25回発動する,1,Activate Draphy's Active Skill 25 times
+ドラフィのアクティブスキルを50回発動する,1,Activate Draphy's Active Skill 50 times
+ドラフィのレベルを30にする,1,Raise Draphy's level to 30
+ドラフィのレベルを50にする,1,Raise Draphy's level to 50
+ドラフィのレベルを60にする,1,Raise Draphy's level to 60
+ドラフィのレベルを70にする,1,Raise Draphy's level to 70
+ドラフィのレベルを80にする,1,Raise Draphy's level to 80
+ドラフィのレベルを90にする,1,Raise Draphy's level to 90
+ドラフィのレベルを100にする,1,Raise Draphy's level to 100
+ドラフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Draphy's latent abilities to Rank E
+ドラフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Draphy's latent abilities to Rank D
+ドラフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Draphy's latent abilities to Rank C
+ドラフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Draphy's latent abilities to Rank B
+ドラフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Draphy's latent abilities to Rank A
+ドラフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Draphy's latent abilities to Rank S
 ドラフォルグのアクティブスキルを3回発動する,1,Activate Draforg's Active Skill 3 times
 ドラフォルグのアクティブスキルを10回発動する,1,Activate Draforg's Active Skill 10 times
 ドラフォルグのアクティブスキルを15回発動する,1,Activate Draforg's Active Skill 15 times
@@ -52700,7 +52700,7 @@ Can trigger while off-field.[6]"
 ツーモの突撃,1,Tsumo's Charge
 ツリィフの突撃,1,Tsulief's Charge
 ツルネフィの突撃,1,Tsurnefi's Charge
-ロッコロの重撃,1,Rockoro's Heavy Strike
+ロッコロの重撃,1,Roccolo's Heavy Strike
 センザロの突撃,1,Senzaro's Charge
 グランザロスの重撃,1,Granzalos's Heavy Strike
 地脈の震波,1,Leyline Tremor
@@ -52760,7 +52760,7 @@ Can trigger while off-field.[6]"
 活力ダッシュ,1,Vigor Dash
 フーモの突撃,1,Fumo's Charge
 フリィフの突撃,1,Fulief's Charge
-フルネフィの突撃,1,Fullnefi's Assault
+フルネフィの突撃,1,Furnefi's Assault
 ウィンディの旋風,1,Windy's Whirlwind
 ウィンデルの旋風,1,Windel's Whirlwind
 テンペストの旋風,1,Tempest's Whirlwind
@@ -52788,7 +52788,7 @@ Can trigger while off-field.[6]"
 ルリィフの突撃,1,Rulief's Charge
 ルルネフィの突撃,1,Rulnefi's Charge
 ラファウの突撃,1,Rafau's Charge
-ラディーバの突撃,1,Ladeeva's Charge
+ラディーバの突撃,1,Radiva's Charge
 雷光貫通,1,Piercing Lightning
 サンディの雷撃,1,Thundy's Thunder Strike
 サンデルの雷撃,1,Thundel Thunder Strike
@@ -58635,9 +58635,9 @@ To think I'd make you share in such a heavy mood..."
 "命の終わりを目の当たりにするのは、
 いつだって胸が苦しくなる……",1,"Witnessing the end of a life
 always makes my chest ache..."
-このファウンディが……？,1,This Foundie...?
+このファウンディが……？,1,This Foundy...?
 "ええ。この子はかつてファウンディたちを導いて、
-群れを繁栄させた。",1,"Yes. This one once led the Foundies
+群れを繁栄させた。",1,"Yes. This one once led the Foundys
 and made the herd prosper."
 "けれど、老いと病には抗えない。
 いまは命が尽きようとしているの。",1,"But old age and illness cannot be defied.
@@ -61678,7 +61678,7 @@ Once I finish writing about this hydrological anomaly, next comes the mountain c
 【実装対象外／弗利斯随机任务OBS001-OBS010.xlsx】,1,【Not for implementation / Ferris Random Quest OBS001-OBS010.xlsx】
 こんにちは、いまお時間あるかしら？,1,"Hello, do you have a moment?"
 "課題を終わらせるために、フィアールが落とす
-『光る欠片』が必要なの。悪いけど、すこし集めてきてくれない？",1,"To finish the assignment, I need the ""Glowing Shards"" that Fiarl drops.
+『光る欠片』が必要なの。悪いけど、すこし集めてきてくれない？",1,"To finish the assignment, I need the ""Glowing Shards"" that Fiar drops.
 Sorry to ask, but could you go gather a few for me?"
 "その……チカチカと光る細かい欠片よ。
 3セット必要なんだけど、それなりの報酬は用意しておくわ。",1,"Um... the tiny shards that sparkle and glimmer.
@@ -100370,8 +100370,8 @@ Its crescent-shaped seeds have a rich aroma. Wingfolk traditional medicine ascri
 透明で弾力があり、地域によっては料理に使われることさえある。,1,Clear and springy. In some regions it's even used in cooking.
 グランザロスから抜け落ちた鱗。,1,A scale shed by Granzalos.
 硬質で、芽吹の谷で防具を製作するための良質な素材となる。,1,Hard enough to make an excellent material for crafting armor in Sprout Valley.
-メルッポの羽根,1,Merppo's Feather
-メルッポが落とした羽根。,1,A feather dropped by Merppo.
+メルッポの羽根,1,Melppo's Feather
+メルッポが落とした羽根。,1,A feather dropped by Melppo.
 艶やかな色合いで、特定の環境下では発火するようだ。,1,"Glossy and vivid, it seems to catch fire under certain conditions."
 キボをモデルに彫刻された木彫りのおもちゃ。,1,A wooden toy carved in the likeness of a Kibo.
 生き生きとしており、一目でシャルル村の木彫り職人、チルルの作だとわかる。,1,"So lifelike that you can tell at a glance it's the work of Chilul, the Charlulu Village woodcarver."
@@ -108333,7 +108333,7 @@ May there always be a road home when you look back, and a new road always stretc
 アイロの反響,1,Airo's Echo
 ハルウの反響,1,Halu's Echo
 ツーモの反響,1,Tsumo's Echo
-ロッコロの反響,1,Rockoro's Echo
+ロッコロの反響,1,Roccolo's Echo
 グリファの反響,1,Griffa's Echo
 曙光の回響ギフトボックスを開けると獲得,1,Obtained by opening the Dawn Echo Gift Box
 チョノコの反響,1,Chonoko's Echo
@@ -108401,11 +108401,11 @@ May there always be a road home when you look back, and a new road always stretc
 ツイーチの反響,1,Tweech's Echo
 青華の幼狐の反響,1,Bluebloom Kit's Echo
 サピッツの反響,1,Sapitz's Echo
-ドラフィの反響,1,Draffy's Echo
+ドラフィの反響,1,Draphy's Echo
 チョフコの反響,1,Chofuko's Echo
 フィアークの反響,1,Fearclaw's Echo
 カラベッコの反響,1,Pepperling's Echo
-ララティの反響,1,Laratty's Echo
+ララティの反響,1,Larati's Echo
 ジェイディオンの反響,1,Jadeion's Echo
 蒜絨の反響,1,Garlicfluff's Echo
 イエローダの反響,1,Yellowda's Echo
@@ -108469,7 +108469,7 @@ Just scaring them a little to drive them away should be enough—could you do th
 侵蝕されるまえは群れのリーダーだった個体。凶獣化してからもミステルフを率いて、狂気の狩りを続けている。ディーガルムはよく、一体のミステルフを尖兵として偵察と敵を誘き寄せるエサに使い、物陰に隠れて奇襲のタイミングを伺う。,1,"An individual that was the leader of its pack before being corrupted. Even after becoming a Fiendbeast, it continues to lead Mistelfs in a frenzy of hunting. Deegarm often uses a single Mistelf as a vanguard for scouting and as bait to lure enemies, hiding in the shadows while waiting for the right moment to ambush."
 キラミィは夜間に活動することが多く、その最大の目的は、できるだけ多くの星の光を集めることだ。吸収した星の光は胸の宝珠に蓄えられ、魔力の源となる。だがキラミィの宝珠はまだ小さいため、蓄えられる星の光もわずかで、魔力もすぐに尽きてしまう。それでも星の光は成長に役立ち、毛並みを滑らかにするだけでなく、やがて尻尾を光らせるようにもなる。,1,"Kirami is often active at night, and its greatest purpose is to gather as much starlight as possible. The absorbed starlight is stored in the orb on its chest and becomes a source of magic power. However, Kirami's orb is still small, so it can only store a little starlight, and its magic power runs out quickly. Even so, starlight helps it grow—not only making its fur smoother, but eventually causing its tail to glow as well."
 大人しく優雅な外見に反して、キノカはとても活発だ。その体は俊敏で力強く、森のなかを自由自在に駆け抜ける。よく林の小川のほとりを歩き回っている。,1,"Despite its docile and elegant appearance, Kinoka is very lively. Its body is agile and powerful, and it races freely through the forest. It is often seen wandering along the banks of woodland streams."
-美しい青緑の毛皮を持ち、森を歩く姿は軽やかさと優雅さに溢れている。ほとんどのファウンディはエルフの言葉を理解できるため、いざという時は肩を並べて敵と戦ってくれると言われている。,1,"With beautiful teal fur, its figure walking through the forest is full of lightness and elegance. Most Foundie can understand the Elvish, so it is said that in times of need they will fight shoulder to shoulder against enemies."
+美しい青緑の毛皮を持ち、森を歩く姿は軽やかさと優雅さに溢れている。ほとんどのファウンディはエルフの言葉を理解できるため、いざという時は肩を並べて敵と戦ってくれると言われている。,1,"With beautiful teal fur, its figure walking through the forest is full of lightness and elegance. Most Foundy can understand the Elvish, so it is said that in times of need they will fight shoulder to shoulder against enemies."
 "ロックフレイはよく見られる元素生物で、その外見は火鉢を思わせる。
 おとなしいロックフレイは、旅する者たちの間では、自然の照明として重宝されている……ただし、好奇心旺盛な彼らが不意に近づいてきて、火傷しないよう気をつけよう。",1,"Rockflay are common elemental creatures whose appearance resembles a brazier.
 The docile Rockflay are prized by travelers as natural lanterns... but be careful, as these curious creatures may suddenly approach and burn you."
@@ -108497,7 +108497,7 @@ Strangely, even a creature this ferocious never attacks the Clodime herds living
 教義と信仰に篤い教会騎士。おもな任務は、至光教会が異端の邪悪とみなす者への捜査・審判・裁決である。異を唱える者の監禁や処刑も担う。彼らは皆、燿光聖教会に忠誠を誓う一方でロージア帝国の王権を蔑視しており、教会が帝国貴族を威圧するための重要な戦力となっている。,1,"A church knight devout in doctrine and faith. Their main duty is the investigation, judgment, and sentencing of those whom the Holy Church of Radiance deems heretical evil. They also handle the imprisonment and execution of dissenters. While all of them swear loyalty to the Holy Church of Radiance, they despise the royal authority of the Rosia Empire, making them an important force for the church in intimidating the empire's nobles."
 敬虔な信仰心を持つ教会騎士。おもな任務は、至光教会が異端の邪悪とみなす者への捜査・審判・裁決である。異を唱える者の監禁や処刑も担う。彼らは皆、燿光聖教会に忠誠を誓う一方でロージア帝国の王権を蔑視しており、教会が帝国貴族を威圧するための重要な戦力となっている。,1,"A church knight with pious faith. Their main duty is the investigation, judgment, and sentencing of those whom the Holy Church of Radiance deems heretical evil. They also handle the imprisonment and execution of dissenters. While all of them swear loyalty to the Holy Church of Radiance, they despise the royal authority of the Rosia Empire, making them an important force for the church in intimidating the empire's nobles."
 "ララッポはララティの成熟形態だ。全身は柔らかな雷の綿毛に覆われており、触れるとかすかに電気を感じる。まるでふわふわと浮かぶ小さな雷雲のような姿をしている。
-ララッポは空気中の湿気と雷を吸収することで、身体の大きさを調節できる。湿気を吸い込んだ時は身体が丸く膨らみ、浮遊する速度は落ちるが、安定感が増す。逆に放電するときは身体がすこし小さくなり、速度が増す。その姿は、軽やかな雷光のように夜空をよぎっていく。",1,"Larappo is the mature form of Laratty. Its entire body is covered in soft thunder fluff, and touching it gives a faint electric sensation. It looks like a small, fluffy thundercloud floating in the air.
+ララッポは空気中の湿気と雷を吸収することで、身体の大きさを調節できる。湿気を吸い込んだ時は身体が丸く膨らみ、浮遊する速度は落ちるが、安定感が増す。逆に放電するときは身体がすこし小さくなり、速度が増す。その姿は、軽やかな雷光のように夜空をよぎっていく。",1,"Larappo is the mature form of Larati. Its entire body is covered in soft thunder fluff, and touching it gives a faint electric sensation. It looks like a small, fluffy thundercloud floating in the air.
 Larappo can adjust the size of its body by absorbing moisture and lightning from the air. When it takes in moisture, its body swells up round, and while its floating speed decreases, its stability increases. Conversely, when it discharges electricity, its body shrinks slightly and its speed increases. In that form, it glides across the night sky like a nimble flash of lightning."
 交代対象のキボは力尽きています。,1,The Kibo to swap in is exhausted.
 セッションが無効になりました。,1,The session is no longer valid.
@@ -111791,7 +111791,7 @@ Once the hole was sealed and the water of the world of the dead no longer flowed
 <lbcenterDesc><b>Those Who Made Flowers Bloom Along the Permafrost Road</b></lbcenterDesc>Once, the land had a natural cycle of the Brocade Moon and the Bounty Moon. Plants went to sleep in the ground in the Bounty Moon, sprouted and flowered in the Brocade Moon, and by the next Brocade Moon bore fruit and filled the land. But Farman Chacha brought the ""Calamity of Frozen Earth,"" and with its breath spread thick, unmelting ice across the land. The plants above ground feared the cold, burrowed deep into the earth, and refused to sprout again. And so the Brocade Moon stopped coming.
 Sozanka asked the Elder Spirits: ""How can we shatter that ice and bring back the warm days?"" The Elder Spirits answered: ""Only the power of budding can break the ice.""
 Sozanka spoke to the plants, but only silence came back. Just then, a mischievous Kronek cried out. The Kronek told Sozanka that the plants were not refusing to sprout; they had simply lost their strength from being locked in ice for so long. The Kronek shared its own power with the deeply buried seeds and comforted them with gentle words. At last the seeds gained strength, and, trembling, they broke through the soil, pushed up the ice, and cracked it.
-Then the Kronek took the Leafo and the Flater and set off down the long permafrost road. They spoke gently to every plant they saw and shared their own power, giving each back the strength and courage to break through the soil and live again. Bit by bit the ice shattered, but the Kronek and its companions gradually weakened. Still they kept on encouraging until the very last seed had sprouted.
+Then the Kronek took the Leafo and the Flattail and set off down the long permafrost road. They spoke gently to every plant they saw and shared their own power, giving each back the strength and courage to break through the soil and live again. Bit by bit the ice shattered, but the Kronek and its companions gradually weakened. Still they kept on encouraging until the very last seed had sprouted.
 When the Brocade Moon came once more, the land had regained the breath of the gentle breeze. The Kronek and its pack lay down on the soft grassland and, with happy smiles on their lips, fell into eternal sleep."
 "……
 <b>飼育管理</b>
@@ -111954,14 +111954,14 @@ If you want to set off for Fleece right now, please send your application form t
 しばらくの間、観察と探り合いが続いたあと、三匹のキボは気付きました。あの外来者であるキボは、力と野心を持ってはいるものの、同時に「尊重されたい」「受け入れられたい」という気持ちも持っていることを。そこでみんなはこの地の一員になる機会を与えることに決めました。ファウンディはこう告げました。「ここに住んでもいいけど、私たちの決まりを守ってください。すべてのキボが自由で幸せに暮らせるように」
 外来のキボはそれを聞いて、長い間考え込むと、ついにその提案を受け入れました。外来のキボは決まりを守り、ほかのキボと一緒に平和に暮らすと約束したのです。
 こうして森に王国が生まれましたが、これは特定のキボの王国ではありません。この王国には身分の上下はなく、どのキボも進んでこの地に自分の力を捧げました。みんなでこの美しい森を守ったおかげで、この地はますます繁栄し、すばらしい場所になったのです。",1,"【The Tale of the Three Kibo】
-Deep in a distant forest lived three cute Kibo. Foundie, Skrein, and Gurumonk—these three Kibo were the guardians of this land, each possessing special wisdom and power.
-Foundie had a gentle nature and was a friend to all the Kibo of the forest. Skrein was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
+Deep in a distant forest lived three cute Kibo. Foundy, Skrein, and Gurumonk—these three Kibo were the guardians of this land, each possessing special wisdom and power.
+Foundy had a gentle nature and was a friend to all the Kibo of the forest. Skrein was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
 One day, a powerful Kibo suddenly came to the forest and loudly declared: ""I will build a kingdom in this forest. All Kibo shall live in this kingdom. This kingdom is a land of 99 steps. The Kibo on the 99th step shall clean, the Kibo on the 63rd step shall tend the fire, and the Kibo on the 24th step shall paint portraits. I shall sit on the 1st step upon a feather quilt and watch the kingdom flourish ever more.""
-Hearing this, the Kibo of the forest grew anxious and sought help from Foundie, Skrein, and Gurumonk. The three gathered Kibo began a strategy meeting.
+Hearing this, the Kibo of the forest grew anxious and sought help from Foundy, Skrein, and Gurumonk. The three gathered Kibo began a strategy meeting.
 Skrein gave a little flick of the tail and said, ""Let us make our nests sturdy and create a place where everyone can live safely.""
 Gurumonk struck his chest and said, ""With this strength, I will protect all Kibo!""
-Foundie blinked and proposed a plan. ""First, let us observe that uninvited one and see whether they truly bring prosperity to this land.""
-After a period of observation and probing, the three Kibo realized that although the outsider Kibo possessed power and ambition, they also held the desire to be ""respected"" and ""accepted."" So everyone decided to give them a chance to become part of this land. Foundie said, ""You may live here, but you must follow our rules, so that all Kibo may live freely and happily.""
+Foundy blinked and proposed a plan. ""First, let us observe that uninvited one and see whether they truly bring prosperity to this land.""
+After a period of observation and probing, the three Kibo realized that although the outsider Kibo possessed power and ambition, they also held the desire to be ""respected"" and ""accepted."" So everyone decided to give them a chance to become part of this land. Foundy said, ""You may live here, but you must follow our rules, so that all Kibo may live freely and happily.""
 Hearing this, the outsider Kibo thought for a long while and finally accepted the proposal. The outsider Kibo promised to follow the rules and live peacefully alongside the other Kibo.
 Thus a kingdom was born in the forest, but it was not the kingdom of any particular Kibo. In this kingdom there is no rank or hierarchy; every Kibo willingly devoted their strength to this land. Thanks to everyone protecting this beautiful forest together, the land flourished ever more and became a wonderful place."
 "【メロの物語】
@@ -112141,12 +112141,12 @@ Starting price: 30,000,000 Uni
 Lot notes: The Sifang Hound is made of white jade and shows ochre staining from weathering. Carved in the round, the beast is in a crouching posture, with a slightly protruding muzzle and a raised nose. Thick incised lines carve out the drooping ears and four limbs, and the back bears a cloud pattern. A jade compass is set on its head, and while the form is archaic, the carving technique is exquisite. The shape is rounded and the jade faintly translucent. The Sifang Hound excels at guiding the way and carries the beautiful wish that ""even facing these mountains and rivers, the way will surely be shown.""
 The White Jade Sifang Hound, Carved in the Round, is the most famous work of the master jade carver Shaolong. She is not only skilled at carving jade but also well versed in carving bamboo, wood, ivory, and stone. According to the biography ""A Study of Ancient Jade Wares,"" she originally had little talent for carving and honed her skill through sheer time and effort. One anecdote, from the testimony of those involved, says she spent as many as one thousand five hundred and thirty-six moons on the study of carving! The truth of this account is unknown, but there is a rumor that she is still alive today.
 Held by: Yong'an Hall of Myriad Treasures<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner02.png</lbimg>
-133: Tricolor Jade Wealth-Offering Followg
+133: Tricolor Jade Wealth-Offering Folrog
 Period: About three hundred and fifty cycles ago
 Size: 4.5×2.6×2.1
 Starting price: 60,000,000 Uni
-Lot notes: A Tricolor Jade Wealth-Offering Followg carved from natural Futian jade. The jade is translucent, the surface glossy and lustrous, and richly colored. The Followg is shown crouched in a round shape, decorated with incised lines. By the carver's inspiration, the yellow portion was made into a gold ingot held by the Followg, symbolizing the good omen of ""possessing riches and wealth.""
-According to tradition, the rough stone was a fragment of jade, fine-grained in quality, with three deep colors mixed in disorder and showing banding and cracks, so no carver dared to touch it, and it was long left neglected, gathering dust. Only one jade carver resolved to carve it the moment he first saw it, and boldly carved it into the form of a Followg holding a gold ingot. When someone asked him, ""How did you come up with such an idea?"", he replied, ""I drowned myself in drink for several days and squandered my money until I had not a coin left. At that time, just seeing yellow made me think of gold ingots.""
+Lot notes: A Tricolor Jade Wealth-Offering Folrog carved from natural Futian jade. The jade is translucent, the surface glossy and lustrous, and richly colored. The Folrog is shown crouched in a round shape, decorated with incised lines. By the carver's inspiration, the yellow portion was made into a gold ingot held by the Folrog, symbolizing the good omen of ""possessing riches and wealth.""
+According to tradition, the rough stone was a fragment of jade, fine-grained in quality, with three deep colors mixed in disorder and showing banding and cracks, so no carver dared to touch it, and it was long left neglected, gathering dust. Only one jade carver resolved to carve it the moment he first saw it, and boldly carved it into the form of a Folrog holding a gold ingot. When someone asked him, ""How did you come up with such an idea?"", he replied, ""I drowned myself in drink for several days and squandered my money until I had not a coin left. At that time, just seeing yellow made me think of gold ingots.""
 Held by: Rare Goods Collector ""Goldwatch George""
 <lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner03.png</lbimg>
 ......"
@@ -112468,7 +112468,7 @@ Log record: Confirmed that guard Livy is missing. Future duties will be handled 
 7．本イベントの最終的な解釈権は主催者に帰属します",1,"Welcome, everyone who has come from afar. ""Colorful Dream Night,"" the grand festive event hosted by the Colorful Parade Troupe, opens on the final day of the Golden Wheat Carnival. We hope you all have a wonderful time at ""Colorful Dream Night""! The program is as follows:
 
 <lbcenterDesc><b>Program:</b></lbcenterDesc>
-1. ""Storm Tide Concerto"" - Fullnefi Ensemble
+1. ""Storm Tide Concerto"" - Furnefi Ensemble
 2. ""Jump Jump Dance"" - The Hopping Straw Brothers
 3. ""Smash Everything with a Great Hammer"" - Acorn Treasure Expedition
 4. ""Riddle of Light and Shadow: Crystal Magic Show"" - Anonymous Artist
@@ -112636,10 +112636,10 @@ Not long after the divine beast spoke its prophecy, the city was struck by a thu
 Rafau and the leader of the ancient bloodline heard their exchange. The travelers sank into a brief sorrow, but soon pressed on with their learning once more and immersed themselves in rebuilding, designing, and constructing... and sturdier houses rose tall. The travelers did not lightly assume that peaceful days would follow. Knowledge was their weapon. At last, in this land called Averian, thunder once again delivered a merciless judgment upon the travelers.
 ""I want to go help them,"" Rafau said, spreading still-soft wings.
 ""Do you not fear the thunder?"" The leader's voice boomed louder than the thunder.
-""What I want is the thunder!"" Rafau soared high into the sky. The charge clinging to his body disturbed the course of the thunderclouds, and the lightning came chasing his shadow. For the first time he tasted this power—a power that should by rights have been one with him. His body stretched out long and slender, horns and tail began to grow, and his claws turned sharp... as he frolicked with the thunder, the sky cleared once more, and the travelers turned eyes of respect upon this majestic Ladeeva.
+""What I want is the thunder!"" Rafau soared high into the sky. The charge clinging to his body disturbed the course of the thunderclouds, and the lightning came chasing his shadow. For the first time he tasted this power—a power that should by rights have been one with him. His body stretched out long and slender, horns and tail began to grow, and his claws turned sharp... as he frolicked with the thunder, the sky cleared once more, and the travelers turned eyes of respect upon this majestic Radiva.
 ""Thank you for protecting this land.""
 ""I merely share the same thirst as you.""
-The Ladeeva walked over to the travelers who persevered in the pursuit of knowledge. Rafau and the others, nestled at the leader's side, lifted their heads as well. ""So you have chosen your companions.""
+The Radiva walked over to the travelers who persevered in the pursuit of knowledge. Rafau and the others, nestled at the leader's side, lifted their heads as well. ""So you have chosen your companions.""
 ""I have chosen shining souls,"" the leader answered."
 "街一番の賑やかな通りに、新しくオープンしたおもちゃ屋が人々の注目を集めていた。店内には巨大なクマから小さなウサギまで、様々なぬいぐるみがずらりと並べられ、どれもがかわいらしい姿をしていた。その噂を聞いたモフリーネは、またしても好奇心をくすぐられた。
 「ニニ～」と嬉しそうに鳴きながら、おもちゃ屋を覗きに行くことに決めた。
@@ -112973,7 +112973,7 @@ You'll go get them for me? Thank you, Pamora."
 千朔の大樹は懐かしい息吹を放っているわ。芽吹の谷の獣人たちにとって、この大樹は多くの約束を宿しているのでしょう。もしかすると、この大樹はすでにイグドラシルの延長線上にようになっているのかもしれないわね。
 また、霧隠れの森で霧が立ち込める参天蕈林は、まるで夢幻の幽境のよう。風浴び小道の清風は優しく穏やかで、風障りの山砦の岩山は雄大で壮観。ほかにもたくさんあって数え切れない。芽吹の谷は、本当にどれも見逃せないものばかりね。
 谷はあなたが訪れることを喜んでいるわ。その胸の高鳴りは、エヴァーガーデンにいる私にも感じられるほどよ。
-この生命力と蘇生は容易に得られたものではないの。このエヴァーガーデンで、あなたからの返信……あるいは訪問を待っているわ。",1,"Foundie came carrying a single Whisper Leaf. It had brought a message from Metsa――
+この生命力と蘇生は容易に得られたものではないの。このエヴァーガーデンで、あなたからの返信……あるいは訪問を待っているわ。",1,"Foundy came carrying a single Whisper Leaf. It had brought a message from Metsa――
 How have you been lately, Starborn?
 In the Garden of Evergreen, a new sapling has grown. That is the happiest thing to happen recently.
 The whole forest is wrapped in the joy of Rebirth, a sight more wonderful than anything.
@@ -113289,9 +113289,9 @@ As a result, when it charged at a mountain cliff face it brought the rock down a
 
 Seeing that all these methods were no good, the Kibo decided to give the goddess presents.
 In time more and more Kibo came: Kibo carrying flowers in their mouths, Kibo offering fruit, Kibo picking up sparkly stones, and even Kibo catching glowing bugs.
-They kept going deep into the jungle every day, until at last a certain elegant Foundie said, ""You fools. When has the goddess ever accepted a present?""
+They kept going deep into the jungle every day, until at last a certain elegant Foundy said, ""You fools. When has the goddess ever accepted a present?""
 That was true: flowers, fruit, stones, she had accepted none of them.
-The Foundie went on.
+The Foundy went on.
 ""But she planted the flowers in the garden, buried the fruit's seeds in the soil, and lined the stones up by the brook.""
 ""Did she not even find those glowing bugs a cozy new nest?""
 And so the Kibo finally understood. The Forest Goddess does not treat anyone specially, but she loves everything that is in the forest.
@@ -113828,7 +113828,7 @@ It also has excellent carrying capacity, and by taking on luggage it can lighten
 見知らぬ環境に対しては非常に慎重となり、攻撃的になる。体に電荷を纏わせることを、自衛と威嚇の手段にしているが、自分からほかの者を傷つけることはめったにない。",1,"Small, and limited in both offense and defense, Rafau can only be protected by adult members of its kind or avoid danger on its own.
 It becomes extremely cautious and aggressive in unfamiliar environments. It charges its body with electricity as a means of self-defense and intimidation, but rarely hurts others on its own initiative."
 "ラディーバは落ち着いた性格で、大人びた風格を持つ。知性ある種族と仲間になっても高い独立性を保つのは、誇り高い天性ゆえかもしれない。だが、その本質はとても忠実で頼もしい。
-雷を操る技は完璧と言っていい。力強い攻撃と素早い動きを組み合わせ、敵に大きなダメージを与えるため、戦場では非常に脅威となる。",1,"Ladeeva has a calm personality and a mature air about her. The fact that she maintains a high degree of independence even after becoming companions with intelligent races may be due to her proud innate nature. However, at her core she is very loyal and reliable.
+雷を操る技は完璧と言っていい。力強い攻撃と素早い動きを組み合わせ、敵に大きなダメージを与えるため、戦場では非常に脅威となる。",1,"Radiva has a calm personality and a mature air about her. The fact that she maintains a high degree of independence even after becoming companions with intelligent races may be due to her proud innate nature. However, at her core she is very loyal and reliable.
 Her lightning-manipulating skills can only be called perfect. By combining powerful attacks with swift movement to deal heavy damage to enemies, she is a tremendous threat on the battlefield."
 サンディの頭部にはふたつの小さな玉が浮いている。頭部にはふたつの小さな玉が浮いている。これは放電するための主な器官で、動きに合わせてぴょこぴょこと動く。,1,"Thundy has two small orbs floating above its head. These are its main organs for discharging electricity, and they bob up and down as it moves."
 土霊っ子はいつも思索家のような姿勢で、土の粒の変化や自然の周期について考えている。もっとも、常に考え事をしているわけではなく、ただ動きたくないだけのときもある。,1,"The Earth Sprite always sits in the pose of a thinker, pondering changes in grains of soil and the cycles of nature. That said, it isn't always lost in thought. Sometimes it just doesn't feel like moving."
@@ -113837,7 +113837,7 @@ Her lightning-manipulating skills can only be called perfect. By combining power
 星彩のペロットル,1,Prismatic Perotl
 ティーガは鋭い牙が生え、尻尾は微かな魔力が凝集して鋭い氷柱を作り出している。真っ白な毛皮には灰青色の模様が散りばめられ、よりしなやかですらりとした体つきになった。爪やその他の部位はまだまだ成長段階だが、すでに俊敏な身のこなしと優れた狩猟技術を見せている。,1,"Teaga has sharp fangs, and its tail condenses faint magic into sharp icicles. Its pure white fur is dotted with grayish-blue patterns, and its body has become more supple and slender. Its claws and other parts are still growing, but it already shows agile movement and excellent hunting skills."
 レイジャークは力強く、鋭い鮫の腕と強靭な後ろ脚を持ち、泳ぐスピードはとても速く、威風堂々としている。水のなかを猛スピードで泳ぐのが大好きだが、夢中になりすぎて水上の船にぶつかることもよくあり、その硬い頭で船に穴を開けてしまう。子どものころのようにおもしろがってぶつかっているわけではないが、水上の旅行者たちに甚大な被害をもたらしている。,1,"Rageshark has powerful, sharp shark arms and sturdy hind legs. It swims very fast and carries itself with majestic bearing. It loves swimming through the water at breakneck speed, but often gets so carried away that it crashes into ships on the surface, punching holes in them with its hard head. It no longer collides for fun as it did when it was young, yet it still causes enormous damage to travelers on the water."
-シュラークは刺激を求め、勝利に強くこだわる性質を持つ。速度、持久力、動きの難易度、環境の妨害など、あらゆる面で他者と競い合う。勝てば活気づき、負ければうなだれる――だがそれも、次の競争の知らせが届くまでのこと。,1,"Schlack craves stimulation and is obsessed with winning. It competes with others in every way: speed, endurance, difficulty of moves, interference from the environment. It brightens up when it wins and hangs its head when it loses, but only until word of the next competition arrives."
+シュラークは刺激を求め、勝利に強くこだわる性質を持つ。速度、持久力、動きの難易度、環境の妨害など、あらゆる面で他者と競い合う。勝てば活気づき、負ければうなだれる――だがそれも、次の競争の知らせが届くまでのこと。,1,"Shurak craves stimulation and is obsessed with winning. It competes with others in every way: speed, endurance, difficulty of moves, interference from the environment. It brightens up when it wins and hangs its head when it loses, but only until word of the next competition arrives."
 "狼の群れの意志の力が降臨し、ウルは大きな成長を遂げた。
 体はひときわ大きくなり、毛色もさらに豊かで華麗なものとなった。遠吠えによって狼族の同胞の幻影を召喚し、戦闘に加えさせることができる。群れ全体の共鳴が最大に達すると、氷雪の力が天候を変えるほどになる。
 今、ウルは祖先の生きた大地を駆けている。その鼓動は狼の群れと重なり合い、時を越えた思念が、ついにこの地で形を成した。",1,"The will of the wolf pack has descended, and Ur has grown tremendously.
@@ -113847,7 +113847,7 @@ Now, Ur runs across the living land of its ancestors. Its heartbeat overlaps wit
 この都市国家が自力で風雨を乗り越えられるまでに成長したあと、アマルテイアはひっそりと姿を消した。それでも住民たちは、慈愛深いアマルテイアが今もどこかでフリスを見守っていると信じている。",1,"A mysterious Kibo said to have brought a spring of blessing to Fleece.
 After this city-state grew strong enough to weather storms on its own, Amalteia quietly disappeared. Even so, the residents believe that the compassionate Amalteia still watches over Fleece from somewhere."
 ホタホタルは密林で生まれ、尾に光を吸収し、放つ性質を持つ。この発光こそ、ホタホタル最大の特徴といえる。性格は臆病で恥ずかしがり屋、わずかな物音にもすぐに驚いてしまう。そのため木の葉や草むらのなかによく身を隠し、だれにも邪魔されない静かな時間を楽しむ。,1,"Hotahotaru was born in the dense forest and has the property of absorbing and emitting light through its tail. This luminescence can be called Hotahotaru's greatest characteristic. It is timid and shy by nature, easily startled even by the slightest sound. For that reason it often hides among leaves and grass, enjoying quiet time undisturbed by anyone."
-フィアールはピカリンから成長した姿である。幼いころの森の探索期を経て性格は明るくなり、好奇心を隠すこともなくなった。森を訪れる者を見つけると、自ら親しげに近づき、興味深そうに周囲を飛び回る。相手の様子を観察しながらも、その小さな光と舞いで友好の意を伝えている。,1,"Fiarl is the grown form of Picarin. Having gone through its childhood forest-exploring phase, its personality has become cheerful, and it no longer hides its curiosity. When it spots someone visiting the forest, it approaches them familiarly on its own and flits around them with great interest. While observing the other party, it conveys friendliness through its small light and dancing."
+フィアールはピカリンから成長した姿である。幼いころの森の探索期を経て性格は明るくなり、好奇心を隠すこともなくなった。森を訪れる者を見つけると、自ら親しげに近づき、興味深そうに周囲を飛び回る。相手の様子を観察しながらも、その小さな光と舞いで友好の意を伝えている。,1,"Fiar is the grown form of Picarin. Having gone through its childhood forest-exploring phase, its personality has become cheerful, and it no longer hides its curiosity. When it spots someone visiting the forest, it approaches them familiarly on its own and flits around them with great interest. While observing the other party, it conveys friendliness through its small light and dancing."
 フログレーミはとても自信に満ちており、周囲の音波の流れを操り、強力な音域を作り出すことができる。この音域内では、誰の楽の音もフログレーミの音をかき消せない――いつもこの豪胆なやり方で、周囲に自らの登場を知らしめるのだ！,1,"Frogremi is extremely confident and can manipulate the flow of sound waves around it to create a powerful sound field. Within this field, no one's music can drown out Frogremi's sound—it always announces its arrival to those around it in this bold manner!"
 モーキュンは風船のような形をしたキボで、オジー旅団のマスコットとして都市国家フリス内でよく見かけられる。体の中は空洞で丸く膨らんでおり、自然と宙に浮かぶ。性格は温和で親しみやすく、長きにわたり、知恵ある種族と生活をともにしてきた。,1,"Mokyun is a balloon-shaped Kibo often seen around Fleece City as the mascot of the Ozzy Brigade. Its body is hollow and puffed up round, so it naturally floats in the air. Gentle and friendly, it has lived alongside intelligent races for a long time."
 グレイターグは、かつてのすばやく活発な性格から一転し、今ではのんびりとした性格へと変化している。自らの穀物の山のそばに腰を下ろし、グレイニーやグレナードたちからの貢ぎ物を悠然と待つ姿がよく見られる。胸元を覆う鱗甲には、厳選された大粒の穀物がびっしりと飾られており、グレイニーやグレナードたちはそのコレクションにたびたび驚嘆の声を漏らす。そのたびにグレイターグは誇らしげに胸を張り、自慢げな表情を浮かべるという。,1,"Graintarg has transformed from its once quick and lively nature into a laid-back one. It is often seen sitting beside its mountain of grain, leisurely awaiting offerings from Grainy and Grenard. The scale armor covering its chest is densely adorned with carefully selected large grains, and Grainy and Grenard frequently gasp in admiration at that collection. Each time, Graintarg proudly puffs out its chest with a smug expression."
@@ -113906,8 +113906,8 @@ Nightmit allows small Dark-attribute creatures to take up residence on its body.
 どうしても勝てない相手に遭遇した場合は、自ら葉っぱのとさかを落として相手の注意をそらすことで、無事に逃げおおせることができる。",1,"Pepperbird's temperament is far rougher than Pepperling's, and it harbors considerable explosive power. By violently shaking its body, it releases the ""spiciness"" within all at once, driving enemies away.
 If it encounters an opponent it simply cannot beat, it can drop its own leafy crest to distract the foe and make a clean escape."
 "ララティは通常、群れを作って夜間に活動し、体が放つ光で互いの位置を確認する。驚くと微弱な電撃を放ち、敵をすこしひるませる。
-またララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』で自ら弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。",1,"Laratty usually forms flocks and is active at night, using the light their bodies emit to confirm each other's positions. When startled, they release a faint electric shock that makes enemies flinch a little.
-Laratty also have a habit of chasing after shiny things—for example, light reflected off water surfaces or raindrops, or even the metal tools travelers use. Out of curiosity they approach and try to touch them with their bodies, but most of the time they end up bouncing themselves away with an ""electric-shock recoil,"" flustered, crackling out a rapid series of sounds."
+またララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』で自ら弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。",1,"Larati usually forms flocks and is active at night, using the light their bodies emit to confirm each other's positions. When startled, they release a faint electric shock that makes enemies flinch a little.
+Larati also have a habit of chasing after shiny things—for example, light reflected off water surfaces or raindrops, or even the metal tools travelers use. Out of curiosity they approach and try to touch them with their bodies, but most of the time they end up bouncing themselves away with an ""electric-shock recoil,"" flustered, crackling out a rapid series of sounds."
 妖刀である『禍津丸』は、宿主の精神と魂を貪ってその力を得るだけでなく、宿主を失った後も戦闘を続けることができる。刀身に宿るすべての<ruby=スーニヤ>妖力</ruby>を解放し、百鬼を集めて躯を形成すると、自ら構築した結界に相手を引きずり込んで、終わりのない殺し合いを愉しむのだ。,1,"The cursed blade 'Magatsumaru' not only feeds on its host's mind and soul to gain power, but can even continue fighting after losing its host. When it releases all the <ruby=Sunya>yoki</ruby> residing in its blade and gathers a hundred demons to form a body, it drags its opponent into a barrier it constructed itself and relishes an endless killing spree."
 "蒜絨の体から振り落とされる羽粉は刺激臭を放ち、ぶつかった時に羽粉が大量に舞い落ちることでにおいはさらにきつくなる。蒜絨はこの方法を利用して、敵を退けている。
 性格は総じてマイペースで、大半の時間は土に潜って眠っている。解決困難な事態に遭遇するとあっさりと諦めるため、辰王朝の諺では事なかれ主義の者を蒜絨に喩えることがある。",1,"The feather dust shaken from Garlicfluff's body gives off a pungent odor, and when it collides, a large amount of feather dust flutters down, making the smell even stronger. Garlicfluff uses this method to drive off enemies.
@@ -114231,7 +114231,7 @@ Unlocked by obtaining ""Peipei"""
 蔓枝の緊縛,1,Vine Branch Binding
 雷爪の突撃,1,Thunder Claw Charge
 ハイスプラッシュ,1,High Splash
-フォローグの体当たり,1,Followg's Body Slam
+フォローグの体当たり,1,Folrog's Body Slam
 縄張り,1,Territory
 プロンの体当たり,1,Pron's Body Slam
 ピーチィの散弾,1,Peachy's Scattershot
@@ -114248,7 +114248,7 @@ Unlocked by obtaining ""Peipei"""
 吸魂の結界,1,Soul-Draining Barrier
 メーガルムの猛撃,1,Megalm's Fierce Strike
 十字アサルト,1,Cross Assault
-ファウンディの祝福,1,Foundie's Blessing
+ファウンディの祝福,1,Foundy's Blessing
 シャドウハーベスト,1,Shadow Harvest
 キクギの援護,1,Kikugi's Support
 Skiil2 -【チャージ攻撃】追風の矢 Lv.1,1,Skill2 -【Charged Attack】Tailwind Arrow Lv.1
@@ -114545,7 +114545,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Blue Crystal"": Reduces the target's ATK by {3}. For every 100 ATK the applying Kibo has, an additional {4} is added to the reduction, up to a maximum of {5} (Duration: 16s)."
 短く咆哮して「ブレイク効率アップ・小」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。,1,"Lets out a short roar to gain ""Break Efficiency Up - Small"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK."
 "短く咆哮して「ブレイク効率アップ・大」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中すると味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与し、再び体当たりして前方のエネミーに攻撃力の{2}分の<color=#d58a6c>地属性ダメージ</color>を与える。",1,"Lets out a short roar to gain ""Break Efficiency Up - Large"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK. On hit, grants 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link> to all allies, then charges again, dealing <color=#d58a6c>Earth DMG</color> equal to {2} of ATK to enemies ahead."
-ララティの種を放ってエネミーに付着させる。5秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：4回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Releases Laratty's seed to attach to the enemy. Every 5 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 4). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
+ララティの種を放ってエネミーに付着させる。5秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：4回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Releases Larati's seed to attach to the enemy. Every 5 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 4). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 ララッポの種を放ってエネミーに付着させる。4秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：5回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Releases Larappo's seed to attach to the enemy. Every 4 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 5). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 領域を召喚する（効果時間：10秒）。領域内の味方の防御力を{0}上昇させ、このキボの防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する。さらに領域内の味方に「被回復効果上昇・小」を付与し、被回復効果を{3}上昇させる。,1,"Summon a field (duration: 10 seconds). Increase the DEF of allies within the field by {0}; for every 100 DEF this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2}. Additionally, grant allies within the field ""Healing Received Increase - Small"", increasing Healing Received by {3}."
 発動時に騎乗を解除して空へ飛び上がり、恵みの雨を降らせる。範囲内の味方の防御力と被回復効果をそれぞれ{0}、{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：10秒）。,1,"On activation, dismount and leap into the sky, causing a rain of blessings. Increase the DEF and Healing Received of allies within the area by {0} and {1} respectively. For every 1000 Max HP this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 10 seconds)."
