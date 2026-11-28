@@ -659,3 +659,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 大妖精,,,,,,,Great Fairy,official (KiboTL glossary source; user pick 2026-11-27)
 悪縁,,,,,,,ill fate,torikushiii reviewed (user pick 2026-11-27)
 自身（キボ因子）,,,,,,,this Kibo's,user rule 2026-11-28: in Kibo factor descriptions (ref/kibo_factor_desc_jp.json) 自身 = the Kibo itself; 味方全員 = all allies; パートナー = its partner
+錦朔,,,,Bloom Cycle,,,Bloom Cycle,torikushiii reviewed lines
+点将台,,,,muster platform,,,Muster Platform,torikushiii reviewed line
+講武台,,,,,,,Drill Platform,ours (story summaries)
+朔,,,,cycle,,,cycle,"torikushiii reviewed (五十朔 = fifty cycles, 半朔 = half a cycle)"
