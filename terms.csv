@@ -29,7 +29,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 キャバード,166,Cabard,0.68,,0,0.0,Cabbird,official (Lani patch official list = SEA site)
 ファランタ,166,Falanta,0.86,Faridah,42,1.0,Faridah,theirs (reviewed/official)
 トランゴ,154,Trango,0.77,,2,0.0,Trango,make ours consistent
-アイオリアン,153,,0.0,,1,0.0,Aeolian,hand-corrected
+アイオリアン,153,,0.0,,1,0.0,Aiolian,torikushiii reviewed (user 2026-11-29: prefer tori)
 リリカ,145,Ririka,0.79,Lilica,8,1.0,Lilica,theirs (reviewed/official)
 風隠れ岩,144,Rock,0.98,Windbreak Weir,44,0.98,Windbreak Weir,user pick
 スカイホーク,144,Skyhawk,0.72,Sky Hawks,5,0.8,Skyhawk,Lani + torikushiii agree (user)
@@ -41,7 +41,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ロイレー,128,Royray,0.72,,0,0.0,Royle,torikushiii reviewed (user pick 2026-11-27; Moomo 1.7.3)
 寒悠悠,125,Han Youyou,0.85,,2,0.0,Han Youyou,keep (ours consistent)
 モーレン,119,Moren,0.82,,1,0.0,Morwyn,theirs 1.6.2 + wiki/official art (user)
-採鉱場,119,Mining Site,0.92,,0,0.0,Mining Site,keep (ours consistent)
+採鉱場,119,Mining Site,0.92,,0,0.0,Mine,torikushiii reviewed (user 2026-11-29: prefer tori)
 クロディーメ,118,Kurodime,0.74,,0,0.0,Clodime,torikushiii reviewed (user pick 2026-11-27; Moomo 1.7.3)
 ポンポン,114,Pompon,0.72,Pengpeng,5,0.4,Pengpeng,theirs 1.6.2 + wiki/official art (user)
 ホークガル,113,Hawkgal,0.98,Hawkguard,72,1.0,Hawkguard,theirs (reviewed/official)
@@ -85,7 +85,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 フラミー,72,Flamy,0.5,Flammy,7,0.86,Flammy,theirs (reviewed/official)
 プレイヤー,72,Player,0.46,,0,0.0,Player,make ours consistent
 プレゼント,71,,0.0,,1,0.0,,not a name (no pin)
-シンゲツイモ,71,Shingetsu,0.93,,1,0.0,Shingetsu Potato,keep (ours consistent)
+シンゲツイモ,71,Shingetsu,0.93,,1,0.0,New Moon Potato,torikushiii reviewed (user 2026-11-29: prefer tori)
 グランザロス,70,Granzaros,0.64,,0,0.0,Granzalos,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 パン,69,Pan,0.45,,0,0.0,,short loanword (no pin)
 モフンガ,69,Mofunga,0.62,Mohunga's,4,0.5,Mohunga,theirs (reviewed lines)
@@ -173,7 +173,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 パリリ,37,Pariri,0.7,,0,0.0,Pariri,make ours consistent
 ペニー,37,Penny,0.78,,0,0.0,Penny,make ours consistent
 リビー,37,Libby,1.0,,2,0.0,Libby,keep (ours consistent)
-星輝鉱,37,Starshine Ore,0.95,,0,0.0,Starshine Ore,keep (ours consistent)
+星輝鉱,37,Starshine Ore,0.95,,0,0.0,Starglow Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
 薄金鬼,37,Oni's,0.7,,0,0.0,Goldleaf Oni,torikushiii 1.6.6 (reviewed name)
 サピッツ,37,Sapitz's,0.59,,0,0.0,Sapitz,make ours consistent
 ツーモ,37,Tsumo's,0.59,,0,0.0,Tsumo,make ours consistent
@@ -196,7 +196,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 フラムール,34,Flamour,0.74,Flamur,6,1.0,Flamur,theirs (reviewed/official)
 ララッポ,34,Larrapo's,0.41,,0,0.0,Larappo,Lani + torikushiii agree
 ニャバット,33,Nyabat's,0.55,,0,0.0,Titterbat,official (Manjuu promo card)
-キンサカボチャ,33,Kinsa Pumpkin,0.97,,0,0.0,Kinsa Pumpkin,keep (ours consistent)
+キンサカボチャ,33,Kinsa Pumpkin,0.97,,0,0.0,Goldsand Pumpkin,torikushiii reviewed (user 2026-11-29: prefer tori)
 メラリード,33,Melareed's,0.36,,0,0.0,Melareed,make ours consistent
 エレキリー,33,Eleki,0.39,,0,0.0,Electrily,torikushiii 1.6.6 (reviewed name)
 ブレイオス,33,Braios's,0.61,,0,0.0,Breios,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
@@ -236,7 +236,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ラファウ,30,Rafau's,0.7,,0,0.0,Rafau,make ours consistent
 クックルク,30,Cookluck's,0.33,,0,0.0,Kukulk,torikushiii 1.6.6 (reviewed name)
 ランプブラック,29,Lampblack,0.93,,0,0.0,Lampblack,keep (ours consistent)
-スイミツカ,29,Suimitsuka,1.0,,0,0.0,Suimitsuka,keep (ours consistent)
+スイミツカ,29,Suimitsuka,1.0,,0,0.0,Nectar Melon,torikushiii reviewed (user 2026-11-29: prefer tori)
 ピカリン,29,Pikarin's,0.83,,0,0.0,Picarin,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 ソフィア,29,Sophia,1.0,,0,0.0,Sophia,keep (ours consistent)
 ニィトール,29,Niitooru's,0.66,,0,0.0,Owlnighter,torikushiii 1.6.6 (reviewed name)
@@ -276,9 +276,9 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 レイニィ,27,Rainy's,0.81,,0,0.0,Rainy,make ours consistent
 アイシィ,27,Aishy's,0.67,,0,0.0,Icy,Lani + torikushiii agree
 スピークル,26,Speekle's,0.69,,0,0.0,Speekle,make ours consistent
-スクレイン,26,Skrein,0.42,,0,0.0,Skrein,make ours consistent
+スクレイン,26,Skrein,0.42,,0,0.0,Scrain,torikushiii reviewed (user 2026-11-29: prefer tori)
 エリーナ,26,Elina,0.96,,0,0.0,Elina,keep (ours consistent)
-ネコヒゲ草,26,Grass,0.81,,0,0.0,Catwhisker Grass,make ours consistent
+ネコヒゲ草,26,Grass,0.81,,0,0.0,Whisker Grass,torikushiii reviewed (user 2026-11-29: prefer tori)
 ブロン,26,Bron's,0.77,,0,0.0,Bron,make ours consistent
 ターシャ,26,Tasha,0.88,,0,0.0,Tasha,keep (ours consistent)
 シーロック,26,Shelock's,0.58,,0,0.0,Searock,torikushiii 1.6.6 (reviewed name)
@@ -302,7 +302,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 リュドミラ,24,Lyudmila,0.83,,0,0.0,Lyudmila,make ours consistent
 フローゼスト,24,Floshest's,0.46,,0,0.0,Frozest,Lani + torikushiii agree
 笑般若,24,Warai Hannya's,0.58,,0,0.0,Grinmask,torikushiii 1.6.6 (reviewed name)
-ロジニア連邦,24,Federation,0.92,,1,0.0,Roginia Federation,keep (ours consistent)
+ロジニア連邦,24,Federation,0.92,,1,0.0,Rogenia Union,torikushiii reviewed (user 2026-11-29: prefer tori)
 フライリー,24,Raise,0.54,,0,0.0,Flyly,fixed: was a mined fragment/truncation (theirs spelling)
 レイドス,24,Raidos's,0.75,,0,0.0,Reidos,torikushiii 1.6.6 (reviewed name)
 ラニ,24,Rani,0.88,,1,0.0,,short loanword (no pin)
@@ -326,7 +326,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 月光麻,22,Moonlight,0.91,,0,0.0,Moonlight Hemp,keep (ours consistent)
 シュラーク,22,Shuraak's,0.5,,0,0.0,Shurak,torikushiii reviewed (user 2026-11-29; CPDD/KiboTL names were not official)
 リッチモモ,22,Rich,1.0,,1,0.0,Rich Momo,Lani + torikushiii agree
-クモノワタ,22,Cotton,0.77,,1,0.0,Kumonowata,make ours consistent
+クモノワタ,22,Cotton,0.77,,1,0.0,Cloud Cotton,torikushiii reviewed (user 2026-11-29: prefer tori)
 クックル,22,Cookle's,0.73,,0,0.0,Kukul,torikushiii 1.6.6 (reviewed name)
 スノウミー,22,Snowmy's,0.59,,0,0.0,Snowmy,make ours consistent
 サンデル,22,Sandel's,0.82,,0,0.0,Thundel,torikushiii 1.6.6 (reviewed name)
@@ -336,7 +336,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 フェザーリーフ,22,Featherleaf,0.82,Featherleaf,6,1.0,Featherleaf,theirs (reviewed/official)
 大教官,21,Grand Instructor,0.81,,1,0.0,Grand Instructor,make ours consistent
 シーリリィ,21,Sea Lily,0.71,,0,0.0,Sea Lily,make ours consistent
-風銅鉱,21,Wind Copper Ore,0.9,,0,0.0,Wind Copper Ore,keep (ours consistent)
+風銅鉱,21,Wind Copper Ore,0.9,,0,0.0,Windcopper Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
 レックス,21,Rex,0.86,,0,0.0,Rex,keep (ours consistent)
 壬陽関,20,Renyang Pass,0.5,,0,0.0,Renyang Pass,make ours consistent
 ザッハ,20,Elder Zaha,0.85,Elder Zaha,6,0.83,Zaha,fixed: was a mined fragment/truncation (theirs spelling)
@@ -357,31 +357,31 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エキスパート,16,Expert,1.0,,0,0.0,Expert,keep (ours consistent)
 ペガサスノヴァ,16,Pegasus Nova,0.94,,0,0.0,Pegasus Nova,keep (ours consistent)
 マムベリー,16,,0.0,Mumberries,7,0.71,Mumberry,hand-corrected
-ジュリリ,16,Julili,0.94,,1,0.0,Julili,keep (ours consistent)
-メイメイ,15,Meimei,0.87,,0,0.0,Meimei,keep (ours consistent)
+ジュリリ,16,Julili,0.94,,1,0.0,Juriri,torikushiii reviewed (user 2026-11-29: prefer tori)
+メイメイ,15,Meimei,0.87,,0,0.0,Mei Mei,torikushiii reviewed (user 2026-11-29: prefer tori)
 リサ,15,Lisa,0.8,,0,0.0,,short loanword (no pin)
 キアラ,15,Kiara,0.93,,0,0.0,Kiara,keep (ours consistent)
 ルーキー,14,Rookie,1.0,,0,0.0,Rookie,keep (ours consistent)
 キリ,14,Kiri,0.43,Kiri,3,0.67,,short loanword (no pin)
 ルル,14,Lulu,0.93,,1,0.0,,short loanword (no pin)
-ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mistshroom,torikushiii 1.6.7 (reviewed name)
+ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mishroom,torikushiii reviewed (user 2026-11-29: prefer tori)
 ポカポカポトフ,14,Pot-au-Feu,1.0,,0,0.0,Cozy Pot-au-Feu,torikushiii 1.6.7 (reviewed name)
 イザベル,14,Isabel,0.86,,0,0.0,Isabel,keep (ours consistent)
 レイナ,14,Reina,1.0,,0,0.0,Reina,keep (ours consistent)
 ロスク,13,Rosk,1.0,,1,0.0,Rosk,keep (ours consistent)
 アエルータ,13,Aeruta,0.69,,0,0.0,Aeruta,make ours consistent
 キボファイトセンター,13,Kibo Fight Center,0.92,,0,0.0,Kibo Duel Center,keep (ours consistent)
-コリン,13,Corin,1.0,,0,0.0,Corin,keep (ours consistent)
+コリン,13,Corin,1.0,,0,0.0,Colin,torikushiii reviewed (user 2026-11-29: prefer tori)
 サトゥル,13,Satur,0.92,Saturn,3,1.0,Satul,torikushiii 1.6.7 (reviewed name)
 レジェンド,13,Legend,0.54,,0,0.0,Legend,make ours consistent
 ルタ,13,Luta,0.85,,2,0.0,Ruta,theirs (reviewed lines)
 ポーヤ,13,Poya,0.92,,2,0.0,Poya,keep (ours consistent)
 望郷沢,13,Marsh,0.92,,0,0.0,Homesick Marsh,torikushiii 1.6.6 (reviewed name)
-ラリン,12,Rarin,0.83,,0,0.0,Rarin,make ours consistent
+ラリン,12,Rarin,0.83,,0,0.0,Larin,torikushiii reviewed (user 2026-11-29: prefer tori)
 クレア,12,Claire,0.75,,0,0.0,Claire,standalone (English-word name)
 ウィスパーリーフ,12,Whisperleaf,1.0,Whisper Leaf,3,1.0,Whisper Leaf,theirs (reviewed lines)
 はじめての芽吹の谷,12,First Time,0.75,,0,0.0,First Time,make ours consistent
-ブセラ,11,Busela,1.0,,0,0.0,Busela,keep (ours consistent)
+ブセラ,11,Busela,1.0,,0,0.0,Busera,torikushiii reviewed (user 2026-11-29: prefer tori)
 リオ,11,Rio,1.0,,0,0.0,,short loanword (no pin)
 ジョイ,11,Joy,1.0,,0,0.0,Joy,keep (ours consistent)
 フレイム,11,Flame,1.0,,0,0.0,Flame,keep (ours consistent)
@@ -397,9 +397,9 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ダンハレイ,10,Danharei,0.4,Danha Rei,5,1.0,Danharei,torikushiii 1.6.7 (reviewed name)
 ウィンベル,10,Wimbel,0.8,,0,0.0,Windbell,torikushiii 1.6.10 reviewed (was Wimbel)
 ルイーザ,10,Louisa,0.9,,0,0.0,Louisa,keep (ours consistent)
-チッチ,10,Chichi's Mother,0.5,,1,0.0,Chichi,fixed: was a mined fragment/truncation (theirs spelling)
+チッチ,10,Chichi's Mother,0.5,,1,0.0,Chitchi,torikushiii reviewed (user 2026-11-29: prefer tori)
 ノワルタケ,10,Nowarutake,0.4,,1,0.0,Nowaltake,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
-マッシマ,10,Mashima,1.0,,1,0.0,Mashima,keep (ours consistent)
+マッシマ,10,Mashima,1.0,,1,0.0,Massima,torikushiii reviewed (user 2026-11-29: prefer tori)
 ペコ,10,Peko,0.6,,1,0.0,,short loanword (no pin)
 採石場,9,Quarry,1.0,,0,0.0,Quarry,keep (ours consistent)
 アクリ,9,Acri,1.0,,1,0.0,Akuri,torikushiii 1.6.7 (reviewed name)
@@ -415,10 +415,10 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エリアクエスト,8,Area Quests,0.75,,0,0.0,Area Quests,make ours consistent
 禍津丸,8,Magatsumaru,0.88,,0,0.0,Magatsumaru,keep (ours consistent)
 鏡鉄鉱,8,Mirror Iron Ore,0.75,,0,0.0,Mirror Iron Ore,make ours consistent
-金精鉱,8,spirit ore,0.38,,0,0.0,spirit ore,make ours consistent
+金精鉱,8,spirit ore,0.38,,0,0.0,Gold Essence Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
 堅岩石,8,Hardstone,0.62,,0,0.0,Firm Rock,CPDD (user approved list)
 ゴールドロップ,8,,0.0,,0,0.0,Goldrop,CPDD (user approved list)
-ゾーエ,8,Zoey,1.0,,0,0.0,Zoey,keep (ours consistent)
+ゾーエ,8,Zoey,1.0,,0,0.0,Zoe,torikushiii reviewed (user 2026-11-29: prefer tori)
 ブルーヴィン,8,Blue Vin,0.38,,0,0.0,Bluevine,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 ダフネ,8,Daphne,1.0,,1,0.0,Daphne,keep (ours consistent)
 ケリー,8,Kelly,0.88,,0,0.0,Kelly,keep (ours consistent)
@@ -433,7 +433,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 チィル,7,Chiiro,0.43,,0,0.0,Chil,torikushiii 1.6.8 (reviewed name)
 フィミー,7,Fimi,1.0,,0,0.0,Fimi,keep (ours consistent)
 フランシスコ,7,Francisco,0.71,,0,0.0,Francisco,make ours consistent
-ヤアル,7,Yarl,1.0,,0,0.0,Yarl,keep (ours consistent)
+ヤアル,7,Yarl,1.0,,0,0.0,Yaal,torikushiii reviewed (user 2026-11-29: prefer tori)
 マチルダ,7,Matilda,1.0,,0,0.0,Matilda,keep (ours consistent)
 アウラルベリー,7,Berry,0.86,,0,0.0,Auralberry,CPDD (user approved list)
 レニー,7,Lani,0.71,,1,0.0,Lenny,ours
@@ -447,8 +447,8 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ドンドン,6,it with,0.33,,0,0.0,,make ours consistent
 ダルク,6,Dulks,0.33,,0,0.0,Dalc,Lani + torikushiii agree
 エーファ,6,Efa,0.83,,0,0.0,Efa,make ours consistent
-セリンディ,6,Serindi,1.0,,1,0.0,Serindi,keep (ours consistent)
-閃錫鉱,6,Flash Tin Ore,0.67,,0,0.0,Flash Tin Ore,make ours consistent
+セリンディ,6,Serindi,1.0,,1,0.0,Serindy,torikushiii reviewed (user 2026-11-29: prefer tori)
+閃錫鉱,6,Flash Tin Ore,0.67,,0,0.0,Glint Tin Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
 偽仙狐,6,False Fairy Fox,0.33,,0,0.0,False Fairy Fox,"fixed 2026-11-27 (was corrupted ""who severed"")"
 レオン,6,Leon,0.83,,0,0.0,Leon,make ours consistent
 ミドゥ,6,Midu,0.83,,0,0.0,Midu,make ours consistent
@@ -467,7 +467,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 タンタロマ,5,Tantaro-ma,0.6,,2,0.0,Tantaloma,theirs (reviewed lines)
 ウォリック,5,Warwick,1.0,,0,0.0,Warwick,keep (ours consistent)
 パルカ,5,Parca,0.4,,0,0.0,Parca,make ours consistent
-カルホーン,5,Calhorn,0.8,,1,0.0,Calhoun,torikushiii 1.6.7 (reviewed name)
+カルホーン,5,Calhorn,0.8,,1,0.0,Calhorn,torikushiii reviewed (user 2026-11-29: prefer tori)
 落ち葉の山,5,pile of,1.0,,0,0.0,Pile of Fallen Leaves,keep (ours consistent)
 巨岩,5,waves her,0.4,,0,0.0,,make ours consistent
 ライル,5,name written,0.6,,0,0.0,Lyle,make ours consistent

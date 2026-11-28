@@ -199,7 +199,7 @@ EX強度,347,EX Power
 星祝,84,Star Blessing
 キボとスターリンクすると、一定確率で獲得,83,Chance to obtain when you Star-Link with a Kibo
 農園-孵化杭,83,Farm - Hatching Post
-ブセラ,83,Busela
+ブセラ,83,Busera
 ポンポン,82,Pengpeng
 クライド,82,Clyde
 ルダリス,81,Rudalis
@@ -238,13 +238,13 @@ EX強度上昇,75,EX Power Up
 リーフォ,66,Leafo
 カニア,66,Kania
 【属性】キャラクター攻撃+6,66,Stat: Character ATK +6
-コリン,66,Corin
+コリン,66,Colin
 HP%,64,HP%
 会心ダメージが増加する。,64,CRIT DMG increases.
 被ダメージアップ,64,DMG Taken Up
 210秒以内にクリア,64,Clear Within 210s
 レジェラ,64,Regera
-ヤアル,63,Yarl
+ヤアル,63,Yaal
 バーナビー,63,Barnaby
 シークリッド,62,Seaclid
 ウォン！,62,Woof!
@@ -334,7 +334,7 @@ ON,48,ON
 行商ラビン,48,Peddler Rabin
 星祝ボックスを開ける,47,Open a Star Blessing Box
 ロクサーナ,47,Roxana
-ジュリリ,47,Julili
+ジュリリ,47,Juriri
 "【実装対象外／【P3】新芽山谷_中支线_秘密约定.xlsx】
 ",47,"【Not for implementation / 【P3】Sprout Valley_Sub-quest_Secret Promise.xlsx】
 "
@@ -379,7 +379,7 @@ ON,48,ON
 火属性ダメージ増幅,39,Fire DMG Amp
 水属性ダメージ増幅,39,Water DMG Amp
 赤蠍団のメンバー,39,Red Scorpion Member
-マッシマ,39,Mashima
+マッシマ,39,Massima
 エイダ,39,Ada
 "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。
 星脈に誕生した清らかな命は親のキボの力を受け継ぎ、互いに認め合うパートナーとスターリンクするときを待っている。",39,"A common Kibo Egg. It hatches into the same kind of Kibo as its parent.
@@ -475,7 +475,7 @@ EX会心率,30,EX CRIT Rate
 その他,30,Other
 餌やり場,30,Feeding Area
 ラクシャ,30,Raksha
-採鉱場,30,Mining Site
+採鉱場,30,Mine
 元素祭壇,30,Elemental Altar
 パーヴィス,30,Parvis
 確認する,30,Confirm
@@ -519,7 +519,7 @@ EX会心率,30,EX CRIT Rate
 "【実装対象外／【P3】新芽山谷_中支线_ 迷途的焰羊羊.xlsx】
 ",27,"【Not for Implementation／【P3】Sprout Valley_Medium Side Quest_The Lost Flame Sheep.xlsx】
 "
-セリンディ,27,Serindi
+セリンディ,27,Serindy
 フェルグット,27,Fergut
 大狼さま,27,The Great Wolf
 フリスの獣人,27,Fleece Furrian
@@ -797,7 +797,7 @@ VI,22,VI
 シア,19,Sia
 戦闘操作,19,Combat Controls
 セットスキルポイント,19,Set Skill Points
-ラリン,19,Rarin
+ラリン,19,Larin
 トビ,19,Tobi
 リオ,19,Rio
 アンドレ,19,Andre
@@ -1101,10 +1101,10 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 "【実装対象外／【P3】新芽山谷_长支线_锻造的秘诀.xlsx】
 ",13,"【Not implemented／【P3】Sprout Valley_Long Side Quest_The Secret of Forging.xlsx】
 "
-メイメイ,13,Meimei
+メイメイ,13,Mei Mei
 ドミニク,13,Dominic
 ゴルド,13,Gordo
-ゾーエ,13,Zoey
+ゾーエ,13,Zoe
 【実装対象外／新芽山谷随机任务CBS001-CBS010.xlsx】,13,【Not implemented／Sprout Valley Random Quests CBS001-CBS010.xlsx】
 リード,13,Reed
 ミリー,13,Millie
@@ -4772,10 +4772,10 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 うん、行こう。,5,"Yeah, let's go."
 みんな……,5,Everyone...
 狼王ウル,5,Wolf King Ur
-アイオリアン,5,Aeolian
+アイオリアン,5,Aiolian
 悩むパミー,5,Worried Pammy
 傲慢な声,5,Arrogant Voice
-スクレイン,5,Skrein
+スクレイン,5,Scrain
 ウー！,5,Woo!
 男商人,5,Male Merchant
 起きて……はやく起きて！,5,"Wake up... Hurry, wake up!"
@@ -8029,7 +8029,7 @@ If there are no other allied Kibo in the area, grants self an additional shield 
 星臨者が翼人たちに手を貸したことで、進化教団に対抗する同盟の絆はより強固なものになった。",3,"Mitty finally overcame her fear and flew on her own wings.
 With the Starborn's help to the Wingfolk, the alliance against the Evolutionary Order grew even stronger."
 助けを求める声のする場所へやってくると、赤蠍団が行商を襲っていた。星臨者たちが助けに入ろうとしたそのとき、ひとりの騎士が先に飛び出し、戦いに割って入るのだった……,3,"Arriving where the cries for help came from, they found the Red Scorpion Gang raiding a merchant. Just as the Starborn moved to intervene, a knight leapt out ahead of them and cut into the fight..."
-石碑の奥で、一行は蘭家の村と呼ばれる古い村落を目にした。そのとき、謎の影が襲いかかってきた。幽霊のふりをしてみんなを驚かせ、追い払おうとしたようだが、リリィの聖光に倒された。その正体は、採鉱場での幽霊騒ぎを調べに来た冒険者、塗山小玉と寒悠悠だった。一行の実力を目の当たりにしたふたりは、一緒に蘭家の村へ入って幽霊退治をしようと、正式に誘ってきた。,3,"Beyond the stone monument, the group came upon an old village called the Lan Family Village. Just then, mysterious shadows attacked. They seemed to have tried to scare everyone by pretending to be ghosts and drive them away, but they were defeated by Lily's holy light. Their true identities were Tushan Xiaoyu and Han Youyou, adventurers who had come to investigate the ghost disturbance at the Mining Site. Having witnessed the group's strength, the two formally invited them to enter Lan Family Village together and exterminate the ghosts."
+石碑の奥で、一行は蘭家の村と呼ばれる古い村落を目にした。そのとき、謎の影が襲いかかってきた。幽霊のふりをしてみんなを驚かせ、追い払おうとしたようだが、リリィの聖光に倒された。その正体は、採鉱場での幽霊騒ぎを調べに来た冒険者、塗山小玉と寒悠悠だった。一行の実力を目の当たりにしたふたりは、一緒に蘭家の村へ入って幽霊退治をしようと、正式に誘ってきた。,3,"Beyond the stone monument, the group came upon an old village called the Lan Family Village. Just then, mysterious shadows attacked. They seemed to have tried to scare everyone by pretending to be ghosts and drive them away, but they were defeated by Lily's holy light. Their true identities were Tushan Xiaoyu and Han Youyou, adventurers who had come to investigate the ghost disturbance at the Mine. Having witnessed the group's strength, the two formally invited them to enter Lan Family Village together and exterminate the ghosts."
 "『輪廻』の力によって、星臨者は井戸の底の幽霊と言葉を交わすことに成功し、半分の玉のブレスレットを託された。
  小玉はみずからの塗山一族の力を使い、玉のブレスレットに結ばれた『縁』の糸が、村のさらに奥深くへと繋がっているのを見た。",3,"Through the power of ""Reincarnation"", the Starborn succeeded in speaking with the ghost at the bottom of the well and was entrusted with half of a jade bracelet.
 Using the power of her own Tushan clan, Xiaoyu saw that the thread of ""fate"" tied to the jade bracelet led even deeper into the village."
@@ -8470,7 +8470,7 @@ I can't let anyone take this talisman off!"
 ポティ～,3,Popo...
 ヒヒ～ン。,3,Neigh...
 ニャ……,3,Meow...
-アイオリアン……,3,Aeolian...
+アイオリアン……,3,Aiolian...
 ガルル……,3,Grrr...
 体の大きなキャバード,3,Large Cabbird
 キャバードキング,3,Cabbird King
@@ -9608,7 +9608,7 @@ Ugh, just remembering it makes me want to go again!"
 ただの魔法なんかとはわけが違うんだから、キミも機会を作って試さなきゃ。
 
 安心して、あたしは『魔導の創造主』と呼ばれてるの。
-手取り足取り教えてあげる！",2,"The Roginia Federation's magitech is the best in the world.
+手取り足取り教えてあげる！",2,"The Rogenia Union's magitech is the best in the world.
 
 It's nothing like ordinary magic, so you should find a chance to try it too.
 
@@ -10100,7 +10100,7 @@ That is the pride of my clan. We have always protected the village that way... B
 それにね！この盾は……カルホーンさまから代々受け継がれてきたものを、お母さんがわたしに譲ってくれた……これこそ、『角曲がりの一族』が百朔のあいだ、繋いできた意志、そのものなんだ……！だからね……絶対に大切にするの。わたし、シャルル村で一番頑丈な……みんなを守る防壁になるって、決めたんだ。",2,"Um... choosing a shield as a weapon is... probably pretty unusual, right?
 I'm... weak, and I always just hide behind my shield... I worried that I was a coward, and that maybe I couldn't become strong unless I threw my shield away... B-But, you know... everyone in Charlulu Village accepted me just like this.
 
-And besides! This shield... is something that was passed down from Lord Calhoun for generations, and my mother gave it to me... This is exactly the will that the 'Curved Horn Clan' has kept connected over a hundred cycles...! So, you know... I'll absolutely treasure it. I've decided that I'll become the sturdiest... bulwark in Charlulu Village, protecting everyone."
+And besides! This shield... is something that was passed down from Lord Calhorn for generations, and my mother gave it to me... This is exactly the will that the 'Curved Horn Clan' has kept connected over a hundred cycles...! So, you know... I'll absolutely treasure it. I've decided that I'll become the sturdiest... bulwark in Charlulu Village, protecting everyone."
 "わたしは、テララやルルカのこと……それにシャルル村の、みんなが決めたことを信じてる。星臨者さんは信頼できる人で、このさきずっと変わらずに、シャルル村の友達だって……
 
 え……？わたしはどう思うのかって？
@@ -14676,7 +14676,7 @@ We must brace for an all-out assault!"
 ここを守りきるんじゃ！",2,"Warriors!
 Hold this ground!"
 "アクリ、グーグ、ヤアル！
-陣形を維持するぞ！",2,"Akuri, Gug, Yarl!
+陣形を維持するぞ！",2,"Akuri, Gug, Yaal!
 Maintain formation!"
 "クカッマンチャチャ！
 来い、凶獣ども！",2,"Kukamanchacha!
@@ -15383,7 +15383,7 @@ He renovated the old building that stood as its base into what it is today."
 Then I have to go borrow the tools needed for Granny Luma's storehouse..."
 "なかなかやることが多いな。
 今日はジュリリの『おまじない』が終わったら、はやめに休むとしよう。",2,"Quite a lot to do.
-Once I finish Julili's charm today, I'll turn in early."
+Once I finish Juriri's charm today, I'll turn in early."
 革を買いにこられたんですか？,2,Are you here to buy leather?
 "私も露天巡りが好きなんです。
 ここは錦朔の森のように生き生きとしていますから。",2,"I love browsing the stalls too.
@@ -15727,7 +15727,7 @@ I'm sure you'll come to enjoy this bustle too."
 どうかくれぐれも身の安全には気をつけて。,2,"Please, take great care to stay safe."
 まあ、すこしは大変なんだけど、おばあちゃんの負担を減らしてあげなきゃだから。,2,"Well, it's a bit tough, but I have to ease Grandma's burden."
 わたしなら平気よ！みんなで思いっきり楽しんできて！,2,"I'll be fine! Go have as much fun as you can, everyone!"
-絶対にアイオリアンの潔白を証明してみせるから！,2,I'll prove Aeolian's innocence no matter what!
+絶対にアイオリアンの潔白を証明してみせるから！,2,I'll prove Aiolian's innocence no matter what!
 "これ以上薄くしたら耐久性に影響が出るな。
 だがそうなると平衡性と切っ先の運びが……",2,"If I make it any thinner, durability will suffer.
 But then the balance and the way the tip moves..."
@@ -16354,7 +16354,7 @@ So Rani told me to try making a new float."
 よければ、集めてきてもらえないでしょうか……",2,"Actually, I'd like to try spinning thread from Schnelf fur.
 If you don't mind, could you gather some for me...?"
 僕の髪さえ狙わなければ、引き受けるよ！|私の髪さえ狙わなければ、いいよ！,2,"As long as you're not after my hair, I'll do it!|As long as you're not after my hair, sure!"
-これだけあれば十分だろう。ジュリリに届けに行こう。,2,This should be enough. Let's go deliver it to Julili.
+これだけあれば十分だろう。ジュリリに届けに行こう。,2,This should be enough. Let's go deliver it to Juriri.
 "まあ、なんて柔らかいんでしょう……
 これは、きっとシュネルフのおなかの毛ですね。",2,"My, how soft it is...
 This must be fur from a Schnelf's belly."
@@ -16414,7 +16414,7 @@ Since then, this grilled fish dish has come to be known as 'Tata's Extra-Spicy G
 "ほっほっほ……星臨者。
 神秘なるものに対しては、常に畏敬の念を抱くべきじゃぞ。",2,"Ho ho ho... Starborn.
 One should always hold the mysterious in awe."
-ヤアル、なんだか様子が変だな。体調でも悪いのか？|ヤアル、なんだか調子悪そう。どこか具合でも悪いの？,2,"Yarl, you look a bit strange. Are you feeling unwell?|Yarl, you don't look so good. Are you feeling sick somewhere?"
+ヤアル、なんだか様子が変だな。体調でも悪いのか？|ヤアル、なんだか調子悪そう。どこか具合でも悪いの？,2,"Yaal, you look a bit strange. Are you feeling unwell?|Yaal, you don't look so good. Are you feeling sick somewhere?"
 星臨者……なの？……わ、私……すごくおなかが空いて……,2,Starborn...? I... I'm so hungry...
 も、もうダメ……立っていられない……,2,I-I can't... I can't stand up...
 星臨者……なにか食べものを……なんでもいいから……お願い……,2,Starborn... something to eat... anything at all... please...
@@ -16896,7 +16896,7 @@ So she ordered some new ingredients for me, but they haven't arrived yet."
 よかったら璇璣商会に行って、注文した食材がいつ届くか聞いてきてもらえないかな？",2,"Starborn, I've heard you know a lot about the merchants from Chen.
 Would you mind going to the Xuanji Trading Company and asking when the ingredients I ordered will arrive?"
 いらっしゃいませ！お客さん、なにをお求めですか？,2,"Welcome! What are you looking for, dear customer?"
-メイメイハウスが注文した食材が、まだ届いていないみたいなんだけど？,2,It seems the ingredients Meimei House ordered haven't arrived yet?
+メイメイハウスが注文した食材が、まだ届いていないみたいなんだけど？,2,It seems the ingredients Mei Mei House ordered haven't arrived yet?
 "ああ、それは辰から運んできた上等な乾物のことですね。
 ちょうどさっき届いたところなので、すぐに届けさせますよ。",2,"Ah, you mean the fine dried goods shipped from Chen.
 They just came in, so I'll have them delivered right away."
@@ -17058,8 +17058,8 @@ Even if it is worth the price, that doesn't guarantee a buyer will appear every 
 I shall treasure this fine piece as part of the Goyard Trading Company's collection."
 これは新作のアメだよ。ひとつ試してみるかね？,2,This is my newest candy. Care to try one?
 ほのかな花の香りがして、おいしいね。,2,"It has a faint floral scent, and it's delicious."
-それはよかった。ラリンや子どもたちにも、気に入ってもらえるといいんだが……,2,I'm glad to hear that. I hope Rarin and the children like it too...
-すまん、このアメをラリンに届けてもらえるかな。頼んだぞ。,2,"Sorry, but could you deliver this candy to Rarin? I'm counting on you."
+それはよかった。ラリンや子どもたちにも、気に入ってもらえるといいんだが……,2,I'm glad to hear that. I hope Larin and the children like it too...
+すまん、このアメをラリンに届けてもらえるかな。頼んだぞ。,2,"Sorry, but could you deliver this candy to Larin? I'm counting on you."
 数日前にアメ店でアメを予約して、子どもたちに分けてあげようと思っていたの。,2,"A few days ago I reserved some candy at the candy shop, thinking I'd share it with the children."
 "まさかこんなにはやく届けてもらえるなんて……
 ふふ、爽やかで甘い香りね。",2,"I never expected it to be delivered so quickly...
@@ -17193,23 +17193,23 @@ Thanks for your help, Starborn."
 うぅ……困ったなぁ……,2,Ugh... what a dilemma...
 "ぼく、どうしても知りたいんだ。
 メイメイハウスのまえには、いったい何匹のメイメイが隠れているのかって。",2,"I just really want to know.
-Exactly how many Meimei are hiding in front of Meimei House?"
+Exactly how many Mei Mei are hiding in front of Mei Mei House?"
 数えればいいんじゃないか？|数えればいいんじゃない？,2,Why not just count them?|Why not just count them?
 それはそうなんだけど……,2,"Well, yes, but..."
 じゃあ、僕が数えてあげる！|じゃあ、私が数えてあげる！,2,Then I'll count them for you!|Then I'll count them for you!
-（1匹目のメイメイ。邪魔されたせいか、不思議そうに「メイ」と鳴いた）,2,"(The first Meimei. Perhaps because it was disturbed, it let out a puzzled ""Mei"".)"
-（2匹目のメイメイ。まん丸の瞳でこちらを見つめ、殻からふわふわの頭を覗かせている）,2,"(The second Meimei. It stares at me with round eyes, its fluffy head peeking out of its shell.)"
+（1匹目のメイメイ。邪魔されたせいか、不思議そうに「メイ」と鳴いた）,2,"(The first Mei Mei. Perhaps because it was disturbed, it let out a puzzled ""Mei"".)"
+（2匹目のメイメイ。まん丸の瞳でこちらを見つめ、殻からふわふわの頭を覗かせている）,2,"(The second Mei Mei. It stares at me with round eyes, its fluffy head peeking out of its shell.)"
 （……おかしいな、さっきより体が重くなった気がする）,2,"(...Odd, my body feels heavier than before.)"
-（3匹目のメイメイ。なるほど、ここに隠れていたのか）,2,(The third Meimei. So this is where it was hiding.)
+（3匹目のメイメイ。なるほど、ここに隠れていたのか）,2,(The third Mei Mei. So this is where it was hiding.)
 （……ま、待て、頭がくらくらする……これって、なにかの病気なのか？）|（……ま、待って、頭がくらくらする……これって、なにかの病気なのかな？）,2,"(...W-Wait, I feel dizzy... Is this some kind of illness?)|(...W-Wait, I feel dizzy... Is this some kind of illness?)"
-（4匹目のメイメイ……）,2,(The fourth Meimei...)
-強烈な眠気が押し寄せ、メイメイが何匹いたのかもう考えることはできなかった。,2,"An overwhelming drowsiness washed over me, and I could no longer think about how many Meimei there had been."
-それで、何匹のメイメイを数えられたの？,2,"So, how many Meimei did you manage to count?"
+（4匹目のメイメイ……）,2,(The fourth Mei Mei...)
+強烈な眠気が押し寄せ、メイメイが何匹いたのかもう考えることはできなかった。,2,"An overwhelming drowsiness washed over me, and I could no longer think about how many Mei Mei there had been."
+それで、何匹のメイメイを数えられたの？,2,"So, how many Mei Mei did you manage to count?"
 4匹……,2,Four...
 "わぁ！ぼくより1匹多い！ぼくはいつも3匹目まで数えると眠たくなっちゃうんだ。
 やっぱりメイメイを数えるのって難しいね。",2,"Wow! That's one more than me! I always get sleepy by the third one.
-Counting Meimei really is hard, isn't it."
-メイメイハウスのまえには、いったい何匹のメイメイが隠れているんだろうねぇ……,2,I wonder just how many Meimei are hiding in front of Meimei House...
+Counting Mei Mei really is hard, isn't it."
+メイメイハウスのまえには、いったい何匹のメイメイが隠れているんだろうねぇ……,2,I wonder just how many Mei Mei are hiding in front of Mei Mei House...
 ……最近、どうにも違和感がするんだ……まあ、気のせいかもしれないが。,2,"...Lately, something just feels off... Well, it might just be my imagination."
 違和感？巡回のときに異常を見つけたの？,2,Off? Did you find something unusual on your patrol?
 ああ、妙な気配を感じるんだが、周りを見てもなにも見当たらないんだ……,2,"Yeah, I sense a strange presence, but when I look around, I can't find anything..."
@@ -17229,7 +17229,7 @@ Now then, I'll return to my patrol."
 も、もう……ダメだ……,2,I-I'm... done for...
 ……どうした？もしかして病気かなにか？,2,...What's wrong? Are you sick or something?
 ち、違う……ただ……腹が減りすぎて……,2,N-no... I'm just... so hungry...
-ここに……シンゲツイモがあるんだが……,2,I've got... a Shingetsu Potato here...
+ここに……シンゲツイモがあるんだが……,2,I've got... a New Moon Potato here...
 頼む……料理してくれないか……,2,Please... cook it for me...
 "ふぅ……うまい！やっと生き返った……
 これでまた釣りに精が出せるぞ！",2,"Phew... Delicious! I'm finally alive again...
@@ -17432,7 +17432,7 @@ Please accept it."
 {playerName}、手を貸してくれるか？報酬はちゃんと払う！,2,"{playerName}, can you lend me a hand? I'll pay you properly!"
 報酬さえ十分にもらえたら！,2,As long as the pay's good enough!
 ひと助け大好きだからいいよ！,2,"I love helping people, so sure!"
-ふう……これでやっと数が揃った。メイメイハウスに届けられるな。,2,Phew... Now I finally have the full amount. I can deliver them to Meimei House.
+ふう……これでやっと数が揃った。メイメイハウスに届けられるな。,2,Phew... Now I finally have the full amount. I can deliver them to Mei Mei House.
 よかった、間に合ったね！,2,"Great, we made it in time!"
 本当に助かった！君がいなければ大事になるところだった。,2,"You really saved us! If you hadn't been there, it would've been a disaster."
 ごめん……全部僕のせいだ、時間を見間違えるなんて……,2,"Sorry... it's all my fault. I misread the time, of all things..."
@@ -25654,7 +25654,7 @@ O slumbering power, awaken now!"
 あたしのアートは！ガラスケースで展示するもよし、戦場で大活躍させるもよし。ぜ～ったいにキミを失望させないよ♪
 
 あ～そうそう！これも伝えておかなきゃね……
-あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――",1,"The weapon artist whose name resounds throughout the Roginia Federation.
+あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――",1,"The weapon artist whose name resounds throughout the Rogenia Union.
 ""Ruby of the Crimson Flame and Thunder"" makes her entrance!
 My art! Whether displayed in a glass case or put to great use on the battlefield, I will never, ever let you down♪
 
@@ -42622,8 +42622,8 @@ Complete ""Tourney Quests"" during the event to earn items and ""Gleam Shards"".
 Make good use of the ""Funds"" on hand while keeping future ""Debt"" in mind,
 to strengthen Chiyo further, earn more Expedition Points, and win a bigger prize!</size>
 
-<size=26>◆Meimei House◆</size>
-<size=24>Each day, Chiyo can purchase one ""Sweets"" and one ""Cooking"" dish at ""Meimei House.""
+<size=26>◆Mei Mei House◆</size>
+<size=24>Each day, Chiyo can purchase one ""Sweets"" and one ""Cooking"" dish at ""Mei Mei House.""
 They're delicious, but be careful not to overeat~
 
 ""Sweets"" and ""Cooking"" restore Chiyo's Focus,
@@ -45017,8 +45017,8 @@ Which of the standard fishing methods can also be used at sea?
 ……",1,"...
 No. Name Date Purpose Remarks
 243 Qin Shi 3/6 Sightseeing
-244 Rarin, Barrett 3/6 Sightseeing
-245 Mashima 3/6 Sightseeing
+244 Larin, Barrett 3/6 Sightseeing
+245 Massima 3/6 Sightseeing
 246 Joy 3/7 Sightseeing, offered flowers...
 325 Ivano 5/16 Routine Patrol, Patrol Squad
 326 Rachel 5/17 Sightseeing
@@ -54563,9 +54563,9 @@ Before they knew it, they had formed a ""Star Link."""
 アビィの行方を追うため、一行は謎に包まれた竜王時代の遺跡に足を踏み入れることになるが……",1,"Symphoria tries to lead the Starborn out of the danger-filled forest.
 But they couldn't meet up with their companion Abby, who should have come to the rendezvous point.
 To track down Abby, the party ends up setting foot in mystery-shrouded ruins from the age of the Dragon King..."
-ロジニア連邦製の懐中時計。内部には環境を汚染する魔導技術が使われている。,1,A pocket watch made in the Roginia Federation. Its interior uses magitech that pollutes the environment.
+ロジニア連邦製の懐中時計。内部には環境を汚染する魔導技術が使われている。,1,A pocket watch made in the Rogenia Union. Its interior uses magitech that pollutes the environment.
 "ロジニア連邦の飛空船の残骸を見て、ルミィは凶獣の襲撃で墜落したのだろうと推測する。
-幸い、魔導コアは現場に残されておらず、森への汚染もなかった。",1,"Seeing the wreckage of a Roginia Federation airship, Lumi guesses it was brought down by a Fiendbeast attack.
+幸い、魔導コアは現場に残されておらず、森への汚染もなかった。",1,"Seeing the wreckage of a Rogenia Union airship, Lumi guesses it was brought down by a Fiendbeast attack.
 Fortunately, no Magitech Core was left at the scene, and the forest was not polluted."
 "驚異的な生命力を持つノワルタケを見つけ、シンフォーリアがその特性を説明した。
 だが、食べられるかどうかは……だれにもわからないらしい。",1,"Symphoria found a Nowaltake with astonishing vitality and explained its Trait.
@@ -54922,9 +54922,9 @@ Someone's voice was desperately calling out to a great wolf that would not answe
 だが、そのまえに、谷の結界を修復し、タナの火祭りを準備しなければならない。",1,"Cared for by the Starborn, Luruka returned to reality. The two turned their eyes back to the village gathering.
 The villagers were fired up, vowing to drive away the Fiendbeast just as they had a hundred cycles ago.
 But before that, the valley's barrier had to be repaired and preparations made for the fire festival of Tana."
-ジュリリという名の仕立て屋が、火祭りのためのお面と衣装の製作を任されていた。しかし彼女は、材料であるフェザーリーフの在庫不足に悩んでおり、それを知った星臨者は採集を手伝うことにした。,1,"A tailor named Julili had been entrusted with making the masks and costumes for the Fire Festival. However, she was troubled by a shortage of Featherleaf, the material she needed, so the Starborn decided to help her gather it."
+ジュリリという名の仕立て屋が、火祭りのためのお面と衣装の製作を任されていた。しかし彼女は、材料であるフェザーリーフの在庫不足に悩んでおり、それを知った星臨者は採集を手伝うことにした。,1,"A tailor named Juriri had been entrusted with making the masks and costumes for the Fire Festival. However, she was troubled by a shortage of Featherleaf, the material she needed, so the Starborn decided to help her gather it."
 モフンガの救出に成功した星臨者とルミィは、無事にモフンガを家へ送り届けることにした……,1,"Having successfully rescued Mohunga, the Starborn and Lumi decided to safely escort Mohunga home..."
-村の入り口で、偶然にもモフンガのことを心配するジュリリに出会った。だが、油断した隙にモフンガはまたどこかへ逃げ出してしまう……,1,"At the village entrance, they happened to meet Julili, who was worried about Mohunga. But in a moment of carelessness, Mohunga ran off somewhere again..."
+村の入り口で、偶然にもモフンガのことを心配するジュリリに出会った。だが、油断した隙にモフンガはまたどこかへ逃げ出してしまう……,1,"At the village entrance, they happened to meet Juriri, who was worried about Mohunga. But in a moment of carelessness, Mohunga ran off somewhere again..."
 "モフンガに導かれ、星臨者とルミィは火祭りの踊りを練習するルルカの姿を見つけた。そこでふたりは、モフンガの想いを知ることになる。
 星臨者とルミィはルルカの邪魔をしないよう、静かにその場をあとにした。",1,"Guided by Mohunga, the Starborn and Lumi found Luruka practicing the Fire Festival dance. There, the two learned of Mohunga's feelings.
 The Starborn and Lumi quietly left the scene so as not to disturb Luruka."
@@ -55147,7 +55147,7 @@ Amid the blast and roar, the damaged pedestal was, astonishingly, fully repaired
 突然扉が閉まり、周囲には開閉装置もない。テララは遠くの像を見つめ、新たな手がかりを探しはじめた。,1,"Suddenly the door closed, and there was no opening mechanism nearby. Terara gazed at the distant statue and began searching for a new clue."
 ふたりが右の部屋へ入ると、扉が閉まった。テララは、反対側とはまったく違い、石の輪が宙に浮いていることに気づく。ミィティは制御台を操作してみることにした。,1,"When the two entered the right-hand room, the door shut behind them. Terara noticed that, unlike the other side, a ring of stones was floating in midair. Mitty decided to try the control panel."
 はじめて谷を離れたテララには、目にするものすべてがとても新鮮だった。空を飛ぶ飛空船について、ルミィがテララに一通り解説した。,1,"For Terara, leaving the valley for the first time, everything she saw was utterly fresh. Lumi gave Terara a full explanation of the airships that fly through the sky."
-アイオリアンの話題になると、ルミィは思わずその伝説について語りはじめた。それはずっとずっと昔、まだフリスが築かれるまえの物語……,1,"When the topic turned to the Aeolians, Lumi couldn't help but start telling the legend. It was a story from a long, long time ago, before Fleece was even built..."
+アイオリアンの話題になると、ルミィは思わずその伝説について語りはじめた。それはずっとずっと昔、まだフリスが築かれるまえの物語……,1,"When the topic turned to the Aiolians, Lumi couldn't help but start telling the legend. It was a story from a long, long time ago, before Fleece was even built..."
 ルミィの話が終わるのを待ちきれず、アビィは一足先にフリスへと飛んでいった。一行もすぐに後を追うことにした。,1,"Unable to wait for Lumi to finish talking, Abby flew off to Fleece ahead of the others. The party decided to follow right after."
 フリスへ向かう道中、トランゴの群れが慌てて逃げてきて、うっかりテララの荷物を持ち去ってしまった。しかし、トランゴが逃げてきた方向からだれかが助けを求める声が聞こえたため、テララは荷物探しをあと回しにして、ひとまず救助に向かうのだった。,1,"On the road to Fleece, a herd of Trango came fleeing in a panic and accidentally made off with Terara's luggage. But since someone's cry for help could be heard from the direction the Trango had fled, Terara put off looking for her luggage and headed to the rescue first."
 星臨者たちはリリィとともに赤蠍団を撃退し、無事に行商を救出した。リリィは一行の顔ぶれにとても興味を持っていた。なかでも、ロージア帝国の見習い騎士である彼女が気にかけていたのは、共通語を話せないテララだった。星臨者たちに連れ去られた獣人ではないかと疑ったのだ。幸い、最後には事情を説明でき、誤解を生まずに済んだのだった。,1,"The Starborn and the others teamed up with Lily to repel the Red Scorpion Gang and successfully rescue the merchant. Lily was very curious about the makeup of the party. Above all, the apprentice knight of the Rosia Empire cared about Terara, who could not speak the Common Tongue. She suspected Terara might be a Furrian taken away by the Starborn. Fortunately, in the end, they were able to explain the situation and avoid any misunderstandings."
@@ -55167,7 +55167,7 @@ As the night deepened, Raven led the party to a nearby manor and suggested renti
 リリィはひとり風車塔の下に立ち、遠くを見つめていた。星臨者が話しかけると、ふたりはこの旅について語り合った。みんな、旅の果てになにが待っているのかはわからない。それでも歩みを進めながら、この旅の理由と進むべき道を探していくことにしたのだった。,1,"Lily stood alone beneath the Windmill Tower, gazing into the distance. When the Starborn spoke to her, the two talked about this journey. None of them knew what awaited at the journey's end. Even so, they decided to keep moving forward, searching for the reason for the journey and the path they should take."
 遠くから、ひとりの少女がフリスを見つめていた……,1,"From afar, a young girl watched Fleece..."
 荘園で休息をとった一行は、フリスへ出発する準備を整えた。行商は再び赤蠍団に遭遇することを恐れ、星臨者たちに報酬を支払って正式に護衛を依頼した。依頼を引き受けた一行は連れ立って出発し、昨晩荘園に泊まったときの話で盛り上がった。旅路は明るく和やかな雰囲気に包まれた。,1,"After resting at the manor, the party got ready to set out for Fleece. Fearing another encounter with the Red Scorpion Gang, the merchant paid the Starborn and company a fee and formally hired them as escorts. Having accepted the job, the party set off together, chatting excitedly about their stay at the manor the night before. The journey was filled with a bright, cheerful atmosphere."
-言葉を交わすうちに、星臨者たちがアイオリアンに会いに行くと知った行商は、領主への紹介状を渡してくれた。そのあと、一行は行商とリリィに別れを告げ、モーキュンに導かれて領主邸へと向かった。,1,"As they talked, the merchant learned the Starborn and company were going to meet Aeolian and handed them a letter of introduction to the Lord. The party then bade farewell to the merchant and Lily and, guided by a Mokyun, headed for the Lord's Manor."
+言葉を交わすうちに、星臨者たちがアイオリアンに会いに行くと知った行商は、領主への紹介状を渡してくれた。そのあと、一行は行商とリリィに別れを告げ、モーキュンに導かれて領主邸へと向かった。,1,"As they talked, the merchant learned the Starborn and company were going to meet Aiolian and handed them a letter of introduction to the Lord. The party then bade farewell to the merchant and Lily and, guided by a Mokyun, headed for the Lord's Manor."
 一行が先へ進もうとしたそのとき、不気味な金属の摩擦音が響き、続いて謎の影が姿を現した……,1,"Just as the party was about to move on, an eerie metallic grinding sound rang out, and then a mysterious shadow appeared..."
 突然姿を現したキャスベルに、みんなは襲撃されたと勘違いして驚いた。幸い、すぐさまナナチャが現れて制止し、一礼して星臨者一行を出迎えるのだった。,1,"Everyone was startled by Cathbelle's sudden appearance, mistaking it for an attack. Fortunately, Nanacha appeared at once to stop her, and with a bow welcomed the Starborn and company."
 ナナチャは星臨者一行を出迎えると、訪問の目的をたしかめ、領主邸へと招き入れた。,1,"Having welcomed the Starborn and company, Nanacha confirmed the purpose of their visit and invited them into the Lord's Manor."
@@ -55178,7 +55178,7 @@ Perhaps she and Ur liked the environment of Sprout Valley better than a luxuriou
 ルミィはフリス特産のペペアメを味わい、その独特の甘酸っぱさに惹きつけられた。,1,Lumi tasted Fleece's specialty Pepe Candy and was captivated by its distinctive sweet-and-sour flavor.
 一行は領主『鉄輪夫人』の肖像画を目にし、間近に迫った面会を思って、少なからず緊張を覚えるのだった。,1,"The group caught sight of a portrait of the lord, the ""Iron Wheel Lady,"" and felt no small amount of nervousness at the thought of the meeting soon to come."
 邸宅内でもモーキュンが働いているのを見て、ルミィはフリスの者たちとキボの親密な関係に感心した。,1,"Seeing Mokyun at work even inside the manor, Lumi was impressed by the close relationship between the people of Fleece and Kibo."
-フリス領主のヤルタ・ヘルウェンは一行と面会し、金麦穂カーニバルが終わったらアイオリアンに会わせると約束した。そして、そのときが来るまで、しばらくフリスに滞在することを勧めた。,1,"Yalta Helwen, Lord of Fleece, met with the party and promised to let them meet the Aeolian once the Golden Wheat Carnival was over. She then recommended they stay in Fleece for a while until that time came."
+フリス領主のヤルタ・ヘルウェンは一行と面会し、金麦穂カーニバルが終わったらアイオリアンに会わせると約束した。そして、そのときが来るまで、しばらくフリスに滞在することを勧めた。,1,"Yalta Helwen, Lord of Fleece, met with the party and promised to let them meet the Aiolian once the Golden Wheat Carnival was over. She then recommended they stay in Fleece for a while until that time came."
 領主との面会を終えた一行は、コムギに出会った。コムギは、みんなと一緒に市街を見て回りたいと一行を誘った。,1,"After concluding their meeting with the lord, the party encountered Komugi, who invited them to join her in exploring the town."
 "コムギは一行をカルノン療養院の見学に連れて行った。テララは獣人の看護師アニスと再会し、芽吹の谷での生活について語り合った。
 共通語を学び、フリスに馴染むため、テララはしばらく療養院に残って手伝うことにした。",1,"Komugi took the party on a tour of the Carnon Sanatorium. Terara reunited with Anais, a Furrian nurse, and they talked about life in Sprout Valley.
@@ -55194,19 +55194,19 @@ Once the misunderstanding was cleared up, the party took the hungry Abby to find
 "一行は食品店でアビィの食べものを購入し、商業許可証があればフリスで取引ができると知った。
 そのあと、保安官のシロロが慌てて駆けつけ、坑道で落盤が発生したことを知らせた。一行はみずから救助活動に加わり、コムギと保安官の手配でランプブラックへと向かうのだった。",1,"The group bought food for Abby at a grocery store and learned that with a commercial permit they could trade in Fleece.
 After that, the sheriff Shiroro came rushing over in a panic and informed them that a cave-in had occurred in the mine. The group joined the rescue efforts themselves, and with Komugi and the sheriff making the arrangements, they headed for Lampblack."
-ランプブラックに駆けつけた一行。リリィの記憶では、フリスの採鉱場で崩落が起きるなど、めったにないことだった。今回の地震が非常に激しかったと知り、一行も一刻もはやく採鉱場に入って救助したいと焦っていた。,1,"The party rushed to Lampblack. By Lily's memory, a collapse at a Fleece Mining Site was almost unheard of. Learning that the quake had been exceptionally violent, they grew anxious to get into the Mining Site and start rescuing people as soon as possible."
-採鉱場の入口で、ゾーエという名の鉱員が警備員と言い争っていた。なかに仲間の鉱員が閉じ込められているうえ、採鉱場内のキボが異常に暴れているという情報もあるからだ……,1,"At the entrance of the Mining Site, a miner named Zoey was arguing with the guards. This was because fellow miners were trapped inside, and there was also information that the Kibo within the Mining Site were rampaging abnormally..."
-採鉱場に入って奥まで調べようとしたが、行く手は崩落で塞がれていた……,1,"The group tried to investigate further into the Mining Site, but their path was blocked by a collapse..."
+ランプブラックに駆けつけた一行。リリィの記憶では、フリスの採鉱場で崩落が起きるなど、めったにないことだった。今回の地震が非常に激しかったと知り、一行も一刻もはやく採鉱場に入って救助したいと焦っていた。,1,"The party rushed to Lampblack. By Lily's memory, a collapse at a Fleece Mine was almost unheard of. Learning that the quake had been exceptionally violent, they grew anxious to get into the Mine and start rescuing people as soon as possible."
+採鉱場の入口で、ゾーエという名の鉱員が警備員と言い争っていた。なかに仲間の鉱員が閉じ込められているうえ、採鉱場内のキボが異常に暴れているという情報もあるからだ……,1,"At the entrance of the Mine, a miner named Zoe was arguing with the guards. This was because fellow miners were trapped inside, and there was also information that the Kibo within the Mine were rampaging abnormally..."
+採鉱場に入って奥まで調べようとしたが、行く手は崩落で塞がれていた……,1,"The group tried to investigate further into the Mine, but their path was blocked by a collapse..."
 積み上げられた石がもろくなっている箇所を見つけた一行。どうやってなかへ入ろうかと思案していると、アルマロが現れて、力を貸してくれたのだった。,1,"The party discovered a section where the piled-up stones were unstable. As they pondered how to get inside, Almaro appeared and offered to lend them a hand."
-ついに採鉱場内に入った。壮観な景色が広がるなか、気の立ったサピッツが現れ、ひとりの鉱員を取り囲んでいた。,1,"At last they entered the Mining Site. Amid the spectacular scenery, an agitated Sapitz appeared, surrounding a single miner."
-サピッツを追い払うと、鉱員見習いのオリヴァーが一行に告げた。採鉱場の奥にある足場で、鉱員のクエンティンが暴れるグランザロスを足止めしているのだという。,1,"After driving away the Sapitz, the apprentice miner Oliver informed the party that the miner Quentin was holding off the rampaging Granzalos on a scaffolding deeper in the Mining Site."
-採鉱場にはたくさんの金精鉱があるが、勝手に持ち出すことは許されていないようだ。,1,"The Mining Site holds plenty of spirit ore, but it seems taking any away without permission is forbidden."
-採鉱場の奥へ向かう道中、前方に大きな門が立ち塞がっていた。調べてみると、開けるには鍵を見つける必要があることがわかった。,1,"On their way deeper into the Mining Site, the group found their path blocked by a large gate. After investigating, they realized they needed to find a key to open it."
-採鉱場のそばのキャンプで、ひとりの鉱員が倒れていた。起こしてみると、キボに襲われて気を失っていたとわかった。そこへ、あのキボたちが再び姿を現した。,1,"At a camp near the Mining Site, a miner lay collapsed. When they roused him, they learned he had fainted after being attacked by Kibo. Just then, those Kibo appeared once more."
+ついに採鉱場内に入った。壮観な景色が広がるなか、気の立ったサピッツが現れ、ひとりの鉱員を取り囲んでいた。,1,"At last they entered the Mine. Amid the spectacular scenery, an agitated Sapitz appeared, surrounding a single miner."
+サピッツを追い払うと、鉱員見習いのオリヴァーが一行に告げた。採鉱場の奥にある足場で、鉱員のクエンティンが暴れるグランザロスを足止めしているのだという。,1,"After driving away the Sapitz, the apprentice miner Oliver informed the party that the miner Quentin was holding off the rampaging Granzalos on a scaffolding deeper in the Mine."
+採鉱場にはたくさんの金精鉱があるが、勝手に持ち出すことは許されていないようだ。,1,"The Mine holds plenty of Gold Essence Ore, but it seems taking any away without permission is forbidden."
+採鉱場の奥へ向かう道中、前方に大きな門が立ち塞がっていた。調べてみると、開けるには鍵を見つける必要があることがわかった。,1,"On their way deeper into the Mine, the group found their path blocked by a large gate. After investigating, they realized they needed to find a key to open it."
+採鉱場のそばのキャンプで、ひとりの鉱員が倒れていた。起こしてみると、キボに襲われて気を失っていたとわかった。そこへ、あのキボたちが再び姿を現した。,1,"At a camp near the Mine, a miner lay collapsed. When they roused him, they learned he had fainted after being attacked by Kibo. Just then, those Kibo appeared once more."
 襲いかかってきたキボを撃退すると、鉱員は一行に鍵を渡し、クエンティンを無事に救い出してほしいと願った。,1,"Once the attacking Kibo were driven off, the miner handed the party a key and asked them to rescue Quentin safely."
 グランザロスは異常に暴れており、クエンティンがなだめても効果がなかった。そこへやってきた一行に気づくと、グランザロスは襲いかかってきた。,1,"Granzalos was rampaging abnormally, and Quentin's attempts to calm it had no effect. When it noticed the party arriving, it attacked."
 グランザロスのスタミナを削り切り、ようやくおとなしくさせた。だが、調査に訪れた冒険者がまだふたり見つかっていないことにみんなは気づいた。そこでルミィ、リリィ、星臨者は引き続き下層を捜索することにし、シンフォーリアは負傷したほかの鉱員たちを連れて先に引き上げた。,1,"They whittled down Granzalos's stamina and finally calmed it. However, everyone realized that two adventurers who had come to investigate were still missing. So Lumi, Lily, and the Starborn decided to continue searching the lower levels, while Symphoria took the other injured miners and withdrew first."
-採鉱場の下層にやって来た一行は、不気味な風が吹き抜ける広大な空間を見つけた。,1,"Arriving at the lower level of the Mining Site, the party found a vast space with an eerie wind blowing through it."
+採鉱場の下層にやって来た一行は、不気味な風が吹き抜ける広大な空間を見つけた。,1,"Arriving at the lower level of the Mine, the party found a vast space with an eerie wind blowing through it."
 宝箱の前にやって来たルミィは、それが一度も開けられていないことに気づいた。ところが、開けた瞬間に罠が作動するのだった。,1,"Coming up to a treasure chest, Lumi noticed it had never been opened. But the moment she opened it, a trap went off."
 蘭家の村の入り口には大きな門がある。なかに入るには、その仕掛けを解く方法を見つける必要がありそうだ。,1,"There is a great gate at the entrance to Lan Family Village. To get inside, it seems they'll need to find a way to solve its mechanism."
 蘭家の村には不気味な気配が満ちていた。そのとき、大狼ミネイヴァの声が響き、『輪廻』の力の使い方を告げたのだった。,1,"Lan Family Village was filled with an eerie presence. Just then, the voice of the Great Wolf Mineiva rang out and told them how to use the power of ""Reincarnation""."
@@ -55254,7 +55254,7 @@ In the memories, the Starborn saw how Lan Xiangzi had followed her father into s
 たてがみを集めている最中、ルミィはうっかり熟睡しているライカウモを起こしてしまった……,1,"While collecting manes, Lumi accidentally woke up a deeply sleeping Raikaumo..."
 異常に凶暴化したライカウモを無事に打ち倒した一行は、ロイレーとライカウモの異変がスーニヤに関係しているのではないかと推測するのだった……,1,"Having safely defeated the abnormally ferocious Raikaumo, the group speculated that the anomalies in Royle and Raikaumo might be connected to Sunya..."
 あちこち駆け回った末、一行は集めたさまざまなアイテムでロイレーをなだめることに成功した。落ち着きを取り戻したその姿を見て、モーレンは星臨者の願いをひとつ叶えようと決めた……,1,"After running all over the place, the party succeeded in soothing Royle with the various items they had collected. Seeing it regain its composure, Morwyn decided to grant the Starborn one wish..."
-これまでの働きに感謝し、モーレンとシャルは星臨者とシンフォーリアを夕食に招いた。メイメイハウスの食卓を囲み、一行は久々にくつろいだひとときを満喫するのだった……,1,"Grateful for all their work so far, Morwyn and Shal invited the Starborn and Symphoria to dinner. Around the table at Meimei House, the group enjoyed a long-awaited relaxing moment..."
+これまでの働きに感謝し、モーレンとシャルは星臨者とシンフォーリアを夕食に招いた。メイメイハウスの食卓を囲み、一行は久々にくつろいだひとときを満喫するのだった……,1,"Grateful for all their work so far, Morwyn and Shal invited the Starborn and Symphoria to dinner. Around the table at Mei Mei House, the group enjoyed a long-awaited relaxing moment..."
 突如起きた異変が、一行の会話を遮った。フリスの郊外では、墜落したばかりの飛空船が猛烈な炎を噴き上げていた……,1,"A sudden disturbance interrupted the party's conversation. On the outskirts of Fleece, an airship that had just crashed was belching fierce flames..."
 飛空船の墜落後、一行はいちはやく救助に駆けつけたが、現場でロージア帝国の兵士たちと衝突してしまうのだった……,1,"After the airship crashed, the party was the first to rush to the rescue, only to clash with soldiers of the Rosia Empire at the scene..."
 兵士たちの注意が逸れた隙に、一行はようやく無事に救出作戦へと加わることができた……,1,"With the soldiers' attention diverted, the party was finally able to join the rescue operation without incident..."
@@ -55262,7 +55262,7 @@ In the memories, the Starborn saw how Lan Xiangzi had followed her father into s
 "飛空船の火の手がますます激しさを増すなか、間一髪で駆けつけたアマルテイアが豪雨を降らせて炎を消し止めた。
 一行は墜落した飛空船がバルニ号であることに気づき、レイナを探そうとした。しかし、すぐに帝国軍が駆けつけて調査を阻み、バルニ号はアイオリアンに撃墜されたのだと主張した。
 コムギはひとまず街に戻って状況を報告することにした。ところが、ルビーナがこっそり残骸に近づいていることに気づいた一行は、すぐさまそのあとを追うのだった。",1,"As the airship's flames grew ever fiercer, Amalteia arrived in the nick of time and put out the fire with a downpour.
-The party realized the crashed airship was the Barni and tried to look for Reina. But Imperial troops quickly arrived, blocked the investigation, and claimed the Barni had been shot down by Aeolian.
+The party realized the crashed airship was the Barni and tried to look for Reina. But Imperial troops quickly arrived, blocked the investigation, and claimed the Barni had been shot down by Aiolian.
 Komugi decided to return to town for now and report the situation. However, noticing Ruby sneaking up to the wreckage, the party immediately went after her."
 一行は逃げるルビーナを追って、ゴンドーロへとやって来た……,1,"Chasing the fleeing Ruby, the group arrived at Gondoro..."
 匂いを辿り、一行はルビーナが隠れている小屋を見つけた……,1,"Following the scent, the group found the hut where Ruby was hiding..."
@@ -55275,21 +55275,21 @@ Komugi decided to return to town for now and report the situation. However, noti
 陰謀は未だ暴かれず、さらに大きな波乱と危機が次々と押し寄せるのだった……,1,"The conspiracy remained unrevealed, and even greater turmoil and crises kept coming one after another..."
 一行がハーベストホールへ向かうと、入り口でちょうどなかから出てきたモーレンとシャルに出くわした。シンフォーリアはどうやら、かなり前から彼らと関わりがあったようで……,1,"When the party headed to Harvest Hall, they ran into Morwyn and Shal just coming out of the entrance. It seemed Symphoria had been connected with them for quite some time..."
 行く手に、奇妙な石碑があった。表面には辰王朝の文字が落書きされている。詳しく調べていると檻が落ちてきて、一行は閉じ込められてしまった。,1,"Ahead stood a strange stone tablet with Chen Dynasty script scrawled across its surface. As they examined it closely, a cage dropped down and trapped the party."
-メイメイハウスでシャルと偶然出会い、彼女が朝から店で食事をしていることに気づいた。店主のフェデリカによれば、シャルはアヴァリアンへ帰るまえに、フリスの美食を味わい尽くしたいのだという。ランチ用の食材が尽きると、シャルは恥ずかしそうに店を飛び出し、星臨者はそのあとを追った。,1,"The Starborn ran into Shal by chance at Meimei House and noticed she had been eating at the shop since morning. According to the owner Federica, Shal wanted to savor all of Fleece's delicacies before returning to Averian. When the ingredients for lunch ran out, Shal shyly dashed out of the shop, and the Starborn followed after her."
+メイメイハウスでシャルと偶然出会い、彼女が朝から店で食事をしていることに気づいた。店主のフェデリカによれば、シャルはアヴァリアンへ帰るまえに、フリスの美食を味わい尽くしたいのだという。ランチ用の食材が尽きると、シャルは恥ずかしそうに店を飛び出し、星臨者はそのあとを追った。,1,"The Starborn ran into Shal by chance at Mei Mei House and noticed she had been eating at the shop since morning. According to the owner Federica, Shal wanted to savor all of Fleece's delicacies before returning to Averian. When the ingredients for lunch ran out, Shal shyly dashed out of the shop, and the Starborn followed after her."
 シャルは、騎士団に戻ってからはだれかの手助けをしているうちに、食堂の食事を食べ損ねることがよくあると打ち明けた。そこで星臨者は、いっそ彼女に料理を教えようと提案した。一度も料理をしたことのないシャルは、調理器具を壊さないかと心配したが、最後には勇気を出して挑戦してみることにした。,1,"Shal confided that after returning to the knight order, she often ends up missing meals in the dining hall while helping others. So the Starborn suggested teaching her how to cook. Shal, who had never cooked before, worried she might break the cookware, but in the end she mustered the courage to give it a try."
 『農園』に戻り、もっとも簡単な潤いトマトのオムレツから教えることにした。リリカも手伝いに駆けつけ、とびきり新鮮な食材の用意を引き受けてくれた。こうして3人は、一品目の潤いトマトのオムレツから料理の特訓をはじめたのだった。,1,"Back at the 【Farm】, they decided to start with the simplest dish: a juicy tomato omelet. Lilica also came to help and took charge of preparing the freshest ingredients. And so the three of them began their cooking training with the first dish, the juicy tomato omelet."
 星臨者の腕前を、シャルは絶賛した。リリカがつきっきりで指導するなか、シャルはあたふたしながらも炒め、材料を加え、味付けをして、ついにはじめての潤いトマトのオムレツを完成させた。,1,"Shal praised the Starborn's skill highly. With Lilica guiding her closely, Shal, though flustered, stir-fried, added ingredients, and seasoned, and at last completed her first juicy tomato omelet."
 シャルは出来上がった潤いトマトのオムレツを星臨者に差し出し、味見してもらった。一口食べてみると、味付けは薄く、火の通りもすこし甘かったが、手順に間違いはなかった。星臨者は、適切なレシピに沿って真面目に練習すれば、きっと自分でも料理を作れるようになるはずだとシャルを励ますのだった。,1,"Shal handed the finished Juicy Tomato Omelet to the Starborn for a taste. The seasoning was bland and it was a little undercooked, but she hadn't made a single mistake in the steps. The Starborn encouraged Shal, saying that if she practiced earnestly with a proper recipe, she would surely be able to cook on her own."
 星臨者はシャルの飲み込みのはやさを褒め、そろそろ本格的にフリスの料理の道を学ぶときだと感じていた。リリカはすでにノートを用意し、シャルもしっかりついていこうと決心していた。あとは、星臨者のつぎの計画を待つばかりだった。,1,"The Starborn praised Shal's speed at picking things up and felt it was time to seriously learn the ways of Fleece cuisine. Lilica had already prepared a notebook, and Shal was determined to keep up. All that remained was to wait for the Starborn's next plan."
-ふたりは街で合流し、今日の予定を立てた。まずはメイメイハウスで名物料理を教わり、つぎにシャインキャンディショップでペペアメの秘伝のレシピを尋ね、最後に農場で郷土料理の作り方を聞くことにした。,1,"The two met up in town and planned out the day. First they would learn a signature dish at Meimei House, next ask about the secret Pepe Candy recipe at the Shine Candy Shop, and finally hear how to make a local dish at the farm."
+ふたりは街で合流し、今日の予定を立てた。まずはメイメイハウスで名物料理を教わり、つぎにシャインキャンディショップでペペアメの秘伝のレシピを尋ね、最後に農場で郷土料理の作り方を聞くことにした。,1,"The two met up in town and planned out the day. First they would learn a signature dish at Mei Mei House, next ask about the secret Pepe Candy recipe at the Shine Candy Shop, and finally hear how to make a local dish at the farm."
 リリカの手紙ですでにふたりの用件を知っていたフェデリカは、快く引き受けた。シャルがよく食べる濃厚トマトパスタから教えることにし、注釈がびっしり書き込まれた詳しいレシピを取り出す。そして、食べてくれる客に喜んでもらうためなら、これくらいの手間をかけるのは当然だとシャルに伝えた。,1,"Federica, who already knew their business from Lilica's letter, gladly agreed. She decided to start with the rich tomato pasta that Shal often eats, and brought out a detailed recipe filled with annotations. She then told Shal that if it meant pleasing the customers who eat her food, putting in this much effort was only natural."
 シャインおじいさんはシャルに伝えた。ペペアメに秘訣などなく、しょせんはペペと砂糖のふたつの味にすぎない。本当の秘訣とは、あらゆるおいしいものを味わい尽くすことだ、と。そして店の試食セットを全種類まとめて贈ると、すべてのペペアメを食べ尽くしてこそ、ペペアメのおいしさを定義できるのだと語った。,1,"Grandpa Shine told Shal that Pepe Candy has no secret at all—it is ultimately just two flavors, Pepe and sugar. The real secret, he said, is to savor every delicious thing there is. Then he gave her the shop's entire tasting set, saying that only by eating every kind of Pepe Candy could one define what makes Pepe Candy delicious."
-農場に着いたふたりは、小さな女の子マッシマに出会った。マウロおじいさんの作るペペ麺が一番おいしいと彼女は言う。あいにくおじいさんは留守だが、レシピノートを残していったという。そう言うと、彼女はノートを取りに行った。,1,"Arriving at the farm, the two met a little girl named Mashima. She said the pepe noodles made by Grandpa Mauro were the most delicious. Unfortunately, he was away, but she said he had left his recipe notebook behind. With that, she went to retrieve the notebook."
-マッシマはマウロおじいさんのレシピノートを持ってきてシャルに渡し、ある約束を果たしてほしいと頼んだ。彼女はシャルの耳元でこっそりお願いをささやき、シャルならきっとできると信じていた。シャルはその約束を引き受けるのだった。,1,"Mashima brought Grandpa Mauro's recipe notebook and handed it to Shal, asking her to fulfill a certain promise. She whispered the request secretly into Shal's ear, believing that Shal could surely do it. And so Shal took on that promise."
+農場に着いたふたりは、小さな女の子マッシマに出会った。マウロおじいさんの作るペペ麺が一番おいしいと彼女は言う。あいにくおじいさんは留守だが、レシピノートを残していったという。そう言うと、彼女はノートを取りに行った。,1,"Arriving at the farm, the two met a little girl named Massima. She said the pepe noodles made by Grandpa Mauro were the most delicious. Unfortunately, he was away, but she said he had left his recipe notebook behind. With that, she went to retrieve the notebook."
+マッシマはマウロおじいさんのレシピノートを持ってきてシャルに渡し、ある約束を果たしてほしいと頼んだ。彼女はシャルの耳元でこっそりお願いをささやき、シャルならきっとできると信じていた。シャルはその約束を引き受けるのだった。,1,"Massima brought Grandpa Mauro's recipe notebook and handed it to Shal, asking her to fulfill a certain promise. She whispered the request secretly into Shal's ear, believing that Shal could surely do it. And so Shal took on that promise."
 シャルは新しい料理を完成させたものの、なかなか口をつけられずにいた。勇気を出して一口味見すると、やはりなにかがおかしいと言った。,1,"Though Shal completed a new dish, she could not bring herself to taste it for a while. When she mustered the courage to take a bite, she said that something was indeed off."
 店主たちがまだなにか秘訣を隠しているのかもしれないと考えたふたりは、あらためて時間を作り、それぞれの店へ教えを請いに行くことにした。,1,"Thinking that the shopkeepers might still be hiding some secret, the two decided to make time again and go ask each shop for guidance."
 シャルには、自分の作ったもののどこがいけなかったのかわからなかった。星臨者が、あれこれ悩むより直接戻って聞いたほうがいいと勧めると、ふたりはすぐに出発するのだった。,1,"Shal couldn't tell what was wrong with what she had made. When the Starborn suggested it would be better to go back and ask directly than to agonize over it, the two set off right away."
-ふたりがメイメイハウスに戻ると、ちょうど美食評論家のレックスが脅しをかけているところに出くわした。金を払って帝国最大の美食月刊誌に掲載されるか、さもなくば彼に酷評を書かれるかだ。フェデリカはきっぱりと拒絶し、シャルもその卑劣な行いを真っ向から非難した。,1,"When the two returned to Meimei House, they happened to run into the food critic Rex, who was in the middle of making a threat. It was a simple ultimatum: pay to be featured in the Empire's biggest culinary monthly, or suffer a scathing review from him. Federica flatly refused, and Shal also roundly condemned his despicable behavior."
+ふたりがメイメイハウスに戻ると、ちょうど美食評論家のレックスが脅しをかけているところに出くわした。金を払って帝国最大の美食月刊誌に掲載されるか、さもなくば彼に酷評を書かれるかだ。フェデリカはきっぱりと拒絶し、シャルもその卑劣な行いを真っ向から非難した。,1,"When the two returned to Mei Mei House, they happened to run into the food critic Rex, who was in the middle of making a threat. It was a simple ultimatum: pay to be featured in the Empire's biggest culinary monthly, or suffer a scathing review from him. Federica flatly refused, and Shal also roundly condemned his despicable behavior."
 ふたりはレックスに追いつき、美食評論など名ばかりで、ただの恐喝にすぎないことを面と向かって突きつけた。だがレックスは意に介す様子もなく、捨て台詞を吐いて立ち去ってしまった。どうにもこの一件には裏がありそうだ。そこでシャルと相談し、ほかにも恐喝被害に遭った者がいないか聞いて回ることにした。,1,"The two caught up with Rex and confronted him to his face, saying that his food criticism was criticism in name only and nothing but extortion. But Rex seemed unfazed, spat out a parting shot, and walked off. There seemed to be more to this affair. So they talked it over with Shal and decided to ask around whether anyone else had been a victim of extortion."
 シャインおじいさんもやはりレックスに恐喝されていた。しかも、材料が粗悪で不衛生だというデマを流すとまで脅されていたという。シャインの怒りは収まらず、シャルも憤慨した。ふたりはどうにかしてレックスに立ち向かおうと決意するのだった。,1,"Grandpa Shine had been extorted by Rex too. He had even been threatened with a rumor that his ingredients were shoddy and unsanitary. Shine's anger would not subside, and Shal was indignant as well. The two resolved to stand up to Rex somehow."
 "ふたりは、レックスが原稿を送るまえに彼を止めることにした。取引相手がロージア帝国の出版社だと聞き出すと、シャルとともにゴヤード商会へ向かい、その行方を追った。
@@ -55297,8 +55297,8 @@ Komugi decided to return to town for now and report the situation. However, noti
 The Starborn blocked Rex's path in Harvest Valley. Realizing his scheme had been exposed, Rex summoned the Red Scorpion Gang members he had hired and declared he would teach the two a painful lesson."
 赤蠍団を撃破すると、レックスは今度は手下ですら手に負えない大型キボを放った。シャルは危険を顧みず星臨者のまえに立ちはだかり、最後には全員に伏せるよう一喝し、おとなしく捕まるよう命じたのだった。,1,"After defeating the Red Scorpion Gang, Rex this time unleashed a Large Kibo that even his henchmen couldn't handle. Shal stood before the Starborn regardless of the danger, and in the end shouted for everyone to get down and ordered them to surrender quietly."
 領主邸で、ナナチャはふたりがフリスの商業環境を守ってくれたことに感謝し、領主にも注意を促すと述べた。そして、必要なことがあれば遠慮なく言ってほしいと約束した。そこで星臨者は、その言葉に甘えて不躾なお願いを申し出るのだった。,1,"At the Lord's Manor, Nanacha thanked the two for protecting Fleece's business environment and said she would alert the lord as well. She then promised that they should feel free to ask if there was anything they needed. So the Starborn took her up on it and made a rather forward request."
-シャルの料理の腕前を試すときがついにやってきた。メイメイハウスの入り口で、シャルはとてもためらっているようだった……,1,"The time had finally come to test Shal's cooking skills. At the entrance of Meimei House, Shal seemed very hesitant..."
-メイメイハウスがシャルのために貸し切られ、「シャルお嬢様の手料理をみんなに味わってもらう」という約束を果たすべく、一行は料理の手伝いに集まった。みんなのアドバイスを受けながら、シャルは次々と料理を出し、称賛を浴びた。みんなが去ったあと、星臨者はその味からシャルの料理の腕の上達を感じ取った。この食事が格別においしいのは、食べてくれる者を喜ばせたいという思いが込められているからだと、彼女に伝えるのだった。,1,"Meimei House was reserved exclusively for Shal, and to fulfill the promise of ""letting everyone taste Miss Shal's home cooking,"" the group gathered to help with the cooking. Taking everyone's advice, Shal served dish after dish and received praise. After everyone had left, the Starborn sensed from the taste that Shal's cooking skills had improved. They told her that the meal was especially delicious because it was made with the desire to make those who ate it happy."
+シャルの料理の腕前を試すときがついにやってきた。メイメイハウスの入り口で、シャルはとてもためらっているようだった……,1,"The time had finally come to test Shal's cooking skills. At the entrance of Mei Mei House, Shal seemed very hesitant..."
+メイメイハウスがシャルのために貸し切られ、「シャルお嬢様の手料理をみんなに味わってもらう」という約束を果たすべく、一行は料理の手伝いに集まった。みんなのアドバイスを受けながら、シャルは次々と料理を出し、称賛を浴びた。みんなが去ったあと、星臨者はその味からシャルの料理の腕の上達を感じ取った。この食事が格別においしいのは、食べてくれる者を喜ばせたいという思いが込められているからだと、彼女に伝えるのだった。,1,"Mei Mei House was reserved exclusively for Shal, and to fulfill the promise of ""letting everyone taste Miss Shal's home cooking,"" the group gathered to help with the cooking. Taking everyone's advice, Shal served dish after dish and received praise. After everyone had left, the Starborn sensed from the taste that Shal's cooking skills had improved. They told her that the meal was especially delicious because it was made with the desire to make those who ate it happy."
 星臨者はエヴァーガーデンへ向かい、療養中のアビィを見舞った。メーツァは、アズドラーンの血脈のおかげでアビィの回復は早いものの、寂しがっているのでだれかがそばにいる必要があると説明した。そして星臨者に、アビィと一緒に3つのリハビリ訓練――たくさん運動し、よく食べよく飲み、ぐっすり眠ること――をやり遂げてほしいと頼むのだった。,1,"The Starborn went to the Garden of Evergreen to visit Abby, who was recuperating. Metsa explained that thanks to Azudran's bloodline Abby was recovering quickly, but she was lonely and needed someone by her side. She then asked the Starborn to complete three rehabilitation exercises together with Abby—exercise a lot, eat and drink well, and sleep soundly."
 星臨者が見つけたとき、アビィはキラキラのキボを追いかけていた。たくさん運動してはやく回復できるよう、星臨者はまず彼女とかくれんぼをして遊ぶことにした。,1,"When the Starborn found her, Abby was chasing a sparkly Kibo. So that she could get plenty of exercise and recover quickly, the Starborn decided to start by playing hide-and-seek with her."
 アビィは星臨者をかくれんぼにぴったりな林へ連れていき、自分はかくれんぼが得意だと自信満々に言った。そして数を数えはじめ、隠れた星臨者を捕まえようと待ち構えた。,1,"Abby led the Starborn to a grove perfect for hide-and-seek and said with full confidence that she was good at it. Then she began counting and waited, ready to catch the hidden Starborn."
@@ -57074,7 +57074,7 @@ The dangers outside town are nothing to me."
 "いいんですか？本当にありがとうございます！
 見つけたら、誕生日会をメイメイハウスで開くから、
 今夜忘れずに来て、と伝えてください！",1,"Really? Thank you so much!
-Once you find him, please tell him the birthday party is being held at Meimei House and that he shouldn't forget to come tonight!
+Once you find him, please tell him the birthday party is being held at Mei Mei House and that he shouldn't forget to come tonight!
 "
 （エンリコはこの近くを巡回しているはず……）,1,(Enrico should be patrolling somewhere around here...)
 使い走りをさせたいだけじゃ……,1,Am I just being used as an errand runner...?
@@ -57494,7 +57494,7 @@ I've warned him again and again, but he never listens..."
 本当は自分で行かなくちゃいけないんだけど、足腰が悪くてね。",1,"Say, young one, would you go to the forest for me? If you find him, I'd like you to bring him home...
 I really ought to go myself, but my legs are bad."
 "（ここが、ラリンおばあちゃんが言っていた森かな。
-それじゃ、もうすこし先へ進んでみよう）",1,"(Is this the forest Grandma Rarin mentioned?
+それじゃ、もうすこし先へ進んでみよう）",1,"(Is this the forest Grandma Larin mentioned?
 All right, let's go a little farther in.)"
 "（この足跡の大きさ……子どものものだ。
 どうやら、進んできた方向は間違ってなさそう）|（この足跡の大きさ……子どものものね。
@@ -57515,7 +57515,7 @@ Please! Could you go pick some for me!?"
 "いまから密猟者を保安官に引き渡すんだったら、
 僕も一緒に連れて行ってくれない？",1,"If you're going to hand the poacher over to the sheriff now, could you take me with you?
 "
-それは構わないけど、ラリンおばあちゃんが……,1,"I don't mind that, but Grandma Rarin..."
+それは構わないけど、ラリンおばあちゃんが……,1,"I don't mind that, but Grandma Larin..."
 "大丈夫、おばあちゃんはもう許してくれたよ！
 僕は、自分の目でどうしても見たいんだ……密猟者が法で裁かれるのを。",1,"It's okay, Grandma has already forgiven me!
 I really want to see it with my own eyes... the poacher being judged by the law."
@@ -58151,7 +58151,7 @@ Manager, do you know what color Downybrinny's fur is?"
 "ただ、まえにフェデリカが言っていたな。
 どこかで寝息を立てるぬいぐるみを見たことがあるとか。",1,"But Federica mentioned it before.
 She said she saw a stuffed toy breathing in its sleep somewhere."
-もし興味があるのなら、メイメイハウスに行って彼女に聞くといい。,1,"If you're interested, you should go to Meimei House and ask her."
+もし興味があるのなら、メイメイハウスに行って彼女に聞くといい。,1,"If you're interested, you should go to Mei Mei House and ask her."
 ふぅ……やっと追いついた。そうとうはやく飛べるんだね。,1,Phew... I finally caught up. You can really fly fast.
 でも……見失ってしまった。|でも……見失っちゃった。,1,But... I lost sight of it.|But... I lost track of it.
 （あれ、毛が落ちてる……まだ近くにいるのかな？もしかして、後ろに……？）,1,"(Huh, there's fur on the ground... Is it still nearby? Could it be... behind me...?)"
@@ -58594,7 +58594,7 @@ Like a new bud that fell from the branch before it could open..."
 But I think it would be better to gather the herbs first."
 ええ、手伝ってもらえたらうれしいわ。,1,"Yes, I'd be glad for your help."
 "この子に必要な薬草はアエルータとネコヒゲ草よ。
-探してきてもらえるかしら？どちらも谷で見つかるはずよ。",1,"The herbs this little one needs are Aeruta and Catwhisker Grass.
+探してきてもらえるかしら？どちらも谷で見つかるはずよ。",1,"The herbs this little one needs are Aeruta and Whisker Grass.
 Could you go find them for me? Both should be found in the valley."
 私はここで、この子の手当てをしながら、待っているわ。,1,"I'll wait here, tending to this little one."
 あら……もうこんな時間なのね。,1,Oh... is it already this late?
@@ -59246,15 +59246,15 @@ still flows in that girl's blood..."
 I might be the one relying on her instead."
 わしか？もちろん蔵書の整理だ。,1,"Me? Organizing the book collection, of course."
 買い手がいない本だって、放っておかれるべきではないからな。,1,Even books with no buyers shouldn't be left neglected.
-メイメイハウスへようこそ～ご予約は？,1,Welcome to Meimei House~ Do you have a reservation?
+メイメイハウスへようこそ～ご予約は？,1,Welcome to Mei Mei House~ Do you have a reservation?
 予約が必要なの？,1,Do I need a reservation?
 友だちを待ってて。,1,I'm waiting for a friend.
 普通の食事ならもちろん必要ないけど……,1,"For a regular meal, of course you don't, but..."
 "うちのかわいいメイメイと触れ合いたいなら、
-事前に整理券を取る必要があるの。",1,"If you want to interact with our cute Meimei,
+事前に整理券を取る必要があるの。",1,"If you want to interact with our cute Mei Mei,
 you need to get a numbered ticket in advance."
 "だって、メイメイの不思議な魔法は、
-想いがはっきりしてるお客さまにしか効かないから！",1,"After all, Meimei's mysterious magic only works
+想いがはっきりしてるお客さまにしか効かないから！",1,"After all, Mei Mei's mysterious magic only works
 on customers whose intentions are crystal clear!"
 なるほど、それならおしゃべりにぴったりの席を用意するね。,1,"I see, then I'll get you a seat that's perfect for chatting."
 楽しいお話とおいしい食事を楽しんでね。,1,Enjoy your pleasant conversation and delicious meal.
@@ -59482,7 +59482,7 @@ Or perhaps you'd like to sell some treasures you found on your adventure?"
 "ああ、それは山ほどありますよ。
 大きいものならロジニア連邦の燃機から、
 小さいものなら祈雲の装飾品まで、なんでも用意できます。",1,"Oh, we have plenty of those.
-From large ones like the Roginia Federation's combustion engines
+From large ones like the Rogenia Union's combustion engines
 to small ones like Qiyun ornaments, we can provide anything."
 "ただ、価格の面では……
 市場の相場よりすこし高くなりますが、ご理解いただけますよね？",1,"As for the prices, though...
@@ -59716,7 +59716,7 @@ What could His Holiness the Pope be thinking..."
 But whenever I recall the battle those adventurers fought that day, my heart swells with emotion."
 昔からある景色でも、あの戦いで、新たな意味が加わったんだな。,1,Even a view that's been here forever gained new meaning after that battle.
 "ロジニア連邦には、ボタンをひとつ押すだけで
-絵を描く機械があるらしい。あれで、この大嵐の景色を残せたらいいな。",1,"They say the Roginia Federation has a machine that can draw a picture
+絵を描く機械があるらしい。あれで、この大嵐の景色を残せたらいいな。",1,"They say the Rogenia Union has a machine that can draw a picture
 with the push of a single button. I wish I could use it to capture this great storm's scenery."
 "風車塔と呼ばれる巨大な建物。
 その大きな羽根は、そよ風を受けて絶え間なく回り続けている。",1,"A huge structure known as a Windmill Tower.
@@ -59815,9 +59815,9 @@ It's a very important place for everyone in Fleece!"
 いい考えに思えたが、遺跡の保護を考えてその案は取り下げた。,1,"It seemed like a good idea, but I withdrew the proposal out of concern for preserving the ruins."
 直接、突っ込むのは無理なのだ。入口にはハイエルフの封印があるし。,1,We can't just charge straight in. There's a High Elf seal on the entrance.
 でも、このルミィさまがいるんだから、そんな面倒なことをする必要はない！,1,"But since the great Lumi-sama is here, there's no need to do anything so troublesome!"
-アイオリアン！嵐を止めるのだ！ルミィさまが遊びにきたぞ！,1,Aeolian! Stop the storm! Lady Lumi has come to play!
+アイオリアン！嵐を止めるのだ！ルミィさまが遊びにきたぞ！,1,Aiolian! Stop the storm! Lady Lumi has come to play!
 風よ、静まれ！いや、違う……嵐よ、消えろ！,1,"Wind, be still! No, wait... Storm, begone!"
-おかしいのだ。アイオリアンのやつ！どうしてこの大妖精の言うことまで聞かなくなったのだ？,1,This is strange! That Aeolian! Why won't it listen even to this Great Fairy?
+おかしいのだ。アイオリアンのやつ！どうしてこの大妖精の言うことまで聞かなくなったのだ？,1,This is strange! That Aiolian! Why won't it listen even to this Great Fairy?
 嵐のなかに入るには、別の方法を考えるしかなさそうだね。,1,Looks like we'll have to find another way into the storm.
 ここは壬陽関。辰王朝が設けた関所なのだ。,1,This is Renyang Pass. A checkpoint established by the Chen Dynasty.
 ずっと南へ進むと鏡花州がある。用ができたらまた来よう。,1,Far to the south lies Jinghua Cape. Let's come back when we have business there.
@@ -59960,8 +59960,8 @@ You two apparently saw the airship go down?"
 "うん、ちょうど休憩してて……
 はあ、あんな恐ろしいもの、見なきゃよかった……",1,"Yeah, we were just taking a break...
 Ugh, I wish I hadn't seen such a terrifying thing..."
-そういえば、墜落のとき、アイオリアンを見た人がいるみたい。,1,"Come to think of it, someone apparently saw an Aeolian when it crashed."
-アイオリアン？あの大きな竜巻のなかにいるんじゃなかったか？,1,An Aeolian? Weren't they supposed to be inside that huge tornado?
+そういえば、墜落のとき、アイオリアンを見た人がいるみたい。,1,"Come to think of it, someone apparently saw an Aiolian when it crashed."
+アイオリアン？あの大きな竜巻のなかにいるんじゃなかったか？,1,An Aiolian? Weren't they supposed to be inside that huge tornado?
 フリスは……これからどうなっちゃうんだろう。,1,What's going to... become of Fleece now?
 キボたちの様子はどうだ？,1,How are Kibo and the others doing?
 突然の揺れに驚いてたけど、すぐに落ち着いたよ。,1,"They were startled by the sudden tremor, but they calmed down right away."
@@ -59976,10 +59976,10 @@ Those ghosts aren't bad people.
 We're victims here too, so why would they hold a grudge against us!"
 なあ……そうだよな？,1,Right...right?
 やっぱり、若いうちに仕事を変えたほうがいいかな……,1,Maybe I really should change jobs while I'm still young...
-アイオリアンの出現、帝国の動き……,1,"Aeolian's appearance, the Empire's movements..."
+アイオリアンの出現、帝国の動き……,1,"Aiolian's appearance, the Empire's movements..."
 この世界は、変わりはじめているのですね。,1,"This world is beginning to change, isn't it."
 あまり心配していないみたいだね？,1,You don't seem all that worried?
-ナナチャは、アイオリアンのことをどれくらい知ってるの？,1,"Nanacha, how much do you know about the Aeolians?"
+ナナチャは、アイオリアンのことをどれくらい知ってるの？,1,"Nanacha, how much do you know about the Aiolians?"
 私は領主さまのご判断と、皆さまの尽力を信じております。,1,I trust in the Lord's judgment and in everyone's efforts.
 "そして……フリスに風が吹く限り、
 この街はどんな危機も乗り越えられるということも。",1,"And also... that as long as the wind blows in Fleece,
@@ -59991,7 +59991,7 @@ to have comfortable rooms and delicious tea sweets ready
 before everyone returns."
 "領主さまから伺ったことがあります。
 アイオリアンは皆のよき友であり、フリスの守護者なのだと。",1,"I once heard it from the Lord.
-Aeolian is a good friend to all, and the guardian of Fleece."
+Aiolian is a good friend to all, and the guardian of Fleece."
 "私は領主さまを信じております。
 いまの事態にも、きっとなにか誤解があるのでしょう。",1,"I trust the Lord.
 Surely there is some misunderstanding behind the current situation."
@@ -60072,7 +60072,7 @@ Fleece's position and its value haven't changed..."
 Not as a guest or a Starborn, but as Komugi's friend."
 "ありがとう、{playerName}さん。
 アイオリアンのそよ風が、いつまでもあなたを守りますように。",1,"Thank you, {playerName}.
-May Aeolian's gentle breeze protect you always."
+May Aiolian's gentle breeze protect you always."
 フリスは、いつでも貴方を歓迎する、星臨者。,1,"Fleece will always welcome you, Starborn."
 ここでの時間を、存分に楽しんでおくれ。,1,Enjoy your time here to the fullest.
 "ありがとうございます、星臨者さま。
@@ -60097,7 +60097,7 @@ Now more than ever, she needs the support of someone like you."
 時間があったら、キボファイト協会へ来てにゃ。",1,"Ah, adventurer.
 If you have time, come to the Kibo Duel Association, meow."
 今度は準備万端で、全力のキボファイトに挑むにゃ！必ず来てね！,1,"Next time I'll be fully prepared and take on the Kibo Duel with everything I've got, meow! Be sure to come!"
-アイオリアンは千朔が過ぎても、みずからの責務を果たした……,1,"Even after a thousand cycles had passed, Aeolian fulfilled its duty..."
+アイオリアンは千朔が過ぎても、みずからの責務を果たした……,1,"Even after a thousand cycles had passed, Aiolian fulfilled its duty..."
 それに比べれば、私の嘆きなど、どれほどのものだろう。,1,"Compared to that, what do my laments amount to?"
 ……新たな旅へ出るときなのかもしれんな。,1,...Perhaps it's time to set out on a new journey.
 みんなと凶獣の戦いを見て、胸の炎に火がついたんです！,1,Seeing everyone fight the fiendbeasts lit a fire in my heart!
@@ -60112,13 +60112,13 @@ If you have time, come to the Kibo Duel Association, meow."
 昔のゴンドーロはフリスの貨物集散地で、水路を使って各地に荷物を運んでいたんだ。,1,"Gondoro used to be Fleece's cargo hub, using waterways to carry goods to various places."
 飛空船ができてから、ゴンドーロは昔ほど賑わっていないけど……,1,"Since airships came along, Gondoro isn't as bustling as it once was, but..."
 だからといって、水路や設備の手入れを怠るわけにはいかない。,1,That's no reason to neglect the upkeep of the waterways and facilities.
-アイオリアンの嵐は、いまも変わらず壮観だな。,1,The Aeolian's storm is as magnificent as ever.
-『鉄輪の貴婦人』が冗談めかして言っていたよ。この嵐は、もはやアイオリアンが築いた壁以上のものだと。,1,The 'Lady of the Iron Wheel' once said jokingly that this storm is far more than just the wall the Aeolians built.
-嵐は風の星脈の一部になったんだ。たとえフリスが消え、アイオリアンが去ったとしても、嵐は残り続けるだろう。,1,"The storm has become part of the Wind Star Vessel. Even if Fleece vanishes and Aeolian departs, the storm will remain."
+アイオリアンの嵐は、いまも変わらず壮観だな。,1,The Aiolian's storm is as magnificent as ever.
+『鉄輪の貴婦人』が冗談めかして言っていたよ。この嵐は、もはやアイオリアンが築いた壁以上のものだと。,1,The 'Lady of the Iron Wheel' once said jokingly that this storm is far more than just the wall the Aiolians built.
+嵐は風の星脈の一部になったんだ。たとえフリスが消え、アイオリアンが去ったとしても、嵐は残り続けるだろう。,1,"The storm has become part of the Wind Star Vessel. Even if Fleece vanishes and Aiolian departs, the storm will remain."
 嵐が黒くなったときは、フリスも終わりかと思ったよ。,1,"When the storm turned black, I thought Fleece was done for."
 だが、フリスはこれからも栄え続ける。消えたりしないと信じているよ。,1,But Fleece will go on prospering. I believe it will never disappear.
 "ロジニア連邦には、ボタンをひとつ押すだけで
-絵を描く機械があるらしい。あれで、この大嵐の景色をもっとたくさん残せたらいいな。",1,"The Roginia Federation apparently has a machine that can draw pictures just by pressing a button.
+絵を描く機械があるらしい。あれで、この大嵐の景色をもっとたくさん残せたらいいな。",1,"The Rogenia Union apparently has a machine that can draw pictures just by pressing a button.
 I wish I could use that to capture even more of the scenery of this great storm."
 飛空船で畑を耕せないかな……,1,I wonder if you could plow fields with an airship...
 広場をむやみにうろつかないようにね。危ないからさ。,1,Don't wander around the plaza carelessly. It's dangerous.
@@ -62663,7 +62663,7 @@ puts strength into both arms, and then..."
 カタルはいつも強くなるために真剣だね。,1,"You're always so serious about getting stronger, Katalua."
 "この子は……きっとシャルル村の『盾』となり、
 カルホーンの遺志を受け継いでいくのでしょうね。",1,"This child will surely become Charlulu Village's 'shield,'
-and carry on Calhoun's will."
+and carry on Calhorn's will."
 星臨者さま、クローネックとの共鳴はどうでしたか？,1,"Starborn, how was the resonance with Kronek?"
 うーんと……健康的で、軽やかで、息すっきり！,1,"Hmm... healthy, light, and my breath feels totally clear!"
 なーんか気になる言い方なのだ……,1,Something about the way you put that bugs me...
@@ -62809,7 +62809,7 @@ This is a technique made possible by my bond with Kibo!"
 あ――！！逃げられたのだ！,1,Aaah!! She got away!
 {playerName}！ケガはないか？,1,{playerName}! Are you hurt?
 一日中走り回ってもうくたくたなのだ～,1,I'm completely worn out from running around all day~
-結局、アイオリアンの調査はまったく進まなかったな。,1,"In the end, our investigation into the Aeolians didn't make any progress at all."
+結局、アイオリアンの調査はまったく進まなかったな。,1,"In the end, our investigation into the Aiolians didn't make any progress at all."
 まぁ、領主邸に戻ろう。今夜はしっかり休むのだ！,1,"Well, let's head back to the lord's mansion. We'll get a good rest tonight!"
 領主はよくこんなふうに客を屋敷に滞在させてくれるの？,1,Does the lord often let guests stay at the mansion like this?
 "うーん、たしかにおばあさまは、よくお客さまを家に泊めるけど……
@@ -63392,7 +63392,7 @@ Let's hurry and find a path."
 "ありがとう。
 急いで仲間を助けに行こう！",1,"Thanks.
 Let's hurry and save our friends!"
-わぁ～すっごく大きい金精鉱なのだ！,1,Wow~ that's a super huge spirit ore!
+わぁ～すっごく大きい金精鉱なのだ！,1,Wow~ that's a super huge Gold Essence Ore!
 この門、鍵が掛かってるみたい。,1,This gate seems to be locked.
 "アルマロもどうにもできないのか？
 困ったな。",1,"Can't Almaro do anything about it either?
@@ -64777,7 +64777,7 @@ Sorry, I've got my hands full right now..."
 "エインズのやつ……
 こういうとき、いっつも役に立たないんだから！",1,"That Ainz...
 is always useless at times like this!"
-メイメイハウスの料理、そろそろ届くよね……,1,The food from Meimei House should be arriving soon...
+メイメイハウスの料理、そろそろ届くよね……,1,The food from Mei Mei House should be arriving soon...
 このあたりかな……,1,Is it around here...
 違ったみたい。縁の糸が現れたり消えたりしてる……,1,Guess not. The thread of fate keeps appearing and disappearing...
 縁が黒くなった……そんな、どうして……？,1,"The thread of fate has turned black... No, why...?"
@@ -65545,7 +65545,7 @@ Well? Haven't they grown splendidly?"
 コツといえば、一輪一輪に心を込めることか。,1,"As for tricks, I'd say it's putting your heart into each and every flower."
 "若いころは大陸中を旅したもんだ。
 ロージア帝国、ロジニア連邦、それからイトーン大公国にも。",1,"When I was young, I traveled all over the continent.
-The Rosia Empire, the Roginia Federation, and even the Grand Duchy of Itone."
+The Rosia Empire, the Rogenia Union, and even the Grand Duchy of Itone."
 その旅で見聞を広めて、土地ごとに異なる花の性質も学んだよ。,1,On those travels I broadened my horizons and learned how flowers differ from land to land.
 "はは、いつか辰王朝も旅してみたいなあ。
 そうすれば、この庭にも新しい花を迎えられるだろう。",1,"Ha ha, I'd love to visit the Chen Dynasty someday.
@@ -65635,8 +65635,8 @@ I think... I've managed to memorize how to make it."
 ほかの店も脅しを受けているのでしょうか……,1,I wonder if other shops are being threatened too...
 "フリスの有名店といえば、メイメイハウス以外だと……
 シャインキャンディショップだ！|フリスの有名店といえば、メイメイハウス以外だと……
-シャインキャンディショップね！",1,"When it comes to famous shops in Fleece, other than Meimei House...
-it's the Shine Candy Shop!|When it comes to famous shops in Fleece, other than Meimei House...
+シャインキャンディショップね！",1,"When it comes to famous shops in Fleece, other than Mei Mei House...
+it's the Shine Candy Shop!|When it comes to famous shops in Fleece, other than Mei Mei House...
 it's the Shine Candy Shop!"
 あの男が原稿を出版社に届けるのを止めなきゃ。,1,We have to stop that man from delivering the manuscript to the publisher.
 "たしか、あの男が取引してるのは
@@ -65663,11 +65663,11 @@ and the path will open on its own."
  そいつらにたっぷり痛い目見せてやれ！",1,"I paid a huge sum of money for this!
 Teach those guys a real lesson!"
 （おなかが空いてきたな……）|（おなかが空いてきた……）,1,(I'm getting hungry...)|(I'm getting hungry...)
-（メイメイハウスを覗いてみよう）,1,(Let's take a peek at Meimei House)
+（メイメイハウスを覗いてみよう）,1,(Let's take a peek at Mei Mei House)
 （路地裏のほうに向かったみたいだ……）|（路地裏のほうに向かったみたいね……）,1,(Looks like they headed toward the back alley...)|(Looks like they headed toward the back alley...)
 "ふんふん～ふ～ん、ミッシュルーム～
-星臨者とミッシュルーム採り～",1,"Hm-hm~ hmm~ Mistshroom~
-Picking Mistshroom with the Starborn~"
+星臨者とミッシュルーム採り～",1,"Hm-hm~ hmm~ Mishroom~
+Picking Mishroom with the Starborn~"
 霧隠れの森で、ついでにほかの獲物も捕まえられないかな……,1,I wonder if we can catch some other game while we're in the Mist-Veiled Forest...
 "そういえば村長が、霧隠れの森で
 妙な物音がすると言ってたよ。気をつけてね。",1,"By the way, the village chief said there have been
@@ -65683,14 +65683,14 @@ strange noises in the Mist-Veiled Forest. Be careful."
 Hey, quit pulling my tail!"
 はあ、一戦交えないと、話もできないのかな……,1,Sigh... do we have to fight before we can even talk?
 帰ったら、今日のこと、じっちゃんにたっぷり話すんだ！,1,"When I get home, I'm telling Gramps everything about today!"
-ミッシュルームも忘れずに渡してね。,1,Don't forget to hand over the Mistshroom too.
+ミッシュルームも忘れずに渡してね。,1,Don't forget to hand over the Mishroom too.
 "おお、星臨者。このまえ採ってきてくれたミッシュルームだが、
-とても質がよかったぞ。ご苦労じゃったのぅ。",1,"Oh, Starborn. Those Mistshroom you gathered for me the other day were
+とても質がよかったぞ。ご苦労じゃったのぅ。",1,"Oh, Starborn. Those Mishroom you gathered for me the other day were
 of excellent quality. You did well."
 ニィバットたちのおかげだよ。,1,It's all thanks to Niybat and the others.
 "ほっほっほ。テララから聞いたぞ。
 ミッシュルームを採取したうえに、キボたちの仲裁までしたそうじゃの。大したことじゃ。",1,"Ho ho ho. I heard from Terara.
-Not only did you gather Mistshroom, you even mediated between the Kibo. Quite a feat."
+Not only did you gather Mishroom, you even mediated between the Kibo. Quite a feat."
 "そういえば、霧隠れの森の奇妙な音もしなくなったようじゃ。
 これも、おぬしらがキボの仲裁をしたおかげじゃろう。",1,"Come to think of it, the strange noises in Mist-Veiled Forest seem to have stopped.
 I suppose this is also thanks to you all mediating for the Kibo."
@@ -73021,7 +73021,7 @@ Finwolves usually live farther north, where it's colder..."
 きっともうこの谷での暮らしに慣れたんだろう！",1,"Oh, well. Mohunga's full of energy,
 so she must've gotten used to life in this valley!"
 うん、連れて帰ってあげよう。,1,"Yeah, let's take it home."
-ジュリリ？どうしてここに？,1,Julili? Why are you here?
+ジュリリ？どうしてここに？,1,Juriri? Why are you here?
 星臨者さまに妖精さま！それにモフンガも……ふぅ、よかった！,1,"Starborn! And the fairy! Oh, Mohunga's with you... What a relief!"
 "皆さまが行ったあと、この子も姿を消してしまって……
 最初は村のなかで遊んでいるかと思っていたのですが。",1,"Mohunga disappeared right after you left...
@@ -79136,7 +79136,7 @@ I don't want to disturb the peace in Fleece."
 ならば結構。,1,Good.
 ううっ……キミがそう決めたなら、しかたないのだ……,1,"Ugh... well, if that's what you've decided..."
 ほかに気になることはあるか？,1,Is there anything else you wish to ask?
-アイオリアンについて。,1,About the Aeolian.
+アイオリアンについて。,1,About the Aiolian.
 『鉄輪の貴婦人』について。,1,"About the      ""Lady of the   Iron Wheel."""
 金麦穂カーニバルについて。,1,About the      Golden Wheat   Carnival.
 特にない。,1,Nothing in particular.
@@ -79819,7 +79819,7 @@ They came with me when they heard about the accident."
 "こちらのお姉さんは……
 もしかして救助された鉱員さん、かな？",1,"And this young woman...
 Are you one of the miners they rescued?"
-ああ、あたしはゾーエ。来てくれて感謝するよ。,1,"Yeah, I'm Zoey. Thank you for coming to help."
+ああ、あたしはゾーエ。来てくれて感謝するよ。,1,"Yeah, I'm Zoe. Thank you for coming to help."
 なかの状況はどうなってるの？,1,What's the situation inside?
 "地震はもう収まっていて、ほとんどの鉱員は脱出できているんだ。
 だけど、落盤のせいで5名ほどなかに閉じ込められてしまっていて。",1,"The shaking's stopped, and most of the miners got out.
@@ -79852,7 +79852,7 @@ We had to ask the adventurers for help, but..."
 "なるほど、状況はだいたい掴めました。
 あとは私たちにお任せください。",1,"I think I understand the situation.
 Leave the rest to us, please."
-ゾーエさんも、休んでいてね。,1,"You should rest too, Zoey."
+ゾーエさんも、休んでいてね。,1,"You should rest too, Zoe."
 "でも、クエンティンはあたしらを助けるために閉じ込められたんだ。
 あいつになにかあったら……",1,"But Quentin only got trapped because he was trying to save us.
 If anything happens to him..."
@@ -82780,7 +82780,7 @@ That's why there are so many Popoty here."
 ――！？,1,—!?
 "わあ！ここ、すごく綺麗だね！
 連れてきてくれてありがとう、アイオリアン！",1,"Wow! This place is so beautiful!
-Thank you for bringing me here, Aeolian!"
+Thank you for bringing me here, Aiolian!"
 "フリスの国境に、こんなにすてきな花畑があるなんて……
 もっと遠くまで飛べたら、きっともっと素敵な景色が見られるね！",1,"Who knew there was a flower field this lovely on the border of Fleece?
 If we flew farther, I bet we'd see even prettier places!"
@@ -84858,10 +84858,10 @@ And thank you as well, Starborn."
 "お待たせしました！これで必要分のお薬ができました。
 手分けして村のみなさんに配りましょう。",1,"Sorry to keep you waiting! Now we have all the medicine we need.
 Let's split up and hand it out to everyone in the village."
-星臨者さまはヤアル、ブセラ夫婦、あと家に戻ったペニーの分をお願いします。,1,"Starborn, please handle Yarl, the Busela couple, and Penny now that she's back home."
+星臨者さまはヤアル、ブセラ夫婦、あと家に戻ったペニーの分をお願いします。,1,"Starborn, please handle Yaal, the Busera couple, and Penny now that she's back home."
 お姉ちゃん、わたしたちは反対側の家に配りに行こう。,1,"Sis, let's deliver to the houses on the other side."
 それと、みんなが夜に出歩く理由も調べるんだぞ！,1,And don't forget to find out why everyone's wandering out at night!
-こんにちは、ヤアル。これを――,1,"Hello, Yarl. Here, this is—"
+こんにちは、ヤアル。これを――,1,"Hello, Yaal. Here, this is—"
 せ……星臨者さん……なにか、食べものは……,1,St... Starborn... Do you have... anything to eat...
 ――えっ、食べもの？,1,"――Huh, food?"
 食事をとりそびれて、いまにも倒れそうで……,1,"I missed my last meal, and I feel like I'm about to collapse..."
@@ -84881,7 +84881,7 @@ maybe I just couldn't make it to my bed."
 ありがとう、ルルカも星臨者さんもご苦労さま。しかし奇妙な事件だ……,1,"Thank you, and thank you for your hard work, Luruka and Starborn. It is a strange incident indeed..."
 ねぇあなた、ペコが夜出歩いたのも、きっとなにか原因があるのよ……,1,"You know, dear, there must be a reason why Peko started wandering around at night, too..."
 "あの事件から、ジュリリはずっと心配していてね。
-娘のペコもお隣のペニーちゃんと同じ目に遭わないかと思ってるんだ。",1,"Ever since that incident, Julili has been worried sick.
+娘のペコもお隣のペニーちゃんと同じ目に遭わないかと思ってるんだ。",1,"Ever since that incident, Juriri has been worried sick.
 She's afraid that our daughter, Peko, might meet the same fate as little Penny next door."
 ペコも同じ症状を？,1,Peko had the same symptom too?
 ああ。一度だけだったから、そこまで心配していなかったんだが……,1,"Yes. It was only once, so I wasn't that worried at the time..."
@@ -85139,7 +85139,7 @@ Would you care to join us, Starborn?"
 "そうなんです！
 鷹の連峰には、すごくいい星輝鉱がたくさんあるんですって！
 これがあればお金持ちになれると思うんです！",1,"That's right!
-They say the Hawk Range has lots of really fine Starshine Ore!
+They say the Hawk Range has lots of really fine Starglow Ore!
 With this, I think we could get rich!"
 "星臨者さまもいかがですか？
 もし見つかったら最後にきっちり三等分しましょう！
@@ -85161,7 +85161,7 @@ Then off we go!"
 "あっ、起きない、もぉ……
 星臨者さま、この星輝鉱のかけらを、ぷーちゃんにかがせてみてください。
 石のありかを教えてくれるはずですから！",1,"Ah, he won't wake up, oh my...
-Starborn, try letting Pu-chan smell this fragment of Starshine Ore.
+Starborn, try letting Pu-chan smell this fragment of Starglow Ore.
 He should be able to tell us where the stone is!"
 ブ……ブヒ？ブウ……,1,Oink...oink? Oink...
 "においは覚えた？
@@ -85185,7 +85185,7 @@ Oh, could it be that this is the place...?"
 では、あたりを探してみましょう。もしかしたら、どこかに隠されてるかもしれない！",1,"Hmm, I don't see it anywhere...
 Then let's search around. Maybe it's hidden somewhere!"
 ぷ～！,1,Puu!
-もう、おやつの時間はまだでしょ。まずは星輝鉱を見つけてから……,1,"Oh, come on, it's not snack time yet. We need to find the Starshine Ore first..."
+もう、おやつの時間はまだでしょ。まずは星輝鉱を見つけてから……,1,"Oh, come on, it's not snack time yet. We need to find the Starglow Ore first..."
 ぷぷ～！！,1,Poo poo~!!
 "なぁに、どうしたの？
 まさか、もう疲れちゃったとか？
@@ -85199,7 +85199,7 @@ No, that can't be... You don't usually cry like this..."
 "ぷーちゃん、どういうこと！？
 星輝鉱のありかを教えてくれるんじゃなかったの？
 ボアラーガのところに連れてってどうするのよ！",1,"Pu-chan, what's the meaning of this!?
-Weren't you supposed to tell us where the Starshine Ore is?
+Weren't you supposed to tell us where the Starglow Ore is?
 Why are you leading us to a Boaraga!?"
 ブウ……ブヒ～！,1,Bwuu... Oink~!
 ななな、なんてこと……！？,1,Wh-Wh-What on earth...!?
@@ -85212,7 +85212,7 @@ That's the place we complained was all rocks and hard to walk on, wasn't it?"
 きれいな、いし……でこ、ぼこ。,1,Pretty rocks... bumpy.
 "ということは……もしかして、あそこの石が星輝鉱だった……！？
 そうとわかれば、ノノ、行こう！
-星臨者さま、あそこで待ってますね！",1,"Which means... could the stones over there be Starshine Ore...?!
+星臨者さま、あそこで待ってますね！",1,"Which means... could the stones over there be Starglow Ore...?!
 If so, Nono, let's go!
 Starborn, I'll be waiting for you over there!"
 ん？なにやらキボが寝ているな……|ん？なにやらキボが寝てるわね……,1,Hm? Looks like there's a Kibo asleep over there...|Hm? Looks like there's a Kibo asleep over there...
@@ -85235,7 +85235,7 @@ This stone feels strangely warm..."
 シャルル村で似たような鉱石を見たことある。",1,"This...might be Flameglow Stone?
 I've seen similar ore in Charlulu Village."
 焔光石？,1,Flameglow Stone?
-ということは……星輝鉱じゃないぃ！？,1,Does that mean... it's not Starshine Ore!?
+ということは……星輝鉱じゃないぃ！？,1,Does that mean... it's not Starglow Ore!?
 しっ！声が大きい……！,1,Shh! You're too loud...!
 ゴォ……？ゴ、ゴゴォーー！！,1,Groo...? G-Grooooar!!
 しまった……！,1,Oh no...!
@@ -85250,16 +85250,16 @@ Hey, Nono, do you know where we—"
 いや、ちょっと待ってください、あれって……,1,"No, wait a moment, is that...?"
 "色も模様も質感も、サンプルとまったく同じ……
 星輝鉱……星輝鉱にまちがいありません！",1,"The color, the pattern, the texture... all exactly like the sample...
-That's Starshine Ore... It's definitely Starshine Ore!"
-紆余曲折はあったけど、どうにか本物の星輝鉱にありつけたみたいだね。,1,"It took some twists and turns, but it looks like we finally got our hands on the real Starshine Ore."
+That's Starglow Ore... It's definitely Starglow Ore!"
+紆余曲折はあったけど、どうにか本物の星輝鉱にありつけたみたいだね。,1,"It took some twists and turns, but it looks like we finally got our hands on the real Starglow Ore."
 えへへ、ついてますね！,1,"Ehehe, lucky us!"
 "この星輝鉱の石板、きれいだな……
 まるで、星のかけらが石のなかを流れてるみたいだ……|この星輝鉱の石板、とってもすてき……
-まるで、星のかけらが石のなかを流れてるみたい……",1,"This Starshine Ore slab is beautiful...
-It's like fragments of stars are flowing through the stone...|This Starshine Ore slab is so lovely...
+まるで、星のかけらが石のなかを流れてるみたい……",1,"This Starglow Ore slab is beautiful...
+It's like fragments of stars are flowing through the stone...|This Starglow Ore slab is so lovely...
 It's like fragments of stars are flowing through the stone..."
 "こういったキラキラ光る星輝鉱の石板というのは、とっても貴重なんですよ。
-キボのなかには、そのエネルギーと共鳴しあえるのもいるそうです。",1,"Slabs of Starshine Ore that sparkle like this are extremely precious.
+キボのなかには、そのエネルギーと共鳴しあえるのもいるそうです。",1,"Slabs of Starglow Ore that sparkle like this are extremely precious.
 I hear some Kibo can even resonate with their energy."
 "これをぜんぶ持ち帰れば、えへへへ……
 ノノ、作業をはじめるよ！……って、ノノ？",1,"If we take all of this home, ehehehe...
@@ -85293,7 +85293,7 @@ If we take it, the Rubitz might die..."
 せいきこう……ノノ、いらない。,1,Starshine Ore... Nono doesn't need it.
 うん、そうだね……私もいらない！,1,"Yeah, that's right... I don't need it either!"
 "星輝鉱はなくなったりしませんしね。
-印をつけて、また今度きてみましょう。",1,"It's not as if the Starshine Ore is going anywhere.
+印をつけて、また今度きてみましょう。",1,"It's not as if the Starglow Ore is going anywhere.
 Let's mark the spot and come back another time."
 かわいそうなルビッツ、がんばって生きるんですよ！,1,Poor Rubitz... Hang in there and keep on living!
 さてと……収穫はないですが、食料もそこをついたことですし、村に戻りますか！,1,"Well then... we've got nothing to show for it, but we're out of food, so shall we head back to the village?"
@@ -85618,7 +85618,7 @@ I can't get a clear view of what's going on in front of the gate."
 "最近、芽吹の谷のキボたちがソワソワしててさ。
 鷹の連峰みたいな遠いところに、村民たちがひとりで行けなくなっちゃったんだよ。",1,"Lately the Kibo in Sprout Valley have been restless.
 The villagers can't go alone to far-off places like the Hawk Range anymore."
-だからブセラは、その近くに住むガヤックたちに木材や鉱石の運搬を頼んだんだ。,1,So Busela asked the Gayak living nearby to transport lumber and ore.
+だからブセラは、その近くに住むガヤックたちに木材や鉱石の運搬を頼んだんだ。,1,So Busera asked the Gayak living nearby to transport lumber and ore.
 "んで、ティナナの屋台にあるエイプルをすべて手に入れて、
 それをガヤックへの報酬にしてるってわけさ。",1,"And so, they've been taking all the Aple from Tinana's stall,
 and using them as payment for the Gayak."
@@ -85645,7 +85645,7 @@ Nobody can stop a mature, brawny Gayak."
 いま行けば、まだ追いつけるかもしれない。",1,"...Well, they can't have gotten very far yet.
 If you go now, you might still catch up."
 ちょっと待った――,1,Wait a moment—
-どうした、ブセラ？,1,"What's wrong, Busela?"
+どうした、ブセラ？,1,"What's wrong, Busera?"
 "お客さん、ガヤックを探しに行くよな？
 悪いが私も連れて行ってくれないか？",1,"You're going to look for the Gayak, aren't you?
 Sorry to ask, but could you take me along?"
@@ -85964,7 +85964,7 @@ And from now on, don't go trampling through other Kibo' nests. Understood?"
 （わかった！手伝うよ！）",1,"Kyuu!
 (Okay! I'll help!)"
 "よし、巣のなかはネコヒゲ草を敷き詰めることができたし、外の土も固め直せたね。
-これなら、チィルに大丈夫って伝えられるかな。",1,"Alright, we managed to line the inside of the nest with Catwhisker Grass, and we've packed the soil outside back down too.
+これなら、チィルに大丈夫って伝えられるかな。",1,"Alright, we managed to line the inside of the nest with Whisker Grass, and we've packed the soil outside back down too.
 With this, I think we can tell Chil it's all right."
 "キュウキュウ！
 （これからはちゃんと気をつけるよ、約束する！）",1,"Kyuu kyuu!
@@ -86558,7 +86558,7 @@ it takes quite a bit of effort."
 "（利益目的じゃない……
 つまり、興味本位の犯罪の可能性があるってことだ）",1,"(Not after profit...
 So it could be a crime committed for the thrill of it.)"
-考えがまとまった。ありがとう、コリン。,1,"My thoughts are clear now. Thank you, Corin."
+考えがまとまった。ありがとう、コリン。,1,"My thoughts are clear now. Thank you, Colin."
 "どういたしまして。つぎに来たときは、
 調合したブルーヴィンジュースをごちそうするよ！",1,"You're welcome. Next time you come,
 I'll treat you to some Bluevine Juice I've blended!"
@@ -86687,20 +86687,20 @@ and show me their beautiful struggling and despair. Ahahahaha!"
 きみは……バレット？,1,Are you... Barrett?
 "シーッ、静かにしてて……
 いまスクレインとワオッキーがケンカしてるのを観察してるんだから。",1,"Shh, quiet...
-I'm observing Skrein and Waokey fighting right now."
+I'm observing Scrain and Waokey fighting right now."
 どうしてあのキボはケンカしてるの？,1,Why are those Kibo fighting?
 ルル？,1,Lulu?
 ババ！ババ！,1,Baba! Baba!
-スクレインはすごく怒ってるみたいだけど、なにがあったの？,1,"Skrein looks really angry, but what happened?"
+スクレインはすごく怒ってるみたいだけど、なにがあったの？,1,"Scrain looks really angry, but what happened?"
 "見える？あそこにスクレインの巣があるでしょ。
-あの巣って毎日スクレインが綺麗にしてたんだ。けれど、今日は――",1,"See? Skrein's nest is over there.
-Skrein used to clean that nest every day. But today—"
-遊んでたワオッキーが、砂埃をスクレインの巣にうっかり撒き散らしちゃったんだ。,1,"Waokey, while playing, accidentally scattered dust all over Skrein's nest."
-それでスクレインはすごく怒ってるんだよ。ほんとうに綺麗好きだからね。,1,That's why Skrein is so angry. It really is a neat freak.
+あの巣って毎日スクレインが綺麗にしてたんだ。けれど、今日は――",1,"See? Scrain's nest is over there.
+Scrain used to clean that nest every day. But today—"
+遊んでたワオッキーが、砂埃をスクレインの巣にうっかり撒き散らしちゃったんだ。,1,"Waokey, while playing, accidentally scattered dust all over Scrain's nest."
+それでスクレインはすごく怒ってるんだよ。ほんとうに綺麗好きだからね。,1,That's why Scrain is so angry. It really is a neat freak.
 なるほど、理解できる。,1,"I see, that makes sense."
 そんな些細なことで？,1,About something so trivial?
 "そうなんだ、スクレインの掃除は大変だよね。
-ただ、今回はワオッキーもわざとじゃないから、ちょっとかわいそうかも……",1,"Right, Skrein's cleaning is a lot of work.
+ただ、今回はワオッキーもわざとじゃないから、ちょっとかわいそうかも……",1,"Right, Scrain's cleaning is a lot of work.
 But Waokey didn't do it on purpose this time, so I feel a little bad for it..."
 "些細なことじゃないよ。一日の苦労が水の泡になっちゃったんだから。
 ワオッキーがわざとじゃなかったとしてもさ……",1,"It's not trivial. A whole day of hard work went down the drain.
@@ -86708,7 +86708,7 @@ Even if Waokey didn't mean to do it..."
 ルル！？,1,Lulu!?
 ババ……！,1,Baba...!
 レオバーンドだ！かっこいい！,1,It's Leoburn! So cool!
-もしかして、スクレインとワオッキーのケンカを止めに来たのかな？,1,Could it be that they came to stop the fight between Skrein and Waokey?
+もしかして、スクレインとワオッキーのケンカを止めに来たのかな？,1,Could it be that they came to stop the fight between Scrain and Waokey?
 ル……ルル！,1,Lu...Lulu!
 ババ！,1,Baba!
 アウ～ガウ！,1,Awoo~gau!
@@ -86732,15 +86732,15 @@ If anything, it observed me right back."
 すこし怒りっぽいけど、こちらから手出しさえしなければ、攻撃してくることはめったにないんだよ。",1,"So I think it's already used to me. It doesn't seem to mind even when I get very close.
 Besides, that one is very smart.
 It's a bit short-tempered, but as long as we don't provoke it, it rarely attacks."
-じゃあさっき突然現れたのは……スクレインとワオッキーに怒ったからなの？,1,Then the reason it suddenly appeared earlier was...because it was angry at Skrein and Waokey?
+じゃあさっき突然現れたのは……スクレインとワオッキーに怒ったからなの？,1,Then the reason it suddenly appeared earlier was...because it was angry at Scrain and Waokey?
 "近くで寝てたのに、スクレインとワオッキーの声で起こされちゃったからだと思う。
-あの子は寝起きがちょっと悪いから。",1,"I think it's because it was sleeping nearby and got woken up by the voices of Skrein and Waokey.
+あの子は寝起きがちょっと悪いから。",1,"I think it's because it was sleeping nearby and got woken up by the voices of Scrain and Waokey.
 It's a bit grumpy when it first wakes up."
 "でも実は、スクレインとワオッキーも和解しかけてたんだよ。
 最後にワオッキーがスクレインに謝ってたからね。
-スクレインもそれを受け入れたみたいだったし。",1,"But actually, Skrein and Waokey were about to make up.
-In the end, Waokey apologized to Skrein.
-And Skrein seemed to accept it too."
+スクレインもそれを受け入れたみたいだったし。",1,"But actually, Scrain and Waokey were about to make up.
+In the end, Waokey apologized to Scrain.
+And Scrain seemed to accept it too."
 ワオッキーの言葉がわかるの？,1,You can understand what Waokey is saying?
 "だいたいの意味は推測できるよ。鳴き声の音節とそれに対応する動作をノートに記録してるんだけど、
 普段の観察からの推測だと、正確率は7割ってところかな。",1,"I can guess the general meaning. I record the syllables of their cries and the matching movements in my notebook,
@@ -86784,7 +86784,7 @@ But I only know the basics of bandaging..."
 "うん……あの子にもすこし休養が必要だし、
 だれかがお世話をした方がいいだろうね。でも……",1,"Yeah...
 It needs some rest too, and someone should look after it. But..."
-どうしたの？もしかして、ラリンおばあちゃんに怒られるのが怖いの？,1,What's wrong? Are you scared Grandma Rarin will scold you?
+どうしたの？もしかして、ラリンおばあちゃんに怒られるのが怖いの？,1,What's wrong? Are you scared Grandma Larin will scold you?
 ううん……迷っているのは……連れて帰るべきかどうか、ってこと……,1,No... What I'm unsure about is... whether I should take it home at all...
 "本で学んだんだけど――キボを観察するときは一定の距離をとって、
 この子たちの生き死にには干渉しちゃいけないんだって。
@@ -86842,7 +86842,7 @@ I can come and go in this forest only because the Kibo are friendly to me."
 バレット！お前という子は心配ばかりかけて！,1,Barrett! You're always making me worry!
 ……って、おやまぁ……その鹿はどうしたのかしら？,1,...Oh my... what happened to that deer?
 おばあちゃん……実は森で密猟者に会って、そいつがこのブラウディを傷つけたんだ……,1,"Grandma... Actually, I ran into some poachers in the forest, and one of them hurt this Browdy..."
-バレットとふたりで、ラリンにことの顛末を説明した。,1,Barrett and I explained the whole story to Rarin.
+バレットとふたりで、ラリンにことの顛末を説明した。,1,Barrett and I explained the whole story to Larin.
 "そういうことだったの……ありがとう、若いかた。
 私の孫と、この可哀想な小鹿を救ってくれて。",1,"So that's what happened... Thank you, young one.
 For saving my grandson and this poor little fawn."
@@ -88844,16 +88844,16 @@ But when they turn around, there's supposedly no one there..."
 おぬしら、ちょうどいいところに来てくれた。ひとつ手を貸してくれんかの？,1,You two came at just the right time. Would you lend me a hand?
 やっほー、じっちゃん！クエストならアタシたちに任せてくれよ！,1,"Yoo-hoo, Gramps! Leave the quests to us!"
 ほっほ、心優しい子どもたちじゃな。,1,"Ho ho, such kind-hearted children."
-で、本題なんじゃが、霧隠れの森の奥でミッシュルームをいくつか採ってきてほしいんじゃ。実は、薬の材料にするためのミッシュルームが必要でな。,1,"Now, to the matter at hand: I'd like you to gather some Mistshroom deep in the Mist-Veiled Forest. We need Mistshroom as an ingredient for medicine, you see."
+で、本題なんじゃが、霧隠れの森の奥でミッシュルームをいくつか採ってきてほしいんじゃ。実は、薬の材料にするためのミッシュルームが必要でな。,1,"Now, to the matter at hand: I'd like you to gather some Mishroom deep in the Mist-Veiled Forest. We need Mishroom as an ingredient for medicine, you see."
 ただ、気がかりがあってな……ヨウガ曰く、最近あの辺りでちと奇妙な物音が聞こえるらしいんじゃ……,1,"But there's something worrying me... According to Youga, strange noises have been heard around there lately..."
 奇妙な物音？どんな？,1,Strange noises? Like what?
 それがなんとも言えんのじゃ……ヨウガが曖昧なことしか言わんのでのぅ。まあ、おそらく彼の思い過ごしじゃろう。とにかく、気をつけて行ってきなさい。,1,"It's hard to describe... Youga only ever speaks in vague terms, you see. Well, it's probably just his imagination. Anyway, be careful out there."
 心配無用だって、じっちゃん！アタシがいるんだから、なにが起きてもへっちゃらだよ！,1,"No need to worry, Gramps! With me around, we'll be fine no matter what happens!"
 ほっほ、ふたりとも頼んだぞ。道中気をつけてな。,1,"Ho ho, I'm counting on you both. Be careful on the way."
-ここは静かだね。ミッシュルームはどこにあるのかな？,1,It's quiet here. I wonder where the Mistshroom are?
+ここは静かだね。ミッシュルームはどこにあるのかな？,1,It's quiet here. I wonder where the Mishroom are?
 これは違うな……これも違うし……,1,Not this one... not this one either...
 "そういえば、ミッシュルームは洞窟や森の端っこに生えてる……
-ってルルカが言ってた気がするな……",1,"Come to think of it, Mistshroom grow in caves and at the edges of forests...
+ってルルカが言ってた気がするな……",1,"Come to think of it, Mishroom grow in caves and at the edges of forests...
 I feel like Luruka said that..."
 ……そうだ！たしか、あっちの山に洞窟があったはずだ！アタシ、むこうを探してみるよ！,1,...That's it! I'm pretty sure there was a cave on that mountain over there! I'll go look over that way!
 えっ？ちょっと待ってよ――,1,"Huh? Hey, wait up—"
@@ -88963,7 +88963,7 @@ When night comes, Niibat and the others will play with you!"
 キキィ～,1,Kikii~
 "ん？これをアタシたちにくれるのか……
 ってこれ、ちょうど探してたミッシュルームだよ！ありがとう！",1,"Hm? You're giving this to us...?
-Wait, this is exactly the Mistshroom we were looking for! Thank you!"
+Wait, this is exactly the Mishroom we were looking for! Thank you!"
 "へへっ、村長のじっちゃんの頼みごとも解決したし、すごく立派な……
 えーっと、あれってなんて言うんだっけ？
 ケンカしてるヤツの間に入って仲よくさせる、みたいな……",1,"Heh, we even took care of the Village Chief's request, and that was really impressive...
@@ -90972,7 +90972,7 @@ where on earth did you see it? Was it really Downybrinny?"
 ……あー、もしかしてあの子のこと？
 ほら、うちのメイメイだったら、今日もいびきをかいてるわよ。",1,"Sleeping breath...?
 ...Ah, you must mean that one?
-Look, our Meimei is snoring away today too."
+Look, our Mei Mei is snoring away today too."
 メェー……すー……,1,Meeh... zzz...
 あれ、本当だ。これって眠ってるの？,1,"Oh, you're right. Is this one asleep?"
 "そう、寝てるの。
@@ -90981,15 +90981,15 @@ Look, our Meimei is snoring away today too."
 ...Look at her. Doesn't she look just like a plush?
 With this fluffy coat, she might be even warmer than a plush if you cuddle her while you sleep!"
 "（フェデリカの言ってるぬいぐるみって、メイメイのことか……
-探してる情報とは違うみたいだし、帰ろうかな）",1,"(The plush Federica's talking about is Meimei...
+探してる情報とは違うみたいだし、帰ろうかな）",1,"(The plush Federica's talking about is Mei Mei...
 This doesn't seem to be the information I'm looking for, so maybe I should head back.)"
 （ん！？なんの音？）,1,(Hm!? What's that sound?)
-メイメイが鳴いた？かわいい……抱っこしてもいい？,1,Did Meimei just make a sound? So cute... Can I hold her?
+メイメイが鳴いた？かわいい……抱っこしてもいい？,1,Did Mei Mei just make a sound? So cute... Can I hold her?
 "もちろん。
 でもそっと抱いてね、恥ずかしがっちゃうから。",1,"Of course.
 But hold her gently, she gets shy."
 ニィ……,1,Nii...
-（いや、これはメイメイの鳴き声じゃない！あっちのほうから――）,1,"(No, that's not Meimei's voice! It's coming from over there—)"
+（いや、これはメイメイの鳴き声じゃない！あっちのほうから――）,1,"(No, that's not Mei Mei's voice! It's coming from over there—)"
 "振り返って後ろの方へと歩いていくと、
 レストランの隅っこにピンクのキボのぬいぐるみがあった！",1,"I turned around and walked toward the back,
 and there in the corner of the restaurant was a pink Kibo plushie!"
@@ -91048,7 +91048,7 @@ waiting is probably pointless. Let's do what I said earlier――"
 "はやく桃花餅を出して！今日一日、一緒に遊んで、
 最後にメイメイハウスに連れて行ってくれなきゃ、
 許さないんだから！",1,"Hurry up and give me the peach blossom cakes! You have to play with me all day today,
-and at the end take me to Meimei House,
+and at the end take me to Mei Mei House,
 or I won't forgive you!"
 遅刻しておいて……,1,Even though you were late...
 小玉に弱みを握られちゃった。,1,Xiaoyu's got   something on   me now.
@@ -91385,7 +91385,7 @@ Even a bond you worked so hard to tie can be exploited through the tiniest gap..
 いつも気をかけて、大切に守っていかないとね！",1,"Thinking about it that way, the bond between you and me, Wanderer,
 is something we have to always cherish and protect!"
 "たとえば……メイメイハウスに行って、
-おいしいものを食べさせてくれるとか、どう？",1,"For example... how about going to Meimei House
+おいしいものを食べさせてくれるとか、どう？",1,"For example... how about going to Mei Mei House
 and treating me to something tasty?"
 "神仙狐を倒して、おいしいものまで！
 今日は間違いなくラッキーデーーあっ！いたたた――",1,"I beat a Fairy Fox, and now something yummy too!
@@ -91785,7 +91785,7 @@ What's going on today...?"
 Last time you had to fill in as guide for a whole day, that was rough...
 Don't hold back! Today Maple's treating you!"
 "あ、そうだ。メイメイハウスも『縁』を集めるにはいい場所だよね。
-おいしいものを一緒に食べれば、距離が近づくこと間違いなし！",1,"Oh, right. Meimei House is also a great place to gather 'bonds.'
+おいしいものを一緒に食べれば、距離が近づくこと間違いなし！",1,"Oh, right. Mei Mei House is also a great place to gather 'bonds.'
 Eating delicious food together is sure to bring people closer!"
 ベーグルを縦に切るなんてありえない！,1,Cutting a bagel vertically is just wrong!
 あれ？隣の席でなんか騒ぎが……,1,Huh? There's some kind of commotion at the next table...
@@ -92980,7 +92980,7 @@ the most heartfelt gift I've ever received...!"
 And you were the most capable deputy sheriff I've ever met!"
 つぎの園芸展が開かれるときも、必ずまた見にいきますからね！,1,"When the next gardening exhibition is held, I'll be sure to come see it again!"
 どうしてあげたらいいのかな……,1,I wonder what I should do for them...
-どうしたの、コリン？ずいぶん悩んでいるみたいだけど。,1,"What's wrong, Corin? You look really worried."
+どうしたの、コリン？ずいぶん悩んでいるみたいだけど。,1,"What's wrong, Colin? You look really worried."
 ああ、{playerName}さん。あの、ちょっとあそこを見て――,1,"Oh, {playerName}. Um, take a look over there—"
 "後ろ脚になにか問題がありそうだね。
 まるで……凶獣に噛まれたみたいだ。はやく治療しないと。",1,"It looks like there's something wrong with its hind leg.
@@ -93011,7 +93011,7 @@ I'll put the medicine on right away."
 Your wound hasn't healed yet, so no running around!"
 グル……グル……,1,Grr...grr...
 先に薬を嗅がせてみたらどうかな。すこし落ち着くかもしれないよ。,1,How about letting it sniff the medicine first? It might calm down a bit.
-コリンがティーガに近づいた。薬瓶とハチミツを手に抱えて……,1,"Corin approached Teaga, carrying a medicine bottle and some honey..."
+コリンがティーガに近づいた。薬瓶とハチミツを手に抱えて……,1,"Colin approached Teaga, carrying a medicine bottle and some honey..."
 この薬草は、君の傷にとても効くんだ。,1,This herb works really well on wounds like yours.
 ハチミツもあげる。すこし楽になるはずだよ。,1,Here's some honey too. It should make you feel a bit better.
 ……グル。,1,...Grr.
@@ -93038,7 +93038,7 @@ It's much livelier now and seems to move around easily."
 追い払ってくれたりもしたんだよ。",1,"It even chased off the gluttonous Kibo
 that came to sneak bites of my fruit."
 ほら、ハチミツをご褒美にあげるよ。本当に賢い子だね。,1,"Here, have some honey as a reward. You really are a clever one."
-だんだんコリンになついてきてるみたいだね。,1,It seems to be warming up to Corin more and more.
+だんだんコリンになついてきてるみたいだね。,1,It seems to be warming up to Colin more and more.
 "でもときどき、すこし落ち着かない様子でね。
 もしかしたら、自分の家に帰りたいのかもしれないね。",1,"But sometimes it seems a little restless.
 Maybe it wants to go back to its own home."
@@ -93065,9 +93065,9 @@ Maybe someday I can bring some to that little one, too."
 そう？さっきティーガと別れたばっかりで、すこし気持ちが沈んでいるんじゃない？,1,"You think so? We just said goodbye to Teaga, so maybe you're just feeling a little down?"
 気をつけて！なにかいる！,1,Watch out! Something's there!
 あれは……凶獣！どうしてこんなところに？,1,That's... a Fiendbeast! Why is it in a place like this?
-コリン、僕の後ろに隠れて！|コリン、私の後ろに隠れて！,1,"Corin, hide behind me!|Corin, hide behind me!"
+コリン、僕の後ろに隠れて！|コリン、私の後ろに隠れて！,1,"Colin, hide behind me!|Colin, hide behind me!"
 か、数が多い！どうしよう……！？,1,The-there are so many! What do we do...?!
-僕が相手をする。コリンは逃げ道を探して！|私が相手をする。コリンは逃げ道を探して！,1,"I'll handle them. Corin, look for a way out!|I'll handle them. Corin, look for a way out!"
+僕が相手をする。コリンは逃げ道を探して！|私が相手をする。コリンは逃げ道を探して！,1,"I'll handle them. Colin, look for a way out!|I'll handle them. Colin, look for a way out!"
 まずい……どんどん増えてくるよ！,1,This is bad... they just keep coming!
 ティーガ……ティーガだ！,1,Teaga... It's Teaga!
 {playerName}さん、見て！ティーガが助けに来てくれたよ！,1,"{playerName}, look! Teaga came to help us!"
@@ -93105,7 +93105,7 @@ And we... were lucky enough to become part of those bonds..."
 げほっ……おなかが痛くて、もう最悪です……,1,"*Cough*... My stomach hurts, this is the worst..."
 "すみません、薬草を探してきてもらえませんか……
 ネコヒゲ草みたいなやつがあると嬉しいです……",1,"Excuse me, could you find some medicinal herbs for me...?
-Something like Catwhisker Grass would be great..."
+Something like Whisker Grass would be great..."
 それをすり潰して傷口に当てれば、すこしはマシになると思うんです……,1,"If I crush it and put it on the wound, I think it'll help a little..."
 わかったよ。ちょっと待ってて！,1,Understood. Just hang on for a second!
 ありがとうございます、これなら十分です！それじゃ早速手当てを……,1,"Thank you, this is plenty! Now, let me treat it right away..."
@@ -94181,7 +94181,7 @@ Look through them while you search!"
 ええ。ですが、そろそろおなかがすいてきました。,1,"Yes. However, I am starting to get a little hungry."
 じゃあ、行こうか。今日の予定は……,1,Then let's go. Today's plan is...
 "はい……まずはメイメイハウスに伺って
-フリスの地方料理の作り方をお聞きします。",1,"Yes... First we visit Meimei House
+フリスの地方料理の作り方をお聞きします。",1,"Yes... First we visit Mei Mei House
 and ask how to make Fleece's regional dishes."
 "それから、シャインさんに
 ペペアメの秘伝のレシピをお聞きして……",1,"After that, we'll ask Shine
@@ -94253,7 +94253,7 @@ is super delicious!"
 Wait just a sec!"
 ふぅ……お待たせ！,1,Phew... Sorry for the wait!
 これだよ！,1,This is it!
-マッシマさん、ありがとうございます。,1,"Thank you, Mashima."
+マッシマさん、ありがとうございます。,1,"Thank you, Massima."
 どういたしまして。でも……,1,You're welcome. But...
 はい？,1,Yes?
 お姉ちゃん、料理は得意？,1,"Big sis, are you good at cooking?"
@@ -94268,7 +94268,7 @@ But I do want to get better..."
 なにを話してたの？,1,What were you talking about?
 あっ、いえ！なんでもありません！,1,"Ah, no! It's nothing!"
 内緒だよ？耳を貸して……,1,"It's a secret, okay? Lean in..."
-マッシマはシャルの耳元に口を寄せ、ひそひそと囁いた……,1,Mashima brought her mouth close to Shal's ear and whispered softly...
+マッシマはシャルの耳元に口を寄せ、ひそひそと囁いた……,1,Massima brought her mouth close to Shal's ear and whispered softly...
 おお～、完成したんだね！,1,"Ohh, you finished it!"
 お口に合うでしょうか？,1,Will it suit your taste?
 シャルさん、自分では食べてみた？,1,"Shal, did you taste it yourself?"
@@ -94466,7 +94466,7 @@ Shal would like to ask of you..."
 あの男はもうここには来ないよ。,1,That man won't be coming here anymore.
 "はい。あの男がメイメイハウスの名誉を
 傷つけるようなことは金輪際ありません。",1,"Yes. That man will never again do anything to
-harm the honor of Meimei House."
+harm the honor of Mei Mei House."
 "なんてお礼を言ったらいいのか。
 本当にありがとう！",1,"I don't even know how to thank you.
 Thank you so, so much!"
@@ -94521,7 +94521,7 @@ Everyone's waiting."
 ようこそ～！,1,Welcome~!
 はっは、準備はもうできてるぞ。,1,"Haha, everything's ready to go."
 待ってたよ！,1,We've been waiting for you!
-今日はね、メイメイハウスを特別に貸し切ったの！,1,Today we've got Meimei House rented out just for us!
+今日はね、メイメイハウスを特別に貸し切ったの！,1,Today we've got Mei Mei House rented out just for us!
 "食材もぜんぶ用意したからね。
 途中で足りなくなることは絶対ないよ！",1,"We've prepared all the ingredients too.
 There's absolutely no way we'll run out partway through!"
@@ -96634,7 +96634,7 @@ made our way out of those ruins."
 "そのあと、当時の地震の避難民に助けられてロージア帝国に……
 それからロジニア連邦やイトーン大公国にも行ったが……
 転々とするばかりで、家も構えず、仕事も定まらなかった。",1,"After that, refugees from the earthquake helped us, and we went to the Rosia Empire...
-Then on to the Roginia Federation and the Grand Duchy of Iton...
+Then on to the Rogenia Union and the Grand Duchy of Iton...
 I just drifted from place to place, never settling down or holding a steady job."
 "なぜか……心にずっとわだかまりが残っているんだ。
 ここに戻らなければならない気がして……",1,"For some reason... there's always been something weighing on my heart.
@@ -97304,7 +97304,7 @@ What I should say as her ""partner"" is—"
 "「ドッカーン！！」
 突如として鳴り響いた轟音に、チッチたちは驚き、四方八方に飛んでいった。
 チシキもハンマーの一撃でバラバラになった。",1,"""BOOM!!""
-Startled by the sudden thunderous roar, the Chichi scattered in all directions.
+Startled by the sudden thunderous roar, the Chitchi scattered in all directions.
 The Chishiki Nut, too, was smashed to pieces by a single hammer blow."
 "果汁はすべて地面に流れ、横で待ち構えていたブルルだけが『お宝』を手に入れた。
 チシキジュースがどれだけおいしいかは、その表情を見ればわかる。",1,"All the juice ran into the ground, and only Bunbun, lying in wait nearby, got any of the 'treasure'.
@@ -107614,7 +107614,7 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 フラムールを豊富に含む赤色の軟膏。使用後、火属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A red ointment rich in Flamur. After use, Fire resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
 アエルータを豊富に含む黄色の軟膏。使用後、風属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A yellow ointment rich in Aeruta. After use, Wind resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
 マンドラゴンを豊富に含む土色の軟膏。使用後、地属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"An earth-colored ointment rich in Mandragon. After use, Earth resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
-ネコヒゲ草を豊富に含む緑色の軟膏。使用後、木属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A green ointment rich in Catwhisker Grass. After use, Wood resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
+ネコヒゲ草を豊富に含む緑色の軟膏。使用後、木属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A green ointment rich in Whisker Grass. After use, Wood resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
 フロストカヤを豊富に含む青色の軟膏。使用後、氷属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A blue ointment rich in Frostgrass. After use, Ice resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
 シーリリィを豊富に含む水色の軟膏。使用後、水属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A light blue ointment rich in Sea Lily. After use, Water resistance increases by 12% (Duration: 300 seconds, Cooldown: 10 minutes)."
 スタンシアを豊富に含む紫色の軟膏。使用後、雷属性耐性が12%上昇する（効果時間：300秒、クールタイム：10分）。,1,"A purple ointment rich in Stancia. After use, Lightning Resistance increases by 12% (Duration: 300 sec, Cooldown: 10 min)."
@@ -108103,7 +108103,7 @@ Just think about it, okay? When we need help with something, when we're being pi
 あたしのアートは！ガラスケースで展示するもよし、戦場で大活躍させるもよし。ぜ〜ったいにキミを失望させないよ♪
 
 あ〜そうそう！これも伝えておかなきゃね……
-あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――",1,"A weapon artist whose name resounds throughout the Roginia Federation.
+あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――",1,"A weapon artist whose name resounds throughout the Rogenia Union.
 ""Ruby of the Crimson Flame and Lightning"" makes her entrance!
 My art! Display it in a glass case or let it shine on the battlefield—either way, I'll ne~ver let you down♪
 
@@ -108310,7 +108310,7 @@ May every journey you set out on be blessed with lovely seasons.
 May there always be a road home when you look back, and a new road always stretching before you."
 記録ポイント,1,Record Point
 完璧に近いスターリンクの輝きが凝縮されたカード。澄みきった無垢な輝きは、まるですべての雑音を取り除き、純粋な心の回響だけを残しているかのようだ。,1,"A card condensed from the radiance of a nearly perfect Star Link. Its clear, untainted brilliance seems to strip away all noise, leaving only the echo of a pure heart."
-逸品のシンゲツイモをすりつぶして作られた、なめらかなイモのペースト。様々な料理に使える。,1,A smooth paste made by mashing an exquisite Shingetsu potato. Can be used in various dishes.
+逸品のシンゲツイモをすりつぶして作られた、なめらかなイモのペースト。様々な料理に使える。,1,A smooth paste made by mashing an exquisite New Moon Potato. Can be used in various dishes.
 ボックス内の★5アニマの中から、1枚を選択して獲得できる。,1,Choose and obtain 1 of the ★5 Anima in the box.
 キボ因子の実,1,Kibo Factor Fruit
 ひたすら、ひたすら続けていけば──,1,"Just keep going, and going──"
@@ -109637,13 +109637,13 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「リカの協力」を獲得でき、「メイメイハウス」の商品価格が下がる。",1,"Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Bond Origin ""Rika's Cooperation"", lowering the prices of goods at ""Meimei House""."
+When Bond Level increases, you can obtain the Bond Origin ""Rika's Cooperation"", lowering the prices of goods at ""Mei Mei House""."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 「メイメイハウス」の商品価格-15%。
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +16%. Bond Assist activation chance +60%.
 Bond Assist effect +15%.
-""Meimei House"" goods prices -15%.
+""Mei Mei House"" goods prices -15%.
 Slightly increases the chance of receiving help with training."
 "修行時のステータス獲得量+12%。絆アシストの発動確率+20%。
 絆アシストの効果+10%。
@@ -109888,7 +109888,7 @@ The client, who lives far away in the land of the Chen Dynasty, was furious. He 
 <color=#bd5576>(Includes 【Matchmaking】 and 【Insight】 checks)</color>"
 "冒険者ギルドに依頼が舞い込んだ。10000ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。
 この依頼にはどうも裏がありそうだ。メイプルは小玉に、この件を詳しく調査してほしいと頼んだのだが……
-<color=#bd5576>（【洞察】、【縁結び】判定が含まれます）</color>",1,"A Request came into the Adventurer's Guild: transport 10000 Uni to the Lampblack Mining Site. The client says they're too uneasy to go alone.
+<color=#bd5576>（【洞察】、【縁結び】判定が含まれます）</color>",1,"A Request came into the Adventurer's Guild: transport 10000 Uni to the Lampblack Mine. The client says they're too uneasy to go alone.
 There seems to be something fishy about this Request. Maple asked Xiaoyu to investigate the matter in detail, but...
 <color=#bd5576>(Includes 【Insight】 and 【Affinity】 checks)</color>"
 "今日、冒険ギルドの入り口には長い行列ができていた。どうやら多くの者が依頼を出すために並んでいるようだ。
@@ -110004,7 +110004,7 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 こんな時、未来の仙狐さまが知らん顔などできるはずもない。,1,"At a time like this, a future Fairy Fox could never turn a blind eye."
 お化け屋敷の入り口に佇み、未来の仙狐さまはある問題に直面していた。中に入るまえに、まずはどんな準備をしておくべきだろうか？,1,"Standing at the entrance of the haunted house, the future Fairy Fox faced a problem. What should she prepare before going in?"
 恐ろしすぎます……星臨者さま、今夜はもう怖くて、ひとりでは休めないよ……,1,"It's too scary... Starborn, I'm so scared tonight that I can't rest alone..."
-その言葉を聞くやいなや、ふたりの女性はすぐさまほうきの購入した。スクレインたちは満足げな表情を浮かべた。,1,"As soon as they heard those words, the two women immediately bought brooms. Skrein and the others wore satisfied expressions."
+その言葉を聞くやいなや、ふたりの女性はすぐさまほうきの購入した。スクレインたちは満足げな表情を浮かべた。,1,"As soon as they heard those words, the two women immediately bought brooms. Scrain and the others wore satisfied expressions."
 ふたりの傭兵は入れ替わり立ち替わり、支離滅裂なことをまくし立てる。小玉はそれを聞きながら、3杯の酒をあおった時よりもひどく頭がくらくらしてきた……,1,"The two mercenaries took turns rattling off incoherent nonsense. Listening to them, Xiaoyu felt even dizzier than after downing three cups of wine..."
 だ、だめ……やっぱり、拳で鎖に立ち向かうなんて無理があるわ……星臨者さま、わたしにはできない……っ！,1,"N-no... I knew it, fighting chains with my fists is just impossible... Starborn, I can't do it...!"
 問題は……解決したのか？したはずだよね……？,1,Was the problem... solved? It should be... right?
@@ -110068,7 +110068,7 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 雑技や手品、歌や踊りが次々と披露され、会場の患者たちは皆、楽しそうに観覧していた。,1,"Acrobatics, magic tricks, songs and dances were performed one after another, and all the patients in the venue watched happily."
 お墓を探すのって……縁結びとそんなに変わらないんじゃないかニャ♪,1,"Searching for a grave... isn't it pretty much the same as matchmaking, meow♪"
 小玉は依頼人に、先祖が生前、故郷へ書き送った手紙を取り出させると、それらを詳しく確認した。そしてついに、先祖がメルトレイクのどこかにある美しい風景について記しているヶ所を見つけ出した。死後、もしできることならこの地に葬られたい――そうすれば何ひとつ思い残すことはない、と。,1,"Xiaoyu had the client bring out the letters their ancestor had sent home during their lifetime, and examined them carefully. At last, she found the passage where the ancestor wrote of a beautiful landscape somewhere in Melt Lake—saying that after death, if it were possible, they wished to be buried in this place, and then they would have no regrets."
-冒険者ギルドに依頼が舞い込んだ。一万ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。,1,"A request came into the Adventurer's Guild: someone wanted 10,000 Uni transported to the Lampblack Mining Site. The client said they were too uneasy to head there alone."
+冒険者ギルドに依頼が舞い込んだ。一万ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。,1,"A request came into the Adventurer's Guild: someone wanted 10,000 Uni transported to the Lampblack Mine. The client said they were too uneasy to head there alone."
 メイプル、小玉、そしてシロロによる説得と論理的な分析の末、依頼主はついに白状した。災難を払うためにある祈祷師に祈願したところ、その者から「神のお告げである。一万ユニ相当の特注限定バッグを供えものとして捧げなければ、その願いは叶わない」と告げられたのだという。依頼主はそもそも限定バッグを自力で入手することができず、それならばその金銭を祈祷師に渡せば同じような効果が得られるのではないかと考えたのだった……,1,"After Maple, Xiaoyu, and Shiroro's persuasion and logical analysis, the client finally confessed. To ward off misfortune, they had prayed to a certain diviner, who told them, ""This is a divine oracle: unless you offer a custom limited-edition bag worth 10,000 Uni as a tribute, your wish will not come true."" The client had no way of obtaining the limited-edition bag on their own in the first place, so they thought that if they simply gave that money to the diviner, the same effect might be achieved..."
 冒険者ギルドは依頼を出すための重要な場所であり、食事をする場所ではない。露天商はなんども頷いて非を認め、つぎはこのようなことはしないと誓った。,1,"The Adventurer's Guild is an important place for posting requests, not a place to eat meals. The street vendor nodded again and again, admitted his fault, and swore never to do it again."
 薄汚れていて臭いし、人目を引くような物でもないけれど……持ち主にとっては特別な意味があるのかもしれない。小玉は『縁』の力を振り絞り、ようやく失くし物の持ち主を見つけ出したのだった！,1,"It was grimy, smelly, and nothing that would catch anyone's eye...but it might hold special meaning for its owner. Xiaoyu drew on the power of ""bonds"" and finally found the owner of the lost item!"
@@ -110450,19 +110450,19 @@ Gain 9 initial Support Bonus for 『Karen』."
 『カレン』の初期サポートボーナスを12獲得する。",1,"Karen, an indoor type who loves sleeping in. She too might be able to give Chiyo some swordsmanship advice.
 Gain 12 initial Support Bonus for 『Karen』."
 "情熱あふれるメイメイハウスの店主。彼女の料理は、食にあまりこだわらない千代も絶賛するほど。
-フェデリカは未解放。解放後のレベル1効果：『フェデリカ』の初期サポートボーナスを3ポイント獲得。",1,"The passionate owner of Meimei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
+フェデリカは未解放。解放後のレベル1効果：『フェデリカ』の初期サポートボーナスを3ポイント獲得。",1,"The passionate owner of Mei Mei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
 Federica is Not Unlocked. Level 1 effect after unlocking: Gain 3 initial Support Bonus for 『Federica』."
 "情熱あふれるメイメイハウスの店主。彼女の料理は、食にあまりこだわらない千代も絶賛するほど。
-『フェデリカ』の初期サポートボーナスを3獲得する。",1,"The passionate owner of Meimei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
+『フェデリカ』の初期サポートボーナスを3獲得する。",1,"The passionate owner of Mei Mei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
 Gain 3 initial Support Bonus for 『Federica』."
 "情熱あふれるメイメイハウスの店主。彼女の料理は、食にあまりこだわらない千代も絶賛するほど。
-『フェデリカ』の初期サポートボーナスを6獲得する。",1,"The passionate owner of Meimei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
+『フェデリカ』の初期サポートボーナスを6獲得する。",1,"The passionate owner of Mei Mei House. Her Cooking is so good that even Chiyo, who isn't particular about food, praises it highly.
 Gain 6 initial Support Bonus for 『Federica』."
 "情熱あふれるメイメイハウスの店主。彼女の料理は、食にあまりこだわらない千代も絶賛するほど。
-『フェデリカ』の初期サポートボーナスを9獲得する。",1,"The passionate owner of Meimei House. Her cooking is so good that even Chiyo, who doesn't care much about food, praises it.
+『フェデリカ』の初期サポートボーナスを9獲得する。",1,"The passionate owner of Mei Mei House. Her cooking is so good that even Chiyo, who doesn't care much about food, praises it.
 Gain 9 initial Support Bonus for ""Federica""."
 "情熱あふれるメイメイハウスの店主。彼女の料理は、食にあまりこだわらない千代も絶賛するほど。
-『フェデリカ』の初期サポートボーナスを12獲得する。",1,"The passionate owner of Meimei House. Her cooking is so good that even Chiyo, who doesn't care much about food, praises it.
+『フェデリカ』の初期サポートボーナスを12獲得する。",1,"The passionate owner of Mei Mei House. Her cooking is so good that even Chiyo, who doesn't care much about food, praises it.
 Gain 12 initial Support Bonus for ""Federica""."
 "千代とペンを交換した女性。千代と知り合ってから、優勝のために力を貸してくれるようになった。
 ティナは未解放。解放後のレベル1効果：『ティナ』の初期サポートボーナスを3ポイント獲得。",1,"A woman who exchanged pens with Chiyo. After getting to know Chiyo, she began lending her strength for the championship.
@@ -110605,7 +110605,7 @@ It carries the blessing of ""Lady Fairy Fox""~"
 キボが因子【ファイター・卓越】を獲得する。,1,Kibo gains the factor 【Fighter - Excellence】.
 "キボとスターリンクするための証。
 限りなく完璧に近い星輝鉱を凝縮したカード。汚れのない澄み切った輝きは、まるで一切の雑音を削ぎ落とし、純粋な心の回響だけを残しているかのようだ。",1,"A proof for Star-Linking with Kibo.
-A card condensed from Starshine Ore of near-perfect purity. Its flawless, clear radiance seems to strip away all noise, leaving only the echo of a pure heart."
+A card condensed from Starglow Ore of near-perfect purity. Its flawless, clear radiance seems to strip away all noise, leaving only the echo of a pure heart."
 霜が凝結したように華やかなキボのタマゴ。そのなかでは未知の生命が育まれている。,1,"A gorgeous Kibo Egg, as if frosted with condensation. An unknown life is being nurtured within."
 キボのタマゴを模した乗りもの。普通の飛行の不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？,1,"A mount modeled after a Kibo Egg. Compared to the ordinary Flying Wonder Egg, the Starry Sky Mysterious Egg has an even more gorgeous paint job. There's no major leap in performance, but who could resist a sparkling flying egg mount?"
 心のこだま,1,Echo of the Heart
@@ -110873,7 +110873,7 @@ Enjoy the adventure!"
 <color={highlight}>「心眼」を修行</color>を押してください。,1,"Please press <color={highlight}>Train ""Mind's Eye""</color>."
 <actionkey>UI/Submit</actionkey> で<color={highlight}>修習「心眼」を選択</color>,1,"Select <color={highlight}>Learn ""Mind's Eye""</color> with <actionkey>UI/Submit</actionkey>"
 <color={highlight}>買い物の道</color>ボタンを押してください,1,Please press the <color={highlight}>Path of Shopping</color> button.
-メイメイハウスでさっぱりした<color={highlight}>「クールパンナコッタ」</color>をひとつ食べると、集中をさっと高めることができるにゃ！,1,"Eating one refreshing <color={highlight}>""Cool Panna Cotta""</color> at Meimei House quickly boosts your Focus, meow!"
+メイメイハウスでさっぱりした<color={highlight}>「クールパンナコッタ」</color>をひとつ食べると、集中をさっと高めることができるにゃ！,1,"Eating one refreshing <color={highlight}>""Cool Panna Cotta""</color> at Mei Mei House quickly boosts your Focus, meow!"
 はじめての旅立ちは<color={highlight}>「基本の構え」</color>から始めましょう！<actionkey>UI/Submit</actionkey> で選択するニャ～,1,"Start your first journey with <color={highlight}>""Basic Stance""</color>! Select it with <actionkey>UI/Submit</actionkey>, meow~"
 <actionkey>UI/Submit</actionkey> で<color={highlight}>確認</color>して修行を始めましょう！,1,<color={highlight}>Confirm</color> with <actionkey>UI/Submit</actionkey> and begin your training!
 立ち止まるのと怠けるるのは違うの。つぎに力を発揮するためなんだにゃ！,1,"Stopping isn't the same as slacking off. It's so you can give it your all next time, meow!"
@@ -110929,10 +110929,10 @@ Forest Woodwhisper: A woodwork Merchant arrives. Products made with</color><colo
 木工品の商人が明日、</color><color=#D6854B>「木」</color><color=#908A7F>を使った商品を買い付けに来る。作業台を動かそう！</color>",1,"<color=#908A7F>The big street-corner market opens tomorrow! They'll buy up every last snack made with</color><color=#D6854B>""Red Sweet Radish""</color><color=#D6854B>""Pepe""</color><color=#908A7F>that you have!
 A woodwork Merchant comes tomorrow to buy products made with</color><color=#D6854B>""Wood""</color><color=#908A7F>. Get your workbench moving!</color>"
 "<color=#908A7F>美食大会：審査員が到着！</color><color=#D6854B>「シンゲツイモ」</color><color=#D6854B>「あまキャベツ」</color><color=#908A7F>を使った料理は審査員に大好評。現在、供給が追いつかない！
-フリース市場：金麦穂商会が買い付け中。</color><color=#D6854B>「革」</color><color=#908A7F>を使った商品はすべて高値で買い取る！</color>",1,"<color=#908A7F>Gourmet Contest: The judges have arrived! Dishes made with</color> <color=#D6854B>""Shingetsu Potato""</color> <color=#D6854B>""Sweet Cabbage""</color> <color=#908A7F>are a huge hit with the judges. Supply can't keep up right now!
+フリース市場：金麦穂商会が買い付け中。</color><color=#D6854B>「革」</color><color=#908A7F>を使った商品はすべて高値で買い取る！</color>",1,"<color=#908A7F>Gourmet Contest: The judges have arrived! Dishes made with</color> <color=#D6854B>""New Moon Potato""</color> <color=#D6854B>""Sweet Cabbage""</color> <color=#908A7F>are a huge hit with the judges. Supply can't keep up right now!
 Freece Market: Golden Wheat Ear Trading Company is buying.</color> <color=#D6854B>""Leather""</color> <color=#908A7F>goods are all bought at high prices!</color>"
 "<color=#908A7F>美食審査員が明日やってくる！</color><color=#D6854B>「シンゲツイモ」</color><color=#D6854B>「あまキャベツ」</color><color=#908A7F>を使った料理を指名買い！
-金麦穂商会が明日買い付けに来る。</color><color=#D6854B>「革」</color><color=#908A7F>を使った商品は、あるだけ納品しよう！</color>",1,"<color=#908A7F>The gourmet judges are coming tomorrow!</color> They've specifically requested dishes made with <color=#D6854B>「Shingetsu Potato」</color> and <color=#D6854B>「Sweet Cabbage」</color>!
+金麦穂商会が明日買い付けに来る。</color><color=#D6854B>「革」</color><color=#908A7F>を使った商品は、あるだけ納品しよう！</color>",1,"<color=#908A7F>The gourmet judges are coming tomorrow!</color> They've specifically requested dishes made with <color=#D6854B>「New Moon Potato」</color> and <color=#D6854B>「Sweet Cabbage」</color>!
 The Golden Wheat Ear Trading Company is coming to buy tomorrow. Deliver all the goods you have made with <color=#D6854B>「Leather」</color>!</color>"
 "<color=#908A7F>観光シーズン：旅人が押し寄せ、</color><color=#D6854B>「金麦」</color><color=#D6854B>「レッチルフ」</color><color=#908A7F>を使った軽食の買取価格が急上昇！
 キボパーティー：カーニバルが開幕。</color><color=#D6854B>「キボ素材」</color><color=#908A7F>を使った商品が飛ぶように売れている！</color>",1,"<color=#908A7F>Tourist Season: Travelers are flooding in, and the buying price of light meals made with</color> <color=#D6854B>Golden Wheat</color> <color=#D6854B>Retchilf</color> <color=#908A7F>has skyrocketed!
@@ -111410,8 +111410,8 @@ Choose different training policies for Minamoto Chiyo, unlock various endings, a
 Make good use of the ""Funds"" on hand while keeping future ""Debt"" in mind,
 to strengthen Chiyo further, earn more Expedition Points, and obtain a bigger prize!</size>
 
-<size=26>◆Meimei House◆</size>
-<size=24>Each day, Chiyo can purchase one ""Dessert"" and one ""Cooking"" dish at ""Meimei House"".
+<size=26>◆Mei Mei House◆</size>
+<size=24>Each day, Chiyo can purchase one ""Dessert"" and one ""Cooking"" dish at ""Mei Mei House"".
 They're delicious, but be careful not to overeat~
 
 ""Dessert"" and ""Cooking"" restore Chiyo's Focus
@@ -111876,12 +111876,12 @@ Even so, those ants in the sky—when dragon wings cover the heavens, we'll crus
 供物を並べ終えたら、竜王が儀式の終了を告げるまで、全員静かに待つ。立ち上がることも、玉座を直視することも禁ずる。",1,"Procedure for the Dragon King's Worship
 
 On the day before the worship, participants bathe before sunset and change into clean clothes.
-The priest confirms the number and types of offerings. Offerings include grain, meat, Starshine Ore, and the like.
+The priest confirms the number and types of offerings. Offerings include grain, meat, Starglow Ore, and the like.
 On the day itself, participants gather before dawn. All wear plain long robes, go barefoot, and carry no weapons or unnecessary items. The offerings are carried by designated persons.
 The procession is arranged by age and status, with the elderly and children in front and the young and able-bodied behind.
 Along the way, talking, looking back, and leaving the procession are forbidden. When passing stone carvings or ancient steles by the roadside, everyone stops, bows their head, and pays respects.
 Upon reaching the outer courtyard of the temple, first line up outside the gate. After the priest reconfirms the offerings, he leads everyone inside.
-After entering, all prostrate themselves three times toward the throne. The priest recites the prayer, and participants present offerings of grain, meat, Starshine Ore, and the like in turn.
+After entering, all prostrate themselves three times toward the throne. The priest recites the prayer, and participants present offerings of grain, meat, Starglow Ore, and the like in turn.
 Once the offerings are arranged, everyone waits quietly until the Dragon King declares the ceremony concluded. Standing up and looking directly at the throne are forbidden."
 "ガーデナー・メーツァへ
 
@@ -111954,11 +111954,11 @@ If you want to set off for Fleece right now, please send your application form t
 しばらくの間、観察と探り合いが続いたあと、三匹のキボは気付きました。あの外来者であるキボは、力と野心を持ってはいるものの、同時に「尊重されたい」「受け入れられたい」という気持ちも持っていることを。そこでみんなはこの地の一員になる機会を与えることに決めました。ファウンディはこう告げました。「ここに住んでもいいけど、私たちの決まりを守ってください。すべてのキボが自由で幸せに暮らせるように」
 外来のキボはそれを聞いて、長い間考え込むと、ついにその提案を受け入れました。外来のキボは決まりを守り、ほかのキボと一緒に平和に暮らすと約束したのです。
 こうして森に王国が生まれましたが、これは特定のキボの王国ではありません。この王国には身分の上下はなく、どのキボも進んでこの地に自分の力を捧げました。みんなでこの美しい森を守ったおかげで、この地はますます繁栄し、すばらしい場所になったのです。",1,"【The Tale of the Three Kibo】
-Deep in a distant forest lived three cute Kibo. Foundy, Skrein, and Gurumonk—these three Kibo were the guardians of this land, each possessing special wisdom and power.
-Foundy had a gentle nature and was a friend to all the Kibo of the forest. Skrein was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
+Deep in a distant forest lived three cute Kibo. Foundy, Scrain, and Gurumonk—these three Kibo were the guardians of this land, each possessing special wisdom and power.
+Foundy had a gentle nature and was a friend to all the Kibo of the forest. Scrain was good at saving and always gathered food while building the coziest nests. Gurumonk possessed great strength, protecting the weaker companions and putting everyone at ease.
 One day, a powerful Kibo suddenly came to the forest and loudly declared: ""I will build a kingdom in this forest. All Kibo shall live in this kingdom. This kingdom is a land of 99 steps. The Kibo on the 99th step shall clean, the Kibo on the 63rd step shall tend the fire, and the Kibo on the 24th step shall paint portraits. I shall sit on the 1st step upon a feather quilt and watch the kingdom flourish ever more.""
-Hearing this, the Kibo of the forest grew anxious and sought help from Foundy, Skrein, and Gurumonk. The three gathered Kibo began a strategy meeting.
-Skrein gave a little flick of the tail and said, ""Let us make our nests sturdy and create a place where everyone can live safely.""
+Hearing this, the Kibo of the forest grew anxious and sought help from Foundy, Scrain, and Gurumonk. The three gathered Kibo began a strategy meeting.
+Scrain gave a little flick of the tail and said, ""Let us make our nests sturdy and create a place where everyone can live safely.""
 Gurumonk struck his chest and said, ""With this strength, I will protect all Kibo!""
 Foundy blinked and proposed a plan. ""First, let us observe that uninvited one and see whether they truly bring prosperity to this land.""
 After a period of observation and probing, the three Kibo realized that although the outsider Kibo possessed power and ambition, they also held the desire to be ""respected"" and ""accepted."" So everyone decided to give them a chance to become part of this land. Foundy said, ""You may live here, but you must follow our rules, so that all Kibo may live freely and happily.""
@@ -112097,7 +112097,7 @@ An ore guidebook with beautiful illustrations. It's packed with content, 258 pag
 When I walked into Ordy Winery, an enthusiastic clerk caught me. The sign says ""Water, Milkshakes, Juice""... but is that what you buy at a winery? The Non-Alcoholic Rich Momo Peach Juice looked nice and the price was acceptable, so in the end I bought a bottle.
 ▶Bone china bowl with flower-and-bird pattern　375 Uni
 I was surprised to see Chen Dynasty-style ceramics here! I thought it would be a luxury item, but the price was surprisingly reasonable. I bought it on the spot, but for it to be this cheap... it couldn't be a ""fake,"" could it...?
-▶Feasting at Meimei House! 7,650 Uni
+▶Feasting at Mei Mei House! 7,650 Uni
 I ordered the large Creamy Potato and the Sweet Red Consomme Soup. The owner is from a port town in the Rosia Empire and is apparently good at seafood. In that case I had to try the Crispy Fried River Fish and the Paper-Wrapped Baked Trona too. The Bluewave Sashimi looked delicious as well, and I ordered a Fruit Juice to finish. Somehow the orders just kept piling up... and I ended up ordering the Tomato and Meat Stew to top it off! Even alone, you have to enjoy yourself to the fullest!
 Now, as for the all-important bill...
 Large Creamy Potato　900 Uni
@@ -113272,7 +113272,7 @@ Afterward Zhao Sheng was blessed with children and grandchildren, and every spri
 自分が自分らしく生きてさえいれば、森の女神はずっと見守ってくれるだろう。
 そして木々の間を抜けるとき、キボたちはいつも、花が木よりも高い場所から、優しい眼差しで静かに見つめてくれているように感じるのだった。",1,"""The Tale of the Forest Goddess Handed Down in Charlulu Village""
 An old hunter of the village said: in the deepest part of the jungle there is a goddess, and she lives in a place where the flowers stand taller than the trees.
-When she gently waves her hand, a blessed rain falls on the grasses and flowers. It is said she talks with the Chichi and can even make an injured Camereus stand again.
+When she gently waves her hand, a blessed rain falls on the grasses and flowers. It is said she talks with the Chitchi and can even make an injured Camereus stand again.
 All the Kibo longed to meet her and wished to win her favor.
 
 The first was a Dur. It thought that if it could run fastest of all, the goddess would surely like it best.
@@ -113401,7 +113401,7 @@ I asked her, ""What's wrong? Was the Aple from before spoiled?"" She shook her h
 I nearly burst out laughing. So I patted the little Aple Peipei was holding, and pushed the big Aple she'd just returned back into her arms. ""You can have this one too.""
 Then I thought for a moment and added, ""I'll leave these little ones in your care. I'll look after the rest of the Aples!""
 Peipei nodded earnestly, and her face was just so cute.
-— Mashima, the fruit and vegetable shop owner
+— Massima, the fruit and vegetable shop owner
 
 When Peipei comes to my shop, she usually doesn't buy anything. She doesn't seem interested in beautifully polished gems; rather, she often stands still in front of the rough stones for a while.
 Once, she was staring intently at a rough stone that had just arrived. The stone wasn't polished yet, and it looked quite plain.
@@ -114027,10 +114027,10 @@ Obtained by unlocking Faridah's String Rank ""Hawk Lord's Resolve"""
 "「失礼かもしれませんが、すこし手伝っていただけますか？ 私にとってはあまりにも脆すぎて……」
 キャスベルの弦位「め・し・あ・が・れ」を解放すると獲得",1,"""This may be rude of me, but could you lend me a hand for a moment? It's far too fragile for me to...""
 Obtained by unlocking Cathbelle's Chord Position ""P-l-e-a-s-e E-a-t U-p"""
-アニスの弦位「チッチのお母さん探し」を解放で獲得,1,"Obtained by unlocking Anais's String Rank ""Chichi's Search for Mom"""
+アニスの弦位「チッチのお母さん探し」を解放で獲得,1,"Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
 "そこは、星臨者が思わず安心と不安を同時に感じてしまう場所だ。
 アニスの弦位「チッチのお母さん探し」を解放すると獲得",1,"A place that makes the Starborn feel both reassured and uneasy at once.
-Obtained by unlocking Anais's String Rank ""Chichi's Search for Mom"""
+Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
 星臨者の弦位「薄明の星灯り」を解放で獲得,1,"Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
 "予言の通り、流星はこの大地に降臨した。彼女の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「星序の微明」を解放すると獲得",1,"As prophesied, the shooting star descended upon this land. What kind of ending awaits her on her path?
@@ -114153,10 +114153,10 @@ Unlocked by obtaining ""Peipei"""
 アエルータを使用しました。チーム全員のEX強度が80アップする（300秒間）。,1,Used Aeruta. All team members' EX Strength increases by 80 (for 300 seconds).
 フロストカヤを使用しました。チーム全員の防御貫通が6%上昇する（300秒間）。,1,Used Frostgrass. All team members' DEF Penetration increases by 6% (for 300 seconds).
 スタンシアを使用しました。チーム全員の会心率が4%、会心ダメージが8%上昇する（300秒間）。,1,Used Stancia. All team members' Crit Rate increases by 4% and CRIT DMG by 8% (for 300 seconds).
-ネコヒゲ草を使用しました。チーム全員のEX会心率が6%上昇する（300秒間）。,1,Used Catwhisker Grass. All team members' EX Crit Rate increases by 6% (for 300 seconds).
+ネコヒゲ草を使用しました。チーム全員のEX会心率が6%上昇する（300秒間）。,1,Used Whisker Grass. All team members' EX Crit Rate increases by 6% (for 300 seconds).
 アルブタケを使用しました。チーム全員の攻撃力が50、防御力が50アップする（300秒間）。,1,Used Arbu Mushroom. All team members' ATK increases by 50 and DEF by 50 (for 300 seconds).
 ダロマグラスを使用しました。チーム全員の全属性ダメージが8%増加する（300秒間）。,1,Used Daroma Grass. All team members' All-Attribute Damage increased by 8% (for 300 seconds).
-ミッシュルームを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,1,Used Mistshroom. All team members' ATK increases by 30 (for 300 seconds).
+ミッシュルームを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,1,Used Mishroom. All team members' ATK increases by 30 (for 300 seconds).
 赤チシキを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,1,Used Red Chishiki Nut. All team members' ATK increased by 30 (for 300 seconds).
 アウラルベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,1,Used Auralberry. All team members' ATK increased by 30 (for 300 seconds).
 普通のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、300秒間継続します。,1,"Used a Normal Refreshing Leaf Salad. All team members' ATK increased by 10%, lasting 300 seconds."
@@ -114906,7 +114906,7 @@ Symphoria is puzzled as to why a ""Birdling"" is here. Lumi thinks they should c
 "危険に満ちた森から、星臨者を連れ出そうとするシンフォーリア。だが、合流地点に来るはずだった仲間のアビィと落ち合うことができなかった。
 アビィの行方を追うため、一行は謎に包まれた竜王時代の遺跡に足を踏み入れることになるが……",1,"Symphoria tries to lead the Starborn out of the danger-filled forest. However, they were unable to meet up with their comrade Abby, who was supposed to be at the rendezvous point.
 To track down Abby's whereabouts, the group steps into a ruin from the mysterious Dragon King era, but..."
-ロジニア連邦の飛空船の残骸を見て、ルミィは凶獣の襲撃で墜落したのだろうと推測する。幸い、魔導コアは現場に残されておらず、森への汚染もなかった。,1,"Seeing the wreckage of a Roginia Federation airship, Lumi guesses it was brought down by a Fiendbeast attack. Fortunately, no Magitech Core was left at the scene, and the forest was not polluted."
+ロジニア連邦の飛空船の残骸を見て、ルミィは凶獣の襲撃で墜落したのだろうと推測する。幸い、魔導コアは現場に残されておらず、森への汚染もなかった。,1,"Seeing the wreckage of a Rogenia Union airship, Lumi guesses it was brought down by a Fiendbeast attack. Fortunately, no Magitech Core was left at the scene, and the forest was not polluted."
 驚異的な生命力を持つノワルタケを見つけ、シンフォーリアがその特性を説明した。だが、食べられるかどうかは……だれにもわからないらしい。,1,"They found a Nowaltake with astonishing vitality, and Symphoria explained its Trait. However, whether it is edible or not...apparently no one knows."
 異変を察知したキャベッコ。ルミィは星臨者に、その能力で宝を探してみるように提案する。,1,The Birdling senses something amiss. Lumi suggests the Starborn use its ability to search for treasure.
 "生死を分かつ瞬間、星臨者の目に懐かしい海が映った。
@@ -115017,13 +115017,13 @@ Before the party could grasp the situation, the soldier, wreathed in intense hos
 爆風と轟音のなか、損壊していた石台はあろうことか完全に修復され、起動に成功したのだった。",1,"When the Starborn inserted the stone tablet into the hollow of the stone pedestal, after a moment of silence, a giant sword descended from the sky and plunged straight into the pedestal.
 Amid the blast and roar, the damaged pedestal was, astonishingly, completely restored and successfully activated."
 初めて谷を離れたテララには、目にするものすべてがとても新鮮だった。空を飛ぶ飛空船について、ルミィがテララに一通り解説した。,1,"Having left the valley for the first time, Terara found everything she saw utterly fresh. Lumi gave Terara a rundown on the airships flying through the sky."
-アイオリアンの話題になると、ルミィは思わずその伝説について語り始めた。それはずっとずっと昔、まだフリスが築かれる前の物語……,1,"Whenever the topic of the Aeolians comes up, Lumi can't help but start telling their legend. It is a story from long, long ago, before Fleece was ever built..."
+アイオリアンの話題になると、ルミィは思わずその伝説について語り始めた。それはずっとずっと昔、まだフリスが築かれる前の物語……,1,"Whenever the topic of the Aiolians comes up, Lumi can't help but start telling their legend. It is a story from long, long ago, before Fleece was ever built..."
 "ラベンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
 テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元を確かめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and Trango had fled in fright at the Red Scorpion Gang's attack. The party discussed the Red Scorpion Gang's background and learned they were a loosely organized band of bandits who stir up trouble everywhere.
 Terara decided to help Raven find Trango. Lily, wanting to confirm the Starborn's identity, quickly joined the search party too."
 谷を出たテララは、外の者たちが皆共通語を話していることに気づいた。言葉が通じないのはとてもつらく、シンフォーリアに教えてもらおうと考えた。,1,"After leaving the valley, Terara noticed that everyone outside spoke the Common Tongue. Being unable to communicate was very hard, so she thought of asking Symphoria to teach her."
 リリィはひとり風車塔の下に立ち、遠くを見つめていた。星臨者が話しかけると、ふたりはこの旅について語り合った。みんな、旅の果てに何が待っているのかはわからない。それでも歩みを進めながら、この旅の理由と進むべき道を探していくことにしたのだった。,1,"Lily stood alone beneath the Windmill Tower, gazing into the distance. When the Starborn spoke to her, the two talked about this journey. None of them knew what awaited at its end. Even so, they decided to keep walking forward while searching for the reason for this journey and the path they should take."
-言葉を交わすうちに、星臨者たちがアイオリアンに会いに行くと知った行商は、領主への紹介状を渡してくれた。その後、一行は行商とリリィに別れを告げ、モーキュンに導かれて領主邸へと向かった。,1,"As they talked, the merchant, upon learning the Starborn were going to meet the Aeolian, gave them a letter of introduction to the lord. Afterward, the party said farewell to the merchant and Lily, and guided by Mokyun, headed for the lord's residence."
+言葉を交わすうちに、星臨者たちがアイオリアンに会いに行くと知った行商は、領主への紹介状を渡してくれた。その後、一行は行商とリリィに別れを告げ、モーキュンに導かれて領主邸へと向かった。,1,"As they talked, the merchant, upon learning the Starborn were going to meet the Aiolian, gave them a letter of introduction to the lord. Afterward, the party said farewell to the merchant and Lily, and guided by Mokyun, headed for the lord's residence."
 突然姿を現したキャスベルに、皆は襲撃されたと勘違いして驚いた。幸い、すぐさまナナチャが現れて制止し、一礼して星臨者一行を出迎えるのだった。,1,"Everyone was startled by Cathbelle's sudden appearance, thinking they were being attacked. Fortunately, Nanacha appeared immediately to stop her, bowed, and welcomed the Starborn's party."
 ナナチャは星臨者一行を出迎えると、訪問の目的を確かめ、みんなを領主邸へと招き入れた。,1,"Having welcomed the Starborn's party, Nanacha confirmed the purpose of their visit and invited everyone into the Lord's Manor."
 "一行は領主邸で待ちながら、ナナチャが準備したフリス特産のデザートを堪能した。しかし、テララは少し落ち着かない様子だった。
@@ -115032,10 +115032,10 @@ Perhaps she and Ur prefer the environment of Sprout Valley to a grand, magnifice
 "一行は食品店でアビィの食べものを購入し、商業許可証があればフリスで取引ができると知った。
 その後、保安官のシロロが慌てて駆けつけ、坑道で落盤が発生したことを知らせた。一行は自ら救助活動に加わり、コムギと保安官の手配でランプブラックへと向かうのだった。",1,"The group bought food for Abby at a grocery store and learned that with a commercial permit they could trade in Fleece.
 After that, the sheriff Shiroro came rushing over in a panic and informed them that a cave-in had occurred in the mine. The group joined the rescue efforts themselves, and with Komugi and the sheriff making the arrangements, they headed for Lampblack."
-採鉱場の入口で、ゾーエという名の鉱員が警備員と言い争っていた。中に仲間の鉱員が閉じ込められているうえ、採鉱場内のキボが異常に暴れているという情報もあるからだ……,1,"At the entrance of the Mining Site, a miner named Zoey was arguing with a guard. This was because a fellow miner was trapped inside, and there was also information that Kibo inside the Mining Site was rampaging abnormally..."
+採鉱場の入口で、ゾーエという名の鉱員が警備員と言い争っていた。中に仲間の鉱員が閉じ込められているうえ、採鉱場内のキボが異常に暴れているという情報もあるからだ……,1,"At the entrance of the Mine, a miner named Zoe was arguing with a guard. This was because a fellow miner was trapped inside, and there was also information that Kibo inside the Mine was rampaging abnormally..."
 積み上げられた石がもろくなっている箇所を見つけた一行。どうやって中へ入ろうかと思案していると、一匹のアルマロが現れ、力を貸してくれたのだった。,1,"The party found a spot where the piled stones had grown brittle. As they pondered how to get inside, an Almaro appeared and lent them a hand."
 グランザロスのスタミナを削り切り、ようやくおとなしくさせた。だが、調査に訪れた冒険者がまだふたり見つかっていないことに皆は気づいた。そこでルミィ、リリィ、星臨者は引き続き下層を捜索することにし、シンフォーリアは負傷したほかの鉱員たちを連れて先に引き上げた。,1,"They finally wore down Granzalos's stamina and calmed it down. But everyone realized that two adventurers who had come to investigate were still missing. So Lumi, Lily, and the Starborn decided to continue searching the lower levels, while Symphoria took the other injured miners and withdrew first."
-石碑の奥で、一行は蘭家の村と呼ばれる古い村落を目にした。そのとき、謎の影が襲いかかってきた。幽霊のふりをして皆を驚かせ、追い払おうとしたようだが、リリィの聖光に倒された。その正体は、採鉱場での幽霊騒ぎを調べに来た冒険者、塗山小玉と寒悠悠だった。一行の実力を目の当たりにしたふたりは、一緒に蘭家の村へ入って幽霊退治をしようと、正式に誘ってきた。,1,"Beyond the stone monument, the group saw an old village called the Lan Family Village. Just then, a mysterious shadow attacked them. It seemed to be pretending to be a ghost to frighten everyone and drive them away, but it was defeated by Lily's holy light. Their true identities were Tushan Xiaoyu and Han Youyou, adventurers who had come to investigate the ghost rumors at the Mining Site. Having witnessed the group's strength, the two formally invited them to enter the Lan Family Village together and exorcise the ghost."
+石碑の奥で、一行は蘭家の村と呼ばれる古い村落を目にした。そのとき、謎の影が襲いかかってきた。幽霊のふりをして皆を驚かせ、追い払おうとしたようだが、リリィの聖光に倒された。その正体は、採鉱場での幽霊騒ぎを調べに来た冒険者、塗山小玉と寒悠悠だった。一行の実力を目の当たりにしたふたりは、一緒に蘭家の村へ入って幽霊退治をしようと、正式に誘ってきた。,1,"Beyond the stone monument, the group saw an old village called the Lan Family Village. Just then, a mysterious shadow attacked them. It seemed to be pretending to be a ghost to frighten everyone and drive them away, but it was defeated by Lily's holy light. Their true identities were Tushan Xiaoyu and Han Youyou, adventurers who had come to investigate the ghost rumors at the Mine. Having witnessed the group's strength, the two formally invited them to enter the Lan Family Village together and exorcise the ghost."
 蘭家の村の入り口には大きな門がある。中に入るには、その仕掛けを解く方法を見つける必要がありそうだ。,1,"There is a large gate at the entrance to the Lan Family Village. To get inside, they'll need to find a way to solve its mechanism."
 謎の影が目の前を一瞬横切った。一行はあとを追うことにした。,1,A mysterious shadow flitted across in front of them. The party decided to follow it.
 その少女は宙吊りの棺の中に身を隠していた。星臨者は、彼女が以前村で噂に聞いた蘭香子ではないかと考えた。しかし蘭香子は、やってきた一行を宝を狙う者たちだと誤解し、追い払おうと全力で攻撃を仕掛けてくるのだった。,1,"The girl was hiding inside a suspended coffin. The Starborn wondered if she might be Lan Xiangzi, whom they had heard rumors of in the village. But Lan Xiangzi, mistaking the party for treasure hunters, attacked with all her might to drive them off."
@@ -115056,12 +115056,12 @@ What the Starborn saw in the memories was the past in which Lan Xiangzi had foll
 "飛空船の火の手がますます激しさを増す中、間一髪で駆けつけたアマルテイアが豪雨を降らせて炎を消し止めた。
 一行は墜落した飛空船がバルニ号であることに気づき、レイナを探そうとした。しかし、すぐに帝国軍が駆けつけて調査を阻み、バルニ号はアイオリアンに撃墜されたのだと主張した。
 コムギはひとまず街に戻って状況を報告することにした。ところが、ルビーナがこっそり残骸に近づいていることに気づいた一行は、すぐさまその後を追うのだった。",1,"As the flames on the airship grew fiercer, Amalteia arrived in the nick of time and brought down a torrential rain to extinguish the fire.
-The group realized the crashed airship was the Baruni and tried to find Reina. However, the imperial army soon arrived and obstructed the investigation, claiming that the Baruni had been shot down by Aeolians.
+The group realized the crashed airship was the Baruni and tried to find Reina. However, the imperial army soon arrived and obstructed the investigation, claiming that the Baruni had been shot down by Aiolians.
 Komugi decided to return to the city for now and report the situation. But noticing that Ruby was secretly approaching the wreckage, the group immediately chased after her."
 ゴンドーロで、一行はルビーナの行方を探り始めた……,1,"In Gondoro, the party began tracking down Ruby's whereabouts..."
 源千代の協力で、一行はルビーナを捕らえた。そこで初めて、なんとルビーナが懸賞金1000万ユニの指名手配犯だと知った。今回の事故について、彼女はなにか事情を知っているようだが……,1,"With Minamoto Chiyo's help, the group captured Ruby. Only then did they learn that Ruby was in fact a wanted criminal with a bounty of 10,000,000 Uni. She seemed to know something about this accident, but..."
 一行がハーベストホールへ向かうと、入り口でちょうど中から出てきたモーレンとシャルに出くわした。シンフォーリアはどうやら、かなり前から彼らと関わりがあったようで……,1,"When the group headed to Harvest Hall, they ran into Morwyn and Shal at the entrance, just coming out. Symphoria apparently had dealings with them for quite some time..."
-メイメイハウスでシャルと偶然出会い、彼女が朝から店で食事をしていることに気づいた。店主のフェデリカによれば、シャルはアヴァリアンへ帰る前に、フリスの美食を味わい尽くしたいのだという。ランチ用の食材が尽きると、シャルは恥ずかしそうに店を飛び出し、星臨者はそのあとを追った。,1,"They ran into Shal by chance at Meimei House and noticed she had been eating at the shop since morning. According to the owner Federica, Shal wants to savor all of Fleece's cuisine before returning to Averian. When the ingredients for lunch ran out, Shal fled the shop in embarrassment, and the Starborn chased after her."
+メイメイハウスでシャルと偶然出会い、彼女が朝から店で食事をしていることに気づいた。店主のフェデリカによれば、シャルはアヴァリアンへ帰る前に、フリスの美食を味わい尽くしたいのだという。ランチ用の食材が尽きると、シャルは恥ずかしそうに店を飛び出し、星臨者はそのあとを追った。,1,"They ran into Shal by chance at Mei Mei House and noticed she had been eating at the shop since morning. According to the owner Federica, Shal wants to savor all of Fleece's cuisine before returning to Averian. When the ingredients for lunch ran out, Shal fled the shop in embarrassment, and the Starborn chased after her."
 『農園』に戻り、もっとも簡単な潤いトマトのオムレツから教えることにした。リリカも手伝いに駆けつけ、とびきり新鮮な食材の用意を引き受けてくれた。こうして3人は、一品目の潤いトマトのオムレツから料理の特訓を始めたのだった。,1,"Back at the 【Farm】, they decided to start with the simplest dish, the Juicy Tomato Omelet. Lilica also came to help and took charge of preparing the freshest ingredients. And so the three of them began their cooking training with the first dish, the Juicy Tomato Omelet."
 星臨者の腕前を、シャルは絶賛した。リリカがつきっきりで指導するなか、シャルはあたふたしながらも炒め、材料を加え、味付けをして、ついに初めての潤いトマトのオムレツを完成させた。,1,"Shal praised the Starborn's skill. With Lilica guiding her every step, Shal fumbled her way through frying, adding the ingredients and seasoning, and at last finished her very first Juicy Tomato Omelet."
 星臨者はシャルの飲み込みの早さを褒め、そろそろ本格的にフリスの料理の道を学ぶときだと感じていた。リリカはすでにノートを用意し、シャルもしっかりついていこうと決心していた。あとは、星臨者のつぎの計画を待つばかりだった。,1,"The Starborn praised how quickly Shal picked things up and felt it was time to begin learning the ways of Fleece cuisine in earnest. Lilica already had her notebook ready, and Shal was determined to keep up. All that remained was to wait for the Starborn's next plan."
@@ -115310,7 +115310,7 @@ Next time I'll come up with a different way to make an entrance..."
 そうだ、{playerName}、昨日はリリィとどこに行ってたのだ？",1,"We finally arrived~!
 Oh right, {playerName}, where did you go with Lily yesterday?"
 ええ、領主さまは強いお方です。,1,"Yes, the lord is a strong person."
-わぁ〜すっごく大きい金精鉱なのだ！,1,Wow~ that's a huge gold spirit ore!
+わぁ〜すっごく大きい金精鉱なのだ！,1,Wow~ that's a huge gold Gold Essence Ore!
 よし、バッチリなのだ！,1,"Alright, perfect! "
 幽霊村の大冒険、はじまりはじまり〜,1,"The Great Adventure of Ghost Village, begins now~"
 "ふふーん、こんな薄気味悪い場所まで来るのは
@@ -115544,8 +115544,8 @@ What you just ate was actually a Popo Cookie made for Momomo."
 見逃さないよーに！』……とありますね。",1,"""Mauro at the farm knows the recipe for traditional Fleece home cooking.
 Don't miss out!"" ...it says here."
 "フリスの有名店といえば、メイメイハウス以外だと……シャインキャンディショップだ！|
-フリスの有名店といえば、メイメイハウス以外だと……シャインキャンディショップね！",1,"Speaking of famous shops in Fleece, besides Meimei House... it's the Shine Candy Shop!|
-Speaking of famous shops in Fleece, besides Meimei House... it's the Shine Candy Shop!"
+フリスの有名店といえば、メイメイハウス以外だと……シャインキャンディショップね！",1,"Speaking of famous shops in Fleece, besides Mei Mei House... it's the Shine Candy Shop!|
+Speaking of famous shops in Fleece, besides Mei Mei House... it's the Shine Candy Shop!"
 "なんででそんなに怒ってるんだ！
 こら、しっぽを引っ張るなってば！",1,"Why are you so angry?!
 Hey, quit pulling my tail!"
@@ -115567,7 +115567,7 @@ Then, if the merchant shows up, I'll try to get some information out of them."
 では、グルルたちを探しに行くケロ！",1,"What tasty-looking Popo Cookies, kero!
 Now let's go find the Gururu, kero!"
 なにか手がかりはあるかな？ 調べに行ってみるよ。,1,Do we have any leads? I'll go check it out.
-メイメイハウスへようこそ〜ご予約は？,1,Welcome to Meimei House~ Do you have a reservation?
+メイメイハウスへようこそ〜ご予約は？,1,Welcome to Mei Mei House~ Do you have a reservation?
 いらっしゃい！ごゆっくり選びください。,1,Welcome! Please take your time choosing.
 焼きたての金麦パン、食べてみない？,1,Would you like to try some freshly baked golden wheat Pan?
 どうぞ召し上がれ！,1,"Please, enjoy!"
@@ -115668,7 +115668,7 @@ Now is precisely when she needs the support of someone like you."
 住民の依頼を受ける？それとも、キボファイトに挑戦するかにゃ？",1,"Welcome to the Fleece Adventurers' Guild!
 Will you take a resident's request? Or challenge a Kibo Duel, nya?"
 今度は準備万端で、全力のキボファイトを挑むにゃ！必ず来てね！,1,"Next time I'll be fully prepared and take you on in an all-out Kibo Duel, nya! Be sure to come!"
-アイオリアンは千朔が過ぎても、自らの責務を果たした……,1,Aeolian fulfilled its duty even after a thousand cycles passed...
+アイオリアンは千朔が過ぎても、自らの責務を果たした……,1,Aiolian fulfilled its duty even after a thousand cycles passed...
 嵐が黒くなった時は、フリスも終わりかと思ったよ。,1,"When the storm turned black, I thought Fleece was finished too."
 【v1.0未実装 寮テキスト】,1,【v1.0 Not Implemented Dorm Text】
 "やっぱり画帖に描いてあるみたいに、
@@ -115968,7 +115968,7 @@ that Kirahotaru drop. Sorry, but could you gather some for me?"
 "ふん――ここまで追ってくるとはな。
 まあいい、このキボは所詮「アイオリアン」の代用品にすぎない。
 なくても構わん。",1,"Hmph―― so you chased me all the way here.
-Fine, this Kibo is nothing but a substitute for ""Aeolian"" anyway.
+Fine, this Kibo is nothing but a substitute for ""Aiolian"" anyway.
 I don't need it."
 "大丈夫ですよ。片づいたらいっしょに行きましょう。
 みんなで行ったほうが盛り上がりますし！",1,"It's fine. Once I'm done cleaning up, let's go together.
@@ -116023,7 +116023,7 @@ Forming a ""<ruby=Star Link>Star Bond</ruby>"" with Kibo should be much harder t
 「<ruby=きずな>星絆</ruby>」を結んで……,1,"""Form a <ruby=Star Bond>Star Bond</ruby> and..."""
 もー！ほんと〜にしつこいヤツらなのだ！,1,Geez! They really are such persistent pests!
 "こんなロジニア連邦から離れた場所にまで……
-は〜あ、魔導技術ってほんと悪いことしかないのだ。",1,"Even to a place this far from the Roginia Federation...
+は〜あ、魔導技術ってほんと悪いことしかないのだ。",1,"Even to a place this far from the Rogenia Union...
 sigh, magical technology really only ever brings bad things."
 "うぅー……このイヤ〜なニオイ……
 間違いなくロジニアの魔導器なのだ。",1,"Uu...this nasty smell...
@@ -116483,7 +116483,7 @@ There must be a key to breaking through this hardship..."
 一気に『どっかーん』ってできるはずだ！",1,"If we set them on the path the enemy will definitely take,
 we should be able to make a big 'boom' all at once!"
 "あ……えっと、わたしたちのご先祖のカルホーンさまが遺した家訓……
-それがね、『シャルル村で一番堅い盾になれ』なの……",1,"Ah... um, the family precept our ancestor, Lord Calhoun, left us...
+それがね、『シャルル村で一番堅い盾になれ』なの……",1,"Ah... um, the family precept our ancestor, Lord Calhorn, left us...
 It's ""Be the sturdiest shield in Charlulu Village""..."
 "うん。矢塔を建てよう。
 これで空から来る敵や遠くの敵を効率的に撃退できる。",1,"Yeah. Let's build an arrow tower.
@@ -116695,7 +116695,7 @@ keizaal narheax sa Sumlyk , Faor Uroslad Vaka-Shlaga.</ruby>」"
 Prepare a Scarleck Saddle and one Scarleck with a Star Link, and you can experience the joy of flying!"
 "あのアイオリアンだって、
 もうすぐわたしのオモチャになるんだから！　
-フフッ！　アハ、アハハッ！",1,"That Aeolian too,
+フフッ！　アハ、アハハッ！",1,"That Aiolian too,
 will soon be my toy!
 Hehe! Aha, ahaha!"
 "『道化師』……『狂詩曲』……我らの目標を忘れるな。
@@ -116782,15 +116782,15 @@ We're not trespassers! Stop iiiit——"
 メイドは、いつも優雅に！",1,"Running around with an axe is not acceptable.
 A maid must always be graceful!"
 モーキューーン！,1,Mooooo!
-実はアイオリアンに会いに来たんだ。|実はアイオリアンに会いに来たの。,1,"Actually, I came to see the Aeolian.|Actually, I came to see the Aeolian."
+実はアイオリアンに会いに来たんだ。|実はアイオリアンに会いに来たの。,1,"Actually, I came to see the Aiolian.|Actually, I came to see the Aiolian."
 "実はアイオリアンが危険な状況かもしれないんだ……|
-実はアイオリアンが危険な状況かもしれないの……",1,"Actually, the Aeolian might be in danger...|
-Actually, the Aeolian might be in danger..."
+実はアイオリアンが危険な状況かもしれないの……",1,"Actually, the Aiolian might be in danger...|
+Actually, the Aiolian might be in danger..."
 "金麦穂カーニバルの最終日、<color=#fed196>オークション</color>のあと……
 ヘルウェン家の者はその夜だけ、『嵐の目』に続く道を開き、
 アイオリアンと対面する。",1,"On the final day of the Golden Wheat Carnival, after the <color=#fed196>auction</color>...
 Only on that night do the Hellwen family open the path to the ""Eye of the Storm""
-and meet with the Aeolian."
+and meet with the Aiolian."
 "わたしはコムギ・ヘルウェン。
 領主の孫娘です。コムギって呼んでね！",1,"I'm Komugi Hellwen.
 The lord's granddaughter. Just call me Komugi!"
@@ -117010,7 +117010,7 @@ If you wash your body with this, the scent will last longer."
 {playerName}さん、どうかしら？10億<color=#fed196>10億</color>で足りる？,1,"{playerName}, how about this? Is 1 billion <color=#fed196>1 billion</color> enough?"
 行ってみるのだ！,1,Let's go check it out!
 なにも、変わっていない——,1,Nothing has changed——
-答えて、アイオリアン——,1,"Answer me, Aeolian——"
+答えて、アイオリアン——,1,"Answer me, Aiolian——"
 "ロイレーと空から状況を確認してきます！
 飛空船の内部にまだ生存者がいるかもしれません！",1,"Royle and I will check the situation from the sky!
 There might still be survivors inside the airship!"
@@ -117028,7 +117028,7 @@ The Crimson Bullet pierces everything!"
 "ギルドの依頼を受け、指名手配犯の捕縛に参りました。
 調べによると、彼女こそ件のロジニア連邦爆弾魔……
 懸賞金は1,000万ユニにも上ると。",1,"Acting on a Guild request, I've come to apprehend a wanted criminal.
-According to my investigation, she is the very Roginia Federation bomber in question...
+According to my investigation, she is the very Rogenia Union bomber in question...
 The bounty is as high as 10 million Uni."
 "なっ、1,000万！？",1,"Wha—, 10 million!?"
 "まだ世界の真理をこの目で見てない！
@@ -117066,11 +117066,11 @@ But for that reason it lacks stability,
 and if something goes wrong with the magic crystal core, it leads straight to an accident."
 "結局、ロージア帝国の追及を受けて、
 この事件の責任はアイオリアンが負うことになった。",1,"In the end, under pressure from the Rosia Empire,
-the responsibility for this incident fell upon the Aeolian."
+the responsibility for this incident fell upon the Aiolian."
 "すみません、疑いたいわけではないのですが、
 もし本当にアイオリアンのしわざだとしたら、
 おそらくなにか『そうせざるをえなかった』理由があると思うのですが……",1,"I'm sorry, I don't mean to doubt you, but
-if it really was Aeolian's doing,
+if it really was Aiolian's doing,
 I think there must have been some reason they 'had no choice but to do it'..."
 墜落する前提の代替品だったからこそ、コストを考慮して古い船を選んだ。だから、手入れされていたはずの帆がボロボロだったんだ。|墜落する前提の代替品だったからこそ、コストを考慮して古い船を選んだ。だから、手入れされていたはずの帆がボロボロだったの。,1,"It was a replacement meant to crash from the start, so they chose an old ship to keep costs down. That's why the sails, which should have been well maintained, were so tattered.|It was a replacement meant to crash from the start, so they chose an old ship to keep costs down. That's why the sails, which should have been well maintained, were so tattered."
 テララは知らないままでいて欲しい。,1,I want Terara to stay in the dark about this.
@@ -117080,7 +117080,7 @@ I think there must have been some reason they 'had no choice but to do it'..."
 こんなふうに追い出すなんて！",1,"Ugh! That stubborn old hag!
 Throwing us out like this!"
 "ルミィ、アイオリアンの潔白を一刻もはやく証明したい気持ちはよくわかります。
-ですが領主さまにもきっと、やむを得ない事情があるのでしょう……",1,"Lumi, I completely understand wanting to prove Aeolian's innocence as soon as possible.
+ですが領主さまにもきっと、やむを得ない事情があるのでしょう……",1,"Lumi, I completely understand wanting to prove Aiolian's innocence as soon as possible.
 But the lord surely has his own unavoidable circumstances..."
 "そうしたエルフたちは大陸を絶えず移動し、
 繁殖を繰り返し、独自の派閥を形成し、
@@ -117916,7 +117916,7 @@ Why are you rubbernecking over there? Aren't you too far from the gate?"
 ほっほっほ……わしだけじゃないぞ。みんなも楽しみにしておる。,1,"Hohoho... It's not just me, you know. Everyone is looking forward to it."
 これからまた、「特製のカイキンギョ料理」が食べられるようになったから、だよ。,1,"Because now we can eat ""specialty Rare Golden Bream cooking"" again, that's why."
 "よし、巣のなかはネコヒゲ草を敷き詰めることができたし、外の土も固め直せたね。
-これなら、チルルに大丈夫って伝えられるかな。",1,"All right, we got the whole nest lined with Catwhisker Grass, and we packed the soil outside back down too.
+これなら、チルルに大丈夫って伝えられるかな。",1,"All right, we got the whole nest lined with Whisker Grass, and we packed the soil outside back down too.
 Think we can tell Chilul it's good to go now?"
 わかった。いっしょにリーフォを探して聞いてみよう。,1,Got it. Let's go find Leafo together and ask.
 "ココッコ……
@@ -117948,10 +117948,10 @@ show aimless, repetitive behaviors like running around..."
 それ以来、この子がいてくれるかぎり、僕は「道を誤る」ことはありません。,1,"Since then, as long as this child is with me, I will never ""lose my way."""
 "些細なことじゃないよ。一日の苦労が水の泡になっちゃったんだから。
 スクレインがわざとじゃなかったとしてもさ……",1,"It's not a trivial matter. A whole day's hard work went down the drain.
-Even if Skrein didn't do it on purpose..."
+Even if Scrain didn't do it on purpose..."
 "スクレインはすばやく木に飛び乗って身を隠した。ワオッキーはスクレインに向かって何度か鳴き声をあげたあと、走り去っていった。
 やがて、森は再び静けさを取り戻した。
-その後、レオバーンドはあくびをすると、のんびりとその場を離れた。",1,"Skrein quickly leaped up a tree and hid. Waokey let out a few cries toward Skrein, then ran off.
+その後、レオバーンドはあくびをすると、のんびりとその場を離れた。",1,"Scrain quickly leaped up a tree and hid. Waokey let out a few cries toward Scrain, then ran off.
 Before long, the forest returned to silence.
 After that, Leoburn yawned and leisurely left the area."
 "僕はあの子が子供の頃からずっと観察してたんだよ。
@@ -118358,7 +118358,7 @@ Lumi-sama, I accept your apology."
 街のかたとお話ししたいのであれば、すくなくとも昼に出かける必要がございますので。,1,"If you wish to talk with the townspeople, you'll need to go out at least during the day."
 俺はバンシーの噂も聞いたぞ。バンシーに目をつけられた者は、骨まで凍えるような寒気を感じると、背後から少女のすすり泣く声が聞こえてくるんだ。だが、振り返ってみても、そこには誰もいないらしいんだってな……,1,"I've heard rumors of the Banshee too. They say those targeted by a Banshee feel a chill that freezes to the bone, and hear a girl sobbing from behind. But when they turn around, there's no one there..."
 ほっほっほ～、心優しい子どもたちよのう。,1,"Hohoho~, what kind-hearted children you are."
-で、本題なんじゃが、霧隠れの森の奥でミッシュルームをいくつか採ってきてほしいんじゃ。 実は、薬の材料にするためのミッシュルームが必要でな。,1,"Now, to the point—I'd like you to gather some Mistshroom from deep in the Mist-Veiled Forest. Actually, I need Mistshroom as ingredients for medicine."
+で、本題なんじゃが、霧隠れの森の奥でミッシュルームをいくつか採ってきてほしいんじゃ。 実は、薬の材料にするためのミッシュルームが必要でな。,1,"Now, to the point—I'd like you to gather some Mishroom from deep in the Mist-Veiled Forest. Actually, I need Mishroom as ingredients for medicine."
 それが何とも言えんのじゃ……ヨウガが曖昧なことしか言わんのでのぅ。まあ、おそらく彼の思い過ごしじゃろう。とにかく、気をつけて行ってきなさい。,1,"That's hard to say... Youga only spoke vaguely about it. Well, it's probably just his imagination. Anyway, be careful out there."
 ほっほっほ、ふたりとも頼んだぞ。道中気をつけてな。,1,"Hohoho, I'm counting on you both. Be careful on the way."
 フララ〜フララ〜,1,Flara~ flara~
@@ -118848,7 +118848,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 秘密基地に入ると、そこは確かにキボに『占拠』されていた。,1,"Upon entering the secret base, it was indeed 'occupied' by Kibo."
 トランゴを虐待する者には、多くを語る必要はない。少し懲らしめてやろう！,1,There's no need to say much to those who abuse Trango. Let's teach them a lesson!
 ティナナとカークの問題解決を手伝った後、ついでに貝殻について尋ねる。,1,"After helping Tinana and Kirk solve their problem, ask about the seashell while at it."
-ノノのヒントを元に方向を改めて確認し、星輝鉱が密集している場所へ向かおう。,1,"Using Nono's hint, confirm the direction again and head to where the Starshine Ore is densely clustered."
+ノノのヒントを元に方向を改めて確認し、星輝鉱が密集している場所へ向かおう。,1,"Using Nono's hint, confirm the direction again and head to where the Starglow Ore is densely clustered."
 密猟者が逃げようとしたその時、覇気に満ちた姿が彼の行く手を阻んだ！,1,"Just as the poacher tried to flee, a commanding figure blocked his path!"
 一行は翼人の里への道順が分からず、星臨者が案内役を買って出た。皆は村の入り口で集合することにした。,1,"The party had no idea how to find the way to the Wingfolk village, so the Starborn volunteered to guide them. Everyone decided to gather at the village entrance."
 リリカの鍬が『夢遊病』で行方不明になったという……にわかには信じがたいが、『夢遊病』の鍬なんてだれもが見てみたいはずだ。鍬が残した花粉の痕跡をたどって、村の中で手がかりを探してみよう。,1,"Lilica's hoe has gone missing because of 'sleepwalking'... It's hard to believe, but surely everyone would love to see a 'sleepwalking' hoe. Follow the trail of pollen the hoe left behind and look for clues in the village."
@@ -118895,8 +118895,8 @@ Complete one order on the Order Board."
 採集したヘミッシュルームの品質はどうだろうか。村長に聞いてみよう。,1,How is the quality of the Hemishroom you gathered? Let's ask the Village Chief.
 買い出しリストの二つ目は、テララが必要としている『速成！獣人でも身につく共通語会話』だった。しかしリュドミラは、入荷したばかりの新刊『言語と縁』をしきりに一行へ勧めてきた。それは別にイトーンの著作というわけでもないのに……,1,"The second item on the shopping list was 'Crash Course! Common Language Conversation Even Furrians Can Master,' which Terara needed. However, Lyudmila kept eagerly recommending the newly arrived book 'Language and Fate' to the party. It's not even a work by Iton..."
 農場の誰かが特製レシピを持っているらしい。これはまたとないチャンスだ。,1,Someone on the farm seems to have a special recipe. This is a golden opportunity.
-マッシマは特製レシピを持ってくると言っていたが、少し探す必要があるらしい。,1,"Mashima said he'd bring the special recipe, but it seems he needs to search for it a bit."
-二人はメイメイハウスへ向かったが、予期せぬ事態に遭遇した……,1,"The two headed to Meimei House, but encountered an unexpected situation..."
+マッシマは特製レシピを持ってくると言っていたが、少し探す必要があるらしい。,1,"Massima said he'd bring the special recipe, but it seems he needs to search for it a bit."
+二人はメイメイハウスへ向かったが、予期せぬ事態に遭遇した……,1,"The two headed to Mei Mei House, but encountered an unexpected situation..."
 赤蠍団はすでに撃破された。今こそレックスに相応の罰を受けさせるときだ。,1,The Red Scorpion Gang has already been defeated. Now is the time to make Rex face proper punishment.
 フリスに迷惑をかけないよう、二人はやはり領主の屋敷にこの件を報告することにした。,1,"To avoid causing trouble for Fleece, the two decided to report this matter to the lord's mansion after all."
 教官が新兵たちに訓示を行った後、星臨者は共に訓練を受ける数名の新兵たちと対人戦闘訓練を開始した。,1,"After the instructor addressed the recruits, the Starborn began a hand-to-hand combat drill with several recruits training alongside them."
@@ -118917,7 +118917,7 @@ Complete one order on the Order Board."
 領主との謁見を待つ,1,Wait for an audience with the lord
 ホールに戻り、仲間たちと話し合う,1,Return to the hall and talk with your companions
 冒険者ギルドへ向かう,1,Head to the Adventurer's Guild
-ランプブラック採鉱場へ向かう,1,Head to the Lampblack Mining Site
+ランプブラック採鉱場へ向かう,1,Head to the Lampblack Mine
 精金鉱を調べる,1,Investigate the refined gold ore
 アルマロの力を借りて、石を突き飛ばす,1,Borrow Almaro's power to shove the boulder away
 サピッツの駆逐,1,Exterminate the Sapitz
@@ -119234,8 +119234,8 @@ The reason Fleece's crops yield abundantly every new moon is mainly thanks to Am
 皆はオークションに胸を膨らませてフリスにやってきたのに……,1,"Everyone came to Fleece with hearts pounding with excitement for the auction, and yet..."
 なにか困ったことがあったら、遠慮なく言ってね～。,1,"If you ever have any trouble, don't hesitate to tell me~."
 今日も疲れた……あっ、駄目駄目！しっかりしないと！,1,"I'm exhausted again today... ah, no no! I have to pull myself together!"
-みんなアイオリアンを恐れている……,1,Everyone is afraid of the Aeolian...
-それでも、私はアイオリアンを信じるよ。,1,"Even so, I believe in Aeolian."
+みんなアイオリアンを恐れている……,1,Everyone is afraid of the Aiolian...
+それでも、私はアイオリアンを信じるよ。,1,"Even so, I believe in Aiolian."
 カードっていうのは無限の可能性を秘めているわ。引かれるまえまでは、だけど……,1,"A card holds infinite possibilities. Until it's drawn, that is..."
 もしこんなにいいものを見逃したら、あとで後悔するぞ？,1,"If you overlook something this good, you'll regret it later, you know?"
 『ダダ』はいま、なにをしているんだろう？,1,I wonder what 'Dada' is doing now.
@@ -119288,7 +119288,7 @@ The reason Fleece's crops yield abundantly every new moon is mainly thanks to Am
 若いもんはみんな、ここには残りたがらなくてな……,1,None of the youngsters want to stay here anymore...
 最近、このあたりからよく物音が聞こえてきて……,1,"Lately, I keep hearing noises around here..."
 オチャドゥ農園へようこそ,1,Welcome to the Ochadu Farm
-アイオリアンを見た方がいるらしいですよ……,1,Apparently someone has seen the Aeolian...
+アイオリアンを見た方がいるらしいですよ……,1,Apparently someone has seen the Aiolian...
 ええ、また崩落が起こるんじゃないかと思いましたよ……,1,"Yeah, I thought there might be another collapse..."
 飛空船がなくなって、鉱石が山積みとは……,1,"The airship is gone, and the ore is piled up like a mountain..."
 この事故をチャンスと見るべきだ……,1,We should see this accident as an opportunity...
@@ -120086,7 +120086,7 @@ An ore guidebook with beautiful illustrations. The content is substantial, 258 p
 When I entered the Oedi brewery, I was caught by an enthusiastic clerk. The sign says ""Water, Milkshakes, Juice"" but... is that what you buy at a brewery? The non-alcoholic Rich Momo Juice looked good and the price was acceptable, so I bought one bottle in the end.
 ▶ Flower-and-Bird Pattern Bone China Bowl 375 Uni
 I was surprised to see Chen Dynasty-style pottery here! I thought it was a luxury item, but the price was surprisingly reasonable. I bought it on the spot, but it's so cheap... it's not a ""fake,"" is it...?
-▶ A feast at Meimei House! 7,650 Uni
+▶ A feast at Mei Mei House! 7,650 Uni
 I ordered a large Creamy Potato and Crimson Consommé Soup. The owner is from a port town in the Rosia Empire and is apparently good at seafood. Then I should also try the crispy fried river fish and the paper-wrapped Trona. The Blue Wave sashimi looked delicious too, and I ordered a fruit juice at the end. For some reason the orders kept increasing... and to finish, I ended up ordering Tomato and Meat Stew! I have to enjoy myself to the fullest even if I'm alone!
 Now, the important part—the bill...
 Large Creamy Potato 900 Uni
