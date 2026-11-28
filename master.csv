@@ -5326,18 +5326,18 @@ Born from the Star Vessel, this pure life bears the blessing of Lightning and wa
 シュネルフに変身して前方へ素早く突進する。3回まで使用できる。,4,Transforms into Schnelf and quickly charges forward. Can be used up to 3 times.
 全属性ダメージ,4,All Elemental DMG
 ハーチャを召喚して自身を強化し、プレイヤーの移動速度を上昇させる（効果時間：10秒）。,4,"Summons Harcha to strengthen itself, increasing the player's Movement Speed for 10s."
-自身の風属性ダメージが20%増加する。,4,Increases own Wind DMG by 20%.
+自身の風属性ダメージが20%増加する。,4,Increases this Kibo's Wind DMG by 20%.
 対象範囲の周囲へ小型ファイアボールを複数放ち、1発につき攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,4,"Launches several small Fireballs around the target area, dealing {0} of ATK as <color=#d25556>Fire DMG</color> per 1 Fireball."
 20秒ごとに「星灯り」を1スタック獲得する（最大2スタック）。「星灯り」1スタックにつき、キボ特殊スキルの発動時に放つ星の光弾が6発増える。キボ特殊スキルを発動した後、「星灯り」をすべて解除する。,4,"Gains 1 stack of ""Starlight"" every 20s (max 2 stacks). Each 1 stack of ""Starlight"" adds 6 starlight shots when using a Kibo Special Skill. After using the skill, removes all ""Starlight"" stacks."
 防御力が45低下する。,4,Reduces DEF by 45.
-自身の光属性ダメージが20%増加する。,4,Increases own Light DMG by 20%.
+自身の光属性ダメージが20%増加する。,4,Increases this Kibo's Light DMG by 20%.
 ドロゲコを召喚する。前方へ跳んで墨を散らし、近くのプレイヤーの画面に墨の演出を発生させる。視界を遮る（効果時間：10秒）。,4,"Summons Drogeco, which jumps forward and splatters ink onto nearby players' screens, obscuring their view for 10s."
-自身の防御力が10%上昇する。,4,Increases own DEF by 10%.
+自身の防御力が10%上昇する。,4,Increases this Kibo's DEF by 10%.
 対象範囲の周囲へ小型ファイアボールを複数放ち、<color=#d25556>火属性ダメージ</color>を与える。,4,"Fires multiple small Fireballs around the target area, dealing <color=#d25556>Fire DMG</color>."
 戦闘開始後、防御力が45低下する（効果時間：15秒）。,4,"At the start of battle, reduces DEF by 45 for 15s."
 チェシャバットを召喚し、自身を強化する。プレイヤーを透明にする（効果時間：10秒）。,4,Summons Cheshabat to strengthen itself. Makes the player invisible for 10s.
 シードロを召喚して前方へバブルを放つ。エネミーに命中した後、対象を空中へ打ち上げて浮かせる（効果時間：5秒）。,4,"Summons Seadro to fire a bubble forward. On hit, launches the enemy into the air and keeps it airborne for 5s."
-自身の水属性ダメージが20%増加する。,4,Increases own Water DMG by 20%.
+自身の水属性ダメージが20%増加する。,4,Increases this Kibo's Water DMG by 20%.
 自身の防御力が28%上昇する。,4,Increases own DEF by 28%.
 凶獣,4,Fiendbeasts
 ウヴァ！,4,Ruff!
@@ -13797,90 +13797,90 @@ EX強度+110,2,EX Power +110
 自身がキボ特殊スキルを発動した後、クールタイムが12%短縮される。,2,"After using a Kibo Special Skill, reduces cooldown by 12%."
 自身が与える水属性ダメージが7%増加し、受ける水属性ダメージが7%減少する。,2,Increases own Water DMG dealt by 7% and reduces own Water DMG taken by 7%.
 星響スキルの最後の一撃がエネミーに命中した時、自身の攻撃力が20%上昇する（効果時間：16秒）。,2,"When the final hit of a Star Echo Skill lands, increases own ATK by 20% for 16s."
-自身のEX強度が110上昇し、受ける木属性ダメージと雷属性ダメージが10%減少する。,2,Increases own EX Power by 110 and reduces Wood and Lightning DMG Taken by 10%.
+自身のEX強度が110上昇し、受ける木属性ダメージと雷属性ダメージが10%減少する。,2,Increases this Kibo's EX Power by 110 and reduces Wood and Lightning DMG Taken by 10%.
 戦闘開始後、味方全員の会心率が3%上昇する（効果時間：10秒）。,2,"At the start of battle, increases all allies' CRIT Rate by 3% for 10s."
 自身がフィールドに出た時、攻撃力とブレイク効率が14%上昇する（効果時間：16秒）。,2,"When taking the field, increases own ATK and Break Efficiency by 14% for 16s."
 自身が与える風属性ダメージが7%増加し、受ける風属性ダメージが7%減少する。,2,Increases own Wind DMG dealt by 7% and reduces own Wind DMG taken by 7%.
 自身が受ける水属性ダメージが14%減少する。,2,Reduces own Water DMG Taken by 14%.
-自身の防御力が4.2%低下し、与ダメージが25%増加する。,2,Reduces own DEF by 4.2% and increases DMG dealt by 25%.
+自身の防御力が4.2%低下し、与ダメージが25%増加する。,2,Reduces this Kibo's DEF by 4.2% and increases DMG dealt by 25%.
 行動制御効果を受けない。キボ特殊スキルを発動した後、味方全員の会心ダメージが6.5%増加し、EX会心率が6.5%上昇する（効果時間：15秒）。,2,"Grants Crowd Control Immunity. After using a Kibo Special Skill, increases all allies' CRIT DMG by 6.5% and EX CRIT Rate by 6.5% for 15s."
 自身がキボスキルを発動するたびに、味方全員のEX強度が1.3%上昇する（最大10スタック、効果時間：30秒）。,2,"Each use of a Kibo Skill increases all allies' EX Power by 1.3% (max 10 stacks, lasts 30s)."
 雷属性の味方が与える雷属性ダメージが14%増加する。,2,Increases Lightning DMG dealt by Lightning allies by 14%.
-自身のHPが3%増加し、会心率が8%、EX強度が300上昇する。,2,"Increases own HP by 3%, CRIT Rate by 8%, and EX Power by 300."
-自身の攻撃力が150上昇し、防御力が40上昇する。,2,Increases own ATK by 150 and DEF by 40.
-自身のキボ特殊スキルの会心率が8%上昇し、会心ダメージが17%増加する。,2,Increases own Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
-自身の闇属性ダメージが10%増加する。,2,Increases own Dark DMG by 10%.
-雷の刻印を獲得した時、自身の攻撃力が13.5%上昇する（効果時間：16秒）。,2,"When gaining a Lightning Mark, increases own ATK by 13.5% for 16s."
+自身のHPが3%増加し、会心率が8%、EX強度が300上昇する。,2,"Increases this Kibo's HP by 3%, CRIT Rate by 8%, and EX Power by 300."
+自身の攻撃力が150上昇し、防御力が40上昇する。,2,Increases this Kibo's ATK by 150 and DEF by 40.
+自身のキボ特殊スキルの会心率が8%上昇し、会心ダメージが17%増加する。,2,Increases its Kibo Special Skill CRIT Rate by 8% and CRIT DMG by 17%.
+自身の闇属性ダメージが10%増加する。,2,Increases this Kibo's Dark DMG by 10%.
+雷の刻印を獲得した時、自身の攻撃力が13.5%上昇する（効果時間：16秒）。,2,"When gaining a Lightning Mark, increases this Kibo's ATK by 13.5% for 16s."
 味方全員が与える光属性のEXダメージが22%増加する。,2,Increases all allies' Light EX DMG by 22%.
-自身の会心ダメージが10%増加する。,2,Increases own CRIT DMG by 10%.
+自身の会心ダメージが10%増加する。,2,Increases this Kibo's CRIT DMG by 10%.
 自身がブレイク中のエネミーを攻撃した時、攻撃力が15%上昇する。,2,Increases own ATK by 15% when attacking a Broken enemy.
-自身の攻撃力が8%上昇し、HPが2%増加する。,2,Increases own ATK by 8% and HP by 2%.
+自身の攻撃力が8%上昇し、HPが2%増加する。,2,Increases this Kibo's ATK by 8% and HP by 2%.
 対象へウォーターボールを15発放ち、1発につき攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,2,"Fires 15 water balls at the target, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> per 1 ball."
 スカイホークを召喚して強風を起こす。範囲内のエネミー全員を10秒間前方へ押し流す。,2,"Summons Skyhawk to raise a gale, pushing all enemies in range forward for 10s."
 上を向いて咆哮し、周囲のエネミーに最大で攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。命中したエネミーの移動速度を15%低下させる（効果時間：10秒）。,2,"Roars upward, dealing up to {0} of ATK as <color=#69c0bd>Ice DMG</color> to nearby enemies. Reduces their Movement Speed by 15% for 10s."
 配置コストをただちに2獲得する。,2,Immediately gains 2 Deployment Cost.
 発動時に騎乗を解除する。力を溜めてから前方へ転がり、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color> to enemies."
-自身の移動速度が20%低下し、会心率が17%上昇する。,2,Reduces own Movement Speed by 20% and increases own CRIT Rate by 17%.
-自身の防御貫通が21%上昇する。,2,Increases own DEF Penetration by 21%.
+自身の移動速度が20%低下し、会心率が17%上昇する。,2,Reduces this Kibo's Movement Speed by 20% and increases this Kibo's CRIT Rate by 17%.
+自身の防御貫通が21%上昇する。,2,Increases this Kibo's DEF Penetration by 21%.
 範囲内でランダムに選んだ対象の足元に落雷を5本呼び、対象の最大HPの12%分の固定ダメージを与える。,2,"Calls down 5 lightning bolts on randomly selected targets in range, dealing Fixed DMG equal to 12% of the target's Max HP."
 自身が木属性ダメージを与えた時、15%の確率でエネミーに「毒」を付与する（最大9スタック、効果時間：30秒）。1秒ごとに自身の攻撃力の0.4%分のダメージを与える。このダメージは防御貫通100%となる。,2,"When dealing Wood DMG, has a 15% chance to inflict ""Poison"" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of own ATK every 1s. This DMG has 100% DEF Penetration."
 範囲内で継続してHPが減少,2,Continuously loses HP while in range
 自身の防御力が18%上昇する。ダメージを受けた時、10%の確率でエネミーに「燃焼」を付与し、1秒ごとに攻撃力の4%分の火属性ダメージを与える（効果時間：16秒）。,2,"Increases own DEF by 18%. When taking DMG, has a 10% chance to inflict ""Burn"" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s."
 自身が与える火属性ダメージが7%増加し、受ける火属性ダメージが7%減少する。,2,Increases own Fire DMG dealt by 7% and reduces own Fire DMG taken by 7%.
-自身のEX会心率が5%上昇する。,2,Increases own EX CRIT Rate by 5%.
-自身の攻撃力が14.3%上昇する。,2,Increases own ATK by 14.3%.
-自身の水属性ダメージが15%増加する。,2,Increases own Water DMG by 15%.
+自身のEX会心率が5%上昇する。,2,Increases this Kibo's EX CRIT Rate by 5%.
+自身の攻撃力が14.3%上昇する。,2,Increases this Kibo's ATK by 14.3%.
+自身の水属性ダメージが15%増加する。,2,Increases this Kibo's Water DMG by 15%.
 自身が受ける氷・火属性ダメージが7%減少する。,2,Reduces own Ice and Fire DMG taken by 7%.
-自身がキボ特殊スキルを発動した時、攻撃力が20%上昇する（効果時間：8秒）。,2,Using a Kibo Special Skill increases ATK by 20% for 8s.
+自身がキボ特殊スキルを発動した時、攻撃力が20%上昇する（効果時間：8秒）。,2,"When this Kibo uses its Kibo Special Skill, increases its ATK by 20% for 8s."
 風・謎解きスキル,2,Wind Puzzle Skill
 味方全員の攻撃力が2%上昇し、会心率が1.5%上昇し、会心ダメージが2%増加する。,2,"Increases all allies' ATK by 2%, CRIT Rate by 1.5%, and CRIT DMG by 2%."
 落雷を召喚し、エネミーに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Calls down lightning, dealing {0} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies."
 「裂傷」を受けているエネミーを攻撃した時、自身の会心ダメージが22%増加する。,2,"When attacking an enemy affected by ""Laceration"", increases own CRIT DMG by 22%."
 自身がキボ特殊スキルを発動した後、自身とパートナーが与える風属性ダメージが9%増加する（効果時間：8秒）。,2,"After using a Kibo Special Skill, increases Wind DMG dealt by self and partner by 9% for 8s."
 スカーレックを召喚して炎の檻を作る。中のエネミーを閉じ込め、内外の行き来を妨げる（効果時間：10秒）。,2,Summons Scarleck to create a cage of flame that traps enemies inside and prevents entry or exit for 10s.
-自身の会心ダメージが20%増加する。,2,Increases own CRIT DMG by 20%.
-自身の攻撃力が6%上昇し、HPが1.5%増加する。,2,Increases own ATK by 6% and HP by 1.5%.
+自身の会心ダメージが20%増加する。,2,Increases this Kibo's CRIT DMG by 20%.
+自身の攻撃力が6%上昇し、HPが1.5%増加する。,2,Increases this Kibo's ATK by 6% and HP by 1.5%.
 20秒ごとに「星灯り」を1スタック獲得する（最大2スタック）。「星灯り」1スタックにつき、キボ特殊スキルの発動時に放つ星の光弾が3発増える。キボ特殊スキルを発動した後、「星灯り」をすべて解除する。,2,"Gains 1 stack of ""Starlight"" every 20s, up to 2 stacks. Each 1 stack of ""Starlight"" adds 3 starlight projectiles when using a Kibo Special Skill. After using the Kibo Special Skill, removes all ""Starlight""."
 攻撃力が6.2%上昇する。,2,Increases ATK by 6.2%.
 自身の会心ダメージが10%減少し、自身とパートナーのEX強度が13%上昇する。,2,Reduces own CRIT DMG by 10% and increases EX Power for self and partner by 13%.
 炎をまとい、自身の移動速度を5%上昇させる（効果時間：12秒）。この間、命中したエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Cloaks itself in flames, increasing own Movement Speed by 5% for 12s. While active, deals {0} of ATK as <color=#d25556>Fire DMG</color> to enemies on hit."
-自身の会心ダメージが30%増加する。,2,Increases own CRIT DMG by 30%.
-自身の攻撃力が4%上昇し、HPが1%増加する。,2,Increases own ATK by 4% and HP by 1%.
+自身の会心ダメージが30%増加する。,2,Increases this Kibo's CRIT DMG by 30%.
+自身の攻撃力が4%上昇し、HPが1%増加する。,2,Increases this Kibo's ATK by 4% and HP by 1%.
 刻印を1つ消費するごとに、自身のキボ特殊スキルの与ダメージが7%増加する（最大3スタック）。,2,Each 1 Mark consumed increases own Kibo Special Skill DMG by 7%. Max 3 stacks.
 自身の攻撃がエネミーに命中した時、刺激性のガスが発生する。対象から5m以内に入ったエネミーの被ダメージが4%増加し、その範囲に入った味方の攻撃力が7%上昇する。,2,"On hit, releases an irritating gas. Enemies within 5m of the target take 4% more DMG, and allies in that area gain 7% ATK."
-自身の攻撃力が75上昇し、防御力が20上昇する。,2,Increases own ATK by 75 and DEF by 20.
-自身の光属性ダメージが15%増加する。,2,Increases own Light DMG by 15%.
-天候効果中は、自身の攻撃力が20%上昇する。天候効果が終了した時、この効果は解除される。,2,"While a weather effect is active, increases own ATK by 20%. This bonus ends when the weather effect ends."
+自身の攻撃力が75上昇し、防御力が20上昇する。,2,Increases this Kibo's ATK by 75 and DEF by 20.
+自身の光属性ダメージが15%増加する。,2,Increases this Kibo's Light DMG by 15%.
+天候効果中は、自身の攻撃力が20%上昇する。天候効果が終了した時、この効果は解除される。,2,"While a weather effect is active, increases this Kibo's ATK by 20%. This bonus ends when the weather effect ends."
 キボ特殊スキルを発動した後、自身とパートナーの攻撃力が1.7%上昇する（最大6スタック、効果時間：30秒）。,2,"After using a Kibo Special Skill, increases ATK for self and partner by 1.7% for 30s. Max 6 stacks."
-自身のキボスキルのクールタイム効率が16.8%上昇する。,2,Increases own Kibo Skill Cooldown Efficiency by 16.8%.
-自身の攻撃力が110上昇し、防御力が30上昇する。,2,Increases own ATK by 110 and DEF by 30.
-自身の闇属性ダメージが15%増加する。,2,Increases own Dark DMG by 15%.
-10秒ごとに、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：5秒）。,2,"Every 10s, increases own ATK and DEF by 10% each for 5s."
-自身のHPが50%未満の時、回復効果が20%上昇する。,2,"While below 50% HP, increases Healing Bonus by 20%."
-戦闘開始時、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：15秒）。,2,"At the start of battle, increases own ATK and DEF by 5% each for 15s."
-自身がキボ特殊スキルを発動した後、味方全員のEX強度が5%、EX会心率が6%上昇する（スタック不可、効果時間：10秒）。,2,"After using a Kibo Special Skill, increases all allies' EX Power by 5% and EX CRIT Rate by 6% for 10s. Does not stack."
-ダメージを与えた後、自身の全属性ダメージが0.5%減少する。最大2.5%まで減少する（効果時間：8秒）。,2,"After dealing DMG, reduces own All Elemental DMG by 0.5% for 8s, up to 2.5%."
-自身のEX強度が200上昇する。,2,Increases own EX Power by 200.
+自身のキボスキルのクールタイム効率が16.8%上昇する。,2,Increases this Kibo's Kibo Skill Cooldown Efficiency by 16.8%.
+自身の攻撃力が110上昇し、防御力が30上昇する。,2,Increases this Kibo's ATK by 110 and DEF by 30.
+自身の闇属性ダメージが15%増加する。,2,Increases this Kibo's Dark DMG by 15%.
+10秒ごとに、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：5秒）。,2,"Every 10s, increases this Kibo's ATK and DEF by 10% each for 5s."
+自身のHPが50%未満の時、回復効果が20%上昇する。,2,"While this Kibo is below 50% HP, increases its Healing Bonus by 20%."
+戦闘開始時、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：15秒）。,2,"At the start of battle, increases this Kibo's ATK and DEF by 5% each for 15s."
+自身がキボ特殊スキルを発動した後、味方全員のEX強度が5%、EX会心率が6%上昇する（スタック不可、効果時間：10秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 5% and EX CRIT Rate by 6% for 10s. Does not stack."
+ダメージを与えた後、自身の全属性ダメージが0.5%減少する。最大2.5%まで減少する（効果時間：8秒）。,2,"After this Kibo deals DMG, reduces its All Elemental DMG by 0.5% for 8s, up to 2.5%."
+自身のEX強度が200上昇する。,2,Increases this Kibo's EX Power by 200.
 キボ特殊スキルを発動した後、与ダメージが2.5%減少する（効果時間：8秒）。,2,"After using a Kibo Special Skill, reduces DMG dealt by 2.5% for 8s."
 "キボ特殊スキルを発動するたびに、味方キボに「縁」を3スタック付与する。
 「縁」：1スタックにつき与える火属性ダメージが{0}増加する（最大9スタック、効果時間：16秒）。9スタックに達した後、「繋がる縁」も獲得する（効果時間：16秒）。
 「繋がる縁」：与える火属性ダメージがさらに{1}増加する。",2,"Each use of a Kibo Special Skill grants allied Kibo 3 stacks of ""Bond"".
 ""Bond"": Increases Fire DMG dealt by {0} per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains ""Interwoven Bonds"" for 16s.
 ""Interwoven Bonds"": Increases Fire DMG dealt by an additional {1}."
-自身のキボ特殊スキルの会心率が10%上昇し、会心ダメージが22.7%増加する。,2,Increases the CRIT Rate of own Kibo Special Skill by 10% and its CRIT DMG by 22.7%.
-自身の氷属性ダメージが10%増加する。,2,Increases own Ice DMG by 10%.
+自身のキボ特殊スキルの会心率が10%上昇し、会心ダメージが22.7%増加する。,2,Increases the CRIT Rate of its Kibo Special Skill by 10% and its CRIT DMG by 22.7%.
+自身の氷属性ダメージが10%増加する。,2,Increases this Kibo's Ice DMG by 10%.
 氷・謎解きスキル,2,Ice Puzzle Skill
-自身の攻撃力と会心率がそれぞれ2.4%上昇し、会心ダメージが2.4%増加する。,2,"Increases own ATK and CRIT Rate by 2.4% each, and CRIT DMG by 2.4%."
+自身の攻撃力と会心率がそれぞれ2.4%上昇し、会心ダメージが2.4%増加する。,2,"Increases this Kibo's ATK and CRIT Rate by 2.4% each, and CRIT DMG by 2.4%."
 戦闘開始後、味方全員の会心率が5%上昇する（効果時間：10秒）。,2,"At the start of battle, increases all allies' CRIT Rate by 5% for 10s."
 地属性の味方の攻撃力を増幅する。増幅量はこのキボの基礎防御力の30%分となる。,2,Increases Earth allies' ATK by 30% of this Kibo's base DEF.
 周囲のエネミーに複数回<color=#7d5bbc>闇属性ダメージ</color>を与え、味方キボのHPを回復する。,2,Deals <color=#7d5bbc>Dark DMG</color> to nearby enemies multiple times and restores HP to allied Kibo.
-刻印を獲得した後、自身のEXダメージが15.6%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases own EX DMG by 15.6% for 15s. Does not stack."
+刻印を獲得した後、自身のEXダメージが15.6%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases this Kibo's EX DMG by 15.6% for 15s. Does not stack."
 味方全員の攻撃力が1%上昇し、会心率が1%上昇し、会心ダメージが1.5%増加する。,2,"Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%."
 "星の光弾を大量に放ってエネミーに<color=#cfb55d>光属性ダメージ</color>を与える。対象の「腐食」のスタック数に応じて追加ダメージを与える。
 「腐食」：対象に1秒ごとに無属性ダメージと固定ダメージを与える。",2,"Fires a barrage of starlight shots, dealing <color=#cfb55d>Light DMG</color> to enemies. Deals additional DMG based on the target's ""Corrosion"" stacks.
 ""Corrosion"": Deals Non-elemental DMG and Fixed DMG to the target every 1s."
-自身のHPが100%の時、防御力が75低下し、全属性ダメージが40%増加する。,2,"At 100% HP, reduces own DEF by 75 and increases All Elemental DMG by 40%."
-自身のキボ特殊スキルのダメージが7.5%減少し、ブレイク効率が250%上昇する。,2,Reduces own Kibo Special Skill DMG by 7.5% and increases Break Efficiency by 250%.
+自身のHPが100%の時、防御力が75低下し、全属性ダメージが40%増加する。,2,"At 100% HP, reduces this Kibo's DEF by 75 and increases All Elemental DMG by 40%."
+自身のキボ特殊スキルのダメージが7.5%減少し、ブレイク効率が250%上昇する。,2,Reduces its Kibo Special Skill DMG by 7.5% and increases Break Efficiency by 250%.
 自身のEX会心率が7%上昇する。,2,Increases own EX CRIT Rate by 7%.
 「燃焼」を獲得した時、自身の星極チャージを3回復し、「最強のハンター」効果を獲得する：防御力が30%上昇する（効果時間：15秒）。,2,"When gaining ""Burn"", restores 3 own Star Apex Charge and gains ""The Strongest Hunter"", increasing DEF by 30% for 15s."
 刻印1つにつき、自身の会心ダメージが2.2%増加する（最大10スタック）。,2,"Per 1 Mark, increases own CRIT DMG by 2.2% (max 10 stacks)."
@@ -13888,135 +13888,135 @@ EX強度+110,2,EX Power +110
 潜在能力を引き出し、自身の移動速度を10%上昇させ、満腹度の消費を20%減少させる（効果時間：10秒）。,2,"Draws out its potential, increasing own Movement Speed by 10% and reducing Fullness consumption by 20% for 10s."
 その場で尾を振り、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。樹木には3600ダメージを与える。,2,"Swings its tail in place, dealing {0} of ATK as <color=#74bc74>Wood DMG</color> to enemies. Deals 3600 DMG to trees."
 前方へ水柱を連続で放ち、1本につき攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,2,"Fires Water Pillars ahead in succession, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> per 1 pillar."
-自身のEX会心率が3.7%、攻撃力が5.4%上昇する。,2,Increases own EX CRIT Rate by 3.7% and ATK by 5.4%.
-自身の攻撃力が18%上昇し、防御力が4.2%低下する。,2,Increases own ATK by 18% and reduces DEF by 4.2%.
+自身のEX会心率が3.7%、攻撃力が5.4%上昇する。,2,Increases this Kibo's EX CRIT Rate by 3.7% and ATK by 5.4%.
+自身の攻撃力が18%上昇し、防御力が4.2%低下する。,2,Increases this Kibo's ATK by 18% and reduces DEF by 4.2%.
 自身のHP上限の16%分のHPを10秒ごとに回復する。防御力は5%低下する。,2,Restores 16% of own Max HP every 10s. Reduces DEF by 5%.
 自身がダメージを与えた時、1.5%の確率でエネミーに「目まい」を付与する。,2,"When dealing DMG, has a 1.5% chance to inflict ""Dizziness"" on enemies."
 フィールドにいる時、15秒ごとに配置コストを1回復する。,2,"While on-field, restores 1 Deployment Cost every 15s."
 狂気に目覚め、夜のコウモリの群れを呼んで周囲のエネミーを攻撃し、最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。,2,"Frenzies and summons a flock of bats to attack nearby enemies, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color>."
 ワオッキーを召喚して前方へ果物の皮を投げる。踏んだエネミーは前方へ滑る。3回まで使用できる。,2,Summons Waokey to throw fruit peels forward. Enemies who step on them slide forward. Can be used up to 3 times.
 ボスへの与ダメージが25%増加する。,2,Deals 25% more DMG to bosses.
-キボ特殊スキルを発動した後、自身のエネルギー回復速度が19%上昇する（効果時間：16秒）。,2,"After using a Kibo Special Skill, increases own Energy recovery rate by 19% for 16s."
+キボ特殊スキルを発動した後、自身のエネルギー回復速度が19%上昇する（効果時間：16秒）。,2,"After using a Kibo Special Skill, increases this Kibo's Energy recovery rate by 19% for 16s."
 群星の力、見せてあげる！,2,I'll show you the power of the stars!
-自身のEX会心率が10%上昇する。,2,Increases own EX CRIT Rate by 10%.
-自身の回復効果が10%上昇する。,2,Increases own Healing Bonus by 10%.
-自身の会心ダメージが16%増加し、HPが2.3%増加する。,2,Increases own CRIT DMG by 16% and HP by 2.3%.
+自身のEX会心率が10%上昇する。,2,Increases this Kibo's EX CRIT Rate by 10%.
+自身の回復効果が10%上昇する。,2,Increases this Kibo's Healing Bonus by 10%.
+自身の会心ダメージが16%増加し、HPが2.3%増加する。,2,Increases this Kibo's CRIT DMG by 16% and HP by 2.3%.
 星響スキルの説明,2,Star Echo Skill Description
-自身の被ダメージが8.4%減少する。,2,Reduces own DMG Taken by 8.4%.
+自身の被ダメージが8.4%減少する。,2,Reduces this Kibo's DMG Taken by 8.4%.
 自身がキボ特殊スキルを発動した後、自身とパートナーが与える闇属性ダメージが14%増加する（効果時間：15秒）。,2,"After using a Kibo Special Skill, increases own and partner Dark DMG Dealt by 14% for 15s."
-自身の会心率が6%上昇し、会心ダメージが16.6%増加する。,2,Increases own CRIT Rate by 6% and CRIT DMG by 16.6%.
+自身の会心率が6%上昇し、会心ダメージが16.6%増加する。,2,Increases this Kibo's CRIT Rate by 6% and CRIT DMG by 16.6%.
 自身が通常攻撃を行った時、42%の確率でダメージを1回追加で与える。,2,"When using a Normal Attack, has a 42% chance to deal additional DMG 1 time."
 自身の会心ダメージが22%増加する。,2,Increases own CRIT DMG by 22%.
-エネミーがブレイクした時、自身のEXダメージが50%増加する。,2,"When an enemy becomes Broken, increases own EX DMG by 50%."
+エネミーがブレイクした時、自身のEXダメージが50%増加する。,2,"When an enemy becomes Broken, increases this Kibo's EX DMG by 50%."
 キボ特殊スキルを発動した時、20%の確率で「驚異の知性」を獲得し、今回のキボ特殊スキルのダメージが20%増加する。,2,"When using a Kibo Special Skill, has a 20% chance to gain ""Remarkable Intellect"", increasing the DMG of this use of the skill by 20%."
 自身のHPが50%未満の時、攻撃力が14%上昇し、会心ダメージが14%増加する。,2,"While below 50% HP, increases own ATK by 14% and CRIT DMG by 14%."
-自身のエネルギー回復効率が8%上昇し、HPが2.3%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases own Energy Recovery Efficiency by 8% and HP by 2.3%. The Energy Recovery Efficiency bonus has no effect in Kibo Duel.
-自身がダメージを与えた時、5%の確率でエネミーの防御力を17%低下させる（効果時間：10秒）。,2,"When dealing DMG, has a 5% chance to reduce enemy DEF by 17% for 10s."
+自身のエネルギー回復効率が8%上昇し、HPが2.3%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy Recovery Efficiency by 8% and HP by 2.3%. The Energy Recovery Efficiency bonus has no effect in Kibo Duel.
+自身がダメージを与えた時、5%の確率でエネミーの防御力を17%低下させる（効果時間：10秒）。,2,"When this Kibo deals DMG, has a 5% chance to reduce enemy DEF by 17% for 10s."
 グランザロスに変身して広範囲に岩柱突きを発生させる。範囲内のエネミーの移動速度が低下する（効果時間：10秒）。,2,Transforms into Granzalos and uses Rock Pillar Thrust over a wide area. Reduces enemy Movement Speed in range for 10s.
-自身のエネルギー回復効率が6%上昇し、HPが1.7%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases own Energy Recovery Efficiency by 6% and HP by 1.7%. The Energy Recovery Efficiency bonus has no effect in Kibo Duel.
-自身のエネルギー回復速度が16.8%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases own Energy recovery rate by 16.8%. This Factor has no effect in Kibo Duel.
-自身のキボスキルのクールタイム効率が12.6%上昇する。,2,Increases own Kibo Skill Cooldown Efficiency by 12.6%.
-自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1.5%回復する。,2,"When using a Kibo Special Skill, restores 1.5% of all allies' respective Max HP."
+自身のエネルギー回復効率が6%上昇し、HPが1.7%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy Recovery Efficiency by 6% and HP by 1.7%. The Energy Recovery Efficiency bonus has no effect in Kibo Duel.
+自身のエネルギー回復速度が16.8%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy recovery rate by 16.8%. This Factor has no effect in Kibo Duel.
+自身のキボスキルのクールタイム効率が12.6%上昇する。,2,Increases this Kibo's Kibo Skill Cooldown Efficiency by 12.6%.
+自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1.5%回復する。,2,"When this Kibo uses its Kibo Special Skill, restores 1.5% of all allies' respective Max HP."
 フィールド上の味方キボに、HPを継続して回復する効果（スタック可能）と、エネルギーを継続して回復する効果（スタック可能）を付与する。,2,Grants allied Kibo on the field effects that continuously restore HP and Energy. Both effects stack.
 前方へ羽根を6本放ち、1本につきエネミーに攻撃力の60%分の<color=#d2915d>風属性ダメージ</color>を与える。自身のエネルギーを100回復する。,2,"Fires 6 feathers ahead, dealing <color=#d2915d>Wind DMG</color> equal to 60% of ATK per 1 feather. Restores 100 own Energy."
-自身のスキルのクールタイム効率と会心率が7.5%上昇する。,2,Increases own Skill Cooldown Efficiency and CRIT Rate by 7.5%.
+自身のスキルのクールタイム効率と会心率が7.5%上昇する。,2,Increases this Kibo's Skill Cooldown Efficiency and CRIT Rate by 7.5%.
 防御力が15%上昇する。,2,Increases DEF by 15%.
-自身がキボ特殊スキルで回復する時、回復効果が20%上昇する。,2,"When healing with a Kibo Special Skill, increases Healing Bonus by 20%."
+自身がキボ特殊スキルで回復する時、回復効果が20%上昇する。,2,"When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by 20%."
 自身がダメージを与えるたびに、水・光属性の味方の与ダメージが0.7%増加する。最大7%まで増加する（効果時間：5秒）。,2,"Each time it deals DMG, increases DMG dealt by Water and Light allies by 0.7% for 5s, up to 7%."
 範囲内の味方キボと対決施設の最大HPの12%分を回復する。,2,Heals allied Kibo and duel structures in range for 12% of their Max HP.
-キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.6%回復する。,2,"After using a Kibo Skill, restores 0.6% of own Max Energy."
-自身がスキルを1回発動するごとに、回復効果が4%上昇する（最大5スタック、効果時間：10秒）。,2,"Each 1 skill use increases own Healing Bonus by 4% (max 5 stacks, lasts 10s)."
+キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.6%回復する。,2,"After using a Kibo Skill, restores 0.6% of this Kibo's Max Energy."
+自身がスキルを1回発動するごとに、回復効果が4%上昇する（最大5スタック、効果時間：10秒）。,2,"Each time this Kibo uses a Skill, increases its Healing Bonus by 4% for 10s. Max 5 stacks."
 キボ特殊スキルがエネミーに命中した時、そのエネミーが受ける氷属性ダメージが20%増加する（効果時間：16秒）。,2,"When a Kibo Special Skill hits an enemy, increases that enemy's Ice DMG Taken by 20% for 16s."
-火の刻印がある時、自身の会心率が7%上昇する。氷の刻印がある時、自身の攻撃力が7%上昇する。,2,"While holding a Fire Mark, increases own CRIT Rate by 7%. While holding an Ice Mark, increases own ATK by 7%."
-自身のHPが50%未満の時、攻撃力が28.5%上昇する。,2,"While below 50% HP, increases ATK by 28.5%."
+火の刻印がある時、自身の会心率が7%上昇する。氷の刻印がある時、自身の攻撃力が7%上昇する。,2,"While holding a Fire Mark, increases this Kibo's CRIT Rate by 7%. While holding an Ice Mark, increases this Kibo's ATK by 7%."
+自身のHPが50%未満の時、攻撃力が28.5%上昇する。,2,"While this Kibo is below 50% HP, increases its ATK by 28.5%."
 木属性・ギミック用スキル,2,Wood Puzzle Skill
 自身がダメージを与えた時、エネミーに「寒氷威圧」を1スタック付与する。1スタックにつきエネミーが受ける氷属性ダメージが0.5%増加する（最大5スタック、効果時間：16秒）。自身の基礎EX強度が100あるごとに増加量がさらに0.2%上昇し、最大2.7%まで増加する。5スタックに達した時、エネミーを「凍結」させて行動不能にする（効果時間：2秒、クールタイム：30秒）。クールタイムはエネミーごとに適用する。,2,"When dealing DMG, inflicts 1 stack of ""Frigid Pressure"". Each 1 stack increases enemy Ice DMG Taken by 0.5% (max 5 stacks, lasts 16s). The increase rises by 0.2% per 100 of own base EX Power, up to 2.7%. At 5 stacks, inflicts ""Freeze"", preventing the enemy from acting for 2s (Cooldown: 30s per enemy)."
-自身の会心率が6.7%上昇する。,2,Increases own CRIT Rate by 6.7%.
-自身の攻撃力と会心率がそれぞれ1.2%上昇し、会心ダメージが1.2%増加する。,2,"Increases own ATK and CRIT Rate by 1.2% each, and CRIT DMG by 1.2%."
+自身の会心率が6.7%上昇する。,2,Increases this Kibo's CRIT Rate by 6.7%.
+自身の攻撃力と会心率がそれぞれ1.2%上昇し、会心ダメージが1.2%増加する。,2,"Increases this Kibo's ATK and CRIT Rate by 1.2% each, and CRIT DMG by 1.2%."
 味方全員の会心ダメージが30%増加する（スタック不可）。,2,Increases all allies' CRIT DMG by 30%. Does not stack.
 懸命に羽ばたき、少しだけ真上に上昇する。,2,Flaps hard to rise a short distance straight up.
-自身の与ダメージが12%増加し、全属性ダメージも12%増加する。,2,Increases own DMG Dealt by 12% and All Elemental DMG by 12%.
+自身の与ダメージが12%増加し、全属性ダメージも12%増加する。,2,Increases this Kibo's DMG Dealt by 12% and All Elemental DMG by 12%.
 キボ特殊スキルを発動した時、自身とパートナーのHP上限の15%分のHPを回復し、会心率を4%上昇させる（効果時間：5秒）。,2,"When using a Kibo Special Skill, heals self and partner for 15% of their Max HP and increases CRIT Rate by 4% for 5s."
 「凍結」を付与されたエネミーへの与ダメージが20%増加する。,2,"Deals 20% more DMG to enemies affected by ""Freeze""."
 10秒ごとに、エネミーに次のいずれかのデバフをランダムで付与する。防御力480低下、攻撃力260低下、全属性の被ダメージ10%増加（効果時間：16秒）。,2,"Every 10s, randomly applies a debuff to enemies for 16s: DEF -480, ATK -260, or All Elemental DMG Taken +10%."
 味方全員が「裂傷」と「毒」を受けなくなる。,2,"All allies become immune to ""Laceration"" and ""Poison""."
-自身の風属性ダメージが15%増加する。,2,Increases own Wind DMG by 15%.
-自身の火属性ダメージが10%増加する。,2,Increases own Fire DMG by 10%.
-自身がキボ特殊スキルを発動した後、味方全員のEXダメージが2%増加する。最大6%まで増加する（効果時間：30秒）。,2,"After using a Kibo Special Skill, increases all allies' EX DMG by 2% for 30s, up to 6%."
+自身の風属性ダメージが15%増加する。,2,Increases this Kibo's Wind DMG by 15%.
+自身の火属性ダメージが10%増加する。,2,Increases this Kibo's Fire DMG by 10%.
+自身がキボ特殊スキルを発動した後、味方全員のEXダメージが2%増加する。最大6%まで増加する（効果時間：30秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 2% for 30s, up to 6%."
 キボ特殊スキルを発動した後、自身とパートナーに自身の防御力の150%分のシールドを付与する（効果時間：12秒）。,2,"After using a Kibo Special Skill, shields self and partner for 150% of own DEF for 12s."
-自身のスキルのクールタイム効率が10%、エネルギー回復効率が11%上昇する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases own Skill Cooldown Efficiency by 10% and Energy Recovery Efficiency by 11%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
+自身のスキルのクールタイム効率が10%、エネルギー回復効率が11%上昇する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases this Kibo's Skill Cooldown Efficiency by 10% and Energy Recovery Efficiency by 11%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
 味方全員の光属性ダメージが20%増加する（スタック不可）。,2,Increases all allies' Light DMG by 20%. Does not stack.
-自身の回復効果が15%上昇する。,2,Increases own Healing Bonus by 15%.
-自身の攻撃力が75上昇し、HPが200増加する。,2,Increases own ATK by 75 and HP by 200.
-自身のEX強度が100上昇する。,2,Increases own EX Power by 100.
-自身のキボ特殊スキルのダメージが37.5%増加する。キボ特殊スキルを発動した時、現在HPの4%を消費する。,2,Increases own Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
+自身の回復効果が15%上昇する。,2,Increases this Kibo's Healing Bonus by 15%.
+自身の攻撃力が75上昇し、HPが200増加する。,2,Increases this Kibo's ATK by 75 and HP by 200.
+自身のEX強度が100上昇する。,2,Increases this Kibo's EX Power by 100.
+自身のキボ特殊スキルのダメージが37.5%増加する。キボ特殊スキルを発動した時、現在HPの4%を消費する。,2,Increases its Kibo Special Skill DMG by 37.5%. Using a Kibo Special Skill consumes 4% of current HP.
 刻印1つにつき、自身の攻撃力と防御力が0.7%上昇する（最大10スタック）。,2,Increases own ATK and DEF by 0.7% per 1 Mark. Max 10 stacks.
 "前方へ素早く突進し、エネミーに最大で攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与えて「凍結」を付与する（効果時間：3秒）。
 「凍結」：対象が行動できなくなる。",2,"Charges forward quickly, dealing up to {0} of ATK as <color=#69c0bd>Ice DMG</color> to enemies and inflicting ""Freeze"" for 3s.
 ""Freeze"": The target cannot act."
 自身が与える全属性ダメージが14%増加する。,2,Increases own All Elemental DMG dealt by 14%.
-キボスキルを発動した後、自身のエネルギーをエネルギー上限の1.2%回復する。,2,"After using a Kibo Skill, restores 1.2% of own Max Energy."
+キボスキルを発動した後、自身のエネルギーをエネルギー上限の1.2%回復する。,2,"After using a Kibo Skill, restores 1.2% of this Kibo's Max Energy."
 星響スキルを発動した後、チーム全体の星極チャージが1秒ごとに1回復する（効果時間：10秒）。自身の攻撃力が10%上昇する（効果時間：24秒）。操作キャラクターを切り替えた時も効果は引き継がれる。,2,"After using a Star Echo Skill, restores 1 Star Apex Charge to the party every 1s for 10s. Increases own ATK by 10% for 24s. The effect carries over when switching the active character."
-自身の攻撃力が6%、防御力が1.5%上昇し、HPが1.5%増加する。ブレイク効率も6%上昇する。,2,"Increases own ATK by 6%, DEF by 1.5%, HP by 1.5%, and Break Efficiency by 6%."
+自身の攻撃力が6%、防御力が1.5%上昇し、HPが1.5%増加する。ブレイク効率も6%上昇する。,2,"Increases this Kibo's ATK by 6%, DEF by 1.5%, HP by 1.5%, and Break Efficiency by 6%."
 刻印を獲得した時、自身のエネルギーを1回復する。,2,Gaining a Mark restores 1 Energy to self.
 前方へ重い一撃を放ち、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Unleashes a heavy strike ahead, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color> to enemies."
 強化通常攻撃を発動するたび「レッドホット」を1スタック獲得し、自身の会心率が4%上昇、通常攻撃ダメージが4%増加する（最大6スタック、効果時間：22秒）。自身が刻印を消費するたび、弾薬を12発補充する。,2,"Each enhanced Normal Attack grants 1 stack of ""Red Hot"" and increases own CRIT Rate by 4% and Normal Attack DMG by 4% for 22s. Max 6 stacks. Each time it consumes a Mark, reloads 12 rounds."
 自身が継続ダメージ効果を受けた時、攻撃力が10%上昇する（効果時間：15秒）。,2,Taking damage over time increases own ATK by 10% for 15s.
 自身の攻撃力とブレイク効率が21%上昇し、エネルギー回復速度が15%低下する。,2,Increases own ATK and Break Efficiency by 21% and reduces own Energy recovery rate by 15%.
-自身がダメージを1回与えるごとに、ブレイク効率がさらに3%上昇する（最大5スタック、効果時間：10秒）。,2,"Each 1 time it deals DMG, increases Break Efficiency by an additional 3% for 10s. Max 5 stacks."
+自身がダメージを1回与えるごとに、ブレイク効率がさらに3%上昇する（最大5スタック、効果時間：10秒）。,2,"Each time this Kibo deals DMG, increases its Break Efficiency by an additional 3% for 10s. Max 5 stacks."
 地面を叩きつけてエネミーに<color=#d25556>火属性ダメージ</color>を与え、反撃するシールドを展開する。,2,"Slams the ground, dealing <color=#d25556>Fire DMG</color> to enemies and creating a shield that counterattacks."
 自身が与える地属性ダメージが7%増加し、受ける地属性ダメージが7%減少する。,2,Increases own Earth DMG dealt by 7% and reduces own Earth DMG taken by 7%.
-自身のHPが満タンの時、会心率が1.7%低下する。,2,"While at full HP, reduces own CRIT Rate by 1.7%."
-自身の水属性ダメージと雷属性ダメージが10%増加する。,2,Increases own Water and Lightning DMG by 10%.
-自身は20秒ごとにエネルギーを8獲得する。,2,Gains 8 Energy every 20s.
-自身の攻撃力が11%上昇する。キボ特殊スキルを発動した後、100%の確率でキボスキルのクールタイムがただちにリセットされる。,2,"Increases own ATK by 11%. After using a Kibo Special Skill, has a 100% chance to immediately reset the Kibo Skill cooldown."
+自身のHPが満タンの時、会心率が1.7%低下する。,2,"While at full HP, reduces this Kibo's CRIT Rate by 1.7%."
+自身の水属性ダメージと雷属性ダメージが10%増加する。,2,Increases this Kibo's Water and Lightning DMG by 10%.
+自身は20秒ごとにエネルギーを8獲得する。,2,This Kibo gains 8 Energy every 20s.
+自身の攻撃力が11%上昇する。キボ特殊スキルを発動した後、100%の確率でキボスキルのクールタイムがただちにリセットされる。,2,"Increases this Kibo's ATK by 11%. After using a Kibo Special Skill, has a 100% chance to immediately reset the Kibo Skill cooldown."
 キボ特殊スキルを発動した後、自身のHP上限の14%分のHPを回復し、攻撃力が20%上昇する（効果時間：6秒）。,2,"After using a Kibo Special Skill, recovers 14% of own Max HP and increases ATK by 20% for 6s."
-自身の氷属性ダメージが20%増加する。,2,Increases own Ice DMG by 20%.
-自身のキボ特殊スキルの会心率が20%上昇する。,2,Increases own Kibo Special Skill CRIT Rate by 20%.
+自身の氷属性ダメージが20%増加する。,2,Increases this Kibo's Ice DMG by 20%.
+自身のキボ特殊スキルの会心率が20%上昇する。,2,Increases its Kibo Special Skill CRIT Rate by 20%.
 懸命に羽ばたき、真上に上昇する。,2,Beats its wings hard to rise straight up.
 自身が強化効果を受けている時、攻撃力が10%上昇する。,2,"While buffed, increases own ATK by 10%."
 味方のキボのスキルのクールタイム効率が10%上昇し、キボ特殊スキルダメージが20%増加する（スタック不可）。,2,Increases allied Kibo Skill Cooldown Efficiency by 10% and Kibo Special Skill DMG by 20%. Does not stack.
-自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の2%回復する。,2,"When using a Kibo Special Skill, restores 2% of all allies' respective Max HP."
+自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の2%回復する。,2,"When this Kibo uses its Kibo Special Skill, restores 2% of all allies' respective Max HP."
 自身の水属性ダメージが14%増加する。,2,Increases own Water DMG by 14%.
 戦闘時間に応じて自身に強化効果が蓄積する。20秒後に1スタック、40秒後に2スタックとなる（最大2スタック）。1スタック増えるごとに専用スキルが強化され、見た目にも追加の演出が現れる。,2,Accumulates a buff as combat goes on. Has 1 stack after 20s and 2 stacks after 40s (max 2 stacks). Every 1 stack enhances the exclusive skill and adds a visual effect.
-自身のキボ特殊スキルの会心率が5%上昇し、会心ダメージが11.3%増加する。,2,Increases the CRIT Rate of own Kibo Special Skill by 5% and its CRIT DMG by 11.3%.
-自身がダメージを与えた後、攻撃力が0.8%上昇する。最大16%まで上昇する（効果時間：16秒）。,2,"After dealing DMG, increases own ATK by 0.8%, up to 16%, for 16s."
+自身のキボ特殊スキルの会心率が5%上昇し、会心ダメージが11.3%増加する。,2,Increases the CRIT Rate of its Kibo Special Skill by 5% and its CRIT DMG by 11.3%.
+自身がダメージを与えた後、攻撃力が0.8%上昇する。最大16%まで上昇する（効果時間：16秒）。,2,"After this Kibo deals DMG, increases its ATK by 0.8%, up to 16%, for 16s."
 味方全員が与える火属性のEXダメージが22%増加する。,2,Increases Fire EX DMG dealt by all allies by 22%.
 前方へ突進して斬りつけ、エネミーに<color=#6b4373>闇属性ダメージ</color>を与える。,2,"Charges forward and slashes enemies, dealing <color=#6b4373>Dark DMG</color>."
 星響スキルがエネミーに命中した後、対象の全属性被ダメージが10%増加する（効果時間：24秒）。,2,"When a Star Echo Skill hits an enemy, increases the target's All Elemental DMG Taken by 10% for 24s."
 味方全員の火属性ダメージが5%増加し、会心率と攻撃力がそれぞれ5%上昇する（スタック不可）。,2,"Increases all allies' Fire DMG by 5%, and increases their CRIT Rate and ATK by 5% each. Does not stack."
 自身の防御貫通が5%上昇する。氷の刻印を獲得した時、攻撃力が1%上昇する（最大6スタック、効果時間：40秒）。,2,"Increases own DEF Penetration by 5%. When gaining an Ice Mark, increases ATK by 1% (max 6 stacks, lasts 40s)."
-自身とパートナーの風属性ダメージが20%増加する。,2,Increases own and partner Wind DMG by 20%.
-刻印を獲得した後、自身のEXダメージが23.4%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases own EX DMG by 23.4% for 15s. Does not stack."
-自身がキボ特殊スキルで回復する時、回復効果が15%上昇する。,2,"When healing with a Kibo Special Skill, increases Healing Bonus by 15%."
-自身の木属性ダメージが15%増加する。,2,Increases own Wood DMG by 15%.
+自身とパートナーの風属性ダメージが20%増加する。,2,Increases the Wind DMG of this Kibo and its partner by 20%.
+刻印を獲得した後、自身のEXダメージが23.4%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases this Kibo's EX DMG by 23.4% for 15s. Does not stack."
+自身がキボ特殊スキルで回復する時、回復効果が15%上昇する。,2,"When this Kibo heals with its Kibo Special Skill, increases its Healing Bonus by 15%."
+自身の木属性ダメージが15%増加する。,2,Increases this Kibo's Wood DMG by 15%.
 自身がキボ特殊スキルを発動した後、40%の確率でエネルギーを30回復する。,2,"After using a Kibo Special Skill, has a 40% chance to recover 30 Energy."
 エネミーへ連続で跳びかかって叩きつけ、<color=#7d5bbc>闇属性ダメージ</color>を与える。,2,"Repeatedly pounces on enemies and slams them, dealing <color=#7d5bbc>Dark DMG</color>."
 自身が闇属性のエネミーに与えるダメージが14%増加する。,2,Deals 14% more DMG to Dark enemies.
 自身の被ダメージが4%増加し、スキルのクールタイム効率が16%上昇する。,2,Increases own DMG Taken by 4% and Skill Cooldown Efficiency by 16%.
-自身がキボ特殊スキルを発動した後、味方全員のEXダメージが3%増加する。最大9%まで増加する（効果時間：30秒）。,2,"After using a Kibo Special Skill, increases all allies' EX DMG by 3% for 30s, up to 9%."
+自身がキボ特殊スキルを発動した後、味方全員のEXダメージが3%増加する。最大9%まで増加する（効果時間：30秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 3% for 30s, up to 9%."
 "自身がエネミーに「凍結」を付与した時、<img name=""tex_icon_skilldesc_ice"" /><link=explain#6><color=#69c0bd>氷の刻印</color></link>を1つ獲得する（クールタイム：60秒）。",2,"When inflicting ""Freeze"" on an enemy, gains 1 <img name=""tex_icon_skilldesc_ice"" /><link=explain#6><color=#69c0bd>Ice Mark</color></link> (Cooldown: 60s)."
 自身の会心率を上昇させた後、前方を連続で斬りつけ、エネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Increases own CRIT Rate, then slashes ahead repeatedly, dealing <color=#6f75d4>Lightning DMG</color> to enemies."
 チャージ攻撃の第二形態または第三形態がエネミーに命中した後、星響スキルのクールタイムを3秒短縮する。,2,"When Charged Attack Form 2 or Form 3 hits an enemy, reduces Star Echo Skill cooldown by 3s."
-自身のEX会心率が2.5%、攻撃力が3.6%上昇する。,2,Increases own EX CRIT Rate by 2.5% and ATK by 3.6%.
+自身のEX会心率が2.5%、攻撃力が3.6%上昇する。,2,Increases this Kibo's EX CRIT Rate by 2.5% and ATK by 3.6%.
 対象へ突進して<color=#02a0e9>水属性ダメージ</color>を与える。,2,Charges at the target and deals <color=#02a0e9>Water DMG</color>.
 自身がキボスキルを発動した時、「熱量」を獲得する。キボ特殊スキルを発動した時、「熱量」をすべて消費し、消費したスタック数に応じてエネミーの体勢ゲージに追加ダメージを与える。,2,"Gains ""Heat"" when using a Kibo Skill. Using a Kibo Special Skill consumes all ""Heat"" stacks and deals additional damage to enemy Posture Gauge based on the number consumed."
 "<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を2つ以上持っている時、「鬼手」のダメージが50%増加する。",2,"While holding at least 2 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Mark</color></link>s, increases ""Demon Hand"" DMG by 50%."
 自身のキボスキルの与ダメージが80%増加する。,2,Increases DMG dealt by own Kibo Skills by 80%.
 「裂傷」を受けているエネミーを攻撃した時、自身の攻撃力が10%上昇する。,2,"When attacking an enemy affected by ""Laceration"", increases own ATK by 10%."
 戦闘に入った後、防御貫通が40%上昇する（効果時間：16秒）。,2,"After entering combat, increases DEF Penetration by 40% for 16s."
-自身の防御力が50上昇する。,2,Increases own DEF by 50.
+自身の防御力が50上昇する。,2,Increases this Kibo's DEF by 50.
 自身に7%の吸血効果を付与する。,2,Grants self 7% Lifesteal.
 空中から落下して体当たりし、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を3回与える。,2,"Drops from the air and rams enemies, dealing {0} of ATK as <color=#74bc74>Wood DMG</color> 3 times."
 攻撃が前方への連続した水流に変わり、命中したエネミーに攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える（効果時間：12秒）。,2,"For 12s, attacks become a continuous jet of water, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> to enemies hit."
-自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1%回復する。,2,"When using a Kibo Special Skill, restores 1% of each ally's Max HP to that ally."
+自身がキボ特殊スキルを発動した時、味方全員のHPをそれぞれのHP上限の1%回復する。,2,"When this Kibo uses its Kibo Special Skill, restores 1% of each ally's Max HP to that ally."
 味方のキボと対決施設の防御力が90%上昇する（効果時間：10秒）。,2,Increases DEF of allied Kibo and battle facilities by 90% for 10s.
 風属性の味方の攻撃力を増幅する。増幅量はこのキボの基礎攻撃力の10%分となる。,2,Increases Wind allies' ATK by 10% of this Kibo's base ATK.
 発動時に騎乗を解除する。高く跳び上がり、その後、対象地点へ落下し、エネミーに攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。,2,"Dismounts on activation. Leaps high and crashes down at the target location, dealing {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies."
-自身の攻撃力が100上昇する。,2,Increases own ATK by 100.
+自身の攻撃力が100上昇する。,2,Increases this Kibo's ATK by 100.
 自身は1秒ごとに現在のHPの5%を失う。エネルギー回復効率が18%上昇する。,2,Loses 5% of current HP every 1s. Increases Energy Recovery Efficiency by 18%.
-自身のエネルギー回復効率が4%上昇し、HPが1.1%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases own Energy Recovery Efficiency by 4% and HP by 1.1%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
-自身がダメージを与えた後、攻撃力が0.4%上昇する。最大8%まで上昇する（効果時間：16秒）。,2,"After dealing DMG, increases ATK by 0.4% for 16s, up to 8%."
+自身のエネルギー回復効率が4%上昇し、HPが1.1%増加する。エネルギー回復効率上昇の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy Recovery Efficiency by 4% and HP by 1.1%. The Energy Recovery Efficiency bonus does not apply in Kibo Duel.
+自身がダメージを与えた後、攻撃力が0.4%上昇する。最大8%まで上昇する（効果時間：16秒）。,2,"After this Kibo deals DMG, increases its ATK by 0.4% for 16s, up to 8%."
 ブレイク中のエネミーにダメージを与えた時、会心ダメージが32%増加する。,2,Increases CRIT DMG by 32% when dealing DMG to Broken enemies.
 前方へ駆け抜け、最大で敵に攻撃力の{0}の<color=#6f75d4>雷属性ダメージ</color>を与え、敵に「雷属性被ダメージ増加・大」効果を付与する。敵が受ける雷属性ダメージが{1}増加する（16秒間）。,2,"Rushes forward, dealing up to {0} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies and inflicting ""Lightning DMG Taken Up (L)"", increasing the Lightning DMG they take by {1} for 16s."
 活力を引き出し、自身の移動速度を10%上昇させる（効果時間：10秒）。,2,Draws on its vitality to increase own Movement Speed by 10% for 10s.
@@ -14025,57 +14025,57 @@ EX強度+110,2,EX Power +110
 自身がスキルを発動した後、エネルギーを0.9%回復する。,2,"After using a skill, restores 0.9% Energy."
 雷属性・ギミック用スキル,2,Lightning Puzzle Skill
 自身のスキルがダメージを与えた時、70%の確率でチャージ攻撃を1回追加で発動する。この攻撃は自身のHP上限の50%分の固定ダメージを与える。,2,"When a skill deals DMG, has a 70% chance to perform 1 additional Charged Attack. That attack deals Fixed DMG equal to 50% of own Max HP."
-自身の攻撃力と会心率がそれぞれ1.8%上昇し、会心ダメージが1.8%増加する。,2,"Increases own ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%."
-10秒ごとに、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：5秒）。,2,"Every 10s, increases own ATK and DEF by 7.5% each for 5s."
+自身の攻撃力と会心率がそれぞれ1.8%上昇し、会心ダメージが1.8%増加する。,2,"Increases this Kibo's ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%."
+10秒ごとに、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：5秒）。,2,"Every 10s, increases this Kibo's ATK and DEF by 7.5% each for 5s."
 味方全員の被回復効果が1.6%上昇する。,2,Increases all allies' Healing Received by 1.6%.
-自身の攻撃力が10%、EX強度が170上昇する。,2,Increases own ATK by 10% and EX Power by 170.
-戦闘開始時、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：15秒）。,2,"At the start of battle, increases own ATK and DEF by 7.5% each for 15s."
-自身がキボ特殊スキルを発動した後、味方全員のEX強度が4%、EX会心率が4%上昇する（スタック不可、効果時間：10秒）。,2,"After using a Kibo Special Skill, increases all allies' EX Power by 4% and EX CRIT Rate by 4% for 10s. Does not stack."
-自身の攻撃力が300上昇する。,2,Increases own ATK by 300.
+自身の攻撃力が10%、EX強度が170上昇する。,2,Increases this Kibo's ATK by 10% and EX Power by 170.
+戦闘開始時、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：15秒）。,2,"At the start of battle, increases this Kibo's ATK and DEF by 7.5% each for 15s."
+自身がキボ特殊スキルを発動した後、味方全員のEX強度が4%、EX会心率が4%上昇する（スタック不可、効果時間：10秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 4% and EX CRIT Rate by 4% for 10s. Does not stack."
+自身の攻撃力が300上昇する。,2,Increases this Kibo's ATK by 300.
 自身の攻撃力が0.3%低下する。,2,Reduces own ATK by 0.3%.
 キボ特殊スキルを発動した後、会心率が1.7%低下する（効果時間：8秒）。,2,"After using a Kibo Special Skill, reduces CRIT Rate by 1.7% for 8s."
-自身の全属性ダメージが12.5%増加し、受ける全属性ダメージが12.5%減少する。,2,Increases own All Elemental DMG by 12.5% and reduces All Elemental DMG taken by 12.5%.
+自身の全属性ダメージが12.5%増加し、受ける全属性ダメージが12.5%減少する。,2,Increases this Kibo's All Elemental DMG by 12.5% and reduces All Elemental DMG taken by 12.5%.
 自身の攻撃が命中するたびにエネミーの防御力を2.5%低下させる（最大5スタック、効果時間：10秒）。,2,Each hit reduces the enemy's DEF by 2.5% for 10s. Max 5 stacks.
-自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が3%上昇する。,2,Reduces own CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 3%.
+自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が3%上昇する。,2,Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 3%.
 味方全員の被回復効果が3.2%上昇する。,2,Increases all allies' Healing Received by 3.2%.
 地属性・ギミック用スキル,2,Earth Puzzle Skill
-自身のEX強度が300上昇する。,2,Increases own EX Power by 300.
+自身のEX強度が300上昇する。,2,Increases this Kibo's EX Power by 300.
 "<img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>水の刻印</color></link>1つにつき、自身の回復効果が2.9%上昇する（最大5スタック）。",2,"Per 1 <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Mark</color></link>, increases own Healing Bonus by 2.9% (max 5 stacks)."
-自身は20秒ごとにエネルギーを4獲得する。,2,Gains 4 Energy every 20s.
+自身は20秒ごとにエネルギーを4獲得する。,2,This Kibo gains 4 Energy every 20s.
 前方へ跳び、着地時に氷の爆発を起こして地面を凍らせ、エネミーに最大で攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。,2,"Leaps forward and triggers an icy explosion on landing, freezing the ground and dealing up to {0} of ATK as <color=#69c0bd>Ice DMG</color> to enemies."
 自身の防御貫通が12%上昇する。,2,Increases own DEF Penetration by 12%.
-自身の全属性ダメージが2.5%減少する。,2,Reduces own All Elemental DMG by 2.5%.
-自身の攻撃力が3.6%、防御力が2.5%上昇する。,2,Increases own ATK by 3.6% and DEF by 2.5%.
-自身の木属性ダメージが20%増加する。,2,Increases own Wood DMG by 20%.
-自身の会心ダメージが12%増加し、HPが1.7%増加する。,2,Increases own CRIT DMG by 12% and HP by 1.7%.
-自身の闇属性ダメージが20%増加する。,2,Increases own Dark DMG by 20%.
+自身の全属性ダメージが2.5%減少する。,2,Reduces this Kibo's All Elemental DMG by 2.5%.
+自身の攻撃力が3.6%、防御力が2.5%上昇する。,2,Increases this Kibo's ATK by 3.6% and DEF by 2.5%.
+自身の木属性ダメージが20%増加する。,2,Increases this Kibo's Wood DMG by 20%.
+自身の会心ダメージが12%増加し、HPが1.7%増加する。,2,Increases this Kibo's CRIT DMG by 12% and HP by 1.7%.
+自身の闇属性ダメージが20%増加する。,2,Increases this Kibo's Dark DMG by 20%.
 敵を連続攻撃し、<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Attacks enemies repeatedly, dealing <color=#6f75d4>Lightning DMG</color>."
-自身の防御力が100上昇する。,2,Increases own DEF by 100.
+自身の防御力が100上昇する。,2,Increases this Kibo's DEF by 100.
 前方へ衝撃波を放ち、エネミーに最大で攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。鉱物には3600ダメージを与え、風銅鉱を破壊した時、追加の産物を獲得する。,2,"Releases a shockwave ahead, dealing up to {0} of ATK as <color=#d58a6c>Earth DMG</color> to enemies. Deals 3600 DMG to mineral deposits and yields extra materials when breaking Windcopper Ore."
 自身が受ける雷属性ダメージが14%減少する。,2,Reduces own Lightning DMG Taken by 14%.
 スキルのクールタイム効率が21%上昇する。,2,Increases Skill Cooldown Efficiency by 21%.
 エネミーにダメージを与えた時、そのエネミーに「星灯り」を付与する（クールタイム：10秒）。「星灯り」を受けているエネミーにダメージを与えた時、光属性ダメージを追加で与える。,2,"When dealing DMG to an enemy, inflicts ""Starlight"" on that enemy (Cooldown: 10s). Deals additional Light DMG when damaging an enemy affected by ""Starlight""."
-自身のキボ特殊スキルの会心率が15%上昇する。,2,Increases the CRIT Rate of own Kibo Special Skill by 15%.
-自身が10回ダメージを与えるごとに、攻撃力が13.1%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times it deals DMG, increases own ATK by 13.1% for 8s. Does not stack."
-自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の6.6%回復する（戦闘中1回限り）。,2,"When own HP drops below 50%, restores 6.6% of each ally's Max HP to that ally. Once per battle (1 time)."
+自身のキボ特殊スキルの会心率が15%上昇する。,2,Increases the CRIT Rate of its Kibo Special Skill by 15%.
+自身が10回ダメージを与えるごとに、攻撃力が13.1%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times this Kibo deals DMG, increases its ATK by 13.1% for 8s. Does not stack."
+自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の6.6%回復する（戦闘中1回限り）。,2,"When this Kibo's HP drops below 50%, restores 6.6% of each ally's Max HP to that ally. Once per battle (1 time)."
 "砂塵を巻き上げてエネミーを奇襲し、<color=#d58a6c>地属性ダメージ</color>を与えて「盛宴」を付与する（効果時間：10秒）。
 「盛宴」：対象が瀕死状態の時、最も近くにいるエネミーのキボのHPを回復する。",2,"Whips up dust and ambushes enemies for <color=#d58a6c>Earth DMG</color>, inflicting ""Feast"" for 10s.
 ""Feast"": When the target is near defeat, restores HP to the nearest opposing Kibo."
 戦闘開始から20秒後に「低熱」状態になり、会心率が5%上昇する。戦闘開始から40秒後には「高熱」状態になり、会心率が10%に上昇する。,2,"20s after combat starts, gains ""Low Heat"", increasing CRIT Rate by 5%. At 40s, gains ""High Heat"", raising that CRIT Rate bonus to 10%."
 EXダメージ,2,EX DMG
-自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が4.5%上昇する。,2,Reduces own CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 4.5%.
-自身のHPが50%未満の時、回復効果が40%上昇する。,2,"While below 50% HP, increases Healing Bonus by 40%."
+自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が4.5%上昇する。,2,Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 4.5%.
+自身のHPが50%未満の時、回復効果が40%上昇する。,2,"While this Kibo is below 50% HP, increases its Healing Bonus by 40%."
 味方全員の被回復効果が14%上昇する。,2,Increases all allies' Healing Received by 14%.
-自身の攻撃力が200上昇する。,2,Increases own ATK by 200.
+自身の攻撃力が200上昇する。,2,Increases this Kibo's ATK by 200.
 前方へ風刃を放ち、エネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。,2,"Fires a wind blade ahead, dealing {0} of ATK as <color=#d2915d>Wind DMG</color> to enemies."
-自身の会心率が10%上昇する。,2,Increases own CRIT Rate by 10%.
-自身の地属性ダメージが20%増加する。,2,Increases own Earth DMG by 20%.
-自身のEX強度が200、会心率が4.5%上昇する。,2,Increases own EX Power by 200 and CRIT Rate by 4.5%.
-自身のエネルギー回復速度が12.6%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases own Energy recovery rate by 12.6%. This Factor has no effect in Kibo Duel.
-自身の会心率が3%上昇し、会心ダメージが8.3%増加する。,2,Increases own CRIT Rate by 3% and CRIT DMG by 8.3%.
-自身の攻撃力が7.1%上昇する。,2,Increases own ATK by 7.1%.
-自身の火属性ダメージが20%増加する。,2,Increases own Fire DMG by 20%.
-自身の木属性ダメージが10%増加する。,2,Increases own Wood DMG by 10%.
+自身の会心率が10%上昇する。,2,Increases this Kibo's CRIT Rate by 10%.
+自身の地属性ダメージが20%増加する。,2,Increases this Kibo's Earth DMG by 20%.
+自身のEX強度が200、会心率が4.5%上昇する。,2,Increases this Kibo's EX Power by 200 and CRIT Rate by 4.5%.
+自身のエネルギー回復速度が12.6%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy recovery rate by 12.6%. This Factor has no effect in Kibo Duel.
+自身の会心率が3%上昇し、会心ダメージが8.3%増加する。,2,Increases this Kibo's CRIT Rate by 3% and CRIT DMG by 8.3%.
+自身の攻撃力が7.1%上昇する。,2,Increases this Kibo's ATK by 7.1%.
+自身の火属性ダメージが20%増加する。,2,Increases this Kibo's Fire DMG by 20%.
+自身の木属性ダメージが10%増加する。,2,Increases this Kibo's Wood DMG by 10%.
 前方のエネミーを連続で攻撃して<color=#7d5bbc>闇属性ダメージ</color>を与え、押し戻し続ける。,2,"Hits enemies ahead repeatedly, dealing <color=#7d5bbc>Dark DMG</color> and repeatedly pushing them back."
 自身がキボ特殊スキルを発動した後、味方全員が与える水属性ダメージが2.9%増加する。最大29%まで増加する。,2,"After using a Kibo Special Skill, increases Water DMG dealt by all allies by 2.9%, up to 29%."
 自身がエネミーにダメージを与えた時、そのエネミーの移動速度を20%低下させる（効果時間：8秒、クールタイム：15秒）。,2,Dealing DMG to an enemy reduces that enemy's Movement Speed by 20% for 8s (cooldown: 15s).
@@ -14084,40 +14084,40 @@ EXダメージ,2,EX DMG
 雷を導いて対象を攻撃し、<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Calls down lightning on the target, dealing <color=#6f75d4>Lightning DMG</color>."
 自身の攻撃力と防御力が1秒ごとに0.6%上昇し、最大24%まで上昇する。フィールドを離れた時、この増幅効果は消える。,2,"Increases own ATK and DEF by 0.6% every 1s, up to 24%. This bonus ends when leaving the field."
 空中から落下して体当たりし、エネミーに<color=#74bc74>木属性ダメージ</color>を与える。,2,"Drops from the air and rams enemies, dealing <color=#74bc74>Wood DMG</color>."
-自身の氷属性ダメージと地属性ダメージが20%増加する。,2,Increases own Ice and Earth DMG by 20%.
+自身の氷属性ダメージと地属性ダメージが20%増加する。,2,Increases this Kibo's Ice and Earth DMG by 20%.
 チームに氷属性のキャラクターがいる時、与える火属性ダメージが7%増加する。火属性のキャラクターがいる時、与える氷属性ダメージが7%増加する。,2,Increases Fire DMG dealt by 7% when an Ice character is in the party. Increases Ice DMG dealt by 7% when a Fire character is in the party.
-自身の攻撃力が7.2%、防御力が5%上昇する。,2,Increases own ATK by 7.2% and DEF by 5%.
-自身のHPが4.5%増加する。,2,Increases own HP by 4.5%.
-自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の3.3%回復する（戦闘中1回限り）。,2,"When own HP falls below 50%, heals all allies for 3.3% of their respective Max HP (up to 1 time per battle)."
+自身の攻撃力が7.2%、防御力が5%上昇する。,2,Increases this Kibo's ATK by 7.2% and DEF by 5%.
+自身のHPが4.5%増加する。,2,Increases this Kibo's HP by 4.5%.
+自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の3.3%回復する（戦闘中1回限り）。,2,"When this Kibo's HP falls below 50%, heals all allies for 3.3% of their respective Max HP (up to 1 time per battle)."
 チャージ攻撃の3段階目がエネミーに命中した時、チーム全体の攻撃力が15%上昇する（効果時間：24秒）。,2,"When a stage 3 Charged Attack hits an enemy, increases party ATK by 15% for 24s."
 自身がキボ特殊スキルを発動した後、フィールド上の味方全員の攻撃力が2%上昇する（最大2スタック、効果時間：24秒）。,2,"After using a Kibo Special Skill, increases ATK of all allies on-field by 2% (max 2 stacks, lasts 24s)."
 対象に氷の槍を4本連続で降らせ、<color=#69c0bd>氷属性ダメージ</color>を与える。,2,"Rains 4 ice spears on the target in succession, dealing <color=#69c0bd>Ice DMG</color>."
-自身の回復効果が20%上昇する。,2,Increases own Healing Bonus by 20%.
+自身の回復効果が20%上昇する。,2,Increases this Kibo's Healing Bonus by 20%.
 パッシブ：騎乗中は10秒ごとに自身の移動速度が5%上昇する（最大3スタック）。騎乗を解除した時、この効果は消える。,2,"Passive: While mounted, increases own Movement Speed by 5% every 10s. Max 3 stacks. Dismounting removes the effect."
 EX強度が120上昇する。,2,Increases EX Power by 120.
-自身のEX会心率が7.5%上昇する。,2,Increases own EX CRIT Rate by 7.5%.
+自身のEX会心率が7.5%上昇する。,2,Increases this Kibo's EX CRIT Rate by 7.5%.
 "自身がエネミーにダメージを与えた時、「寒冷」を3スタック付与する（クールタイム：0.2秒）。
 「寒冷」：10スタックに達した時、「凍結」に変わる。
 「凍結」：対象が行動できなくなる。",2,"Dealing DMG to an enemy inflicts 3 stacks of ""Chill"" (cooldown: 0.2s).
 ""Chill"": At 10 stacks, becomes ""Freeze"".
 ""Freeze"": The target cannot act."
-自身の攻撃力が4.5%上昇し、会心ダメージが13.2%増加する。,2,Increases own ATK by 4.5% and CRIT DMG by 13.2%.
-自身のHPが750増加する。,2,Increases own HP by 750.
-自身がスキルを発動した時、パートナーの会心ダメージが10%増加する（最大5スタック、効果時間：10秒）。,2,"When using a Skill, increases the partner's CRIT DMG by 10% for 10s. Max 5 stacks."
+自身の攻撃力が4.5%上昇し、会心ダメージが13.2%増加する。,2,Increases this Kibo's ATK by 4.5% and CRIT DMG by 13.2%.
+自身のHPが750増加する。,2,Increases this Kibo's HP by 750.
+自身がスキルを発動した時、パートナーの会心ダメージが10%増加する（最大5スタック、効果時間：10秒）。,2,"When this Kibo uses a Skill, increases its partner's CRIT DMG by 10% for 10s. Max 5 stacks."
 味方全員の会心率が9.5%上昇する。,2,Increases all allies' CRIT Rate by 9.5%.
 回転して斬りつけ、周囲のエネミーに<color=#d58a6c>地属性ダメージ</color>を与える。,2,"Spins and slashes, dealing <color=#d58a6c>Earth DMG</color> to nearby enemies."
 20秒ごとに、自身とパートナーから継続ダメージ効果をそれぞれ1つ解除する。,2,"Every 20s, removes 1 damage-over-time effect each from self and partner."
 味方のキボの全属性ダメージが12%増加し、受ける全属性ダメージが5.5%減少する（スタック不可）。,2,Allied Kibo deal 12% more All Elemental DMG and take 5.5% less All Elemental DMG. Does not stack.
-自身の攻撃力が9%、スキルのクールタイム効率が10%上昇する。,2,Increases own ATK by 9% and Skill Cooldown Efficiency by 10%.
+自身の攻撃力が9%、スキルのクールタイム効率が10%上昇する。,2,Increases this Kibo's ATK by 9% and Skill Cooldown Efficiency by 10%.
 1秒ごとに味方全員のHP上限の0.5%分のHPを回復し、味方全員の攻撃力を5.6%上昇させる。,2,"Every 1s, heals all allies for 0.5% of their Max HP and increases their ATK by 5.6%."
 音波を放って前方を薙ぎ払い、エネミーに最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。,2,"Sweeps the area ahead with sound waves, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies."
 「蝶生の種」または「霊木の種」を拾った後は毎回、チーム全体の与える<color=#74bc74>木属性ダメージ</color>と<color=#d2915d>風属性ダメージ</color>が4%増加する。メーツァの基礎HP上限が4000あるごとに増加量がさらに1%上乗せされ、最大8%まで増加する（最大4スタック、効果時間：24秒）。,2,"Picking up a ""Butterfly Seed"" or ""Spiritwood Seed"" increases party <color=#74bc74>Wood DMG</color> and <color=#d2915d>Wind DMG</color> by 4%. Adds 1% to the bonus for every 4000 base Max HP Metsa has, up to 8%. Lasts 24s, max 4 stacks."
-戦闘開始時、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：15秒）。,2,"At the start of battle, increases own ATK and DEF by 10% each for 15s."
+戦闘開始時、自身の攻撃力と防御力がそれぞれ10%上昇する（効果時間：15秒）。,2,"At the start of battle, increases this Kibo's ATK and DEF by 10% each for 15s."
 前方へ炎を噴き出し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Breathes fire forward, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color> to enemies."
 自身が与える木属性ダメージが7%増加し、受ける木属性ダメージが7%減少する。,2,Increases own Wood DMG Dealt by 7% and reduces own Wood DMG Taken by 7%.
 継続ダメージ効果を受けているエネミーに対するブレイク効率が30%上昇する。,2,Increases Break Efficiency by 30% against enemies taking damage over time.
 エネミーを攻撃して<color=#02a0e9>水属性ダメージ</color>を与え、挑発する。,2,Attacks enemies for <color=#02a0e9>Water DMG</color> and inflicts Taunt.
-自身の氷属性ダメージが15%増加する。,2,Increases own Ice DMG by 15%.
+自身の氷属性ダメージが15%増加する。,2,Increases this Kibo's Ice DMG by 15%.
 戦闘に入った後、自身のキボ特殊スキルの与ダメージが54%増加する。キボ特殊スキルを発動した後は毎回、この増加量が18%減少する（発動上限：3回）。,2,"At the start of battle, increases own Kibo Special Skill DMG by 54%. The bonus drops by 18% after each use of the Kibo Special Skill, up to 3 times."
 パッシブ：移動している時は満腹度を消費せず、ダッシュしている時は満腹度の消費量が減少する。,2,Passive: Moving consumes no Fullness. Dashing consumes less Fullness.
 パッシブ：騎乗している時、フィールドのエネミーから自発的に攻撃されなくなる。,2,Passive: Enemies in the field do not initiate attacks against you while you are mounted.
@@ -14131,13 +14131,13 @@ EX強度が120上昇する。,2,Increases EX Power by 120.
 ""Freeze"": The target cannot act."
 ボスに対するブレイク効率が52%上昇する。,2,Increases Break Efficiency against bosses by 52%.
 発動時に騎乗を解除する。旋風を集めて近くのエネミーを2.2秒間引き寄せ、最大で攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。,2,Dismounts on activation. Gathers a whirlwind that pulls in nearby enemies for 2.2s and deals up to {0} of ATK as <color=#d2915d>Wind DMG</color>.
-自身が10回ダメージを与えるごとに、攻撃力が8.7%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times it deals DMG, increases own ATK by 8.7% for 8s. Does not stack."
-自身の会心ダメージが8%増加し、HPが1.2%増加する。,2,Increases own CRIT DMG by 8% and HP by 1.2%.
-自身の被ダメージが4.2%減少する。,2,Reduces own DMG Taken by 4.2%.
-自身の雷属性ダメージが15%増加する。,2,Increases own Lightning DMG by 15%.
-自身の地属性ダメージが10%増加する。,2,Increases own Earth DMG by 10%.
+自身が10回ダメージを与えるごとに、攻撃力が8.7%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times this Kibo deals DMG, increases its ATK by 8.7% for 8s. Does not stack."
+自身の会心ダメージが8%増加し、HPが1.2%増加する。,2,Increases this Kibo's CRIT DMG by 8% and HP by 1.2%.
+自身の被ダメージが4.2%減少する。,2,Reduces this Kibo's DMG Taken by 4.2%.
+自身の雷属性ダメージが15%増加する。,2,Increases this Kibo's Lightning DMG by 15%.
+自身の地属性ダメージが10%増加する。,2,Increases this Kibo's Earth DMG by 10%.
 エネミーを攻撃して爆発を起こし、<color=#d25556>火属性ダメージ</color>を与える。,2,"Attacks enemies and triggers an explosion, dealing <color=#d25556>Fire DMG</color>."
-自身のEX会心率が5%、攻撃力が7.2%上昇する。,2,Increases own EX CRIT Rate by 5% and ATK by 7.2%.
+自身のEX会心率が5%、攻撃力が7.2%上昇する。,2,Increases this Kibo's EX CRIT Rate by 5% and ATK by 7.2%.
 風に乗って漂い、自身の移動速度を15%上昇させ、満腹度の消費を50%減少させる（効果時間：15秒）。,2,"Rides the wind, increasing own Movement Speed by 15% and reducing Fullness consumption by 50% for 15s."
 種を放ち、エネミーに<color=#74bc74>木属性ダメージ</color>を与える。,2,"Fires seeds, dealing <color=#74bc74>Wood DMG</color> to enemies."
 自身が会心ダメージを与えた時、ブレイク効率が30%上昇する（効果時間：5秒）。,2,Scoring a critical hit increases Break Efficiency by 30% for 5s.
@@ -14145,58 +14145,58 @@ EX強度が120上昇する。,2,Increases EX Power by 120.
 自身の攻撃力と防御力が4.7%上昇し、HPが4.7%増加する。,2,"Increases own ATK and DEF by 4.7%, and HP by 4.7%."
 水・元素ギミック用スキル,2,Water Element Puzzle Skill
 光属性・ギミック用スキル,2,Light Puzzle Skill
-自身がキボ特殊スキルを発動した時、攻撃力が10%上昇する（効果時間：8秒）。,2,Using a Kibo Special Skill increases ATK by 10% for 8s.
+自身がキボ特殊スキルを発動した時、攻撃力が10%上昇する（効果時間：8秒）。,2,"When this Kibo uses its Kibo Special Skill, increases its ATK by 10% for 8s."
 近くの味方キボのHPを継続して回復する。,2,Continuously restores HP to nearby allied Kibo.
-自身がキボ特殊スキルを発動した後、味方全員のEX強度が3%、EX会心率が2%上昇する（スタック不可、効果時間：10秒）。,2,"After using a Kibo Special Skill, increases all allies' EX Power by 3% and EX CRIT Rate by 2% for 10s. Does not stack."
+自身がキボ特殊スキルを発動した後、味方全員のEX強度が3%、EX会心率が2%上昇する（スタック不可、効果時間：10秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX Power by 3% and EX CRIT Rate by 2% for 10s. Does not stack."
 味方全員の被回復効果が20%上昇する（スタック不可）。,2,Increases all allies' Healing Received by 20%. Does not stack.
-自身がキボ特殊スキルを発動した時、会心率が3.8%上昇する（最大5スタック、効果時間：30秒）。,2,"When using a Kibo Special Skill, increases own CRIT Rate by 3.8% (max 5 stacks, lasts 30s)."
+自身がキボ特殊スキルを発動した時、会心率が3.8%上昇する（最大5スタック、効果時間：30秒）。,2,"When this Kibo uses its Kibo Special Skill, increases its CRIT Rate by 3.8% for 30s. Max 5 stacks."
 エネミーに飛びかかって<color=#d25556>火属性ダメージ</color>を与え、範囲内のエネミーを挑発する。,2,Pounces on enemies for <color=#d25556>Fire DMG</color> and Taunts enemies in range.
 力を溜めてから高く跳び上がる。,2,"Charges up, then leaps high."
 木棺を召喚または強化するたび、チーム全体の与える全属性ダメージが5%増加する。蘭香子の基礎EX強度が240あるごとに増加量がさらに1%上乗せされ、最大10%まで増加する（最大3スタック、効果時間：24秒）。,2,"Each time the Wooden Coffin is summoned or upgraded, increases the party's All Elemental DMG by 5%. The increase rises by 1% per 240 of Lan Xiangzi's base EX Power, up to 10% (max 3 stacks, lasts 24s)."
 HPが80%を超えている時、被ダメージが60%減少する。,2,"While above 80% HP, reduces DMG Taken by 60%."
-自身の火属性ダメージが10%、会心ダメージが15%増加する。,2,Increases own Fire DMG by 10% and CRIT DMG by 15%.
-エネミーがブレイクした時、自身のEXダメージが100%増加する。,2,"When an enemy becomes Broken, increases own EX DMG by 100%."
-自身の攻撃力が110上昇し、HPが300増加する。,2,Increases own ATK by 110 and HP by 300.
-自身のHPが2.3%増加する。,2,Increases own HP by 2.3%.
-自身が10回ダメージを与えるごとに、攻撃力が17.5%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times it deals DMG, increases own ATK by 17.5% for 8s. Does not stack."
-自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の4.9%回復する（戦闘中1回限り）。,2,"When own HP drops below 50%, restores 4.9% of each ally's Max HP to that ally. Once per battle (1 time)."
+自身の火属性ダメージが10%、会心ダメージが15%増加する。,2,Increases this Kibo's Fire DMG by 10% and CRIT DMG by 15%.
+エネミーがブレイクした時、自身のEXダメージが100%増加する。,2,"When an enemy becomes Broken, increases this Kibo's EX DMG by 100%."
+自身の攻撃力が110上昇し、HPが300増加する。,2,Increases this Kibo's ATK by 110 and HP by 300.
+自身のHPが2.3%増加する。,2,Increases this Kibo's HP by 2.3%.
+自身が10回ダメージを与えるごとに、攻撃力が17.5%上昇する（スタック不可、効果時間：8秒）。,2,"Every 10 times this Kibo deals DMG, increases its ATK by 17.5% for 8s. Does not stack."
+自身のHPが50%未満の時、味方全員のHPをそれぞれのHP上限の4.9%回復する（戦闘中1回限り）。,2,"When this Kibo's HP drops below 50%, restores 4.9% of each ally's Max HP to that ally. Once per battle (1 time)."
 11111111111111111111,2,11111111111111111111
 自身の攻撃がエネミーに命中した時、20%の確率で攻撃力の46%分の無属性ダメージを追加で与える。,2,"When own attack hits an enemy, has a 20% chance to deal additional Non-elemental DMG equal to 46% of ATK."
-自身がダメージを与えた後、攻撃力が0.6%上昇する。最大12%まで上昇する（効果時間：16秒）。,2,"After dealing DMG, increases own ATK by 0.6%, up to 12%, for 16s."
+自身がダメージを与えた後、攻撃力が0.6%上昇する。最大12%まで上昇する（効果時間：16秒）。,2,"After this Kibo deals DMG, increases its ATK by 0.6%, up to 12%, for 16s."
 パッシブ：騎乗している時、2秒ごとに操作キャラクターのHP上限の{0}分のHPを操作キャラクターに回復する。,2,"Passive: While mounted, heals the active character for {0} of their Max HP every 2s."
-自身の攻撃力が1.5%低下する。,2,Reduces own ATK by 1.5%.
+自身の攻撃力が1.5%低下する。,2,Reduces this Kibo's ATK by 1.5%.
 ダメージを受けた時、攻撃してきたエネミーに自身の防御力の75%分の無属性ダメージを与える。,2,"When taking DMG, deals Non-elemental DMG equal to 75% of own DEF to the attacker."
-自身がキボ特殊スキルを発動した時、攻撃力が15%上昇する（効果時間：8秒）。,2,Using a Kibo Special Skill increases ATK by 15% for 8s.
+自身がキボ特殊スキルを発動した時、攻撃力が15%上昇する（効果時間：8秒）。,2,"When this Kibo uses its Kibo Special Skill, increases its ATK by 15% for 8s."
 味方全員の攻撃力が2%上昇し、会心率が2%上昇し、会心ダメージが3%増加する。,2,"Increases all allies' ATK by 2%, CRIT Rate by 2%, and CRIT DMG by 3%."
 自身の近くにいるエネミーが受ける氷属性ダメージと会心ダメージが6%増加する。,2,Nearby enemies take 6% more Ice DMG and CRIT DMG.
 自身とパートナーのエネルギー回復速度が12%上昇する。,2,Increases own and partner Energy recovery rate by 12%.
-自身のEX強度が300、会心率が6%上昇する。,2,Increases own EX Power by 300 and CRIT Rate by 6%.
+自身のEX強度が300、会心率が6%上昇する。,2,Increases this Kibo's EX Power by 300 and CRIT Rate by 6%.
 自身のキボ特殊スキルがダメージを与えるたびに、攻撃力が0.8%上昇する（最大20スタック、効果時間：16秒）。,2,"Each time its Kibo Special Skill deals DMG, increases own ATK by 0.8% for 16s. Max 20 stacks."
-自身のエネルギー回復速度が8.4%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases own Energy recovery rate by 8.4%. This Factor has no effect in Kibo Duel.
-自身の会心率が4.5%上昇し、会心ダメージが12.5%増加する。,2,Increases own CRIT Rate by 4.5% and CRIT DMG by 12.5%.
+自身のエネルギー回復速度が8.4%上昇する。この因子の効果はキボファイトでは適用されない。,2,Increases this Kibo's Energy recovery rate by 8.4%. This Factor has no effect in Kibo Duel.
+自身の会心率が4.5%上昇し、会心ダメージが12.5%増加する。,2,Increases this Kibo's CRIT Rate by 4.5% and CRIT DMG by 12.5%.
 発動時に騎乗を解除する。前方へ突進して体当たりし、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Dismounts on activation. Charges forward and rams enemies, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color>."
-自身の攻撃力が150上昇し、HPが400増加する。,2,Increases own ATK by 150 and HP by 400.
-自身のHPが3.4%増加する。,2,Increases own HP by 3.4%.
+自身の攻撃力が150上昇し、HPが400増加する。,2,Increases this Kibo's ATK by 150 and HP by 400.
+自身のHPが3.4%増加する。,2,Increases this Kibo's HP by 3.4%.
 自身がダメージを与えるたびに攻撃力が0.5%上昇し、エネミーが受ける暗・火属性ダメージが0.4%増加する（最大10スタック、効果時間：10秒）。,2,"Each time it deals DMG, increases own ATK by 0.5% and increases the Dark and Fire DMG enemies take by 0.4% for 10s. Max 10 stacks."
 発動時に騎乗を解除して空へ飛び上がり、恵みの雨を降らせる。範囲内の味方の防御力と被回復効果をそれぞれ{0}、{1}上昇させる。このキボの基礎HP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：10秒）。,2,"Dismounts on activation and flies up into the sky to rain down a blessing. Increases DEF by {0} and Healing Received by {1} for allies in the area. Adds {2} to the bonuses for every 1000 base Max HP this Kibo has, up to {3}, for 10s."
-自身の防御貫通が17%上昇する。,2,Increases own DEF Penetration by 17%.
-自身のキボ特殊スキルの会心率が10%上昇する。,2,Increases the CRIT Rate of own Kibo Special Skill by 10%.
-自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が6%上昇する。,2,Reduces own CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 6%.
-自身のHPが50%未満の時、回復効果が30%上昇する。,2,"While below 50% HP, increases Healing Bonus by 30%."
+自身の防御貫通が17%上昇する。,2,Increases this Kibo's DEF Penetration by 17%.
+自身のキボ特殊スキルの会心率が10%上昇する。,2,Increases the CRIT Rate of its Kibo Special Skill by 10%.
+自身の会心率とEX会心率が2%低下し、味方全員のブレイク効率が6%上昇する。,2,Reduces this Kibo's CRIT Rate and EX CRIT Rate by 2% and increases all allies' Break Efficiency by 6%.
+自身のHPが50%未満の時、回復効果が30%上昇する。,2,"While this Kibo is below 50% HP, increases its Healing Bonus by 30%."
 "エネミーに継続して<color=#6f75d4>雷属性ダメージ</color>を与え、「感電」を付与する。
 「感電」：雷属性の会心ダメージを受けた時、落雷を1回発生させ、対象に<color=#6f75d4>雷属性ダメージ</color>を与える。",2,"Deals continuous <color=#6f75d4>Lightning DMG</color> to enemies and inflicts ""Shock"".
 ""Shock"": Taking a Lightning critical hit triggers 1 lightning bolt that deals <color=#6f75d4>Lightning DMG</color> to the target."
 パートナーが戦闘不能になった時、パートナーを復帰させ、このキボの基礎HP上限の30%分だけパートナーのHPを回復する（戦闘中1回限り）。,2,"When its partner is downed, revives them and restores HP equal to 30% of this Kibo's base Max HP (up to 1 time per battle)."
-自身がスキルを1回発動するごとに、回復効果が5.3%上昇する（最大5スタック、効果時間：10秒）。,2,"Each 1 skill use increases own Healing Bonus by 5.3% (max 5 stacks, lasts 10s)."
+自身がスキルを1回発動するごとに、回復効果が5.3%上昇する（最大5スタック、効果時間：10秒）。,2,"Each time this Kibo uses a Skill, increases its Healing Bonus by 5.3% for 10s. Max 5 stacks."
 前方へ大量の羽を放ち、1枚につき攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。,2,"Fires a barrage of feathers forward, dealing {0} of ATK as <color=#d2915d>Wind DMG</color> per 1 feather."
 "<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を獲得した時、自身の会心率が2.4%上昇する（最大3スタック、効果時間：20秒）。",2,"When gaining a <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link>, increases own CRIT Rate by 2.4% (max 3 stacks, lasts 20s)."
 自身がEXダメージを与えた時、エネミーに「燐炎」を1スタック付与する。1スタックにつき、1秒ごとに自身の攻撃力の3%分のダメージを与え、自身の攻撃力が1%上昇する（最大5スタック、効果時間：12秒）。,2,"When dealing EX DMG, inflicts 1 stack of ""Phosphor Flame"" on enemies. Per 1 stack, deals DMG equal to 3% of own ATK every 1s and increases own ATK by 1%. Lasts 12s, max 5 stacks."
 発動時に騎乗を解除し、空へ飛び上がって恵みの雨を降らせる。範囲内の味方のHPを2秒ごとにこのキボのHP上限の{0}分回復する（効果時間：10秒）。,2,"Dismounts on activation and flies up into the sky to rain down a blessing. Every 2s for 10s, restores HP to allies in the area equal to {0} of this Kibo's Max HP."
 自身が受ける全属性ダメージが7%減少し、与える全属性ダメージが7%増加する。,2,Reduces own All Elemental DMG taken by 7% and increases own All Elemental DMG dealt by 7%.
-自身がキボ特殊スキルを発動した後、味方全員のEXダメージが4%増加する。最大12%まで増加する（効果時間：30秒）。,2,"After using a Kibo Special Skill, increases all allies' EX DMG by 4%, up to 12%, for 30s."
-10秒ごとに、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：5秒）。,2,"Every 10s, increases own ATK and DEF by 5% each for 5s."
+自身がキボ特殊スキルを発動した後、味方全員のEXダメージが4%増加する。最大12%まで増加する（効果時間：30秒）。,2,"After this Kibo uses its Kibo Special Skill, increases all allies' EX DMG by 4%, up to 12%, for 30s."
+10秒ごとに、自身の攻撃力と防御力がそれぞれ5%上昇する（効果時間：5秒）。,2,"Every 10s, increases this Kibo's ATK and DEF by 5% each for 5s."
 味方全員の被回復効果が2.5%上昇する。,2,Increases all allies' Healing Received by 2.5%.
-自身の防御力が7.5%上昇する。,2,Increases own DEF by 7.5%.
+自身の防御力が7.5%上昇する。,2,Increases this Kibo's DEF by 7.5%.
 自身のHP上限が13%上昇する。,2,Increases own Max HP by 13%.
 自身がキボ特殊スキルを発動した後、20%の確率でエネミーに「毒」「裂傷」「凍結」「麻痺」のいずれかをランダムで付与する。,2,"After using a Kibo Special Skill, has a 20% chance to inflict a random effect from ""Poison"", ""Laceration"", ""Freeze"", and ""Paralysis""."
 キボ特殊スキルを発動した後、攻撃力が1.5%低下する（効果時間：8秒）。,2,"After using a Kibo Special Skill, reduces ATK by 1.5% for 8s."
@@ -14204,15 +14204,15 @@ HPが80%を超えている時、被ダメージが60%減少する。,2,"While ab
 地面を強く叩いてエネミーに<color=#6f75d4>雷属性ダメージ</color>を与え、自身にシールドを付与する。同時に自身の周囲を回る雷球を数個召喚し、命中したエネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Slams the ground, dealing <color=#6f75d4>Lightning DMG</color> to enemies and granting self a shield. Also summons several orbiting Lightning Orbs, dealing <color=#6f75d4>Lightning DMG</color> to enemies hit."
 前方へ衝撃波を放ち、エネミーに最大で攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。鉱物には1800ダメージを与える。,2,"Sends a shockwave forward, dealing up to {0} of ATK as <color=#d58a6c>Earth DMG</color> to enemies. Deals 1800 DMG to minerals."
 地面を踏みつけ、近くのエネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。鉱物には1200ダメージを与える。,2,"Stomps the ground, dealing {0} of ATK as <color=#74bc74>Wood DMG</color> to nearby enemies. Deals 1200 DMG to minerals."
-自身の攻撃力が10.7%上昇する。,2,Increases own ATK by 10.7%.
-自身の火属性ダメージが15%増加する。,2,Increases own Fire DMG by 15%.
-自身の攻撃力が6%上昇し、会心ダメージが17.5%増加する。,2,Increases own ATK by 6% and CRIT DMG by 17.5%.
-自身のHPが1000増加する。,2,Increases own HP by 1000.
-自身は20秒ごとにエネルギーを6獲得する。,2,Gains 6 Energy every 20s.
-自身の防御力が5%上昇する。,2,Increases own DEF by 5%.
-自身のEX強度が100、会心率が3%上昇する。,2,Increases own EX Power by 100 and CRIT Rate by 3%.
-自身の被ダメージが6.3%減少する。,2,Reduces own DMG Taken by 6.3%.
-自身の攻撃力が3%上昇し、会心ダメージが8.8%増加する。,2,Increases own ATK by 3% and CRIT DMG by 8.8%.
+自身の攻撃力が10.7%上昇する。,2,Increases this Kibo's ATK by 10.7%.
+自身の火属性ダメージが15%増加する。,2,Increases this Kibo's Fire DMG by 15%.
+自身の攻撃力が6%上昇し、会心ダメージが17.5%増加する。,2,Increases this Kibo's ATK by 6% and CRIT DMG by 17.5%.
+自身のHPが1000増加する。,2,Increases this Kibo's HP by 1000.
+自身は20秒ごとにエネルギーを6獲得する。,2,This Kibo gains 6 Energy every 20s.
+自身の防御力が5%上昇する。,2,Increases this Kibo's DEF by 5%.
+自身のEX強度が100、会心率が3%上昇する。,2,Increases this Kibo's EX Power by 100 and CRIT Rate by 3%.
+自身の被ダメージが6.3%減少する。,2,Reduces this Kibo's DMG Taken by 6.3%.
+自身の攻撃力が3%上昇し、会心ダメージが8.8%増加する。,2,Increases this Kibo's ATK by 3% and CRIT DMG by 8.8%.
 自身が会心ダメージを与えた時、自身の攻撃力の9.5%分の固定ダメージを追加で与える。,2,Critical hits deal additional Fixed DMG equal to 9.5% of own ATK.
 発動時に騎乗を解除する。前方へ突進して体当たりし、エネミーに最大で攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,2,Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as <color=#02a0e9>Water DMG</color>.
 全身が赤く熱を帯び、命中したエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身の水中移動速度を20%上昇させる（効果時間：20秒）。,2,"Glows red-hot, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to enemies hit. Increases own underwater Movement Speed by 20% for 20s."
@@ -14233,15 +14233,15 @@ HPが80%を超えている時、被ダメージが60%減少する。,2,"While ab
 自身が与える光属性ダメージが7%増加し、受ける光属性ダメージが7%減少する。,2,Increases own Light DMG Dealt by 7% and reduces own Light DMG Taken by 7%.
 チャージ攻撃がエネミーに命中した後、エネミーの被ブレイク効率が30%上昇する（効果時間：24秒）。,2,"When a Charged Attack hits, increases enemy Break Efficiency Taken by 30% for 24s."
 自身のキボ特殊スキルが命中したエネミーの光属性被ダメージが1.4%増加する（最大10スタック、効果時間：24秒）。,2,Enemies hit by its Kibo Special Skill take 1.4% more Light DMG for 24s. Max 10 stacks.
-自身の雷属性ダメージが10%増加する。,2,Increases own Lightning DMG by 10%.
-自身の水属性ダメージが10%増加する。,2,Increases own Water DMG by 10%.
+自身の雷属性ダメージが10%増加する。,2,Increases this Kibo's Lightning DMG by 10%.
+自身の水属性ダメージが10%増加する。,2,Increases this Kibo's Water DMG by 10%.
 水流の潤いを得て、自身の移動速度を10%、水中での移動速度をさらに10%上昇させる（効果時間：15秒）。,2,"Harnesses the flow of water, increasing own Movement Speed by 10% and underwater Movement Speed by an additional 10% for 15s."
-エネミーがブレイクした時、自身のEXダメージが75%増加する。,2,"When an enemy becomes Broken, increases own EX DMG by 75%."
-自身の風属性ダメージが10%増加する。,2,Increases own Wind DMG by 10%.
-自身のキボスキルのクールタイム効率が8.4%上昇する。,2,Increases own Kibo Skill Cooldown Efficiency by 8.4%.
+エネミーがブレイクした時、自身のEXダメージが75%増加する。,2,"When an enemy becomes Broken, increases this Kibo's EX DMG by 75%."
+自身の風属性ダメージが10%増加する。,2,Increases this Kibo's Wind DMG by 10%.
+自身のキボスキルのクールタイム効率が8.4%上昇する。,2,Increases this Kibo's Kibo Skill Cooldown Efficiency by 8.4%.
 味方のキボの攻撃力が9%上昇し、与ダメージが12.5%増加する（スタック不可）。,2,Increases allied Kibo ATK by 9% and DMG Dealt by 12.5%. Does not stack.
 地面を踏みつけ、周囲の敵に最大で攻撃力の{0}の<color=#74bc74>木属性ダメージ</color>を与え、木に1200ダメージを与える。,2,"Stomps the ground, dealing up to {0} of ATK as <color=#74bc74>Wood DMG</color> to nearby enemies and 1200 DMG to trees."
-自身が継続ダメージを受けているエネミーに与えるダメージが20%増加する。,2,Deals 20% more DMG to enemies taking damage over time.
+自身が継続ダメージを受けているエネミーに与えるダメージが20%増加する。,2,This Kibo deals 20% more DMG to enemies taking damage over time.
 "転がりながらエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与えて「燃焼」を付与する。
 「燃焼」：対象に1秒ごとに<color=#d25556>火属性ダメージ</color>を与える。",2,"Rolls into enemies, dealing <color=#d25556>Fire DMG</color> and inflicting ""Burn"".
 ""Burn"": Deals <color=#d25556>Fire DMG</color> to the target every 1s."
@@ -14252,36 +14252,36 @@ HPが80%を超えている時、被ダメージが60%減少する。,2,"While ab
 物理ダメージ,2,Physical DMG
 自身の被ダメージが12%減少する。,2,Reduces own DMG Taken by 12%.
 戦闘開始後、味方全員の会心率が4%上昇する（効果時間：10秒）。,2,"At the start of battle, increases all allies' CRIT Rate by 4% for 10s."
-キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.9%回復する。,2,"After using a Kibo Skill, restores 0.9% of own Max Energy."
+キボスキルを発動した後、自身のエネルギーをエネルギー上限の0.9%回復する。,2,"After using a Kibo Skill, restores 0.9% of this Kibo's Max Energy."
 "HP上限が低下する代わりに、キボ特殊スキルの与ダメージが増加する。
 配置待機している時は自身のエネルギーを継続して回復する。",2,"Reduces Max HP and increases Kibo Special Skill DMG.
 Continuously restores own Energy while waiting to be deployed."
-自身がスキルを1回発動するごとに、回復効果が2.6%上昇する（最大5スタック、効果時間：10秒）。,2,Each 1 skill use increases own Healing Bonus by 2.6% for 10s. Max 5 stacks.
+自身がスキルを1回発動するごとに、回復効果が2.6%上昇する（最大5スタック、効果時間：10秒）。,2,"Each time this Kibo uses a Skill, increases its Healing Bonus by 2.6% for 10s. Max 5 stacks."
 パートナーが星響スキルを発動した後、頭上の炎が勢いを増す（効果時間：20秒）。さらに強力なキボ特殊スキルを発動できる。,2,"After the partner uses a Star Echo Skill, the flame overhead grows stronger for 20s, enabling a more powerful Kibo Special Skill."
 攻撃力が10%上昇する。,2,Increases ATK by 10%.
-自身がキボ特殊スキルを発動した時、100%の確率でEX強度が59上昇する（効果時間：10秒）。,2,"When using a Kibo Special Skill, has a 100% chance to increase EX Power by 59 for 10s."
+自身がキボ特殊スキルを発動した時、100%の確率でEX強度が59上昇する（効果時間：10秒）。,2,"When this Kibo uses its Kibo Special Skill, has a 100% chance to increase its EX Power by 59 for 10s."
 光の加護を受け、自身の移動速度が15%上昇する（効果時間：9秒）。,2,"Receives light's blessing, increasing own Movement Speed by 15% for 9s."
-刻印を獲得した後、自身のEXダメージが31.2%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases own EX DMG by 31.2% for 15s. Does not stack."
-自身がキボ特殊スキルで回復する時、回復効果が10%上昇する。,2,Increases own Healing Bonus by 10% when healing with a Kibo Special Skill.
+刻印を獲得した後、自身のEXダメージが31.2%増加する（スタック不可、効果時間：15秒）。,2,"After gaining a Mark, increases this Kibo's EX DMG by 31.2% for 15s. Does not stack."
+自身がキボ特殊スキルで回復する時、回復効果が10%上昇する。,2,Increases this Kibo's Healing Bonus by 10% when healing with a Kibo Special Skill.
 自身が与える闇属性ダメージが7%増加し、受ける闇属性ダメージが7%減少する。,2,Increases own Dark DMG dealt by 7% and reduces own Dark DMG taken by 7%.
 自身が与える雷属性ダメージが7%増加し、受ける雷属性ダメージが7%減少する。,2,Increases own Lightning DMG dealt by 7% and reduces own Lightning DMG taken by 7%.
-自身の雷属性ダメージが20%増加する。,2,Increases own Lightning DMG by 20%.
+自身の雷属性ダメージが20%増加する。,2,Increases this Kibo's Lightning DMG by 20%.
 力を爆発させて周囲のエネミーに<color=#7d5bbc>闇属性ダメージ</color>を与え、闇属性被ダメージを増加させる。,2,Releases a burst of power that deals <color=#7d5bbc>Dark DMG</color> to nearby enemies and increases the Dark DMG they take.
 自身は継続ダメージ効果を受けず、キボ特殊スキルの与ダメージが21%増加する。,2,Immune to damage-over-time effects. Increases own Kibo Special Skill DMG by 21%.
-自身の会心率が13.4%上昇する。,2,Increases own CRIT Rate by 13.4%.
+自身の会心率が13.4%上昇する。,2,Increases this Kibo's CRIT Rate by 13.4%.
 勢いよく突進し、自身の移動速度を15%上昇させる（効果時間：5秒）。,2,"Rushes forward, increasing own Movement Speed by 15% for 5s."
-自身の地属性ダメージが15%増加する。,2,Increases own Earth DMG by 15%.
+自身の地属性ダメージが15%増加する。,2,Increases this Kibo's Earth DMG by 15%.
 自身が与える氷属性ダメージが7%増加し、受ける氷属性ダメージが7%減少する。,2,Increases own Ice DMG dealt by 7% and reduces own Ice DMG taken by 7%.
-自身の光属性ダメージが10%増加する。,2,Increases own Light DMG by 10%.
+自身の光属性ダメージが10%増加する。,2,Increases this Kibo's Light DMG by 10%.
 自身がダメージを与えた時、10%の確率でエネミーに「燃焼」を追加で付与する。1秒ごとに攻撃力の4%分の火属性ダメージを与える（効果時間：16秒）。,2,"Dealing DMG has a 10% chance to also inflict ""Burn"" on enemies. Deals Fire DMG equal to 4% of ATK every 1s for 16s."
 配置コストの獲得速度が100%上昇する（効果時間：10秒）。,2,Increases Deployment Cost gain rate by 100% for 10s.
 風の刻印,2,Wind Mark
 エネミーを連続で攻撃して<color=#7d5bbc>闇属性ダメージ</color>を与える。最後の一撃はエネミーが失ったHPに応じて追加ダメージを与える。,2,Hits enemies repeatedly for <color=#7d5bbc>Dark DMG</color>. The final hit deals additional DMG based on the enemy's missing HP.
 前方へ衝撃波を放ち、エネミーに最大で攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。鉱物には3600ダメージを与え、閃錫鉱を破壊した時、追加の産物を獲得する。,2,"Releases a shockwave ahead, dealing up to {0} of ATK as <color=#d58a6c>Earth DMG</color> to enemies. Deals 3600 DMG to mineral deposits and yields extra materials when breaking Glinttin Ore."
 味方のキボと対決施設の攻撃力が30%、移動速度が30%上昇する（効果時間：10秒）。,2,Increases ATK of allied Kibo and duel structures by 30% and their Movement Speed by 30% for 10s.
-自身の攻撃力が5.4%、防御力が3.8%上昇する。,2,Increases own ATK by 5.4% and DEF by 3.8%.
-自身のHPが500増加する。,2,Increases own HP by 500.
-自身の防御力が75上昇する。,2,Increases own DEF by 75.
+自身の攻撃力が5.4%、防御力が3.8%上昇する。,2,Increases this Kibo's ATK by 5.4% and DEF by 3.8%.
+自身のHPが500増加する。,2,Increases this Kibo's HP by 500.
+自身の防御力が75上昇する。,2,Increases this Kibo's DEF by 75.
 "<img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>水の刻印</color></link>を獲得した時、自身の攻撃力が1%、ブレイク効率が3%上昇する（最大5スタック、効果時間：16秒）。",2,"Gaining <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Mark</color></link> increases own ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks."
 カメレウスに変身してその場で広範囲を踏みつける。命中した後、エネミーを目まい状態にする（効果時間：5秒）。,2,Transforms into Camereus and stomps a wide area. Inflicts Dizziness on enemies hit for 5s.
 絆心の観測 - 花霞を胸に,2,Heartbond: Blossoms in My Heart
@@ -53340,7 +53340,7 @@ Dealing DMG to an enemy inflicts 1 stack of ""Frostbite"".
 自身が獲得するシールド効果が40%上昇する。,1,Increases the strength of shields granted to self by 40%.
 ダメージを受けた時、フィールド上の味方キボのエネルギーを回復する。,1,"When taking DMG, restores Energy to allied Kibo on the field."
 空中でチャージした後、前方にダッシュし、ルート上の敵に<color=#cfb55d>光属性ダメージ</color>を与える。,1,"Charges in the air, then dashes forward, dealing <color=#cfb55d>Light DMG</color> to enemies along the path."
-8秒ごとに、自身とパートナーのHPをそれぞれのHP上限の4%回復する。,1,"Every 8s, restores 4% of Max HP to self and partner, based on their respective Max HP."
+8秒ごとに、自身とパートナーのHPをそれぞれのHP上限の4%回復する。,1,"Every 8s, this Kibo and its partner each restore 4% of their own Max HP."
 "花粉を放って攻撃力の204%分の<color=#d2915d>風属性ダメージ</color>を与え、周囲のキボの「腐食」スタックを解除する。「腐食」1スタックにつき敵のキボに攻撃力の24%分の<color=#d2915d>風属性ダメージ</color>を与え、味方キボのHPを攻撃力の12%分回復する。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタック、10秒間持続する。",1,"Releases pollen, dealing <color=#d2915d>Wind DMG</color> equal to 204% of ATK and removing all ""Corrosion"" stacks from nearby Kibo. Per 1 stack removed, deals <color=#d2915d>Wind DMG</color> equal to 24% of ATK to enemy Kibo and restores HP to allied Kibo equal to 12% of ATK.
 ""Corrosion"": Each second, deals Non-elemental DMG equal to 0.4% of the bearer's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks."
@@ -53831,7 +53831,7 @@ For a short time afterward, dealing DMG to an enemy afflicted with ""Soaked"" re
 「凍結」：所持者が行動不能になる。",1,"Creates a frost field, dealing <color=#69c0bd>Ice DMG</color> equal to 263% of ATK to enemies and inflicting ""Freeze"" for 3s.
 ""Freeze"": The bearer cannot act."
 初めて配置された時、自身の会心率が10%、会心ダメージが20%上昇する（15秒間）。,1,"On first deployment, increases own CRIT Rate by 10% and CRIT DMG by 20% for 15s."
-自身がキボ特殊スキルまたはキボスキルを発動した時、30%の確率で自身のEX強度が30%上昇し、会心ダメージが30%増加する（効果時間：10秒）。,1,Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase own EX Power by 30% and CRIT DMG by 30% for 10s.
+自身がキボ特殊スキルまたはキボスキルを発動した時、30%の確率で自身のEX強度が30%上昇し、会心ダメージが30%増加する（効果時間：10秒）。,1,Using a Kibo Special Skill or Kibo Skill has a 30% chance to increase this Kibo's EX Power by 30% and CRIT DMG by 30% for 10s.
 出場中、フィールド上の味方キボの防御力が上昇する。瀕死状態の時、味方キボのエネルギーを回復する。,1,"While on-field, increases the DEF of allied Kibo on the field. When near death, restores Energy to allied Kibo."
 敵にダメージを与えた時、敵が受ける雷属性ダメージが20%増加する（10秒間）。,1,Dealing DMG to an enemy increases the Lightning DMG that enemy takes by 20% for 10s.
 敵に氷の槍を1本発射し、命中した敵に攻撃力の160%の<color=#69c0bd>氷属性ダメージ</color>を与える。,1,"Fires 1 ice spear at enemies, dealing <color=#69c0bd>Ice DMG</color> equal to 160% of ATK on hit."
@@ -53878,7 +53878,7 @@ While off-field, restores 25 own Energy per second."
 "自身の会心率を上昇させて前方へ素早く突進し、敵に<color=#6f75d4>雷属性ダメージ</color>を与え、「感電」を付与する。
 「感電」：雷属性の会心ダメージを受けた時、稲妻を1本呼び寄せ、所持者に<color=#6f75d4>雷属性ダメージ</color>を与える。",1,"Increases own CRIT Rate and rushes forward, dealing <color=#6f75d4>Lightning DMG</color> to enemies and inflicting ""Shock"".
 ""Shock"": Taking a Lightning critical hit triggers 1 lightning bolt that deals <color=#6f75d4>Lightning DMG</color> to the target."
-自身が敵にダメージを与えた時、敵が受ける全属性ダメージが15%増加する（10秒間）。,1,Dealing DMG to an enemy increases the All Elemental DMG that enemy takes by 15% for 10s.
+自身が敵にダメージを与えた時、敵が受ける全属性ダメージが15%増加する（10秒間）。,1,"When this Kibo deals DMG to an enemy, increases the All Elemental DMG that enemy takes by 15% for 10s."
 "前方へ霧を噴き続け、霧の中の敵に最大で攻撃力の164%の<color=#7d5bbc>闇属性ダメージ</color>を与え、敵の受ける闇属性ダメージを20%上昇させる。同時に『減速』効果を付与する（10秒間）。霧が消散する時、なお範囲内にいる敵に攻撃力の357%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 『減速』：所持者の移動速度を20%低下させる。",1,"Continuously breathes mist forward, dealing up to 164% of ATK as <color=#7d5bbc>Dark DMG</color> to enemies inside and increasing the Dark DMG they take by 20%. Also inflicts ""Slow"" for 10s. When the mist clears, deals <color=#7d5bbc>Dark DMG</color> equal to 357% of ATK to enemies still inside.
 ""Slow"": Reduces the bearer's Movement Speed by 20%."
