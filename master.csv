@@ -19910,7 +19910,7 @@ Grip it and feel a fierce power, as though you could break mountains and cleave 
 シャルル村に到着する,1,Arrive at Charlulu Village
 どんぐりお宝探検隊！登場！,1,The Acorn Treasure Expedition Team Is Here!
 スカイホーク飛行,1,Skyhawk Flight
-万朔の夢ここに巡り逢う,1,Where Dreams of a Myriad Moons Meet
+万朔の夢ここに巡り逢う,1,Where Dreams of a Myriad Cycles Meet
 迫り来る災いの影,1,The Looming Shadow of Calamity
 百朔を経た再会,1,Reunion After a Hundred Moons
 メインストーリー「舞い散る雪のように」をクリアする,1,"Clear the main story ""Like Falling Snow"""
@@ -19959,7 +19959,7 @@ Why so serious,1,Why so serious
 サブストーリー「一緒に歌おう」をクリアする,1,"Clear the sub-story ""Let's Sing Together"""
 肉食系クロディーメ？,1,Carnivorous Clodime?
 サブストーリー「メェメェがおがお」をクリアする,1,"Clear the Side Story ""Baa Baa Grrr"""
-クロディーメ型ポポティ,1,Cloudy-Type Popoty
+クロディーメ型ポポティ,1,Clodime-Type Popoty
 サブストーリー「モフモフ危機一髪」をクリアする,1,"Complete the substory ""Fluffy Crisis"""
 森の白影,1,The White Shadow of the Forest
 サブストーリー「森を守る白い影」をクリアする,1,"Complete the substory ""The White Shadow Guarding the Forest"""
@@ -19988,7 +19988,7 @@ Why so serious,1,Why so serious
 『監視塔の伝言板』を読む,1,"Read ""The Watchtower Message Board""."
 みんなが知らないことを話そう,1,Let's talk about things nobody knows
 『星臨者の広く知られた千の偉大な事実』を読む,1,"Read ""A Thousand Great Facts Widely Known About the Starborn"""
-行商ショップへようこそ,1,Welcome to the merchant Shop
+行商ショップへようこそ,1,Welcome to the Merchant Shop
 任意の行商ショップの商品をすべて購入する,1,Purchase all items from any traveling merchant shop
 キャバードは弱くない,1,Cabbird isn't weak.
 キャバードに倒される,1,Be defeated by Cabbird
@@ -20015,7 +20015,7 @@ Why so serious,1,Why so serious
 改装の沼は海より深し,1,The Renovation Swamp Is Deeper Than the Sea
 装飾系の設備を配置する,1,Place a decorative facility
 極上のなめらかさ,1,Exquisite Smoothness
-寮でキャラクターのストッキングを1回脱がせてみる,1,Try taking off a Character's stockings once in the Dorm
+寮でキャラクターのストッキングを1回脱がせてみる,1,Try taking off a character's stockings once in the Dorm
 しーっ……このさきは心を込めて,1,Shh... pour your heart into this from here on out.
 寮でパジャマのふれあい画面に入る,1,Enter the pajama interaction screen in the dorm
 ふたりだけの秘密,1,A Secret Just Between Us
@@ -20139,7 +20139,7 @@ It will Cut,1,It will Cut
 元素？朝飯前さ,1,Element? Child's Play
 「元素」の職種評価が65を超えるキボを獲得する,1,"Obtain a Kibo with an ""Element"" job rating over 65"
 畑仕事の匠,1,Farming Master
-「畑仕事」の職種評価が40を超えるキボを獲得する,1,"Obtain a Kibo with a ""Fieldwork"" job rating over 40"
+「畑仕事」の職種評価が40を超えるキボを獲得する,1,"Obtain a Kibo with a ""Farming"" job rating over 40"
 畑仕事？お手のもの,1,Farming? Right Up My Alley
 「畑仕事」の職種評価が65を超えるキボを獲得する,1,"Obtain a Kibo with a ""Farming"" job rating over 65"
 水やりの匠,1,Watering Master
@@ -20658,13 +20658,13 @@ next？,1,next?
 木林森！,1,"Tree, Woods, Forest!"
 木属性EXダメージを1000回与える,1,Deal Wood EX DMG 1000 times
 土圭垚！,1,"Earth, Ground, Mountain!"
-地属性EXダメージを1000回与える,1,Deal Earth Attribute EX Damage 1000 times
+地属性EXダメージを1000回与える,1,Deal Earth EX DMG 1000 times
 我こそ、轟雷！,1,I am the roaring thunder!
-雷属性EXダメージを1000回与える,1,Deal Lightning Attribute EX Damage 1000 times
+雷属性EXダメージを1000回与える,1,Deal Lightning EX DMG 1000 times
 光あれ……！,1,Let there be light...!
-光属性EXダメージを1000回与える,1,Deal Light Attribute EX Damage 1000 times
+光属性EXダメージを1000回与える,1,Deal Light EX DMG 1000 times
 深淵をすでに凝視した,1,Already gazed into the abyss
-闇属性EXダメージを1000回与える,1,Deal Dark Attribute EX Damage 1000 times
+闇属性EXダメージを1000回与える,1,Deal Dark EX DMG 1000 times
 極限を見届けるとき,1,When you witness the extreme
 任意の属性EXダメージを5000回与える,1,Deal EX DMG of any Element 5000 times
 いまやらないなら、いつやるの？,1,"If not now, when?"
@@ -20688,7 +20688,7 @@ next？,1,next?
 あとすこしだったのに……,1,I Was So Close...
 ボスのHPが10%以下になった時、暴走状態になる,1,Boss enters a berserk state when HP reaches 10% or lower.
 神通力,1,Divine Power
-星臨者を使用して、9種類の属性の刻印をコピーする,1,Use a Starborn to copy Sigils of 9 different attributes
+星臨者を使用して、9種類の属性の刻印をコピーする,1,Use the Starborn to copy Sigils of 9 different attributes
 剣は紫霆の舞いが如く,1,The Sword Dances Like Violet Lightning
 モーレンを使用して、15秒以内に雷の刻印を8個消費する,1,Use Morwyn to consume 8 Lightning Sigils within 15 seconds
 食べてこその力,1,Power Through Eating
@@ -20722,7 +20722,7 @@ next？,1,next?
 真の守護神,1,True Guardian Deity
 "アニスを使用して、チーム全体のHPを500,000回復する",1,"Use Anais to restore 500,000 HP to the entire team"
 力をもって陰陽を断つ,1,Sever Yin and Yang with Power
-ペイペイを使用して、「陰陽合一」効果中に溜めたチャージ攻撃を100回発動する,1,"Use Peipei to trigger the Charged Attack stored during the ""Yin-Yang Unity"" effect 100 time(s)."
+ペイペイを使用して、「陰陽合一」効果中に溜めたチャージ攻撃を100回発動する,1,"Use Peipei to trigger the Charged Attack stored during the ""Yin-Yang Unity"" effect 100 times."
 ニャーオ！,1,Meow!
 メイプルを使用して、「キラキラ旋風」の2段目の攻撃を300回発動する,1,"Using Maple, trigger the 2nd hit of ""Sparkle Whirlwind"" 300 times."
 死体が働いている,1,The Corpse Is Working
@@ -20740,11 +20740,11 @@ next？,1,next?
 力を合わせれば,1,If We Join Forces
 マルチモードで、180秒以内に難易度IVの任意の危機討伐をクリアする,1,Clear any Difficulty IV Crisis Subjugation within 180 seconds in Multiplayer Mode
 毎週の集まり,1,Weekly Gathering
-災厄の残影を5回クリアする,1,Clear Remnant of Calamity 5 times
+災厄の残影を5回クリアする,1,Clear Calamity Echoes 5 times
 もう古い付き合い,1,We Go Way Back
-災厄の残影を10回クリアする,1,Clear Lingering Shadow of Calamity 10 times.
+災厄の残影を10回クリアする,1,Clear Calamity Echoes 10 times
 友達より会う回数が多い,1,More Often Than Friends
-災厄の残影を100回クリアする,1,Clear Lingering Shadow of Calamity 100 times.
+災厄の残影を100回クリアする,1,Clear Calamity Echoes 100 times
 日進月歩,1,Steady Progress
 デイリー依頼-基本素材を50回クリアする,1,Clear Daily Commission - Basic Materials 50 times
 日課は真剣に,1,Take Dailies Seriously
@@ -20758,11 +20758,11 @@ next？,1,next?
 討伐のマスター,1,Subjugation Master
 デイリー依頼-ボス挑戦を500回クリアする,1,Clear Daily Commission - Boss Challenge 500 times
 すべて入庫,1,All Stored
-デイリー依頼-装備品の獲得を50回クリアする,1,Daily Request - Acquire Equipment 50 times
+デイリー依頼-装備品の獲得を50回クリアする,1,"Clear the ""Obtain Gear"" Daily Request 50 times"
 安定した補給,1,Steady Supplies
-デイリー依頼-装備品の獲得を100回クリアする,1,Daily Request - Acquire Equipment 100 times
+デイリー依頼-装備品の獲得を100回クリアする,1,"Clear the ""Obtain Gear"" Daily Request 100 times"
 蓄積が力となる,1,Accumulation Becomes Power
-デイリー依頼-装備品の獲得を500回クリアする,1,Daily Request - Acquire Equipment 500 times
+デイリー依頼-装備品の獲得を500回クリアする,1,"Clear the ""Obtain Gear"" Daily Request 500 times"
 星降る軌跡・1,1,Trail of Falling Stars・1
 メインストーリー依頼の10ステージで★3を獲得する,1,Earn ★3 on 10 Main Story Commission stages
 星降る軌跡・2,1,Trail of Falling Stars・2
