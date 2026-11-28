@@ -433,7 +433,7 @@ UI操作,37,UI Controls
 "【実装対象外／弗利斯随机任务OBS031-OBS040.xlsx】
 ",34,"【Out of Scope／Flis Random Quests OBS031-OBS040.xlsx】
 "
-フィンヴォルフ,33,Finwolf
+フィンヴォルフ,33,Luporime
 キャバード,33,Cabbird
 ビリバー,33,Billiver
 ラスティクロー,33,Rusty Claw
@@ -831,7 +831,7 @@ VI,22,VI
 HP回復,17,HP Recovery
 雷属性ダメージアップ,17,Lightning DMG Up
 うん！,17,Yeah!
-ハルシヨン,17,Halcyon
+ハルシヨン,17,Lepidelic
 ぷーちゃん,17,Pu-chan
 トランゴ,17,Trango
 星の律動,17,Star Rhythm
@@ -3689,7 +3689,7 @@ Ctrl,5,Ctrl
 若き旅人,5,Young Traveler
 モーレン・ハクオン,5,Morwyn Halkon
 このキボはまだ発見されていません。芽吹の谷-霧隠れの森で探せます。,5,"You haven't discovered this Kibo yet. Look for it in the Mist-Veiled Forest, Sprout Valley."
-フィンヴォルフ系,5,Finwolf Family
+フィンヴォルフ系,5,Luporime Family
 開始,5,Start
 白色,5,White
 緑色,5,Green
@@ -4753,7 +4753,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 わかった、まかせて。,5,"Got it, leave it to me."
 なんでかって……？『激励』だよ！へへっ、結構励みになるだろ？,5,"Why? It's called ""encouragement""! Hehe, got you fired up, didn't I?"
 ああ……,5,Yeah...
-ラルのフィンヴォルフ,5,Ral's Finwolf
+ラルのフィンヴォルフ,5,Ral's Luporime
 ウォ――ン！！,5,Awoooo!!
 翼人長老・ザッハ,5,Wingfolk Elder Zaha
 ひそひそ話をする紳士,5,Whispering Gentleman
@@ -6247,7 +6247,7 @@ HP +60"
 雷,3,Lightning
 光,3,Light
 闇,3,Dark
-フィンヴォルフの特筆すべき特徴は、翼のように背に生えた氷柱状のなにかだ。好き嫌いはなく、群れの活動に向いている。たとえば適切なフォーメーションで寒風を防いで、暖を取りながら冬を過ごすなど、コミュニケーションを取ることで過酷な自然環境を乗り越えることができる。,3,"The most striking feature of a Finwolf is the pair of winglike icicle formations on its back. Undemanding and well suited to pack life, Finwolf communicate to survive harsh conditions. They can arrange themselves in formation to shield one another from icy winds and stay warm through winter."
+フィンヴォルフの特筆すべき特徴は、翼のように背に生えた氷柱状のなにかだ。好き嫌いはなく、群れの活動に向いている。たとえば適切なフォーメーションで寒風を防いで、暖を取りながら冬を過ごすなど、コミュニケーションを取ることで過酷な自然環境を乗り越えることができる。,3,"The most striking feature of a Luporime is the pair of winglike icicle formations on its back. Undemanding and well suited to pack life, Luporime communicate to survive harsh conditions. They can arrange themselves in formation to shield one another from icy winds and stay warm through winter."
 アイロのしっぽは硬い玉に包まれている。一般的に両脚で立って歩き、性格は従順。しかし、尾にあるハンマーは後々同族と戦うときに重要な武器となり、この段階でも破壊力は侮れない。,3,"An Airo's tail ends in a hard ball. It usually walks upright on two legs and has a docile temperament. Later in life, its tail hammer becomes an important weapon in fights with its own kind. Even now, its destructive power is considerable."
 モフンガはいつも元気いっぱい。狩りごっこが大好きだが、幼いモフンガは自分のスピードをコントロールできず、よく氷の上で足を滑らせて転んでしまう。極寒の氷雪環境には適応できるが、強い陽差しは苦手なため、高温の環境に長時間いると熱中症になってしまう。,3,"Mohunga are always brimming with energy. They love playing at hunting, but the young can't control their speed and often slip and fall on ice. They're well adapted to bitter cold and snow, but strong sunlight bothers them, and prolonged heat can make them ill."
 大きく広げた強靭な翼で長時間滑空できるだけでなく、自在に毒をまき散らして敵を攻撃するキボ。興奮すると無意識に毒をまいてしまうが、麻痺したり気絶したりするだけで命に別状はない。,3,"This Kibo can glide for hours on its broad, powerful wings and scatter poison at will to attack its enemies. When excited, it lets the poison out without meaning to, but it only causes paralysis or fainting and poses no threat to life."
@@ -7783,7 +7783,7 @@ Break Efficiency +8%."
 大人,3,"Your Honor,"
 異彩のハルウ,3,Variant Halu
 異彩のハルシィ,3,Variant Halcy
-異彩のハルシヨン,3,Variant Halcyon
+異彩のハルシヨン,3,Variant Lepidelic
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖で探せます。,3,"You haven't discovered this Kibo yet. Look for it at Shadow Cliff, Sprout Valley."
 異彩のモルフォーレ,3,Variant Phantomfly
 無鉄砲,3,Reckless
@@ -8037,7 +8037,7 @@ Using the power of her Tushan clan, Xiaoyu saw that the thread of ""Bond"" tied 
 ゴンドーロで、一行はルビーナの行方を探りはじめた……,3,The group began looking for Ruby in Gondoro...
 "星臨者は選択を終え、伝説のキボとスターリンクした。
 見たことのないキボを前に、フィンヴォルフのウルは大興奮する。その様子を見たテララは『キボファイト』をしようと星臨者に持ちかけた……",3,"The Starborn made their choice and Star-Linked with a legendary Kibo.
-The sight of an unfamiliar Kibo thrilled Uru. Noticing the Finwolf's excitement, Terara challenged the Starborn to a ""Kibo Duel""..."
+The sight of an unfamiliar Kibo thrilled Uru. Noticing the Luporime's excitement, Terara challenged the Starborn to a ""Kibo Duel""..."
 "数が多いですが……
 一匹ずつ確実に仕留めましょう！",3,"There are a lot of them...
 Let's take them down one at a time!"
@@ -9016,7 +9016,7 @@ EXダメージ上昇,2,EX DMG Up
 湿気,2,Damp
 フルパワー,2,Full Power
 イースガルの斬撃,2,Ysgar's Slash
-フィンヴォルフの斬撃,2,Finwolf's Slash
+フィンヴォルフの斬撃,2,Luporime's Slash
 癒しの守り,2,Healing Ward
 木属性ダメージアップ,2,Wood DMG Up
 雷チャージ,2,Lightning Charge
@@ -10894,7 +10894,7 @@ Each cycle, a new ring appears on a Scale Family Kibo's scales. Look closely at 
 轟雷の王冠,2,Thunderous Crown
 ボアラーガがキングラーガに成長するための重要アイテム。,2,A key item for growing Boaraga into King Raga.
 蝶変の鏡,2,Chrysalis Mirror
-ハルシヨンがモルフォーレに成長するための重要アイテム。,2,A key item for growing Halcyon into Phantomfly.
+ハルシヨンがモルフォーレに成長するための重要アイテム。,2,A key item for growing Lepidelic into Phantomfly.
 百戦錬磨の栄章,2,Veteran's Medal of Honor
 トリマンダがギガンシャウラに成長するための重要アイテム。,2,A key item for growing Trimanda into Giganshaula.
 怨念の息吹,2,Breath of Resentment
@@ -11142,7 +11142,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 硬い角と蹄を持つたくましいキボ。切り立った山脈も、平地のように軽々と走ることができる。飼い慣らしたイグニープと一緒なら、手強い敵にも挑戦できるだろう。,2,"A rugged Kibo with hard horns and hooves. It races across sheer mountain ridges as easily as across flat ground. With a tame Igneep by your side, you might be ready to take on even the toughest foes."
 ハルウは眠るのが大好きで、一日のほとんどを眠って過ごしている。森のあらゆるものに純粋な好奇心を持っており、普段はとても静かでおとなしい。だが、眠っているところを邪魔されると非常に機嫌が悪くなり、攻撃性を露わにする。,2,"Halu loves to sleep and spends most of her day sleeping. She has a pure curiosity about everything in the forest and is usually very quiet and quiet. However, when her sleeping position is disturbed, she becomes very upset and reveals her aggression."
 ハルシィはハルウが成長した姿で、その知恵や周囲への理解はハルウだったころよりも豊かになっている。生存に必要な縄張り意識も芽生え、ちょっとした攻撃もするように。大した危険はないが、勝手に縄張りに入った相手にはイタズラを仕掛けて追い出そうとする。,2,"Halcy, as Halu has grown, has richer wisdom and understanding of those around her than when she was Halu. She has developed a territorial awareness necessary for survival and even makes minor attacks. There's no significant danger, but she tries to prank anyone who enters her territory by playing pranks."
-森とともに生きる妖精だと思われている。くるくると踊りながらコミュニケーションをとるため、『妖精の舞踏』などという変わった逸話まで囁かれているほどだ。このような誤解はハルシヨンが外部の者に対して抱く強烈な警戒心と縄張り意識に由来する。うっかり巣に踏み込もうものなら、ハルシヨンだけが使える特別な魔法で反撃されるかもしれない。,2,"Halcyon are thought to be fairies that live in harmony with the forest. They communicate by twirling in dance, giving rise to strange tales of a ""fairy ball."" The misunderstanding stems from how wary they are of outsiders and how fiercely they defend their territory. Stray into a nest and a Halcyon may strike back with magic unique to its kind."
+森とともに生きる妖精だと思われている。くるくると踊りながらコミュニケーションをとるため、『妖精の舞踏』などという変わった逸話まで囁かれているほどだ。このような誤解はハルシヨンが外部の者に対して抱く強烈な警戒心と縄張り意識に由来する。うっかり巣に踏み込もうものなら、ハルシヨンだけが使える特別な魔法で反撃されるかもしれない。,2,"Lepidelic are thought to be fairies that live in harmony with the forest. They communicate by twirling in dance, giving rise to strange tales of a ""fairy ball."" The misunderstanding stems from how wary they are of outsiders and how fiercely they defend their territory. Stray into a nest and a Lepidelic may strike back with magic unique to its kind."
 ロッコロの体表はとても硬い。頭部の甲殻は盾のような形になっており、全身からはトゲが突き出している。夜行性で、攻撃されるとその場で丸まって防御するため、相手は手出しができなくなる。窮地に立たされると、ロッコロはその硬い体で敵に体当たりする。,2,"Roccolo have extremely hard hides, shield-shaped armor on their heads, and spines all over their bodies. They're nocturnal and curl into a tight ball when attacked, leaving their opponents no opening. Cornered, a Roccolo rams its enemy with its armored body."
 "センザロは角と甲殻がより硬くなり、基本的な物理攻撃だけでなく、一部の魔法攻撃も防ぐことができる。このため、さまざまな過酷な気候のもとで生存することが可能になった。
 その名のとおり、センザロの鋭い角と硬い爪は、敵の防御をやすやすと貫く。",2,"Senzaro have even harder horns and shells, which can withstand ordinary physical attacks and even some magic. This lets them survive in a range of harsh climates.
@@ -13100,7 +13100,7 @@ Lily"
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖の遺跡付近で出会えます。,2,"You haven't discovered this Kibo yet. Look near the ruins at Shadow Cliff, Sprout Valley."
 このキボはまだ発見されていません。芽吹の谷-風導の森で探せます。,2,"You haven't discovered this Kibo yet. Look for it in Windlean Woodland, Sprout Valley."
 "勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。
-勇敢で恐れを知らず、どんな危険にも怯むことのないウルは、頼りになる忠実な相棒だ。",2,"A brave, powerful Finwolf. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond.
+勇敢で恐れを知らず、どんな危険にも怯むことのないウルは、頼りになる忠実な相棒だ。",2,"A brave, powerful Luporime. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond.
 Bold and fearless, Ur never shrinks from danger and is a loyal companion you can count on."
 "狼の群れの意志の力が降臨し、ウルは大きな成長を遂げた。
 体はひときわ大きくなり、毛色もさらに豊かで華麗なものとなった。遠吠えによって狼族の同胞の幻影を召喚し、戦闘に加えさせることができる。群れ全体の共鳴が最大に達すると、氷雪の力が天候を変えるほどになる。
@@ -13577,7 +13577,7 @@ EX強度+110,2,EX Power +110
 グランドカッター,2,Ground Cutter
 ハルウの燐粉,2,Halu's Phosphor
 ハルシィの燐粉,2,Halcy's Phosphorus Powder
-ハルシヨンの燐粉,2,Halcyon's Wing Dust
+ハルシヨンの燐粉,2,Lepidelic's Wing Dust
 ツーモの芽吹き,2,Tsumo's Sprout
 ツリィフの開花,2,Tsulief's Bloom
 ツルネフィの残響,2,The Reverberation of Tsurnefi
@@ -16630,10 +16630,10 @@ And Chilul will answer any question I have!"
 "「ただいまパミーの奇跡工房で調査募集イベントを開催中！
 ハルシヨンの写真を一枚、パミー郵便局のポポ宛に送れば、コロコロからご褒美がもらえるよ！
 さぁ、参加してみよう！」",2,"""Pammy's Miracle Workshop is looking for research volunteers!
-Send a photo of Halcyon to Popo at the Pammy Post Office for a reward from Korokoro!
+Send a photo of Lepidelic to Popo at the Pammy Post Office for a reward from Korokoro!
 Join in today!"""
 "ふむふむ……ハルシヨンですね！問題ありません！
-コロコロからの報酬はもう預かってます。受け取ってください！",2,"Let's see... A Halcyon! That will do nicely!
+コロコロからの報酬はもう預かってます。受け取ってください！",2,"Let's see... A Lepidelic! That will do nicely!
 Korokoro left your reward with me. Here you go!"
 "「ただいまパミーの奇跡工房で調査募集イベントを開催中！
 ルビッツの写真を一枚、パミー郵便局のポポ宛に送れば、コロコロからご褒美がもらえるよ！
@@ -16721,15 +16721,15 @@ I'll buy the whole lot."
 ねえ星臨者、ちょっと助けてくれない？,2,"Hey, Starborn, could you help me out?"
 "ルルカから新しい薬の調合を教わったの。
 だけど、ハルシヨンの鱗粉が足りなくて……",2,"Luruka taught me a new medicine recipe.
-But I'm short of Halcyon Scale Dust..."
+But I'm short of Lepidelic Scale Dust..."
 "霧隠れの森にいるハルシヨンが落とすらしいんだけど、
-私じゃ怖くてとても行けないの。",2,"The Halcyon in Mist-Veiled Forest apparently drop it,
+私じゃ怖くてとても行けないの。",2,"The Lepidelic in Mist-Veiled Forest apparently drop it,
 but I'm too scared to go there myself."
 "だからお願い。私の代わりにハルシヨンの鱗粉を集めてきてもらえないかな？
-もちろんお礼はちゃんとするから！",2,"Would you gather some Halcyon Scale Dust for me?
+もちろんお礼はちゃんとするから！",2,"Would you gather some Lepidelic Scale Dust for me?
 I'll make sure you're properly rewarded!"
 この鱗粉、色もツヤもきれい。これならベシーも喜んでくれるかな。,2,This scale dust has such a lovely color and shine. I hope Bessie likes it.
-星臨者、戻ってきたんだね！ハルシヨンの鱗粉は見つかった？,2,"You're back, Starborn! Did you find any Halcyon Scale Dust?"
+星臨者、戻ってきたんだね！ハルシヨンの鱗粉は見つかった？,2,"You're back, Starborn! Did you find any Lepidelic Scale Dust?"
 はい、これ。足りるかな？,2,Here you are. Will this be enough?
 "じゅうぶん足りるよ！しかもすごくいい品質だ……
 本当にありがとう、星臨者！",2,"That's plenty! And such fine quality...
@@ -17719,12 +17719,12 @@ The Elder Spirits will guide us."
 わたしは本当にたくさんの喜びを感じてきたのです。",2,"Tana... Ever since we came to this valley,
 I've had so much to be happy about."
 同胞たちも生きる希望を取り戻して、村もどんどん立派になっています。,2,"Our people have found hope again, and the village is growing by the day."
-それに、あなたやフィンヴォルフたちにも出会うことができた……,2,And I got to meet you and the other Finwolves...
+それに、あなたやフィンヴォルフたちにも出会うことができた……,2,And I got to meet you and the other Luporimes...
 "わたしはシャーマンとして、必ずこの地を守ってみせます！
 あなたも、一緒にその道を歩んでくれますか……？",2,"As shaman, I swear I'll protect this land!
 Will you stand with me, Tana...?"
 うん……ありがとう、タナ！,2,"Yeah... thank you, Tana!"
-（タナ……それが、このフィンヴォルフの名前？）,2,(Tana... So that's this Finwolf's name?)
+（タナ……それが、このフィンヴォルフの名前？）,2,(Tana... So that's this Luporime's name?)
 （まえにカルマーナのまえで見た狼とよく似てる……）,2,(That looks an awful lot like the wolf I saw in front of Kalamana...)
 "火祭りは失敗……大狼さまは応えてくださらなかった……
 この村の力だけでは、略奪の獣を防ぐことなんて。",2,"The Fire Festival failed... The Great Wolf didn't answer us...
@@ -17840,11 +17840,11 @@ It's been ten thousand cycles, so it can't still be alive..."
 睡眠中のふたりを起こした。,2,I woke the two sleepers.
 え、星臨者！？……って、いけない……ボク、いつの間に寝ちゃってたの！？,2,"Huh, Starborn!? ...Oh no... When did I fall asleep!?"
 "いや、ちょっと待って……ねえウーチ、ハルシヨンの粉塵はどこ？
-さっき、何十カゴ分もボクたちで集めただろ？",2,"Wait... Uchi, where's the Halcyon Dust?
+さっき、何十カゴ分もボクたちで集めただろ？",2,"Wait... Uchi, where's the Lepidelic Dust?
 We gathered dozens of baskets of it, didn't we?"
 "はあ……いいか、キミたちが集めた粉塵は全部、なくなったのだ。
 ハルシヨンに夢にされて消えちゃったのだ。",2,"Sigh... All that dust you gathered is gone.
-The Halcyon turned it into a dream and made it disappear."
+The Lepidelic turned it into a dream and made it disappear."
 夢にされた……？じゃあ、ボクはこいつらに眠らされたってこと！？,2,A dream...? Then they put me to sleep!?
 大丈夫。最初から、やり直す。,2,It's fine. Start again.
 赤蠍団の狂刃,2,Frenzied Blade of the Red Scorpion Gang
@@ -18549,7 +18549,7 @@ CVテキスト表示,2,CV Text Display
 苦労して探し回ったものの、役立つ手がかりは見つからなかったようだ。それどころか、またしても森の火事を防ぐことになった。ちょうど近くにテララがよく使う臨時の野営地があったため、一行はそこへ向かい、すこし休むことにした。,2,"Despite searching high and low, the group found no useful clues and wound up preventing another forest fire. One of Terara's usual campsites was nearby, so they went there to rest."
 新しい一日がはじまった。昨日の農作業の計画と成果を村長に報告しよう。,2,A new day dawned. Tell the Village Chief what you planned and accomplished on the Farm yesterday.
 目を覚ました民兵は重要な手がかりをもたらした。正体不明の部外者の一団が、いつの間にか森の奥深くに妙な野営地を設営していたというのだ。もしかすると、近頃谷で起きた一連の事件は、すべて彼らに関係しているのだろうか……,2,"When the militia came to, they shared a vital clue. A group of unidentified outsiders had built a strange camp deep in the forest without anyone noticing. Could they be behind everything that's happened in the valley lately?"
-翼人の加勢もあって、星臨者と仲間たちは無事進化教団を退けた。だが、ルルカをかばってフィンヴォルフのウルが瀕死状態に陥ってしまった。いまは急いでウルを村まで送り届け、回復させるのが先決だろう……,2,"With the Wingfolk's help, the Starborn and friends drove off the Evolutionary Order. But Ur the Finwolf was gravely wounded while protecting Luruka. The first priority is to get Ur back to the village for treatment..."
+翼人の加勢もあって、星臨者と仲間たちは無事進化教団を退けた。だが、ルルカをかばってフィンヴォルフのウルが瀕死状態に陥ってしまった。いまは急いでウルを村まで送り届け、回復させるのが先決だろう……,2,"With the Wingfolk's help, the Starborn and friends drove off the Evolutionary Order. But Ur the Luporime was gravely wounded while protecting Luruka. The first priority is to get Ur back to the village for treatment..."
 『星臨者の野菜肉団子』に必要な素材はすべて揃った。つぎはリリカが準備してくれた食材を使って、作りはじめよう。,2,"Everything needed for the ""Starborn's Vegetable Meatballs"" is ready. Use the ingredients Lilica put together and start cooking."
 採集ポイント周辺の凶獣を難なく撃退した。,2,The fiendbeasts around the gathering site were driven off without much trouble.
 夜の闇のなか、ルルカが星臨者の部屋の扉をそっと叩いた。今夜のタナは丸く澄んだ輝きを放ち、夜景を眺めるにはまさに絶好の機会だ。彼女は星臨者を、とっておきの夜景スポットへと誘う……なにか伝えたいことがあるのかもしれない。,2,"That night, Luruka knocked softly at the Starborn's door. Tana was full and bright, perfect for taking in the night view. Luruka invited the Starborn to her favorite spot to see it. Perhaps she had something to say..."
@@ -21369,7 +21369,7 @@ EX・重鋒・会心率,1,EX / Heavy Edge: CRIT Rate
 灼熱の火輪,1,Scorching Ring
 モフンガの掃討,1,Mohunga's Sweep
 防御力が15%低下する。,1,DEF decreases by 15%.
-フィンヴォルフの慟哭,1,Finwolf's Lament
+フィンヴォルフの慟哭,1,Luporime's Lament
 蝶の燐粉,1,Butterfly Dust
 煌めく燐粉,1,Glittering Dust
 会心率がさらに上昇する。,1,CRIT Rate increases further.
@@ -28641,7 +28641,7 @@ From ""Korokoro's Notes: Starfilled Fruit"""
 From ""Korokoro's Notes: Starfilled Fruit"""
 はじまりのキボの共鳴,1,First Kibo Resonance
 この鋭い角はキングラーガの至上の栄光の象徴。これを継承した者は、次代の王となるチャンスを得る。,1,This sharp horn symbolizes King Raga's highest glory. Whoever inherits it has a chance to become the next king.
-モルフォーレは鏡のなかに自身の精魂を宿しており、鏡を直視したハルシヨンはその呼びかけに応じ、心のなかにモルフォーレへと成長する種を宿す。,1,"Phantomfly has placed its spirit within the mirror. When Halcyon gazes into it and answers that call, it takes into its heart the seed of its transformation into Phantomfly."
+モルフォーレは鏡のなかに自身の精魂を宿しており、鏡を直視したハルシヨンはその呼びかけに応じ、心のなかにモルフォーレへと成長する種を宿す。,1,"Phantomfly has placed its spirit within the mirror. When Lepidelic gazes into it and answers that call, it takes into its heart the seed of its transformation into Phantomfly."
 百戦錬磨のトリマンダだけが、ギガンシャウラの気概が宿ったこの栄光の証を手にすることができる。,1,"Only a battle-hardened Trimanda can earn this token of glory, which carries the spirit of Giganshaula."
 小さな瓶には、怨念が凝縮された紫色の霧が満ちている。耳を近づけると、嘆きの声が聞こえてくる気がするが、それは気のせいだろうか？不思議なことに、ドロゲコはこの瓶をとても気に入っており、尽きることのない怨念から成長の力を得ている。,1,"A little bottle filled with purple mist, the distillation of deep resentment. Put your ear to it and you might hear a lament, or perhaps it's your imagination. Strangely, Drogeco loves this bottle and draws strength to grow from its endless resentment."
 この灼熱の溶岩は、アルマロでさえその熱さを羨むほどで、その成長への野心を大いに刺激するようだ。,1,Even Almaro envies the heat of this scorching lava. It seems to stoke the Kibo's desire to grow.
@@ -29761,7 +29761,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 レイニィ、レインエル、タイダレストの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Rainy, Rainel, or Tidalest."
 フィフィの共鳴,1,Fifi Resonance
 フィフィ、ファイエル、イグネストの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Fifi, Firel, or Ignest."
-モフンガ、イースガル、フィンヴォルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Mohunga, Ysgar, or Finwolf."
+モフンガ、イースガル、フィンヴォルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Mohunga, Ysgar, or Luporime."
 キャベッコ、キャバードの源脈の育成に使用できる。,1,Can be used to nurture the source connections of Cabaco and Cabbird.
 カメレウスの共鳴,1,Camereus Resonance
 カメレウスの源脈の育成に使用できる。,1,Used to develop the Wellspring of Camereus.
@@ -29770,7 +29770,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 アイロの共鳴,1,Airo Resonance
 アイロ、トリマンダ、ギガンシャウラの源脈の育成に使用できる。,1,"Can be used to nurture the source veins of Airo, Trimanda, and Giganshaula."
 ハルウの共鳴,1,Halu's Resonance
-ハルウ、ハルシィ、ハルシヨン、モルフォーレの源脈の育成に使用できる。,1,"It can be used to nurture the source connections of Halu, Harusi, Harusiyon, and Morfore."
+ハルウ、ハルシィ、ハルシヨン、モルフォーレの源脈の育成に使用できる。,1,"It can be used to nurture the source connections of Halu, Harusi, Lepidelic, and Phantomfly."
 ツーモの共鳴,1,Tsumo Resonance
 ツーモ、ツリィフ、ツルネフィの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Tsumo, Tsulief, or Tsurnefi."
 ロッコロの共鳴,1,Roccolo Resonance
@@ -30937,8 +30937,8 @@ What anyone else would call worthless ""Junk"" is a treasured collection to a Mi
 "青華の幼狐は小柄で、毛並みも柔らかい。しっぽの先にある炎のようなピンク色の毛束が一番の特徴だ。
 幼体期の青華の幼狐は、もっとも活発でいたずら好きな時期だ。遊び好きの食いしん坊で、ゆっくりと舞い落ちる桃の花びらであれ、せいろに入ったほかほかの肉まんであれ、すぐさま熱い視線を向けてしまう。綺華の霊狐や夢華の九尾が目を光らせていなければ、あっという間に次からつぎへと騒動を引き起こすだろう。",1,"Bluebloom Kits are small, with soft coats and a distinctive flame-shaped tuft of pink fur at the tip of the tail.
 They're never livelier or more mischievous than when young. Playful and greedy, they fix their eager eyes on anything from drifting peach petals to a steaming basket of meat buns. Without Silkbloom Spiritfox and Dreambloom Nine-Tail keeping watch, they'd stir up one commotion after another in no time."
-狂化ハルシヨン,1,Berserk Halcyon
-スーニヤに完全に侵蝕されたハルシヨン。外見はスーニヤの侵蝕を受けるまえの特徴がある程度残っており、かつての習性や性格、記憶も一部そのままだが、生命の在り方はすっかり変わってしまった。あらゆる面で原生の凶獣とほぼ同一の特性を示す。,1,"A Halcyon completely corrupted by Sunya. It retains some features from before Sunya's Erosion, along with a few old habits, quirks, and memories, but the very nature of its life has changed. In almost every respect, its traits are those of a true fiendbeast."
+狂化ハルシヨン,1,Berserk Lepidelic
+スーニヤに完全に侵蝕されたハルシヨン。外見はスーニヤの侵蝕を受けるまえの特徴がある程度残っており、かつての習性や性格、記憶も一部そのままだが、生命の在り方はすっかり変わってしまった。あらゆる面で原生の凶獣とほぼ同一の特性を示す。,1,"A Lepidelic completely corrupted by Sunya. It retains some features from before Sunya's Erosion, along with a few old habits, quirks, and memories, but the very nature of its life has changed. In almost every respect, its traits are those of a true fiendbeast."
 狂化トリマンダ,1,Berserk Trimanda
 スーニヤに完全に侵蝕されたトリマンダ。外見はスーニヤの侵蝕を受けるまえの特徴がある程度残っており、かつての習性や性格、記憶も一部そのままだが、生命の在り方はすっかり変わってしまった。あらゆる面で原生の凶獣とほぼ同一の特性を示す。,1,"A Trimanda completely corrupted by Sunya. It retains some features from before Sunya's Erosion, along with a few old habits, quirks, and memories, but the very nature of its life has changed. In almost every respect, its traits are those of a true fiendbeast."
 狂化スカーレック,1,Berserk Scarleck
@@ -30953,7 +30953,7 @@ The great armor is said to have belonged to a senior retainer of House Gen. Loya
 しかし、このように突然活性化された琥珀は、短期的に強烈なカルマの波動を放って周囲の生物を惹きつけてしまい、琥珀をめぐる争いを引き起こす。そうして琥珀が修復されるあいだ、破壊されずに守られることになる。",1,"The flow of the Star Vessel changes over time. Once-rich Star Vessel Nodes lose their glow and become Star Vessel Amber, crystals weathered by the winds of time that hold a record of the past.
 When the Starborn touches the amber, the Karma within them reactivates its remaining Star Vessel energy, restoring its glow.
 Sudden reactivation sends out a brief, powerful pulse of Karma that draws nearby creatures and sparks a fight over the amber. While it restores itself, the amber must be protected from destruction."
-タナの子孫の勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。勇敢で恐れ知らずで、どんな危険にも怯まないウルは、タナと同じように忠実で頼りになる。,1,"A brave and powerful Finwolf descended from Tana. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond. Fearless in the face of any danger, Ur is as loyal and dependable as Tana."
+タナの子孫の勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。勇敢で恐れ知らずで、どんな危険にも怯まないウルは、タナと同じように忠実で頼りになる。,1,"A brave and powerful Luporime descended from Tana. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond. Fearless in the face of any danger, Ur is as loyal and dependable as Tana."
 "狼の群れの意志が力となって降臨し、ウルはめざましい成長を遂げた。
 体はひときわ大きくなり、毛並みは色とりどりに輝き、いっそう華麗さを増した。遠吠えによって同胞たちの幻影を召喚し、戦闘に加えることができる。狼の群れ全体の共鳴が最大に達したときは、操る氷雪の力はエリア全体の天候すら変えてしまうほどだ。
 祖先がかつて暮らした大地を、いまはウルが駆ける。その鼓動は狼の群れと重なり合う。時を越えた思念が、ついにここで具現化したのだ。",1,"The will of the wolf pack descended as a surge of power, and Ur grew at a remarkable pace.
@@ -36418,7 +36418,7 @@ They say an artisan once passed a river at dusk and saw its banks bathed in the 
 シャーマンが記した呪術、元素、そしてアウラに関する認識。,1,"A shaman's understanding of ritual magic, the elements, and Aura."
 シャーマンの手記『タナの火祭り』,1,"Shaman's Journal: ""Tana's Fire Festival"""
 シャーマンが記したタナの火祭りに関する記録。,1,A shaman's account of Tana's Fire Festival.
-モフンガ、イースガル、フィンヴォルフの育成に使用できる源脈。,1,"Used to develop the Wellspring of Mohunga, Ysgar, or Finwolf."
+モフンガ、イースガル、フィンヴォルフの育成に使用できる源脈。,1,"Used to develop the Wellspring of Mohunga, Ysgar, or Luporime."
 ビリバー、ウェイバー、マスティーバの育成に使用できる源脈。,1,"Used to develop the Wellspring of Billiver, Waver, or Mustiva."
 モーモ、フレイモ、タウリックの育成に使用できる源脈。,1,"A source vein that can be used to nurture Momo, Flaimo, and Tauric."
 リーフォ、フラテール、クローネックの育成に使用できる源脈。,1,"Used to develop the Wellspring of Leafo, Flattail, or Kronek."
@@ -38513,24 +38513,24 @@ HPのトーテム3,1,HP Totem 3
 イースガルの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Ysgar's Talents to Rank B
 イースガルの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Ysgar's Talents to Rank A
 イースガルの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Ysgar's Talents to Rank S
-フィンヴォルフのアクティブスキルを3回発動する,1,Use Finwolf's Active Skill 3 times
-フィンヴォルフのアクティブスキルを10回発動する,1,Use Finwolf's Active Skill 10 times
-フィンヴォルフのアクティブスキルを15回発動する,1,Use Finwolf's Active Skill 15 times
-フィンヴォルフのアクティブスキルを25回発動する,1,Use Finwolf's Active Skill 25 times
-フィンヴォルフのアクティブスキルを50回発動する,1,Use Finwolf's Active Skill 50 times
-フィンヴォルフのレベルを30にする,1,Raise Finwolf to Lv. 30
-フィンヴォルフのレベルを50にする,1,Raise Finwolf to Lv. 50
-フィンヴォルフのレベルを60にする,1,Raise Finwolf to Lv. 60
-フィンヴォルフのレベルを70にする,1,Raise Finwolf to Lv. 70
-フィンヴォルフのレベルを80にする,1,Raise Finwolf to Lv. 80
-フィンヴォルフのレベルを90にする,1,Raise Finwolf to Lv. 90
-フィンヴォルフのレベルを100にする,1,Raise Finwolf to Lv. 100
-フィンヴォルフの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Finwolf's Talents to Rank E
-フィンヴォルフの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Finwolf's Talents to Rank D
-フィンヴォルフの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Finwolf's Talents to Rank C
-フィンヴォルフの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Finwolf's Talents to Rank B
-フィンヴォルフの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Finwolf's Talents to Rank A
-フィンヴォルフの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Finwolf's Talents to Rank S
+フィンヴォルフのアクティブスキルを3回発動する,1,Use Luporime's Active Skill 3 times
+フィンヴォルフのアクティブスキルを10回発動する,1,Use Luporime's Active Skill 10 times
+フィンヴォルフのアクティブスキルを15回発動する,1,Use Luporime's Active Skill 15 times
+フィンヴォルフのアクティブスキルを25回発動する,1,Use Luporime's Active Skill 25 times
+フィンヴォルフのアクティブスキルを50回発動する,1,Use Luporime's Active Skill 50 times
+フィンヴォルフのレベルを30にする,1,Raise Luporime to Lv. 30
+フィンヴォルフのレベルを50にする,1,Raise Luporime to Lv. 50
+フィンヴォルフのレベルを60にする,1,Raise Luporime to Lv. 60
+フィンヴォルフのレベルを70にする,1,Raise Luporime to Lv. 70
+フィンヴォルフのレベルを80にする,1,Raise Luporime to Lv. 80
+フィンヴォルフのレベルを90にする,1,Raise Luporime to Lv. 90
+フィンヴォルフのレベルを100にする,1,Raise Luporime to Lv. 100
+フィンヴォルフの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Luporime's Talents to Rank E
+フィンヴォルフの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Luporime's Talents to Rank D
+フィンヴォルフの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Luporime's Talents to Rank C
+フィンヴォルフの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Luporime's Talents to Rank B
+フィンヴォルフの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Luporime's Talents to Rank A
+フィンヴォルフの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Luporime's Talents to Rank S
 キャベッコの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Birdling's Talents to Rank E
 キャベッコの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Birdling's Talents to Rank D
 キャベッコの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Birdling's Talents to Rank C
@@ -38741,24 +38741,24 @@ HPのトーテム3,1,HP Totem 3
 ハルシィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Halcy's Talents to Rank B
 ハルシィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Halcy's Talents to Rank A
 ハルシィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Halcy's Talents to Rank S
-ハルシヨンのアクティブスキルを3回発動する,1,Use Halcyon's Active Skill 3 times
-ハルシヨンのアクティブスキルを10回発動する,1,Use Halcyon's Active Skill 10 times
-ハルシヨンのアクティブスキルを15回発動する,1,Use Halcyon's Active Skill 15 times
-ハルシヨンのアクティブスキルを25回発動する,1,Use Halcyon's Active Skill 25 times
-ハルシヨンのアクティブスキルを50回発動する,1,Use Halcyon's Active Skill 50 times
-ハルシヨンのレベルを30にする,1,Raise Halcyon to Lv. 30
-ハルシヨンのレベルを50にする,1,Raise Halcyon to Lv. 50
-ハルシヨンのレベルを60にする,1,Raise Halcyon to Lv. 60
-ハルシヨンのレベルを70にする,1,Raise Halcyon to Lv. 70
-ハルシヨンのレベルを80にする,1,Raise Halcyon to Lv. 80
-ハルシヨンのレベルを90にする,1,Raise Halcyon to Lv. 90
-ハルシヨンのレベルを100にする,1,Raise Halcyon to Lv. 100
-ハルシヨンの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Halcyon's Talents to Rank E
-ハルシヨンの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Halcyon's Talents to Rank D
-ハルシヨンの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Halcyon's Talents to Rank C
-ハルシヨンの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Halcyon's Talents to Rank B
-ハルシヨンの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Halcyon's Talents to Rank A
-ハルシヨンの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Halcyon's Talents to Rank S
+ハルシヨンのアクティブスキルを3回発動する,1,Use Lepidelic's Active Skill 3 times
+ハルシヨンのアクティブスキルを10回発動する,1,Use Lepidelic's Active Skill 10 times
+ハルシヨンのアクティブスキルを15回発動する,1,Use Lepidelic's Active Skill 15 times
+ハルシヨンのアクティブスキルを25回発動する,1,Use Lepidelic's Active Skill 25 times
+ハルシヨンのアクティブスキルを50回発動する,1,Use Lepidelic's Active Skill 50 times
+ハルシヨンのレベルを30にする,1,Raise Lepidelic to Lv. 30
+ハルシヨンのレベルを50にする,1,Raise Lepidelic to Lv. 50
+ハルシヨンのレベルを60にする,1,Raise Lepidelic to Lv. 60
+ハルシヨンのレベルを70にする,1,Raise Lepidelic to Lv. 70
+ハルシヨンのレベルを80にする,1,Raise Lepidelic to Lv. 80
+ハルシヨンのレベルを90にする,1,Raise Lepidelic to Lv. 90
+ハルシヨンのレベルを100にする,1,Raise Lepidelic to Lv. 100
+ハルシヨンの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Lepidelic's Talents to Rank E
+ハルシヨンの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Lepidelic's Talents to Rank D
+ハルシヨンの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Lepidelic's Talents to Rank C
+ハルシヨンの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Lepidelic's Talents to Rank B
+ハルシヨンの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Lepidelic's Talents to Rank A
+ハルシヨンの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Lepidelic's Talents to Rank S
 ツーモのアクティブスキルを3回発動する,1,Use Tsumo's Active Skill 3 times
 ツーモのアクティブスキルを10回発動する,1,Use Tsumo's Active Skill 10 times
 ツーモのアクティブスキルを15回発動する,1,Use Tsumo's Active Skill 15 times
@@ -47933,9 +47933,9 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 怒り,1,Anger
 飛行/遊泳,1,Flight / Swim
 特殊マウント。特定のコンテンツで騎乗可能。,1,Special mount. Can only be ridden in certain activities.
-フィンヴォルフの鞍,1,Finwolf Saddle
-フィンヴォルフに騎乗するための鞍。,1,A saddle for riding Finwolf.
-フィンヴォルフの体型に合わせて作られた鞍。フィンヴォルフの背中のラインにフィットし、乗り手とフィンヴォルフがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Finwolf. It follows the curve of its back so rider and Kibo can enjoy the journey together.
+フィンヴォルフの鞍,1,Luporime Saddle
+フィンヴォルフに騎乗するための鞍。,1,A saddle for riding Luporime.
+フィンヴォルフの体型に合わせて作られた鞍。フィンヴォルフの背中のラインにフィットし、乗り手とフィンヴォルフがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Luporime. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ボアラーガの鞍,1,Boaraga Saddle
 ボアラーガに騎乗するための鞍。,1,A saddle for riding Boaraga.
 ボアラーガの体型に合わせて作られた鞍。ボアラーガの背中のラインにフィットし、乗り手とボアラーガが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Boaraga. It follows the curve of its back so rider and Kibo can enjoy the journey together.
@@ -50011,8 +50011,8 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 星彩のイグネスト,1,Prismatic Ignest
 星彩のモフンガ,1,Prismatic Mohunga
 星彩のイースガル,1,Prismatic Ysgar
-フィンヴォルフの特筆すべき特徴は、翼のように背に生えた氷柱状のなにかだ。好き嫌いはなく、群れの活動に向いている。たとえば適切なフォーメーションで寒風を防いで、暖を取りながら冬を過ごすなど、助け合うことで過酷な自然環境を乗り越えることができる。,1,"A Finwolf's most striking feature is the winglike growth of icicles on its back. Unfussy by nature, it is well suited to life in a pack. By helping one another, Finwolves withstand harsh conditions, forming ranks to block the bitter wind and keep warm through winter."
-星彩のフィンヴォルフ,1,Prismatic Finwolf
+フィンヴォルフの特筆すべき特徴は、翼のように背に生えた氷柱状のなにかだ。好き嫌いはなく、群れの活動に向いている。たとえば適切なフォーメーションで寒風を防いで、暖を取りながら冬を過ごすなど、助け合うことで過酷な自然環境を乗り越えることができる。,1,"A Luporime's most striking feature is the winglike growth of icicles on its back. Unfussy by nature, it is well suited to life in a pack. By helping one another, Luporimes withstand harsh conditions, forming ranks to block the bitter wind and keep warm through winter."
+星彩のフィンヴォルフ,1,Prismatic Luporime
 星彩のキャベッコ,1,Prismatic Birdling
 異彩のキャバード,1,Variant Cabbird
 星彩のキャバード,1,Prismatic Cabbird
@@ -50036,7 +50036,7 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 星彩のギガンシャウラ,1,Prismatic Giganshaula
 星彩のハルウ,1,Prismatic Halu
 星彩のハルシィ,1,Prismatic Halcy
-星彩のハルシヨン,1,Prismatic Halcyon
+星彩のハルシヨン,1,Prismatic Lepidelic
 異彩のツーモ,1,Variant Tsumo
 星彩のツーモ,1,Prismatic Tsumo
 星彩のツリィフ,1,Prismatic Tsulief
@@ -50069,7 +50069,7 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 百朔前、タナは北の寒冷地から芽吹の谷へとやってきた。そしてこの地でルルカと出会い、互いに親密なパートナーとなった。
 以来、フィンヴォルフもまたこの地に根を下ろすようになったのだ。",1,"Tana is Luruka's closest partner. A little hot-tempered, but very clever and more loyal than anyone.
 A hundred cycles ago, Tana came to Sprout Valley from the cold lands in the north. There Tana met Luruka, and the two became close companions.
-Ever since, Finwolves have made this land their home as well."
+Ever since, Luporimes have made this land their home as well."
 星彩のペガサスノヴァ,1,Prismatic Pegasus Nova
 星彩のスノボウ,1,Prismatic Snowbow
 星彩のスノウミー,1,Prismatic Snowmy
@@ -52670,7 +52670,7 @@ Can trigger while off-field.[6]"
 イグネストの火球,1,Ignest's Fireball
 モフンガの氷柱,1,Mohunga's Ice Pillar
 モフンガ-専用伐採,1,Mohunga - Exclusive Logging
-フィンヴォルフの咆哮,1,Finwolf's Roar
+フィンヴォルフの咆哮,1,Luporime's Roar
 マッシュ,1,Mash
 キャベッコの突撃,1,Birdling's Charge
 小型ヘリバード,1,Mini Heli-Bird
@@ -52696,7 +52696,7 @@ Can trigger while off-field.[6]"
 岩突石裂,1,Stone-Splitting Thrust
 ハルウの舞,1,Halu's Dance
 ハルシィの舞,1,Halcy's Dance
-ハルシヨンの舞,1,Halcyon's Dance
+ハルシヨンの舞,1,Lepidelic's Dance
 ツーモの突撃,1,Tsumo's Charge
 ツリィフの突撃,1,Tsulief's Charge
 ツルネフィの突撃,1,Tsurnefi's Charge
@@ -52721,7 +52721,7 @@ Can trigger while off-field.[6]"
 エレキリーの突撃,1,Electrily's Charge
 エレキカッターの衝撃,1,Electrocutter's Impact
 ウルの斬撃,1,Ur Slash
-フィンヴォルフの突撃,1,Finwolf Charge
+フィンヴォルフの突撃,1,Luporime Charge
 桃花の舞,1,Peach Blossom Dance
 小桃の体当たり,1,Xiaotao's Ram
 桃花流水,1,Peach Blossoms on the Water
@@ -54635,7 +54635,7 @@ The Starborn vowed to find Symphoria, Abby and Lumi."
 She prayed for Sozanka-sama's protection so the Starborn could reunite with their friends soon."
 "村を出てすぐ、一行は大きな鳴き声を耳にする。現れたのは、テララのキボ――フィンヴォルフの『ウル』だった。
 テララの話によると、大狼の像の下で星臨者を発見し、シャルル村まで運んでくれたのはウルだったのだという。
-一行が話していると、ウルはなにかを嗅ぎつけたように、すばやく草むらのなかに飛び込んだ。後を追った星臨者が目にしたのは行方不明だったはずのルミィで……",1,"Just outside the village, the group heard a loud cry. It was Terara's Kibo, a Finwolf named ""Uru.""
+一行が話していると、ウルはなにかを嗅ぎつけたように、すばやく草むらのなかに飛び込んだ。後を追った星臨者が目にしたのは行方不明だったはずのルミィで……",1,"Just outside the village, the group heard a loud cry. It was Terara's Kibo, a Luporime named ""Uru.""
 Terara explained that Uru had found the Starborn under the statue of the Great Wolf and carried them to Charlulu Village.
 As they talked, Uru caught a scent and darted into the bushes. The Starborn followed and found Lumi, who had been missing..."
 みんなの話を聞くことで星臨者が空から、星とともに落ちてきたことがわかった……,1,"From what everyone told them, the Starborn learned they had fallen from the sky with a star..."
@@ -54679,7 +54679,7 @@ The warning only fired Terara up. The group set out to see what awaited them bey
 It drew the Starborn into a vision of the past. They glimpsed the Furrians' perilous migration before the founding of Charlulu Village."
 "大狼に短い祈りを捧げたあと、テララとルミィは、どこから探しはじめるべきか悩んでいた。
 そのとき、星臨者は像の背後にフィンヴォルフがいることに気づいた。意識が再び過去に呑み込まれていく……",1,"After a short prayer to the Great Wolf, Terara and Lumi wondered where to start looking.
-Then the Starborn noticed a Finwolf behind the statue and was drawn into the past again..."
+Then the Starborn noticed a Luporime behind the statue and was drawn into the past again..."
 "目のまえのシャーマンは、同胞を森に受け入れてほしいと御霊に祈った。御霊が行くべき道を示すと、一頭の白狼が現れる……
 自分を救った者に星臨者は手を伸ばしたが、我に返ったとき、撫でていたのはガヤックの頭だった。",1,"The shaman prayed to the Elder Spirits to welcome her people into the forest. The spirit showed them the way, and a white wolf appeared...
 The Starborn reached out to the one who'd saved them. When they came to, they were stroking Gayak's head."
@@ -55303,8 +55303,8 @@ The Starborn cut Rex off in Harvest Valley. Realizing they'd uncovered his schem
 星臨者が見つけたとき、アビィはキラキラのキボを追いかけていた。たくさん運動してはやく回復できるよう、星臨者はまず彼女とかくれんぼをして遊ぶことにした。,1,"When the Starborn found Abby, she was chasing after a shiny Kibo. They decided to start with hide-and-seek to help her get enough exercise to recover."
 アビィは星臨者をかくれんぼにぴったりな林へ連れていき、自分はかくれんぼが得意だと自信満々に言った。そして数を数えはじめ、隠れた星臨者を捕まえようと待ち構えた。,1,"Abby led the Starborn to a grove perfect for hide-and-seek. She declared she was great at the game and started counting, ready to catch the Starborn."
 星臨者はすぐに、隠れていたアビィを見つけた。おしゃべりをしていると、アビィは近くのキャバードに気を取られた。友達になりたくて、おとなしくその葉をかじるのを我慢したが、それでもキャバードを驚かせて逃げられてしまった。,1,"The Starborn quickly found Abby in her hiding place. As they talked, a nearby Cabbird caught her attention. She wanted to make friends and resisted the urge to nibble its leaves, but she still startled it and it ran off."
-星臨者はラルにアビィのリハビリ訓練の教官を依頼した。アビィはラルのフィンヴォルフのことも教官だと思い込んでいた。訓練中、アビィは外見に似合わぬ驚異的な力を発揮したのだった。,1,"The Starborn asked Ral to coach Abby through her recovery exercises. Abby took Ral's Finwolf for another instructor. During training, she proved far stronger than she looked."
-フィンヴォルフに追いついたアビィは、一緒に遊んだり撫でたりしようとしたが、竜人族の威圧感でフィンヴォルフを怯えさせ、固まらせてしまった。アビィはすっかり落ち込み、あのモフモフの大きなやつは臆病者だと思うのだった。,1,"Abby caught up with the Finwolf and tried to play with it and pet it, but her imposing Dragonkin presence made it freeze in fear. Disappointed, Abby decided the big fluffy thing was a scaredy-cat."
+星臨者はラルにアビィのリハビリ訓練の教官を依頼した。アビィはラルのフィンヴォルフのことも教官だと思い込んでいた。訓練中、アビィは外見に似合わぬ驚異的な力を発揮したのだった。,1,"The Starborn asked Ral to coach Abby through her recovery exercises. Abby took Ral's Luporime for another instructor. During training, she proved far stronger than she looked."
+フィンヴォルフに追いついたアビィは、一緒に遊んだり撫でたりしようとしたが、竜人族の威圧感でフィンヴォルフを怯えさせ、固まらせてしまった。アビィはすっかり落ち込み、あのモフモフの大きなやつは臆病者だと思うのだった。,1,"Abby caught up with the Luporime and tried to play with it and pet it, but her imposing Dragonkin presence made it freeze in fear. Disappointed, Abby decided the big fluffy thing was a scaredy-cat."
 アビィは引き続きラルに挑もうとしたが、ラルは彼女の「全力を出す」という言葉に驚き、すぐさま訓練は完了したと宣言した。運動しておなかを空かせたアビィを連れて、星臨者は食事に向かった。,1,"Abby wanted another go at Ral, but when she said she'd use her full strength, he hurriedly declared the training over. Having worked up an appetite, Abby went to eat with the Starborn."
 星臨者とアビィはルマたちから手厚いもてなしを受けた。チルルが贈った焼き魚の木彫りを、アビィは食べものと勘違いしてひと口で飲み込んでしまった。ルルカが持ってきた『特製薬膳料理』も、アビィは訓練の一環だと受け止めた。,1,"Luma and the others welcomed the Starborn and Abby. Chilul gave Abby a wooden carving of a grilled fish, which she mistook for food and swallowed in one bite. When Luruka brought out her ""special medicinal dish,"" Abby took it as another part of her training."
 みんなで食事をしていると、アビィは食べものを分け合おうとし、テララに励まされて独特な分け方を提案した。『特製薬膳料理』はテララに譲り、炙り肉は自分が食べるというのだ。一同の驚いた表情を見て、アビィは自分がみんなの分まで食べてしまったことに気づいた。自責の念に駆られた彼女は、もっとおいしいものを探してみんなにおすそ分けすることにした。,1,"Over dinner, Abby offered to share her food. Encouraged by Terara, she proposed a split of her own: Terara could have the ""special medicinal dish,"" and Abby would eat the roast meat. From everyone's astonished faces, Abby realized she'd eaten their share too. Feeling guilty, she set off to find something even tastier to share."
@@ -55315,7 +55315,7 @@ The Starborn cut Rex off in Harvest Valley. Realizing they'd uncovered his schem
 眠りにつく直前、アビィは『キラキラ冒険記』の物語を思い出した――ほかとは違う小さな竜が、自分を怖がらない友達を探す物語だ。物語の小さな竜が答えを見つけられるのか、アビィにはわからなかった。だが星臨者は、だれもが自分の答えを見つけられるのだと彼女に伝えた。その言葉に、アビィは安心して眠りについたのだった。,1,"Before falling asleep, Abby remembered ""The Shiny Adventure,"" the story of a little dragon who was different and wanted friends who wouldn't be afraid. Abby wondered if the dragon would ever find an answer. The Starborn told her that everyone could find their own answer, and she drifted off, reassured."
 夢のなかの森で、イタズラなキボが星臨者を探すアビィの行く手を阻んだ。アビィはそれをかくれんぼの邪魔をする悪い子だと思い、打ち倒した。,1,"In the dream forest, a mischievous Kibo blocked Abby's path as she searched for the Starborn. Thinking it was a meanie trying to ruin hide-and-seek, she defeated it."
 アビィはルマとチルルに星臨者の行方を尋ねたが、ふたりは星臨者を見ていなかった。夢のなかのルマとチルルが、アビィがみんなのご飯を食べてしまったことや、焼き魚の木彫りをひと口で飲み込んでしまったことを何気ない笑い話にすると、アビィは自責の念に駆られてしまった。その耳元には、彼女を悪い子だと責め立てる声がかすかに響いていた。,1,"Abby asked Luma and Chilul where the Starborn was, but neither had seen them. When the dream versions of Luma and Chilul laughed about Abby eating everyone's dinner and swallowing the wooden fish, she felt awful. A faint voice whispered in her ear that she was a bad kid."
-アビィはラルとフィンヴォルフに星臨者の行方を尋ねたが、フィンヴォルフは相変わらず彼女を怖がっていた。その声が囁いた。みんなアビィを怖がっているのだと。アビィは、自分は本当に悪い子なのではないかと疑いはじめた。,1,"Abby asked Ral and the Finwolf where the Starborn was, but the Finwolf was still afraid of her. The voice whispered that everyone was scared of her. Abby began to wonder if she really was a bad kid."
+アビィはラルとフィンヴォルフに星臨者の行方を尋ねたが、フィンヴォルフは相変わらず彼女を怖がっていた。その声が囁いた。みんなアビィを怖がっているのだと。アビィは、自分は本当に悪い子なのではないかと疑いはじめた。,1,"Abby asked Ral and the Luporime where the Starborn was, but the Luporime was still afraid of her. The voice whispered that everyone was scared of her. Abby began to wonder if she really was a bad kid."
 アビィはテララとルルカに星臨者の行方を尋ねたが、星臨者はシャルル村を去り、彼女のもとから離れていくのだと、あの声に突きつけられた。星臨者がいなくなるのを恐れたアビィは「言うことを聞くから」と必死に訴えるのだった。,1,"Abby asked Terara and Luruka where the Starborn was. The voice told her the Starborn was leaving Charlulu Village and leaving her behind. Afraid of losing the Starborn, Abby desperately promised to do as she was told."
 夢のなかで、アビィはいくつもの過去を思い出していた。精霊やアズドラーンと一緒に凶獣を討伐したかったのに、これは子どもの遊びではないと諭されたこともあった。声はそこにつけ込み、アビィは役に立たない子どもだと非難するのだった。,1,"In her dream, Abby revisited moments from her past. She remembered wanting to fight fiendbeasts alongside the spirits and the Azudran, only to be told it was no game for children. The voice seized on that memory and called her a useless child."
 アビィはシンフォーリアと一緒にルダリスに立ち向かおうとしたが、ルミィは言うことを聞いておとなしく傷を治すよう諭した。大きな危機を前に、アビィは役に立てない自分を責めた。あの声はそれに乗じて、アビィの弱さを非難した。,1,"Abby had wanted to face Rudalis alongside Symphoria, but Lumi told her to listen and rest until her wounds healed. Abby blamed herself for being unable to help in the crisis, and the voice called her weak."
@@ -56568,7 +56568,7 @@ What did it sound like?"
 "「おいで、おいで、森においで……」ってずっと言ってたの。
 聞いたことない、みんなとは違うような声で……",1,"It kept saying, ""Come, come, come into the forest...""
 I'd never heard a voice like it. It sounded different from everyone else..."
-ハルシヨンが助けてくれなかったら、本当に森の奥まで行ってたかも……,1,"If the Halcyon hadn't helped me, I might have wandered deep into the forest..."
+ハルシヨンが助けてくれなかったら、本当に森の奥まで行ってたかも……,1,"If the Lepidelic hadn't helped me, I might have wandered deep into the forest..."
 なるほどね。ペニー、ありがとう。,1,"I see. Thank you, Penny."
 あっ……シュネルフ！,1,Ah... Schnelf!
 こ、こわい……これ以上歩けないよぅ……,1,I-I'm scared... I can't walk any farther...
@@ -67553,7 +67553,7 @@ I need to do my duty as shaman!"
 実は、タナとはかつて、シャルルさまのキボで、
 大狼さまに祝福されたフィンヴォルフだったと言われているんです。",1,"Yes. It's an important rite we hold in the village once every cycle.
 They say Tana was once Charlulu-sama's Kibo,
-a Finwolf blessed by the Great Wolf."
+a Luporime blessed by the Great Wolf."
 "村が作られたばかりのころは、
 タナが略奪の獣を倒して、シャルルさまや村のみなさんを助けていたそうです。
 いまの村があるのは、タナのおかげですね。",1,"When the village was first founded,
@@ -67777,7 +67777,7 @@ Meet back here once we've covered the area!"
 なんでもないぞ！さすが最強ハンター、カンペキな采配なのだ～！,1,Nothing! That's our strongest hunter for you. Brilliant plan!
 白い狼だぁ？,1,"A white wolf, huh?"
 "そーいや、じっちゃんが言ってたな。昔は谷に野生のフィンヴォルフがたくさんいたってさ。
-まあ、ずっと昔の話で、とっくに絶滅しちゃったらしいけど。",1,"Oh, right. Grandpa said there used to be lots of wild Finwolves in the valley.
+まあ、ずっと昔の話で、とっくに絶滅しちゃったらしいけど。",1,"Oh, right. Grandpa said there used to be lots of wild Luporimes in the valley.
 That was ages ago, though. I hear they died out a long time back."
 "子どものころからこの谷で狩りをしてるけど、一度も見たことないし。
 アンタって、ほんとーに運がいいな！",1,"I've hunted in this valley since I was a kid, and I've never seen one.
@@ -69984,7 +69984,7 @@ I'll explain everything to the villagers myself!"
 ザンク＆キリ,1,Zank & Kiri
 お手伝いします！,1,We'll help!
 "そうだな、そこのフィンヴォルフは俺とキリで運べそうだが……
-空中で安定させるのは難しいかもしれない。",1,"Kiri and I could probably carry that Finwolf...
+空中で安定させるのは難しいかもしれない。",1,"Kiri and I could probably carry that Luporime...
 Might be hard to keep Ur steady in the air, though."
 カタルの盾を使おう。,1,"Katalua's      shield, then."
 木で担架を作ろう。,1,Let's make a stretcher out of wood.
@@ -71025,7 +71025,7 @@ By the way... if you've got a sacred tree, it must bear fruit. May I have a litt
 わたしはルルカ。シャルル村のシャーマンです。,1,"I'm Luruka, the shaman of Charlulu Village."
 ルルカ……そうね。はじめまして。,1,Luruka... I see. It's a pleasure to meet you.
 メーツァさま。お願いがあるのです！,1,"Metsa-sama, I have a favor to ask!"
-わたしの仲間……フィンヴォルフのウルのことで……,1,"It's about my companion... Ur, a Finwolf..."
+わたしの仲間……フィンヴォルフのウルのことで……,1,"It's about my companion... Ur, a Luporime..."
 "ウルは凶獣からわたしを庇って傷を負い、スーニヤに侵蝕されて、とても危険な状態なのです！
 メーツァさま、どうかウルをお助けください！",1,"Ur was hurt protecting me from a fiendbeast. The Sunya erosion has put Ur in grave danger!
 Metsa-sama, please help Ur!"
@@ -71152,7 +71152,7 @@ Yggdrasil's Wood element is very good for healing..."
 じゃあ、シャルル村に戻るのだ。,1,Then let's head back to Charlulu Village.
 また会いましょう、メーツァ姉さん。,1,"See you again, Metsa-nee."
 ありがとうございます、メーツァさま。,1,"Thank you, Metsa-sama."
-ルルカ、待って。あの、フィンヴォルフのことだけれど……,1,"Luruka, wait. About your Finwolf..."
+ルルカ、待って。あの、フィンヴォルフのことだけれど……,1,"Luruka, wait. About your Luporime..."
 はい、ウルのこと、ご存じなのですか……？,1,Yes? Do you know something about Ur...?
 ……いいえ。大事にしてあげてね。きっとよくなるわ。,1,...No. Please take good care of him. He'll surely get better.
 はい、かならず！,1,"I will, I promise!"
@@ -72848,9 +72848,9 @@ If the Great Wolf comes, who cares about the Evolutionary Order?"
 and the Great Wolf has never come, right?"
 "そうだよ、大狼さまどころか、
 フィンヴォルフだって、もう村に残された血統だけだし......",1,"Right. Never mind the Great Wolf.
-Even the Finwolves are down to the line we have here in the village..."
+Even the Luporimes are down to the line we have here in the village..."
 "おばあちゃんが言ってたわ。フィンヴォルフは大狼さまの末裔で、昔は谷にたくさんいた。
-それなのに、いつのまにかいなくなっちゃったって。",1,"Grandma said Finwolves are descended from the Great Wolf and used to be common here in the valley.
+それなのに、いつのまにかいなくなっちゃったって。",1,"Grandma said Luporimes are descended from the Great Wolf and used to be common here in the valley.
 Then one day, they were gone."
 私たち……本当に大狼さまに来てもらえるのかな……,1,Do you really think... we can get the Great Wolf to come?
 "うむ……大狼さまをお招きするには特別な火祭りが必要じゃな。
@@ -73012,11 +73012,11 @@ H-how can I ever repay you?!"
 Think about what you did, all right?"
 さあ、帰ろう。このままじゃきみのお母さんが心配するよ。,1,"Come on, let's go home. Your mom will be worried if we stay out any longer."
 "この谷には昔、フィンヴォルフがたくさんいたって言ってたな。
-いまとなっては、どんな光景だったのか想像できないけど。",1,"They said there used to be lots of Finwolves in this valley.
+いまとなっては、どんな光景だったのか想像できないけど。",1,"They said there used to be lots of Luporimes in this valley.
 It's hard to imagine what that looked like now."
 "ちょっと気になるな。
 フィンヴォルフの生息地って、ほんとはもっと寒い北のほうなのだ……",1,"It's odd, though.
-Finwolves usually live farther north, where it's colder..."
+Luporimes usually live farther north, where it's colder..."
 "まぁいいか。モフンガもこんなに元気だし、
 きっともうこの谷での暮らしに慣れたんだろう！",1,"Oh, well. Mohunga's full of energy,
 so she must've gotten used to life in this valley!"
@@ -73166,7 +73166,7 @@ She was Charlulu's companion, if I remember right."
 タナは……わたしにとっても特別な存在です。,1,Tana... is special to me as well.
 "タナが亡くなったあと、百朔のあいだに、彼女の子孫はほとんどが谷を離れてしまいました。
 フィンヴォルフもいまでは村にいるほんの数頭だけですが……",1,"Most of her descendants left the valley in the hundred cycles after she died.
-There are only a few Finwolves left in the village now, but..."
+There are only a few Luporimes left in the village now, but..."
 ずっと隣にいてくれる気がするのです。まるで、わたしを導くように……,1,I feel as if she's always by my side. As though guiding me...
 村のシャーマンであるわたしとタナのあいだには、目に見えない絆があるのかもしれませんね。,1,"Perhaps there is an invisible bond between me, the village shaman, and Tana."
 そういえば、僕も空から落ちたとき、白い狼の背に乗ったような……|そういえば、私も空から落ちたとき、白い狼の背に乗ったような……,1,"Come to think of it, when I fell from the sky, it felt like I was riding on the back of a white wolf...|Come to think of it, when I fell from the sky, it felt like I was riding on the back of a white wolf..."
@@ -73780,11 +73780,11 @@ We tried to summon the Great Wolf at the fire festival then, too."
 時間を稼いでくれた……",1,"When the danger closed in, Tana led the wolves against Rudalis,
 buying us time..."
 たが、そのせいで狼たちはみな犠牲になり……タナも命を落とした。,1,"But because of that, the wolves all gave their lives... and Tana lost hers as well."
-タナ……シャルルのそばにいた相棒のフィンヴォルフのことだね。,1,"Tana... Charlulu's Finwolf companion, right?"
+タナ……シャルルのそばにいた相棒のフィンヴォルフのことだね。,1,"Tana... Charlulu's Luporime companion, right?"
 この谷でなんども見た不思議な白い狼、夢に出てくるタナとそっくりだった……,1,The mysterious white wolf I've seen so many times in this valley looked just like the Tana in the dream...
 "タナを見たじゃと？ばかな……
 百朔前の戦い以来、谷からフィンヴォルフは姿を消しておるのじゃぞ。",1,"You saw Tana? Impossible...
-The Finwolves vanished from the valley after the battle a hundred cycles ago."
+The Luporimes vanished from the valley after the battle a hundred cycles ago."
 "狼たちは大いなる犠牲を払った。
 おそらく、大狼さまと同じく、もうシャルル村を見捨てたじゃろう……",1,"The wolves paid a heavy price.
 Like the Great Wolf, they've probably turned their backs on Charlulu Village..."
@@ -77640,7 +77640,7 @@ Maybe it's a story about one fighter taking on the enemy over and over."
 たしかに似てるけど、まわりにある4つの光は……,1,"It does look like it, but those four lights around it..."
 "空の『<ruby=太陽>ウル</ruby>』にも
 フィンヴォルフみたいに子孫がいるのかもしれないぞ！",1,"Maybe ""<ruby=sun>Uru</ruby>"" up in the sky
-has descendants just like the Finwolves!"
+has descendants just like the Luporimes!"
 「<ruby=戦を望むなら臆するな。余の剣は臆病者を恥辱と見なす。>Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」,1,"""<ruby=If you seek battle, do not falter. My blade scorns cowards.>Nad Nivahran, Zueu Zakhria Nikhran Duekan.</ruby>"""
 「<ruby=カルマを注ぎ、影を呼び覚ませ、戦士よ。>Tiklo Awaka Vith Karma，Kendoro.</ruby>」,1,"""<ruby=Channel Karma and awaken the shadow, warrior.>Tiklo Awaka Vith Karma, Kendoro.</ruby>"""
 あそこ！,1,Over there!
@@ -77806,7 +77806,7 @@ It simply wasn't the sample we were after."
 本来は、接触すること自体、容易なことではないわ。",1,"The Great Wolf Mineiva... guardian of the <color=#fed196>Ice Star Vessel</color>.
 Mineiva is the collective mind of the wolves.
 Normally we'd have trouble even making contact."
-けれど、あの谷に住むフィンヴォルフの群れが媒介になってくれた……,1,But the pack of Finwolves in the valley gave us a conduit...
+けれど、あの谷に住むフィンヴォルフの群れが媒介になってくれた……,1,But the pack of Luporimes in the valley gave us a conduit...
 "それに、あのかわいらしい獣人のシャーマンが粘ったおかげで、
 大狼を顕現させる方法もわかったわ。",1,"And thanks to that dear little Furrian shaman's persistence,
 we found out how to make the Great Wolf take shape."
@@ -78149,7 +78149,7 @@ What should I call you?"
 こっちの頼れるウッドエルフはシンフォーリア。
 それに狼しっぽ娘のテララとフィンヴォルフのウルなのだ！",1,"I'm the great fairy Lumi-sama!
 This is Symphoria, our trusty Forest Elf.
-And that's Terara the wolf-tail girl and Ur the Finwolf!"
+And that's Terara the wolf-tail girl and Ur the Luporime!"
 "そして！ここにいるのは、
 なんとこの世界に降臨した8番目の星臨者、{playerName}なのだ！",1,"And now, for the one you've all been waiting for...
 {playerName}, the Eighth Starborn to descend upon this world!"
@@ -84791,8 +84791,8 @@ She really did go into the Mist-Veiled Forest..."
 ウル、行くぞ！,1,"Ur, let's go!"
 テララ、待って！,1,"Terara, wait!"
 ペニーだ！,1,It's Penny!
-ハルシヨンがこんなに……ペニーをダンスに誘ってるのかな？,1,So many Halcyon... Are they inviting Penny to dance?
-ハルシヨンの生息地はここじゃない。なのに、なんでこんな大量に……,1,Halcyon don't live here. Why are there so many...?
+ハルシヨンがこんなに……ペニーをダンスに誘ってるのかな？,1,So many Lepidelic... Are they inviting Penny to dance?
+ハルシヨンの生息地はここじゃない。なのに、なんでこんな大量に……,1,Lepidelic don't live here. Why are there so many...?
 こらー！ペニーに手を出すな！,1,Hey! Don't you lay a finger on Penny!
 フ～……ララ……,1,La~... la-la...
 あいつら、どこに連れて行く気だ！,1,Where are they taking Penny!?
@@ -84806,7 +84806,7 @@ She really did go into the Mist-Veiled Forest..."
 "家を出て、村を出て……
 頭では危ないってわかってたけど、足が勝手に動いちゃって……",1,"I left home, then the village...
 I knew it was dangerous, but my feet just kept moving on their own..."
-でもハルシヨンが来てくれたら、足が言うことを聞くようになったの！,1,"But when Halcyon came, I could control my feet again!"
+でもハルシヨンが来てくれたら、足が言うことを聞くようになったの！,1,"But when Lepidelic came, I could control my feet again!"
 気分はどう？,1,How are you feeling?
 大丈夫、ちょっと疲れたけど……,1,"I'm okay, just a little tired..."
 "よし、じゃあもうちょっと頑張ってお家に帰ろう。
@@ -84818,7 +84818,7 @@ But first... Terara, do you have something to say?"
 テララって、自分が悪いと思ったらすぐ謝ることができるよね。,1,"You're quick to apologize when you know you were wrong, Terara."
 だって、今回はアタシが先走っちゃったし……,1,"Well, I did jump to conclusions this time..."
 "大丈夫、ハルシヨンも怒ってないみたいだし。
-それじゃペニーを家に送ろうか。",1,"It's all right. Halcyon doesn't seem upset.
+それじゃペニーを家に送ろうか。",1,"It's all right. Lepidelic doesn't seem upset.
 Let's take Penny home now."
 テララ、帰還しました！,1,"Terara, reporting back!"
 遅い！もうすこしで、君たちを捜索する指示を出すところだった。,1,You are late! I was just about to send a search party after you.
@@ -84945,7 +84945,7 @@ I could not fight off sleep and dozed off where I sat."
 わかった、協力しよう。案内を頼んだよ。|わかった、協力するよ。案内はお願いね。,1,"All right, we'll help. Lead the way.|All right, we'll help. Lead the way."
 なんか……ヘンなにおいがする！,1,There is... a strange smell!
 "ハルシヨンは環境の変化に敏感でさ。
-住んでるとこがこうなっちゃったから逃げ回ってたんだよ。",1,"Halcyon are sensitive to changes in their surroundings.
+住んでるとこがこうなっちゃったから逃げ回ってたんだよ。",1,"Lepidelic are sensitive to changes in their surroundings.
 They were fleeing because their home ended up like this."
 それで森の外まで逃げて、村人が森に入るのを止めようとしてたんだ。|それで森の外まで逃げて、村人が森に入るのを止めようとしてたんだね。,1,"So they fled outside the forest and tried to stop the villagers from entering.|So they fled outside the forest and tried to stop the villagers from entering, huh."
 元凶を見つけて、とっちめてやる！,1,I'll find whoever is behind this and teach them a lesson!
@@ -84953,9 +84953,9 @@ They were fleeing because their home ended up like this."
 においの原因、わかってきたかも……,1,I think I'm starting to figure out where the smell is coming from...
 凶獣で間違いなさそうだね。,1,Looks like fiendbeasts are definitely behind this.
 "ハルシヨンの住み家をむちゃくちゃにしたり、村のみんなを連れ去ったり。
-アタシがハルシヨンを誤解しちゃったのも……全部アイツらのせいだ！",1,"Ruining the Halcyon's home, trying to lure the villagers away...
-Even my mistake about the Halcyon... it's all their fault!"
-ハルシヨン、どうした？,1,"What is wrong, Halcyon?"
+アタシがハルシヨンを誤解しちゃったのも……全部アイツらのせいだ！",1,"Ruining the Lepidelic's home, trying to lure the villagers away...
+Even my mistake about the Lepidelic... it's all their fault!"
+ハルシヨン、どうした？,1,"What is wrong, Lepidelic?"
 やめたほうがいいって言ってるみたい。,1,I think they are telling us we should stop.
 なんでだよ！？これから反撃ってところなのに！,1,Why!? We're just about to counterattack!
 誤解したお詫びってことで、シャルル村いちのハンターがアンタたちの家を取り返してやるぞ！,1,"To make up for getting you wrong, Charlulu Village's best hunter will get your home back!"
@@ -84965,19 +84965,19 @@ Even my mistake about the Halcyon... it's all their fault!"
 シャルル村最強のハンターが、借りを返しに来たぞ！,1,Charlulu Village's strongest hunter is here to settle the score!
 ふん、速攻で終わらせてやる！,1,Hmph! I'll make this quick!
 はぁ……はぁっ……これで、終わり……だよな？,1,Huff... huff... That's... all of them... right?
-ハルシヨンとハルシィたちも来てくれた！,1,Halcyon and the Halcy have come too!
+ハルシヨンとハルシィたちも来てくれた！,1,Lepidelic and the Lepidelic have come too!
 フ～ララ～,1,La... la-la~
-わぁ、ハルシヨンが踊ってる！きれい！,1,"Wow, Halcyon is dancing! Beautiful!"
+わぁ、ハルシヨンが踊ってる！きれい！,1,"Wow, Lepidelic is dancing! Beautiful!"
 フフ～♪,1,La-la~♪
 踊りで感謝を表してるのか。,1,So they're expressing gratitude through dance.
 ひらひらで、キラキラしてて……まるで夢のなかにいるみたい……,1,All fluttery and sparkly... It's like being in a dream...
-ハルシヨンたちの家を取り返せて、本当によかったな！,1,I'm so glad we got the Halcyon's home back!
+ハルシヨンたちの家を取り返せて、本当によかったな！,1,I'm so glad we got the Lepidelic's home back!
 "ただ……鱗粉が舞い散って、鼻がムズムズして……
 ハクション！ハクション！",1,"But... all that scale dust in the air is tickling my nose...
 Achoo! Achoo!"
 "コホンコホン、星臨者、はやく戻ろう！
 ハルシヨンが住み家に戻れたことをみんなにも伝えなきゃ！",1,"Cough, cough! Starborn, let's head back!
-We have to tell everyone the Halcyon can go home now!"
+We have to tell everyone the Lepidelic can go home now!"
 "星臨者さま！お姉ちゃん！お帰りなさい！
 アウラの動きで戻ってくることがわかりましたよ。",1,"Starborn! Sis! Welcome home!
 I could tell you were coming back from the way the Aura was moving."
@@ -84985,7 +84985,7 @@ I could tell you were coming back from the way the Aura was moving."
 "ぜんぶ凶獣のしわざだった。
 でももう大丈夫、アタシと{playerName}で片付けたからな！",1,"It was all the fiendbeasts' doing.
 But it's fine now. {playerName} and I took care of them!"
-聞いてくれよ、ハルシヨンにすごく助けられてさ……,1,"Listen, the Halcyon helped us so much..."
+聞いてくれよ、ハルシヨンにすごく助けられてさ……,1,"Listen, the Lepidelic helped us so much..."
 森での出来事をルルカに話した。,1,I told Luruka what had happened in the forest.
 "夢に入り込んで心を惑わす……
 凶獣にそんな力があるなんて……心配ですね……",1,"Entering dreams and clouding people's minds...
@@ -85002,7 +85002,7 @@ You can count on me to keep Charlulu Village safe at night too!"
 おれはただ、ウォルフを探してただけなんだけどね。",1,"Well, um... why was that...? Maybe I wandered into their territory...?
 I was only looking for Wolf."
 "あ、そうだ、ウォルフを見なかった？ラル教官の飼ってるフィンヴォルフで、キバのネックレスをつけてるんだ。
-実は、あいつと一緒にパトロールするはずだったんだけど、どこにもいなくて……",1,"Oh, right! Have you seen Wolf? Instructor Ral's Finwolf, with the fang necklace.
+実は、あいつと一緒にパトロールするはずだったんだけど、どこにもいなくて……",1,"Oh, right! Have you seen Wolf? Instructor Ral's Luporime, with the fang necklace.
 We were supposed to patrol together, but I can't find Wolf anywhere..."
 ううん、見てないね……けど、見かけたらきみに知らせるよ。,1,"No, I haven't... but if I see him, I'll let you know."
 ありがとう！じゃあおれは、あっちのほうを見てくる！,1,Thanks! Then I'll go check over that way!
@@ -86051,7 +86051,7 @@ And you think someone stole them...?"
 わかった。一緒にリーフォを探して聞いてみよう。,1,Got it. Let's look for Leafo together and ask him.
 "キュウキュウ！キュー！
 （フィンヴォルフ、お願い！この毛がだれのものか嗅いでみて）",1,"Squeak-squeak! Squeak!
-(Finwolf, please! Can you sniff this fur and tell who it belongs to?)"
+(Luporime, please! Can you sniff this fur and tell who it belongs to?)"
 ワォン？ウゥゥ……,1,Woof? Grrr...
 つまり……これはキャバードの匂い？,1,So... it's a Cabbird's scent?
 "キュウ？
@@ -86071,7 +86071,7 @@ Come to think of it... the tracks near the nest did look like a Cabbird's."
 (Cabbird, I need to ask you something.)"
 "リーフォはキャバードに用件を説明した。
 ほどなくして、フィンヴォルフはキャベッコ、メロウミー、そしてルビッツを連れてやって来た。",1,"Leafo explained the situation to Cabbird.
-Soon after, Finwolf arrived with Birdling, Melomey, and Rubitz."
+Soon after, Luporime arrived with Birdling, Melomey, and Rubitz."
 （あれ……なんでこんなにたくさんのキボが集まってきたんだ？）|（あれ……なんでこんなにたくさんのキボが集まってきたの？）,1,(Huh... why did so many Kibo gather here?)|(Huh... why did so many Kibo gather here?)
 "（こうなったら、リーフォに任せよう。
 この子もそろそろ友達との付き合い方を学ぶべきだし）",1,"(I'll leave this to Leafo.
@@ -92498,7 +92498,7 @@ At least we've uncovered part of the truth."
 The great Lumi-sama and her companions have uncovered the secret of the village's shells!"
 ああ、あの貝殻ですね。そのことは私も気になっていましたが、なにがわかったんです？,1,"Ah, those seashells. I've been curious about that myself. What did you find out?"
 それが実は……,1,"Well, the truth is..."
-え、ええ！？ぷーちゃんがなぜかフィンヴォルフに追われてます！,1,W-what?! A Finwolf's chasing Pu-chan!
+え、ええ！？ぷーちゃんがなぜかフィンヴォルフに追われてます！,1,W-what?! A Luporime's chasing Pu-chan!
 ぷーちゃーん！！,1,Poo-chaaan!!
 "……ってそうそう、貝殻の話でしたよね。危うく忘れるところでした。
 それで星臨者さま、貝殻の真相というのはいったい……",1,"...Oh, yes, the shells! I almost forgot.
@@ -94754,7 +94754,7 @@ I help them get back in shape after injuries, too."
 アビィ。ラル隊長にご挨拶しようか。,1,"Abby, want to say hello to Captain Ral?"
 ラルたいちょう、モフモフたいちょう。こんにちは。,1,"Captain Ral, Captain Fluffy. Hello."
 "ははっ、こいつは私の相棒のフィンヴォルフだ。
-隊長見習いみたいなものだな。",1,"Ha ha! This is my partner, a Finwolf.
+隊長見習いみたいなものだな。",1,"Ha ha! This is my partner, a Luporime.
 You could call this one a captain in training."
 モフモフ、遊ぼ！,1,"Fluffy, let's play!"
 "ふむ、そいつと遊びたいのか？
@@ -94774,13 +94774,13 @@ But today... Can the presence of a Dragonkin really be that daunting?"
 アビィ、もっと遊びたい。,1,Abby wants to play more.
 うう、逃げた。,1,Aw. Fluffy ran away.
 "アビィはフィンヴォルフを追いかけ、難なく追いつめた。
-怯えたフィンヴォルフはその場でうずくまった。",1,"I watched Abby chase the Finwolf down without breaking a sweat.
-The frightened Finwolf crouched right where Abby had caught up."
+怯えたフィンヴォルフはその場でうずくまった。",1,"I watched Abby chase the Luporime down without breaking a sweat.
+The frightened Luporime crouched right where Abby had caught up."
 モフモフ、行かないで、いっしょに遊ぼ。,1,"Don't go, Fluffy. Play with Abby."
 こわがらないで。もふもふ……なでなで。,1,"Don't be scared. So fluffy... Pat, pat."
 あ、ちょうちょ……あむ――,1,"Oh, a butterfly... Nom—"
 ウォン……（ウォーン！ウォン！ウォン！）,1,Woof... (Awooo! Woof! Woof!)
-（もしフィンヴォルフに言葉が話せたら、いまごろ助けを呼んでいたかもしれないな）|（もしフィンヴォルフに言葉が話せたら、いまごろ助けを呼んでいたかも……）,1,"(If that Finwolf could talk, it'd be calling for help by now.)|(If that Finwolf could talk, it'd be calling for help by now...)"
+（もしフィンヴォルフに言葉が話せたら、いまごろ助けを呼んでいたかもしれないな）|（もしフィンヴォルフに言葉が話せたら、いまごろ助けを呼んでいたかも……）,1,"(If that Luporime could talk, it'd be calling for help by now.)|(If that Luporime could talk, it'd be calling for help by now...)"
 ……あ、食べもの、逃げちゃった。,1,...Oh. Abby's snack flew away.
 やっぱりおまえのほうが、いい子。モフモフ、ふさふさで、ふわふわ。,1,"You're a better friend anyway, Fluffy. All soft and fuzzy."
 固まっちゃった……,1,It froze up...
@@ -97951,7 +97951,7 @@ I hope the Mandragon has not escaped..."
 made me so happy that I forgot to watch my step..."
 あら、それは、カゴからこぼれたエイプル？ツリィフ、ありがとう……,1,"Oh my, are those Aples that spilled from the basket? Thank you, Tsulief..."
 それはあなたにあげます。たくさん採れましたから。,1,You can have it. I gathered plenty.
-あ、フィンヴォルフ！くしゃみは駄目ですよ！,1,"Ah, Finwolf! No sneezing!"
+あ、フィンヴォルフ！くしゃみは駄目ですよ！,1,"Ah, Luporime! No sneezing!"
 いいですか？わたしたちがマンドラゴンを捕まえるまでは、我慢してくださいね……,1,Please hold it in until we have caught the Mandragon...
 {playerName}さま、そちらの逃げ道を塞いでいただけますか？,1,"{playerName}-sama, could you block its escape route over there?"
 "わわっ……と……ちょっと欲ばりでしょうか……
@@ -100368,8 +100368,8 @@ Ground meat and wheat flour are the main ingredients, but it seems to contain a 
 "採れたてのムーンベリーの果実。
 三日月形の種子は芳醇な香りを放ち、翼人の伝統医学では特別な薬効があるといわれている。",1,"A freshly picked Moonberry.
 Its crescent-shaped seeds have a rich aroma. Wingfolk traditional medicine ascribes special healing properties to them."
-ハルシヨンの鱗粉,1,Halcyon Scale Dust
-ハルシヨンが落とした鱗粉。,1,Scale dust shed by Halcyon.
+ハルシヨンの鱗粉,1,Lepidelic Scale Dust
+ハルシヨンが落とした鱗粉。,1,Scale dust shed by Lepidelic.
 シャルル村の文化では、祈りや製薬など、さまざまな用途に用いられる。,1,Used in Charlulu Village for everything from prayers to making medicine.
 蛻形族のキボがドロップする軟殻。さまざまな用途がある。,1,A soft shell dropped by Molt Family Kibo. It has many uses.
 透明で弾力があり、地域によっては料理に使われることさえある。,1,Clear and springy. In some regions it's even used in cooking.
@@ -100593,9 +100593,9 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 数輪のウィンベル,1,A Few Windbells
 美しい調べを奏でるウィンベル。,1,Windbells that play a beautiful melody.
 風が草の『弦』を爪弾き、花びらと葉を揺らして、生命のなかに生まれた調和の調べを奏でる。,1,"The wind plucks the grass's ""strings,"" shaking petals and leaves into a melody woven from the harmony of living things."
-ハルシヨンの粉,1,Halcyon Powder
-ハルシヨンが撒き散らした幻想的な粉塵。,1,An otherworldly powder scattered by a Halcyon.
-舞い上がるハルシヨンが華麗な鱗翅を羽ばたかせ、星屑のような粉塵で、植物さえも柔らかな眠りへと誘う夢を織りなす。,1,"Halcyon rises on radiant wings and scatters a dust like stardust, weaving a dream that lulls even plants into a gentle sleep."
+ハルシヨンの粉,1,Lepidelic Powder
+ハルシヨンが撒き散らした幻想的な粉塵。,1,An otherworldly powder scattered by a Lepidelic.
+舞い上がるハルシヨンが華麗な鱗翅を羽ばたかせ、星屑のような粉塵で、植物さえも柔らかな眠りへと誘う夢を織りなす。,1,"Lepidelic rises on radiant wings and scatters a dust like stardust, weaving a dream that lulls even plants into a gentle sleep."
 紅熱の土,1,Red-Hot Soil
 灼熱の赤き土壌。,1,Scorching red soil.
 その温度は樹根を焼き払うほどではないが、脆い普通の植物が耐えられるようなものでも決してない。,1,"It isn't hot enough to burn away tree roots, but it's far too hot for ordinary, fragile plants."
@@ -101206,7 +101206,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 リーフォはエイプルが好きではないと言った。自分の疑いを晴らすため、一緒にこの件を調査する気だ！,1,"Leafo said he doesn't even like Aples. To clear his name, he's going to help investigate!"
 足跡を調べて、何が起こったのか突き止める。,1,Check the tracks and find out what happened.
 巣のなかを調べて、奇妙な毛を発見した……,1,A search of the nest turned up some strange fur...
-フィンヴォルフに頼んで、いったいだれの毛なのか調べてもらおう。,1,Ask Finwolf to find out whose fur it is.
+フィンヴォルフに頼んで、いったいだれの毛なのか調べてもらおう。,1,Ask Luporime to find out whose fur it is.
 リーフォは危険な気配を敏感に察知した……,1,Leafo sensed danger...
 こうなった以上、まずはミステルフを撃退してからだ！,1,First things first. Drive off the Mistelf!
 それなら、この場はリーフォに任せよう！,1,"In that case, leave this to Leafo!"
@@ -101308,7 +101308,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 ルルカによると、夢遊病の現象は例外的な事例ではないらしい。それに強い興味を示したテララは、みずから調査に加わった。,1,Luruka said Sarula wasn't the only one sleepwalking. Terara was intrigued and joined the investigation.
 子どもが行方不明になったと、村民がラルに助けを求めている。この件は夢遊病と関係があるようだ……,1,A villager is asking Ral to help find a missing child. It seems connected to the sleepwalking...
 痕跡をたどって進むと、なんと霧隠れの森の近くにたどり着いた。,1,The trail unexpectedly led to the edge of the Mist-Veiled Forest.
-ハルシヨンがペニーの周りを舞い踊り、彼女をもっと遠い場所へ連れて行こうとしているようだ……,1,"Halcyon fluttered around Penny, as if trying to lead her farther away..."
+ハルシヨンがペニーの周りを舞い踊り、彼女をもっと遠い場所へ連れて行こうとしているようだ……,1,"Lepidelic fluttered around Penny, as if trying to lead her farther away..."
 シャルル村になんとか無事到着した。調査でわかったことを、ラルに報告しよう。,1,The group made it back to Charlulu Village safely. Report the findings to Ral.
 村民たちへの薬を調合するルルカを手伝い、ついでに手がかりについて聞いてみよう。,1,Help Luruka prepare medicine for the villagers and ask about any clues.
 足りなかったユースベリーが集まった。ルルカに届けよう。,1,The remaining Youth Berries have been gathered. Bring them to Luruka.
@@ -101316,9 +101316,9 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 『謎の声』の真相を突き止めるため、夜になったら村の入り口へ向かおう。,1,"Go to the village entrance after dark to learn the truth behind the ""mysterious voice."""
 村の門のまえで夜番をしているテララと合流する。,1,"Meet Terara, who's keeping watch at the village gate."
 ハルシィが、まるで方向を指し示すかのようにひらひらと舞っていた。,1,A Halcy fluttered about as if pointing the way.
-ハルシィを追って、以前ペニーを見つけた場所までやって来た。そこにはたくさんのハルシヨンが集まっており、なにかを伝えようとしているようだ……,1,"The party followed Halcy to the spot where Penny had been found. Many Halcyon had gathered there, as if trying to tell them something..."
-森の奥深く、ハルシヨンたちがかつて生息していた場所で、穢れた気配を感じる！,1,"An unclean presence lingers deep in the forest, where the Halcyon used to live!"
-穢れた気配の源は凶獣であり、村民たちを惑わしていたのもハルシヨンではなかった。,1,Fiendbeasts were the source of the corruption. The Halcyon weren't the ones misleading the villagers.
+ハルシィを追って、以前ペニーを見つけた場所までやって来た。そこにはたくさんのハルシヨンが集まっており、なにかを伝えようとしているようだ……,1,"The party followed Lepidelic to the spot where Penny had been found. Many Lepidelic had gathered there, as if trying to tell them something..."
+森の奥深く、ハルシヨンたちがかつて生息していた場所で、穢れた気配を感じる！,1,"An unclean presence lingers deep in the forest, where the Lepidelic used to live!"
+穢れた気配の源は凶獣であり、村民たちを惑わしていたのもハルシヨンではなかった。,1,Fiendbeasts were the source of the corruption. The Lepidelic weren't the ones misleading the villagers.
 森の奥深くに巣食う凶獣、それこそがすべての元凶だ――凶獣を打ち倒そう！,1,The fiendbeasts lurking deep in the forest are behind it all. Defeat them!
 危機は去り、眠りを覆っていた闇はついに晴れた。,1,"The danger passed, and the darkness hanging over everyone's sleep finally lifted."
 安神の煎じ薬を作るためのユースベリーが足りなくなった。ルルカのためにあといくつか探してこよう。,1,Luruka is short on Youth Berries for the Calming Decoction. Find a few more for her.
@@ -101730,7 +101730,7 @@ The soul crystals link the beloved past, the present worth protecting, and the f
 ルルカのもとへ向かう,1,Go to Luruka
 テララについていく,1,Follow Terara
 ラルから情報を聞き出す,1,Ask Ral for information
-ハルシヨンを倒す,1,Defeat Halcyon
+ハルシヨンを倒す,1,Defeat Lepidelic
 ラルに状況を報告する,1,Report to Ral
 ラルに報告する,1,Report to Ral
 ルルカに手掛かりを尋ねる,1,Ask Luruka for clues
@@ -102034,7 +102034,7 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 ルビッツの悩みを解決する,1,Help Rubitz with the problem
 真相を尋ねる,1,Ask what really happened
 キャベッコの悩みを解決する,1,Help Birdling with the problem
-フィンヴォルフを見つける,1,Find the Finwolf
+フィンヴォルフを見つける,1,Find the Luporime
 キャバードを救出する,1,Rescue the Cabbird
 ミステルフを撃退する,1,Repel Mistelf
 キボたちが何を話しているのか確認する,1,Find out what the Kibo are saying
@@ -102111,12 +102111,12 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 ニャアホの羽根を投入する。,1,Add Nyahoo's feather.
 実験結果,1,Experiment results
 ウィンベルを入手する,1,Obtain Windbell
-ハルシヨンの粉塵を集める村民たち,1,Find the villagers gathering Halcyon Dust
+ハルシヨンの粉塵を集める村民たち,1,Find the villagers gathering Lepidelic Dust
 清らかな水を集める村民たち,1,Find the villagers collecting pure water
 土を集めている村民を調べる,1,Check on the villagers gathering soil
 ファウンディについていく,1,Follow Foundy
 素材を注ぐ,1,Add the materials
-ウィンベル1個、ハルシヨンの粉塵1個、純粋な水晶1個、清らかな水1個、紅熱の土1個をイグドラシルの苗に注ぐ,1,"Add 1 Windbell, 1 Halcyon Dust, 1 Pure Crystal, 1 Pure Water, and 1 Scorching Red Soil to the Yggdrasil seedling"
+ウィンベル1個、ハルシヨンの粉塵1個、純粋な水晶1個、清らかな水1個、紅熱の土1個をイグドラシルの苗に注ぐ,1,"Add 1 Windbell, 1 Lepidelic Dust, 1 Pure Crystal, 1 Pure Water, and 1 Scorching Red Soil to the Yggdrasil seedling"
 ユースベリーを3個採集する,1,Gather 3 Youth Berries
 村長はあなたとテララに何か頼みたいことがあるようだ,1,See what the Village Chief wants to ask you and Terara
 村長の依頼,1,Village Chief's Request
@@ -103537,7 +103537,7 @@ LINKSKILL,1,LINKSKILL
 現在の状態では撮影できません。,1,You can't take photos right now.
 大風車の内部に入る,1,Enter the Windmill
 報酬受取,1,Claim Rewards
-猪の牙をヴォルフ（フィンヴォルフ）に渡す,1,Give the Boar Tusk to Wolf (Finwolf)
+猪の牙をヴォルフ（フィンヴォルフ）に渡す,1,Give the Boar Tusk to Wolf (Luporime)
 機構の台座を回す,1,Rotate the Mechanism's Base
 探索度上昇報酬,1,Exploration Progress Rewards
 レベルアップ中のため、設置できません,1,You can't place this while it's leveling up.
@@ -105270,7 +105270,7 @@ Backend:"
 インタラクト|協力攻撃,1,Interact|Co-op Attack
 <color=#4F525D>{0}</color>,1,<color=#4F525D>{0}</color>
 挑戦一時停止中,1,Challenge Paused
-試しに火属性のテララで氷属性のフィンヴォルフを攻撃する {0}/{1},1,Try attacking the Ice Finwolf with Fire-element Terara. {0}/{1}
+試しに火属性のテララで氷属性のフィンヴォルフを攻撃する {0}/{1},1,Try attacking the Ice Luporime with Fire-element Terara. {0}/{1}
 {0}の{1},1,{0}: {1}
 低HPボーナス,1,Low HP Bonus
 現在の経験値上限に達しているため、追加できません。,1,You've reached the current EXP cap. You can't add any more.
@@ -106056,7 +106056,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 エネミーを攻撃し続け、{3}を{1}/{2}スタックまで重ねる,1,Keep attacking the enemy to build {3} to {1}/{2} stacks.
 設置エリアを超えています,1,Outside Placement Area
 所要時間：%s,1,Time taken: %s
-試しに雷属性のミィティで氷属性のフィンヴォルフを攻撃する {0}/{1},1,Try attacking the Ice-attribute Finwolf with Lightning-attribute Mitty {0}/{1}
+試しに雷属性のミィティで氷属性のフィンヴォルフを攻撃する {0}/{1},1,Try attacking the Ice-attribute Luporime with Lightning-attribute Mitty {0}/{1}
 現在戦闘中のため、この操作は実行できません。,1,You can't do this during combat.
 制限時間を超えたため、戦闘に敗北しました。,1,Time ran out. You lost the battle.
 ★を{0}個獲得,1,Earn {0} ★
@@ -113864,7 +113864,7 @@ If you have time in the future, I would be glad to continue receiving your guida
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖の遺跡付近で探せます。,1,This Kibo has not been discovered yet. You can find it near the ruins at Shadow Cliff in Sprout Valley.
 "タナはルルカの一番のパートナーだ。とても賢く、少し気性が荒いところはあるが、パートナーには誰よりも忠実である。
 100朔前、タナは北の寒冷地から芽吹の谷へとやってきた。それ以来、フィンヴォルフはこの地に根を下ろすようになる。タナもまた、ここでルルカと出会い、互いに親密なパートナーとなった。",1,"Tana is Luruka's closest Partner. She is very clever and a little fierce-tempered, but more loyal to her Partner than anyone.
-100 Shuo ago, Tana came to Sprout Valley from the cold northern lands. Since then, Finwolf has taken root in this land. Tana also met Luruka here, and the two became close Partners."
+100 Shuo ago, Tana came to Sprout Valley from the cold northern lands. Since then, Luporime has taken root in this land. Tana also met Luruka here, and the two became close Partners."
 ウィンデルは風を操るのが得意で、性格も風のように軽やかだ。しぐさの一つひとつが優雅で、その軽やかな姿を見た者はだれもが息を呑む。,1,"Windel is skilled at manipulating the wind, and its personality is as light as the breeze. Every gesture is elegant, and all who see its graceful form are left breathless."
 "ブロンの茶色い体毛は、大きな硬い甲羅に覆われている。流線型の背中を包み込むこの甲殻は高い防御力を発揮し、幼い頃のまだ柔らかい骨格がダメージを受けにくくしている。
 ブロンは穏やかな性格で、時おり「ブロンブロン」と落石のような音を発する。実は胸腔の共鳴によるもので、その名の由来にもなっている。",1,"Bron's brown fur is covered by a large, hard shell. This carapace wrapping its streamlined back provides high DEF, protecting its still-soft skeleton from damage in its youth.
@@ -115135,7 +115135,7 @@ The Starborn blocked Rex's path in Harvest Valley. Realizing his scheme had been
 赤蠍団を撃破すると、レックスは今度は手下ですら手に負えない大型キボを放った。シャルは危険を顧みず星臨者の前に立ちはだかり、最後には全員に伏せるよう一喝し、おとなしく捕まるよう命じたのだった。,1,"After defeating the Red Scorpion Gang, Rex this time unleashed a Large Kibo that even his henchmen couldn't handle. Shalle stood before the Starborn regardless of the danger, and in the end shouted for everyone to get down and ordered them to surrender quietly."
 夢の中の森で、イタズラなキボが星臨者を探すアビィの行く手を阻んだ。アビィはそれをかくれんぼの邪魔をする悪い子だと思い、打ち倒した。,1,"In the dream forest, a mischievous Kibo blocked the way of Abby, who was searching for the Starborn. Abby decided it was a bad kid ruining the game of hide-and-seek and knocked it down."
 アビィはルマとチルルに星臨者の行方を尋ねたが、ふたりは星臨者を見ていなかった。夢の中のルマとチルルが、アビィがみんなのご飯を食べてしまったことや、焼き魚の木彫りをひと口で飲み込んでしまったことを何気ない笑い話にすると、アビィは自責の念に駆られてしまった。その耳元には、彼女を悪い子だと責め立てる声がかすかに響いていた。,1,"Abby asked Luma and Chilul where the Starborn had gone, but the two had not seen the Starborn. When the Luma and Chilul in the dream casually laughed about how Abby had eaten everyone's meals and swallowed a wooden carving of grilled fish in a single bite, Abby was overcome with self-reproach. Faintly echoing at her ear was a voice accusing her of being a bad child."
-アビィはラルとフィンヴォルフに星臨者の行方を尋ねたが、フィンヴォルフは相変わらず彼女を怖がっていた。その声が囁いた。みんなアビィを怖がっているのだと。アビィは、自分は本当に悪い子なのではないかと疑い始めた。,1,"Abby asked Ral and the Finwolf where the Starborn was, but the Finwolf was as afraid of her as ever. The voice whispered that everyone was afraid of Abby. Abby began to suspect she really was a bad child."
+アビィはラルとフィンヴォルフに星臨者の行方を尋ねたが、フィンヴォルフは相変わらず彼女を怖がっていた。その声が囁いた。みんなアビィを怖がっているのだと。アビィは、自分は本当に悪い子なのではないかと疑い始めた。,1,"Abby asked Ral and the Luporime where the Starborn was, but the Luporime was as afraid of her as ever. The voice whispered that everyone was afraid of Abby. Abby began to suspect she really was a bad child."
 夢の中で、アビィはいくつもの過去を思い出していた。精霊やアズドラーンと一緒に凶獣を討伐したかったのに、これは子どもの遊びではないと諭されたこともあった。声はそこにつけ込み、アビィは役に立たない子どもだと非難するのだった。,1,"In the dream, Abby recalled many pasts. She had wanted to subjugate fiendbeasts together with the spirits and the Azudrans, but was told this was no child's play. The voice seized upon this, condemning Abby as a useless child."
 アビィはメーツァに恩返しをしたいと思ったが、メーツァは留守番をしてしっかり休むよう言い残した。アビィはますます自分のことを疑うようになり、自分は役に立たない嫌われ者だと思い込んでしまった。そんなアビィに、よく知るあの声が告げた――「わたしはあなた。」夢の中のアビィはその心の隙に付け入り、彼女を夢の森の奥深くへと導き、「いい子」になるよう誘うのだった。,1,"Abby wanted to repay Metsa for her kindness, but Metsa left word that she should stay behind and rest properly. Abby grew ever more doubtful of herself, convincing herself that she was a useless, disliked person. To such an Abby, that familiar voice spoke: ""I am you."" The Abby in the dream exploited the gap in her heart, guiding her deep into the dream forest and tempting her to become a ""good child."""
 アビィは夢の果てで『夢の中のアビィ』に出会った。アビィが惑わされ、意識が夢の奥深くへと沈みかけたそのとき、星臨者の呼びかけがまばゆい光となって夢を照らし、彼女を目覚めさせた。かくれんぼをしたときのことを思い出したアビィは、星臨者ならきっと自分を見つけてくれると信じていた。,1,"At the end of the dream, Abby met the ""Abby in the dream."" Just as Abby was being led astray and her consciousness began to sink deep into the dream, the Starborn's call shone as a dazzling light upon the dream and awakened her. Recalling their game of hide-and-seek, Abby believed that the Starborn would surely find her."
@@ -118448,7 +118448,7 @@ has gained one more tale to pass down."
 ……これまで、本当にお疲れ様……メーツァ。,1,...Thank you for everything up till now... Metsa.
 "はあ……いいか、キミたちが集めた粉塵は全部、無くなったのだ。
 ハルシヨンに夢にされて消えちゃったのだ。",1,"Sigh... Listen, all the dust you collected is gone.
-The Halcyon turned it into a dream and it vanished."
+The Lepidelic turned it into a dream and it vanished."
 "んー、これはこれは……すこし目を離した隙に、ここではずいぶん面白そ……
 いや、厄介なことが起きていたとは！",1,"Hmm, well well... In the brief moment I took my eyes off, quite an interesting...
 No, quite a troublesome thing has happened here!"
@@ -126097,10 +126097,10 @@ Complete 1 order on the Order Board."
 『夢遊病』のクワを探す,1,"Find the ""sleepwalking"" hoe"
 軟らかい木を渡す,1,Deliver Softwood
 繊維を渡す,1,Deliver Fiber
-ハルシヨンの粉を集める村民の様子を見に行く,1,Find the villagers gathering Halcyon Dust
+ハルシヨンの粉を集める村民の様子を見に行く,1,Find the villagers gathering Lepidelic Dust
 純粋な水晶を集める村民の様子を見に行く,1,Find the villagers collecting Pure Crystal
 清らかな水を集める村民の様子を見に行く,1,Find the villagers collecting pure water
-ウィンベル1個、ハルシヨンの粉1個、純粋な水晶1個、清らかな水1個、紅熱の土1個をイグドラシルの苗に注ぐ,1,"Add 1 Windbell, 1 Halcyon Dust, 1 Pure Crystal, 1 Pure Water, and 1 Red-Hot Soil to the Yggdrasil seedling"
+ウィンベル1個、ハルシヨンの粉1個、純粋な水晶1個、清らかな水1個、紅熱の土1個をイグドラシルの苗に注ぐ,1,"Add 1 Windbell, 1 Lepidelic Dust, 1 Pure Crystal, 1 Pure Water, and 1 Red-Hot Soil to the Yggdrasil seedling"
 ヤアルに煎じ薬を渡す。,1,Give the medicine to Yaal.
 ブセラに煎じ薬を渡す。,1,Give the medicine to Busera.
 ペニーに煎じ薬を渡す。,1,Give the medicine to Penny.
