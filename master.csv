@@ -15131,7 +15131,7 @@ It should also make it easier for the sheriffs to step in."
 Let's meet outside the lord's residence tomorrow morning!"
 これはなんじゃ？,2,What's this?
 （鎌はすっかり錆びついてるし、手入れが必要そうだね。錆び止め油が必要なのかも）,2,(The sickle is completely rusted and seems to need maintenance. Maybe it needs some anti-rust oil.)
-（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。もしかして、キボの友達が欲しいのかも）,2,"(Standing alone in the wheat field, his face looks dejected... Wait, that Autamit is watching the other Kibos playing. Maybe he wants Kibo's friends.)"
+（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。もしかして、キボの友達が欲しいのかも）,2,"(Standing alone in the wheat field, his face looks dejected... Wait, that Autamit is watching the other Kibo playing. Maybe he wants Kibo friends.)"
 ブルル～,2,Bunbun~
 『ダダ』！！,2,"""Dada""!!"
 ガッ！,2,Gah!
@@ -56539,8 +56539,8 @@ Depending on one's aptitude, the effects of the blessing differ."
 えへへっ、装備を強化したら話すね！,1,"Hehe, I'll tell you once you've upgraded your gear!"
 うん、じゃあ、この谷にいるすごいヤツらのことをお話しするね。,1,"Okay, then I'll tell you about the amazing guys in this valley."
 "それぞれの地方を支配する『完全体』のキボ――
-モルフォーレ、キングラーガ、スパイトホーン、ギガンシャウラのことなんだ。",1,"The key to 'completeness' that governs each region—
-It's about Phantomfly, King Raga, Spithorn, and Giganshaula."
+モルフォーレ、キングラーガ、スパイトホーン、ギガンシャウラのことなんだ。",1,"I mean the Kibo in their ""Mature Form"" that rule each region—
+Phantomfly, King Raga, Spithorn, and Giganshaula."
 『完全体』……,1,"""Perfect Form""..."
 "コロコロが言うには、
 『完全体』っていうのは、力が普通のキボの範疇を大きく逸脱した個体のことで、縄張りを持つ覇者なんだって。",1,"According to Korokoro,
@@ -56702,7 +56702,7 @@ The Village Chief too, even though they know what I can do."
 "
 "モーモ、きみの炎はまえよりも激しく燃えてるよね？
 力も強くなったみたいだし、毛並みもつやつやしてるし！",1,"Moomo, your flame is burning even harder than before, isn't it?
-She seems stronger, and her coat looks shiny!"
+You seem stronger, and your coat looks shiny!"
 もしかして、強くなる前兆なのかな？,1,Could this be a sign that you're about to grow stronger?
 "成体期までにもっと成長できれば、すごく頼もしいキボになれるよ。
 それに、きみの成体期の姿を見てみたいよ。",1,"If you can grow even more before your Mature Form, you'll be a really dependable Kibo.
@@ -57066,7 +57066,7 @@ Daphne... and En... rico?"
 Enrico... I feel like I've heard that name in the guard corps."
 "ダフネお姉さんは探しに行けるけど
 この時間だと、警備隊は街の外を巡回していますね……",1,"I could go look for Daphne-nee, but
-At this hour, the guards are patrolling outside the city..."
+at this hour, the guards are patrolling outside the city..."
 "それじゃ、エンリコは僕が探してくるよ。
 街の外の危険なんて、なんてことないし。|それじゃ、エンリコは私が探してくるよ。
 街の外の危険なんて、なんてことないし。",1,"Then I'll go find Enrico.
@@ -57136,7 +57136,7 @@ and worrying."
 答えは明後日に持ち越すしかなさそうだね……,1,Looks like the answer will have to wait until the day after tomorrow...
 "そうだ、{playerName}さんも
 よければ誕生日会に来てくれませんか？",1,"Oh, {playerName}-san,
-would you like to come to my birthday party, too?"
+would you like to come to the birthday party, too?"
 "よかった！こんなにたくさん手伝ってくれて、
 ローザおばあさんのことも助けてくれましたし。
 きっとおばあさんも、あなたに会えたら喜びます！",1,"I'm so glad! You've helped with so much,
@@ -57346,7 +57346,7 @@ I went home earlier than Rosk and the others closed up, to prepare the bouquets 
 He's been busy sorting the blanket inventory lately, so he stays until quite late."
 "ハ――ハ――ハクション！
 すみません、最近店の毛布がちょっと毛落ちしていて……",1,"Ha—ha—achoo!
-Sorry, the store's blanket has been a bit thin lately..."
+Sorry, the shop's blankets have been shedding a bit lately..."
 ……夜、あそこの書店がどうだったか、ですか？,1,"...What was the bookshop like at night, you ask?"
 "そうですね……昨日の夜、書店のほうから普通ではない音が聞こえたと思います……
 そう、あの美しい手織りの絨毯を巻いていたときのことです。",1,"Let me think... I believe I heard an unusual sound from the bookstore last night...
@@ -57503,7 +57503,7 @@ All right, let's go a little farther in.)"
 Looks like I came the right way.)|(These footprints... They're a child's.
 Looks like I came the right way.)"
 （あ！人影が見えた！）,1,(Ah! I see someone!)
-バレット、ブラウディはどうだったの？,1,How was Barrett and Browdy?
+バレット、ブラウディはどうだったの？,1,"Barrett, how's Browdy doing?"
 "ちょっとまずい……ブラウディが撃たれちゃった……
 いま、傷口を処置して止血をしてるんだけど……",1,"It's a bit bad...Browdy got shot...
 I'm treating the wound and stopping the bleeding now, but..."
@@ -58059,8 +58059,8 @@ Nothing sharp is lying around, so Bluda should be safe even if it jumps around."
 If I recall, it loves Popo Cookies, but the inn's Popo Cookies are nearly gone, popo!"
 ポポクッキーなら僕が作ろうか？|ポポクッキーなら私が作ろうか？,1,Shall I make some Popo Cookies?|Shall I make some Popo Cookies?
 "ポポッ！？そ、そんなことまでできちゃいますポ……！？
-それじゃ、お言葉に甘えてお願いしますポ！",1,"Pop! Y-you can make those, too?!
-Then I'll take you up on that! Pop!"
+それじゃ、お言葉に甘えてお願いしますポ！",1,"Po-po!? Y-you can even make those, po...!?
+Then I'll take you up on that, po!"
 これで足りるかな？,1,Will this be enough?
 ひぃ、ふぅ、みぃ……ポッ！これだけあれば、十分ですポ！,1,"One, two, three... Popo! This is plenty, popo!"
 "星臨者さま、ありがとうございますポ！
@@ -58713,8 +58713,8 @@ I'll acknowledge your skill as a hunter."
 それなら公平だし、文句ないでしょ？",1,"But I found it first, so we split the spoils!
 That's fair, so you can't complain, right?"
 "獲物にも戦果にも興味ないから
-ミィティがぜんぶ持っていっていいよ。",1,"I'm not interested in prey or achievements, so
-Mitty can take all of them."
+ミィティがぜんぶ持っていっていいよ。",1,"I'm not interested in prey or glory, so
+you can take all of it, Mitty."
 ほ、本気で言ってるの？,1,A-are you serious?
 うん、別になにもいらない。通りかかっただけだし。,1,"Yeah, I don't really need anything. I was just passing by."
 "それに、僕がいなくてもひとりで勝てただろうし、
@@ -59342,8 +59342,8 @@ She's very professional, po!"
 この交易路は現在、主に我が商会が担当しています。",1,"That's right.
 This trade route is currently mainly handled by our company."
 "壬陽関は目と鼻の先に見えますが、
-貿易を維持するのは容易なことではありません。",1,"The Renyang Pass is visible just between the eyes and noses,
-Maintaining trade is not easy."
+貿易を維持するのは容易なことではありません。",1,"Renyang Pass may look close enough to touch, but
+maintaining trade there is no easy matter."
 "ですから、九洛の地の物産が必要なら、
 我々以外に選択肢はありません。",1,"So if you need goods from the land of Jiuluo,
 you have no choice but us."
@@ -59805,7 +59805,7 @@ Routes that once led everywhere have, for some reason, shrunk to a single round-
 聞こえたよ！町のすぐ外だったろ。怖くて一晩中ろくに眠れなかった！,1,I heard it! It was right outside town. I was so scared I barely slept all night!
 まさか、魔女の噂は本当なのか？,1,Could the rumor about the witch be true?
 わあ！キボがいっぱいいるぞ！すっごく楽しそうなのだ！,1,Wow! There are so many Kibo! They look like they're having so much fun!
-『カラフルパレード団』……パミーたちが開いた、キボと一緒に遊べる遊園地なんだって。,1,"""Colorful Parade Troupe""... It's an amusement park where you can play with Kibo, opened by Pammy and the others."
+『カラフルパレード団』……パミーたちが開いた、キボと一緒に遊べる遊園地なんだって。,1,"""Colorful Parade Troupe""... It's an amusement park run by some Pammies, where you can play with Kibo."
 そんなの楽しいに決まってるのだ！はやく見に行こう！,1,That's bound to be fun! Let's hurry and go see it!
 竜王時代に造られた祭壇のようだ。,1,It looks like an altar built during the Dragon King era.
 ここは執言者の祭壇。かつて征服王と辰王が、ここで和平条約を結んだのだ。,1,"This is the Altar of the Covenant. Long ago, the Conqueror King and the Chen King signed a peace treaty here."
@@ -60185,7 +60185,7 @@ Everyone in Sprout Valley has entrusted many wishes to this tree, haven't they?"
 "星臨者さま、こちらのキャバードは、キャバードの王からの紹介でやって来ました。
 どうやら、星臨者さまにお願いしたいことがあるようで……",1,"Starborn, this Cabbird came on the recommendation of the Cabbird King.
 It seems there is something they wish to ask of you..."
-えっ、キャバードの王ってまだいたの？,1,Huh? Was there still the King of Cabbird?
+えっ、キャバードの王ってまだいたの？,1,Huh? There's still another Cabbird King?
 "ええ……どうやらキャバードの王はあなたの活躍を見て、
 またキャバードを助けてほしいと思っているようなのです。",1,"Yes... It seems the King of Cabbird saw your success,
 It seems he wants to help Cabbird again."
@@ -60226,8 +60226,8 @@ back into their pen?"
 こんなにはやくドゥルたちを連れ戻してくださるなんて。",1,"As expected of you, Starborn.
 To think you'd bring the Dur back so quickly."
 "これはキャバードの王に助けを求めたキボたちからの感謝の印です。
-どうぞお受け取りください。",1,"This is a token of gratitude from the Kibos who sought help from the Cabbird King.
-Please receive it."
+どうぞお受け取りください。",1,"This is a token of gratitude from the Kibo who sought help from the Cabbird King.
+Please accept it."
 "ボス、いらっしゃい！ちょうどよかった。
 オイラ、すこし手伝ってほしいことがあって。",1,"Boss, welcome! Perfect timing.
 There's something I could use a little help with."
@@ -60688,8 +60688,8 @@ Got any recommendations?"
 ずっと目を付けてたんだ！",1,"Hmm, Huixian Pavilion! I've had my eye on their signature dishes
 for a long time!"
 "コホン……これは吉逸楼への裏切りじゃないぞ。
-ただ『てきじょうしさつ』に行くだけだからなっ！",1,"Kohon... This isn't a betrayal of Jiyi Pavilion.
-It's just going to 'Tekijōsetsu'!"
+ただ『てきじょうしさつ』に行くだけだからなっ！",1,"Ahem... This isn't a betrayal of Jiyi Pavilion.
+I'm just going on an ""enemy reconnaissance"" trip!"
 糖啾を見なかったか？あの子、どこに行っちゃったんだろ。,1,Have you seen Sugarcheep? Where did that little one run off to?
 ポンポンのキボのこと……？,1,Are you talking about Pengpeng's Kibo?
 もしかして、迷子になった？,1,Did it get lost?
@@ -60699,7 +60699,7 @@ It's just going to 'Tekijōsetsu'!"
 If you see it, please bring it back."
 迷子か……たしかにあの子ならありえそうだ。,1,"Lost, huh... yeah, that does sound like it."
 "はあ、こうなるとわかっていたら、あの子にエイプルを探しに行かせたりしなかったのに……って。
-しーっ！いいか、おまえはなにも聞いてないんだからな！",1,"Sigh, if I'd known this would happen, I'd never have sent that kid out looking for Aples... is what she said.
+しーっ！いいか、おまえはなにも聞いてないんだからな！",1,"Sigh, if I'd known this would happen, I'd never have sent that kid out looking for Aples... Oops.
 Shh! Listen, you didn't hear any of this!"
 しーっ――マスターはいま『潜行』と『奇襲』の修行中なんだ！,1,"Shh—the Master is in the middle of ""stealth"" and ""ambush"" training!"
 だれかが来たら、「わっ！」と飛び出して、不意打ちしてやる！,1,"When someone comes by, I'll jump out with a ""Boo!"" and catch them off guard!"
@@ -63475,7 +63475,7 @@ With this, we can open the gate."
 よーし！行くぞ！,1,All right! Let's go!
 みんな、気をつけて。まえになにかいる。,1,"Everyone, be careful. There's something up ahead."
 ううっ……こ、こっちに来ないで！,1,Uuh... S-Stay away from me!
-悠悠、よく見て。ただのキボだよ。,1,"Yuyu, look closely. It's just a Kibo."
+悠悠、よく見て。ただのキボだよ。,1,"Youyou, look closely. It's just a Kibo."
 キャー！！！,1,Kyaaa!!!
 いやぁー！！！,1,Nooo!!!
 わぁー！！！,1,Waaah!!!
@@ -65014,8 +65014,8 @@ I'll draw ""Oborokage"" and end this in one stroke!"
 フレイムラーガのことだったのですね……",1,"'The Devil Who Destroys the World' is...
 So it was about Flame Raga..."
 "だけど、フレイムラーガは迷跡の森の外には出てこないはずだよ。
-どうしてこんなところに？",1,"But Flame Raga shouldn't come outside the Maze Forest.
-Why is it here? [╯╯]"
+どうしてこんなところに？",1,"But Flame Raga shouldn't come outside the Forest of Lost Trails.
+Why is it here?"
 様子がおかしい……怒りに呑まれているようです！,1,Something's not right... It seems to be consumed by rage!
 気を付けて、千代！,1,"Be careful, Chiyo!"
 これ以上、好きにはさせません！,1,I won't let you do as you please any longer!
