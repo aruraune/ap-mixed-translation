@@ -65085,7 +65085,7 @@ but also well-coordinated teamwork with your Kibo!"
 かしこまりました。またのお越しをお待ちしております。,1,Certainly. We look forward to your next visit.
 おめでとうございます、ファイターさん。,1,"Congratulations, fighter."
 "あなたはもうフリスのグランドマスターです。
-これからも腕を磨き、新たな限界に挑み続けてください。",1,"You are now the Grand Master of Fleece.
+これからも腕を磨き、新たな限界に挑み続けてください。",1,"You are now a Grandmaster of Fleece.
 Keep honing your skills and continue to challenge new limits."
 ようやく来たね、挑戦者。ずっと待っていたよ。,1,"You've finally arrived, challenger. I've been waiting for you."
 "フリスのファイターに必要なのは、優れた技術だけじゃない。
@@ -65185,10 +65185,10 @@ they really did have foresight."
 "キボファイトに挑戦しに来たんだけど、
 挑戦レベルが足りなくて、ずっとここで足止めなんだ……",1,"I came to take on the Kibo Duel challenge,
 but my challenge level's too low, so I've been stuck here the whole time..."
-そういえば、フリスのグランドマスターの噂を聞いたことある？,1,"By the way, have you heard the rumors about Fleece's Grand Master?"
+そういえば、フリスのグランドマスターの噂を聞いたことある？,1,"By the way, have you heard the rumors about Fleece's Grandmaster?"
 "マスターも昔は、フリスの農家に生まれた普通の子どもだったんだ。
 だけど、あるとき、フリスが百朔に一度の大干ばつに襲われて……",1,"The Master was once just an ordinary child born to a Fleece farming family.
-But then one day, Fleece was struck by a once-in-a-century drought..."
+But then one day, Fleece was struck by a once-in-a-hundred-cycles drought..."
 "まだ幼かったマスターは、干ばつに立ち向かう中でキボたちに助けられた。
 それから深い友情を育んで、ついにはグランドマスターの称号を手にしたらしいよ。",1,"The Master, still a child, was helped by the Kibo while fighting the drought.
 They forged a deep friendship after that, and eventually the Master earned the title of Grandmaster."
@@ -65230,7 +65230,7 @@ He's reporting to the village chief right now."
 なにか手伝えるかな？,1,Is there anything I can help with?
 "実はさっき、レニーとラニーから依頼を受けたんだにゃ。
 昨晩の妙な出来事について、調べてくれる人を探してるみたい。
-{playerName}さん、お願いできるかにゃ？",1,"Actually, I just got a Request from Lenny and Lanny, meow.
+{playerName}さん、お願いできるかにゃ？",1,"Actually, I just got a request from Lenny and Lanny, meow.
 They seem to be looking for someone to investigate last night's strange incident.
 {playerName}, could you take it on, meow?"
 小玉は街の東のほうに向かったみたいだ。|小玉は街の東のほうに向かったみたい。,1,It seems Xiaoyu headed toward the east side of town.|It seems Xiaoyu headed toward the east side of town.
@@ -65294,7 +65294,7 @@ I'll make you into a brave, fearless warrior who excels in battle!"
 Go on! With you in it, the numbers will be just right!"
 さあ、新人の実力を見てやろう！,1,"All right, rookie, let's see what you've got!"
 やっと切り抜けた……小玉を探さないと……,1,Finally made it through... I need to find Xiaoyu...
-侠客さん、こっちこっち～,1,"Hey, hero, over here, over here~"
+侠客さん、こっちこっち～,1,"Hey, Wanderer, over here, over here~"
 こっちだってば！侠客さん、はやく～,1,"I said over here! Wanderer, hurry~"
 "灶娘のほうは小玉に任せるね。
 僕は軍営に戻るよ。|灶娘のほうは小玉に任せるね。
@@ -65321,7 +65321,7 @@ It takes dozens of mechanical artisans to do it."
 鍛錬？まだ鍛錬し足りないのか？,1,Training? Hasn't he trained enough already?
 "なんでも、新兵がさ、
 大教官でも昔、合格できなかった訓練を
-楽々と合格したらしくて……",1,"Apparently, the New Recruit
+楽々と合格したらしくて……",1,"Apparently, the new recruit
 casually passed a training course
 that even the Grand Instructor failed back in the day..."
 "まじか？それじゃ僕たちが犠牲になるじゃないか！
@@ -65397,7 +65397,7 @@ Let's go take a look."
 かまどの上に小さなメモが挟まっていた。,1,A small note is tucked on top of the stove.
 「チビと食糧の配給に行ってくる。すぐに戻るよ」,1,"""I'm off with the kid to distribute rations. I'll be back soon."""
 よろしくお願いします！,1,Please watch over us!
-この半朔の訓練の成果を見せてやる！,1,I'll show you the results of this half-month's training!
+この半朔の訓練の成果を見せてやる！,1,I'll show you the results of this half cycle's training!
 つぎの組！もたもたするな！,1,Next group! Don't dawdle!
 "今回の凶潮は異常な勢いで、
 前線の要塞もいくつか陥落したらしいんだ！",1,"This Fiend Tide is unusually fierce.
@@ -65422,7 +65422,7 @@ The scenery there is incredibly beautiful!"
 "大丈夫だ。こんなことは、もうすぐ終わるから。
 もうすぐ……",1,"It's all right. This will be over soon.
 Very soon..."
-ん？侠客さん、どうしたの？,1,"Hm? What's wrong, hero?"
+ん？侠客さん、どうしたの？,1,"Hm? What's wrong, Wanderer?"
 昨日はかなり落ち込んでたから……,1,You were pretty down yesterday...
 侠客さん……うちのことを心配してくれてるの？,1,Wanderer... are you worried about me?
 "ふふっ、安心して！
@@ -65447,7 +65447,7 @@ The wrinkled letter is full of heartfelt emotion."
 now bears the marks of wind and snow."
 それでも、丹念に手入れされているようだ。,1,"Even so, it seems to have been carefully maintained."
 焚き火が燃え盛り、薪がぱちぱちと音を立てている。,1,"The campfire blazes, and the firewood crackles."
-もう豊朔。兵士たちにとって、暖を取る手段は不可欠だ。,1,"It's already the Harvest Moon. For the soldiers, a way to keep warm is essential."
+もう豊朔。兵士たちにとって、暖を取る手段は不可欠だ。,1,"It's already the Harvest Cycle. For the soldiers, a way to keep warm is essential."
 外を見てみよう。,1,Let's look outside.
 これが最後の迷界だ……|これが最後の迷界だね……,1,"This is the last Lost Realm...|This is the last Lost Realm, huh..."
 侠客さん、はやく小宝と灶娘を探しに行こう！,1,"Wanderer, let's hurry and find Xiaobao and Zaoniang!"
@@ -65464,7 +65464,7 @@ now bears the marks of wind and snow."
 And who is this girl?"
 うち……うちはこの要塞を守る仙狐だよ！,1,I... I am the Fairy Fox guarding this fortress!
 "せん……なんだって？ああ、いやいい！
-いまは余裕がないんだ！まずはこいつらを片付けよう！",1,"A celes... what? Ah, never mind!
+いまは余裕がないんだ！まずはこいつらを片付けよう！",1,"A fairy... what? Ah, never mind!
 I don't have time for this right now! Let's deal with these things first!"
 これは……地震？,1,This is...an earthquake?
 "どうしよう！凶獣に集中しちゃってて、
@@ -65478,7 +65478,7 @@ Leave this to us and go, quickly!"
 大英雄！オレも来たよ！,1,Great hero! I'm here too!
 みんな、どうして……,1,"Everyone, why..."
 "どうして、みんながこの悪縁の迷界のなかに……
-それに、この感覚……まるで現実みたい！",1,"Why is everyone inside this Maze of ill fates...?
+それに、この感覚……まるで現実みたい！",1,"Why is everyone inside this Lost Realm of ill fate...?
 And this feeling... It's like it's real!"
 "これはきっと、悪縁と迷界が重なりはじめた兆し！
 侠客さん、あとすこしだよ！",1,"This must be a sign that the ill fate and the Lost Realm have begun to overlap!
@@ -65597,7 +65597,7 @@ If you keep saying things like that... I won't talk to you anymore!"
 見てるだけで、おなかいっぱいになりそう……,1,Just watching them is enough to fill me up...
 なんておぞましい悪縁……,1,What dreadful ill fate...
 "助けてくれてありがとう……侠客さんがいなければ、
-この渦を巻く悪縁に飲み込まれるところだった……",1,"Thank you for saving me... If not for you, gallant one,
+この渦を巻く悪縁に飲み込まれるところだった……",1,"Thank you for saving me... If not for you, Wanderer,
 I would have been swallowed by this swirling ill fate..."
 小玉、これは？,1,"Xiaoyu, what's this?"
 "法術であの錦箱に絡まる悪縁を追い出そうとしたの……
@@ -65726,7 +65726,7 @@ I wonder what on earth is going on..."
 ふふん、実力をみせてもらおう。,1,"Heh, show me what you've got."
 わ、私……頑張って戦います！,1,I-I'll do my best to fight!
 やっほー！手加減はなしだからな！,1,Hey there! Don't hold back!
-タ、タナの火祭りより……キボファイト、しませんか？,1,W-Wouldn't you rather do a Kibo Duel than go to the Tana's Fire Festival?
+タ、タナの火祭りより……キボファイト、しませんか？,1,W-Wouldn't you rather do a Kibo Duel than go to Tana's Fire Festival?
 あなたの助けになるのなら、喜んでやるよ！,1,"If it helps you, I'd be glad to!"
 うっ……あなたってずいぶん強いのね。,1,"Ugh... you're quite strong, aren't you."
 対戦するたび勉強になるわね！,1,I learn something every time we battle!
