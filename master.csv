@@ -711,10 +711,10 @@ Switching the active character does not interrupt this skill.
 絆レベル6で解放,22,Unlocks at Bond Level 6
 絆レベル8で解放,22,Unlocks at Bond Level 8
 絆レベル10で解放,22,Unlocks at Bond Level 10
-自分について・1,22,About Me・1
-自分について・2,22,About Me・2
-星臨者について・1,22,About the Starborn・1
-星臨者について・2,22,About the Starborn・2
+自分について・1,22,About Me 1
+自分について・2,22,About Me 2
+星臨者について・1,22,About the Starborn 1
+星臨者について・2,22,About the Starborn 2
 モーキュン,22,Mokyun
 記念品,22,Memento
 手作りの工芸品。農園の<color=#D6854B>取引所</color>にて、高値で売却できる。,22,A handcrafted item that sells for a high price at the farm's <color=#D6854B>Exchange</color>.
@@ -10369,8 +10369,8 @@ This is merely my personal view, but I believe that not knowing one's past is no
 
 いいえ、やめておきましょう。このような泡沫のように儚く、夢のようにとりとめのない考えが私の頭に浮かぶなんて。 
 ……あの方と長く過ごしすぎたせいでしょうか。",2,"All people, of one heart.
-No persecution of other races, and the weak living with dignity...
-if such a world could truly be made—
+No persecution of other races, and the weak living with dignity... if such a world could truly be made—
+
 No, let us not go on. That such a fleeting, dreamlike, aimless thought should cross my mind...
 ...Perhaps I have spent too long in that person's company."
 "フリスは異種族に寛容な街だと、貴方さまもきっと思っておられるのでしょう。現実的な話を申し上げれば……現在の均衡はとても危ういもので、常に神経を張り、心血を注がなければ維持することは不可能です。
@@ -20270,7 +20270,7 @@ It will Cut,1,It will Cut
 読みものを50種類集める,1,Collect 50 kinds of readables.
 元素を操る者,1,Element Manipulator
 9種類の元素のキボの謎解きをそれぞれ1回クリアする,1,Clear a Kibo Puzzle of each of the 9 elements once.
-星辰の知恵・1,1,Wisdom of the Stars・1
+星辰の知恵・1,1,Wisdom of the Stars 1
 星辰の知恵・2,1,Stellar Wisdom · 2
 星辰の知恵・3,1,Stellar Wisdom · 3
 星辰の知恵・4,1,Stellar Wisdom · 4
@@ -20763,9 +20763,9 @@ next？,1,next?
 デイリー依頼-装備品の獲得を100回クリアする,1,"Clear the ""Obtain Gear"" Daily Request 100 times"
 蓄積が力となる,1,Accumulation Becomes Power
 デイリー依頼-装備品の獲得を500回クリアする,1,"Clear the ""Obtain Gear"" Daily Request 500 times"
-星降る軌跡・1,1,Trail of Falling Stars・1
+星降る軌跡・1,1,Trail of Falling Stars 1
 メインストーリー依頼の10ステージで★3を獲得する,1,Earn ★3 on 10 Main Story Commission stages
-星降る軌跡・2,1,Trail of Falling Stars・2
+星降る軌跡・2,1,Trail of Falling Stars 2
 メインストーリー依頼の30ステージで★3を獲得する,1,Earn ★3 on 30 Main Story Commission stages
 どこでも輝く,1,Shine Anywhere
 危機討伐のマルチモードで、MVPを10回獲得する,1,Earn MVP 10 times in Crisis Subjugation multiplayer mode
@@ -27352,9 +27352,9 @@ that face of yours, which plainly says you want to poach them, could you please 
 おや……適当に椅子に掛けられた衣服のようにくたびれた方が目の前におられますね。貴方さまから片付けさせていただいても？",1,"Good day. My name is Cathbelle.
 I have come to serve here by order of the Lord.
 Please keep this contract safe.
+
 Now then, I would like to begin cleaning right away, but...
-Oh my...
-there is someone before me as worn out as a garment carelessly draped over a chair. Might I tidy you up first?"
+Oh my... there is someone before me as worn out as a garment carelessly draped over a chair. Might I tidy you up first?"
 こちらも整頓が必要でしょうか？,1,Does this also need tidying?
 掃除用具の補充、終わりました。,1,I have finished replenishing the cleaning supplies.
 "雷が大地を穿つところを見たことはおありですか？
@@ -56989,7 +56989,7 @@ Honestly... my life is one stroke of bad luck after another. Where's this good o
 きっとできる……空を自由に飛び回る飛空船を造るんだ！,1,I can do it... I'll build an airship that flies freely through the sky!
 "（よかった、ライトがついに立ち上がった！
 それなら、元気づけるために、なにか食べものでも探してこよう）",1,"(Thank goodness, Light is finally getting back on his feet!
-In that case, I’ll go find some food to cheer him up.)"
+In that case, I'll go find some food to cheer him up.)"
 "ついにできたよ！この設計図通りに作れば、
 間違いなく見たことのない飛空船が作れるはずだ！",1,"I finally did it!
 If I build according to this blueprint, I'm sure I can make an airship unlike any seen before!"
@@ -57027,7 +57027,7 @@ It seems I overestimated my own stamina..."
 ありがとう、お若い方。無理はできないね……,1,"Thank you, young one. I really shouldn't overexert myself..."
 家はどこ？一緒に持っていくよ。,1,Where's your home? I'll carry them there with you.
 すぐそこよ。本当にありがとうね。,1,"It's just right there. Thank you so much, truly."
-あの……あなたはローザおばあさんの昔の生徒ですか？,1,Um... are you one of Granny Rosa’s former students?
+あの……あなたはローザおばあさんの昔の生徒ですか？,1,Um... are you one of Granny Rosa's former students?
 "え？ううん。僕は{playerName}。
 おばあさんをちょっと手伝っただけだよ。|え？ううん。私は{playerName}。
 おばあさんをちょっと手伝っただけだよ。",1,"Huh? No. I'm {playerName}.
@@ -57092,7 +57092,7 @@ I've been looking for you about something."
 ま、まずい……つぎはなんだっけ！？",1,"Okay, okay, once I finish this...
 O-oh no... What comes next again!?"
 "落ち着いて！わたしも手伝う……
-これは、こっちに置けばいいの！？",1,"Calm down! I’ll help too...
+これは、こっちに置けばいいの！？",1,"Calm down! I'll help too...
 Should I put this over here!?"
 "ポリー、エンリコは来るって……
 ん、それは、なにしてるの？",1,"Polly, Enrico is coming...
@@ -57128,7 +57128,7 @@ I sometimes worry too that if I haven't accomplished anything since graduating,
 I might be embarrassed to see our teacher..."
 "でも、先生は親切で、あんなに長く導いてくれたんです。
 もう二度と会えないと思うと、きっと悲しいですよね……",1,"But the teacher is so kind, and she guided us for so long.
-It must be sad to think that we’ll never be able to see her again..."
+It must be sad to think that we'll never be able to see her again..."
 "たぶん、それもきっとお姉さんがためらって
 悩んでいる理由なんだと思います。",1,"I think that's probably also why Big Sister is hesitating
 and worrying."
@@ -57138,15 +57138,15 @@ and worrying."
 would you like to come to my birthday party, too?"
 "よかった！こんなにたくさん手伝ってくれて、
 ローザおばあさんのことも助けてくれましたし。
-きっとおばあさんも、あなたに会えたら喜びます！",1,"I’m so glad! You’ve helped with so much,
+きっとおばあさんも、あなたに会えたら喜びます！",1,"I'm so glad! You've helped with so much,
 and you even helped Granny Rosa out.
-I’m sure Grandma will be happy to see you, too!"
+I'm sure Grandma will be happy to see you, too!"
 "いえいえ！こんなにたくさん手伝ってくれて、
 ローザおばあさんのことも助けてくれましたし。
-きっとおばあさんも、あなたに会えたら喜びます！",1,"Not at all! You’ve helped with so much,
+きっとおばあさんも、あなたに会えたら喜びます！",1,"Not at all! You've helped with so much,
 and you even helped Granny Rosa out.
-I’m sure Grandma will be happy to see you, too!"
-ごちそうを取っておきますから！,1,I’ll save some food for you!
+I'm sure Grandma will be happy to see you, too!"
+ごちそうを取っておきますから！,1,I'll save some food for you!
 "{playerName}さん、来てくれてうれしいです！
 これは私が作ったクリーミーポテトなんです。
 みんながおいしいって褒めてくれました。好きなだけ持っていってくださいね！",1,"{playerName}, I'm so glad you came!
@@ -57162,7 +57162,7 @@ She said she hasn't seen her in many months..."
 アーチ、{playerName}さん、行きましょう！",1,"Let's talk about something else.
 The teacher will cut the birthday cake soon!
 Come on, Arch and {playerName}-san!"
-ところで、その袋の中身は……ぜんぶ本なの？,1,"By the way, what’s inside that bag... are they all books?"
+ところで、その袋の中身は……ぜんぶ本なの？,1,"By the way, what's inside that bag... are they all books?"
 "ええ。本屋のまえを通りかかったときに見つけたものよ。
 生徒たちが興味を持つと思ったら、つい買い込んでしまって……",1,"Yes. I spotted them as I passed the bookstore.
 I thought my students would be interested, so I ended up buying a whole stack..."
@@ -60256,7 +60256,7 @@ Here's the list! Just gather what's on it and we're good."
 ボスのおかげだね！すごいよ！",1,"Yeah yeah, this farm became so wonderful
 all thanks to you, Boss! Amazing!"
 やっと……やっとこのときが来たね……！,1,"Finally... finally, the time has come...!"
-農・園・拡・張！,1,Farm・Expansion!
+農・園・拡・張！,1,Farm... Expansion!
 "えっとね、図面によると、拡張すれば建築できるエリアが広くなって、
 農園もほんわかしてかわいいフリス風になるんだよ。",1,"Well, according to the blueprints, if we expand, the buildable area will become wider,
 and the Farm will also take on a cozy and cute Fleece style."
@@ -60416,7 +60416,7 @@ You've got to mind your gear!"
 同じ装備に別の特性を引き出す秘訣を教わってな。",1,"Long ago, my grandfather taught me
 the secret to drawing out different traits from the same piece of gear."
 "よさそうな話だが、触媒に{□□□□の素材}が必要でな。
-ほとんど試したことはない。",1,"It sounds like a good idea, but it requires {□□□□の素材} for a catalyst.
+ほとんど試したことはない。",1,"It sounds like a good idea, but it requires {□□□□ material} for a catalyst.
 I've hardly ever tried it myself."
 だが、お前さんなら手に入れられるんじゃないかと思ってな。,1,"But I thought that you, of all people, might be able to get your hands on it."
 "興味があれば、その素材を持ってくるといい。
@@ -61851,7 +61851,7 @@ Please help it out, kero!"
 "「星臨者さんがダメならだれにもできない」って
 言ってるみたいだケロ！",1,"It seems to be saying ""If the Starborn can't do it, nobody can,""
 kero!"
-キャバードの期待を裏切るわけにはいかないね。,1,I can't let down Cabbird’s expectations.
+キャバードの期待を裏切るわけにはいかないね。,1,I can't let down Cabbird's expectations.
 "ありがとう、星臨者。このキャバード、すっごく喜んでるケロ！
 見て、プレゼントも持ってきてくれたケロ！",1,"Thank you, Starborn. This Cabbird is so happy, kero!
 Look, it even brought you a present, kero!"
@@ -61909,9 +61909,9 @@ How many Cloudys are in the field right now, kero?"
 御霊の姿は消えてしまったが、星臨者はまだ疑問を感じていた。,1,"The spirit's form vanished, but the Starborn still had questions."
 ウルが凶獣の気配を察知し、みんなで応戦することにした。,1,"Ur sensed the presence of a fiendbeast, and everyone decided to fight back."
 みんなを守ったルルカは力尽きてしまう。話し合い、ひとまず村に帰ることにした。,1,"Luruka, having protected everyone, collapsed from exhaustion. After talking it over, they decided to return to the village for now."
-幸いルルカの体に大きな異常はなかった。凶獣が出現したことを村長に伝えると、村長は過去の記憶を思い出したようだ。,1,"Fortunately, there was nothing seriously wrong with Luruka’s body. When we told the village chief that a Fiendbeast had appeared, the chief seemed to recall memories of the past."
+幸いルルカの体に大きな異常はなかった。凶獣が出現したことを村長に伝えると、村長は過去の記憶を思い出したようだ。,1,"Fortunately, there was nothing seriously wrong with Luruka's body. When we told the village chief that a Fiendbeast had appeared, the chief seemed to recall memories of the past."
 鍛冶工房に行き、エンカクとモモから村長が準備を依頼していた道具を受け取った。,1,We went to the forge and received the tools the village chief had requested from Enkaku and Momo.
-村長がシャルル村の土地をすこし譲ってくれた。ここに、自分だけの農園を作ろう！,1,The village chief gave us a small portion of Charlulu Village’s land. Let's build our very own Farm here!
+村長がシャルル村の土地をすこし譲ってくれた。ここに、自分だけの農園を作ろう！,1,The village chief gave us a small portion of Charlulu Village's land. Let's build our very own Farm here!
 テララとルルカがやって来て、農園の片づけを手伝ってくれた。,1,Terara and Luruka came by and helped clean up the Farm.
 テララと話して、『最強』のハンターになるという夢を聞いた。,1,"You talked with Terara and heard about her dream of becoming the ""strongest"" Hunter."
 ルルカと一緒に蛍を見て、心のこもった薬を受け取った。,1,You watched fireflies with Luruka and received a medicine made with heartfelt care.
@@ -62764,7 +62764,7 @@ Let's ask if anyone's seen her."
 Hmm, was there anyone dressed that flashy...?"
 "あっ、さっきそんな子を見た気がするわ。
 どっちに行ったか？……ごめんね、そこまでは……",1,"Oh, I think I saw a girl like that earlier.
-Which way did she go? ...Sorry, I’m not sure..."
+Which way did she go? ...Sorry, I'm not sure..."
 "ピンクの髪で狐耳の女の子？
 酒場のほうに行くのを見たよ。探してるの？",1,"A girl with pink hair and fox ears?
 I saw her heading toward the tavern. You looking for her?"
@@ -62795,7 +62795,7 @@ That's definitely Xiaoyu. Let's catch her!"
 We're going up too!"
 ふっふーんだ！,1,"Hmph, ha! Serves you right!"
 すばしっこい悪ガキなのだ！,1,What a nimble little brat!
-くぅ～、このままじゃ追いつけないのだ……！,1,"Ugh, at this rate, we’ll never catch her...!"
+くぅ～、このままじゃ追いつけないのだ……！,1,"Ugh, at this rate, we'll never catch her...!"
 "{playerName}！このまま走り抜けるのだ！
 ほかのことは、この大妖精に任せておけばいい！",1,"{playerName}! Just keep running!
 Leave everything else to this great fairy!"
@@ -63413,7 +63413,7 @@ We don't mean to hurt you!"
 まさか壊れてるのか？,1,Could it be broken?
 "あちらを見てください。
 おそらく地震で落ちた閃硝鉱が、装置に引っかかっているのでしょう。",1,"Look over there.
-It’s likely that some Glint Nitre Ore that fell during the earthquake is caught in the mechanism."
+It's likely that some Glint Nitre Ore that fell during the earthquake is caught in the mechanism."
 {playerName}、アルマロがここは任せろと言ってるぞ！,1,"{playerName}, Almaro says to leave this to him!"
 やったね！,1,We did it!
 これであの装置を動かせるようになったのだ！,1,Now we can get that device running!
@@ -85551,7 +85551,7 @@ I wonder if Moomo could become like this too?)"
 エネルギーがモーモに集まってる……,1,Energy is gathering in Moomo...
 けど、なにも起こらなかった……,1,But nothing happened...
 成長はしたみたいだけど、象のような姿になるにはもうすこし時間がかかるのかな。,1,"It seems it did grow, but maybe it'll take a little more time to become elephant-like."
-モォ、モォー！,1,"Moo, mooー!"
+モォ、モォー！,1,"Moo, moooo!"
 "そう落ち込まないで。これから一緒に鍛えに行こう？
 がんばれば、きっと強くなれるよ！",1,"Don't be so down. Shall we go train together from now on?
 If you work hard, you'll surely get stronger!"
@@ -88782,7 +88782,7 @@ However, in truth, not a single valuable had been stolen."
 As a result, I found that one item in the storeroom was missing."
 減っていたものって、なに？,1,What was the missing item?
 お客さま用に用意していたペペアメでございます。,1,It was the Pepe Candy we had prepared for guests.
-うぅー！,1,Uuuー!
+うぅー！,1,Uuuu!
 それだけ……,1,That's all...
 ……ペペアメ、だけですか？,1,...Just Pepe Candy?
 ルミィ、どうしたの？,1,"Lumi, what's wrong?"
@@ -89140,7 +89140,7 @@ And when I looked closely, I found this!"
 それなら、ありがたくもらおうじゃない！",1,"Since the Electrocutter didn't take it with it, it means it's a present for us, right?
 Then let's gratefully accept it!"
 すごい、冒険の記念品だ！,1,"Amazing, a souvenir from our adventure!"
-まるで……エレキカッターからの贈りものだね。,1,It’s almost like... a gift from the Electrocutter.
+まるで……エレキカッターからの贈りものだね。,1,It's almost like... a gift from the Electrocutter.
 ふふっ、そうかもしれないね！,1,"Heh, maybe so!"
 "めずらしいキボに会って、悪党を倒して、
 おもしろい記念品まで手に入って……完璧な冒険だったね！",1,"We met the rare Kibo, defeated the villains,
@@ -90369,8 +90369,8 @@ I'll tell her the good news too!"
 『ダダ』……,1,Dada...
 きみはひとり？どうしてここに立ってるの？,1,Are you alone? Why are you standing here?
 "ひとりじゃないなの。お友達はあっちにいる。
-ただ、ちょっと遠くにいるだけなの。",1,"I’m not alone. My friend is over there.
-They’re just a little far away."
+ただ、ちょっと遠くにいるだけなの。",1,"I'm not alone. My friend is over there.
+They're just a little far away."
 とっても大きなあのかかしが、お友達なの。,1,That giant scarecrow is my friend.
 （遠すぎて全然見えない……揺れている小さな黒い点がかろうじて見える……かな？）,1,(It's too far to see at all... I can just barely make out a small swaying black dot... maybe?)
 きみたち、ちょっと離れ過ぎじゃない？,1,Aren't you two a bit too far apart?
@@ -90407,7 +90407,7 @@ but I don't have a friend to watch the wagon with me, so I can't leave my cargo 
 通りすがりの客,1,Passing Customer
 エルフさん、ここに純度の高い魔晶の原石はあるかい？,1,"Miss Elf, do you have any high-purity magic crystal ore here?"
 もちろんあるわよ。すこし待っていて。,1,Of course I do. Please wait a moment.
-ねえ……私たちでこのエルフのお姉ちゃんを助けよう。,1,Hey... let’s help this elf lady out.
+ねえ……私たちでこのエルフのお姉ちゃんを助けよう。,1,Hey... let's help this elf lady out.
 "そうだね。
 ねえ、『エイプルパイ』はどっちに逃げたの？僕たちが見に行ってくるよ。|そうだね。
 ねえ、『エイプルパイ』はどっちに逃げたの？私たちが見に行ってくるよ。",1,"Right.
@@ -90476,7 +90476,7 @@ and her mouth curled into a smile, my heart felt all warm and fuzzy too."
 "いままでにいろんなことしてきたけど、
 『ダダ』の笑顔を取り戻すって決めたことは、これまでで一番正しいの！",1,"I've done a lot of things up until now,
 but deciding to bring back 'Dada's' smile is the best thing I've ever done!"
-つぎは、『ダダ』の鎌をお手入れする錆び止め油を買いに行くの！,1,"Next, I’m going to go buy some rust-preventative oil to maintain ""Dada’s"" scythe!"
+つぎは、『ダダ』の鎌をお手入れする錆び止め油を買いに行くの！,1,"Next, I'm going to go buy some rust-preventative oil to maintain ""Dada's"" scythe!"
 錆び止め油が2本もある。『ダダ』もきっと喜んでくれるの。,1,We've got two whole bottles of rust-proof oil. 'Dada' will be happy for sure.
 "でも、ただお買い物をしただけなのに、
 どうしてあのおじさんは泣きそうな顔をしてたの？",1,"But we only went shopping.
@@ -90486,7 +90486,7 @@ Why did that man look like he was about to cry?"
 値段交渉は、ある意味では食うか食われるかの戦いだからね。",1,"No wonder he was crying.
 Haggling is, in a sense, an eat-or-be-eaten battle."
 うーん。つまり、武器屋のおじさんはあなたとの勝負に負けちゃったの？,1,Hmm. So the old man at the weapon shop lost the contest against you?
-そう、僕の勝ちだよ。|そう、私の勝ちだよ。,1,"That’s right, I won.|That’s right, I won."
+そう、僕の勝ちだよ。|そう、私の勝ちだよ。,1,"That's right, I won.|That's right, I won."
 まあ、買えたから僕の勝ちってことかな……|まあ、買えたから私の勝ちってことかな……,1,"Well, I got to buy it, so I guess I won...|Well, I got to buy it, so I guess I won..."
 "それなら、私がおじさんに残念賞をあげてもいいの？
 お小遣いがすこしあるから、もうちょっとお金をあげれば、負けたおじさんも笑顔になれるの。",1,"In that case, would it be okay if I gave the man a consolation prize?
@@ -90528,7 +90528,7 @@ This one's smile is just as cute as 'Dada's'!"
 just seeing 'Dada's' smile made my heart feel a little lighter."
 "お母さんが言ってたの。笑顔はみんなに伝わるんだって。
 だから私には『ダダ』の笑顔が元気のひけつだったの。",1,"My mother told me that smiles are contagious.
-That’s why ""Dada’s"" smile was my secret to feeling better."
+That's why ""Dada's"" smile was my secret to feeling better."
 だから、今度は……,1,So this time...
 "スキャーク、私には友達がいるの。
 その子はいま、とっても落ち込んでいて、あなたの助けが必要なの。",1,"Scareclaw, I have a friend.
@@ -95217,7 +95217,7 @@ because I fuss and won't let her play outside?"
 わざとじゃなくても、悪いことをしたの。,1,"Even if you didn't mean to, you still did something bad."
 悪い子は、みんなにきらわれる。,1,Bad kids are hated by everyone.
 うぅ……アビィのこと、きらわないで。,1,*Sniff*... Don't dislike Abby.
-わたしが手伝ってあげる、アビィ██・████。,1,"I'll help you, Abby██・████."
+わたしが手伝ってあげる、アビィ██・████。,1,"I'll help you, Abby██ ████."
 わたしが、いい子にしてあげる。,1,I'll make you a good girl.
 いい……子。,1,A good...girl.
 そう。言うことをきけば、みんな、好きになってくれる。,1,"That's right. If you do as you're told, everyone will come to like you."
@@ -98182,7 +98182,7 @@ is a present from me."
 欲しいのは……,1,What I want is...
 『速習！共通語講座』,1,"""Common Tongue Crash Course"""
 『大商団の小公女』,1,"""A Little Princess of the Great Caravan"""
-『フリス街角ニュース』,1,“Fleece Street Corner News”
+『フリス街角ニュース』,1,"""Fleece Street Corner News"""
 ふふっ！,1,Fufu!
 えっと……どうかした？,1,Um...is something wrong?
 "あー……いえ、つまりね……
@@ -98191,7 +98191,7 @@ I'm afraid none of those are in stock."
 えっ？でも、棚にあった気がするけど……,1,Huh? But I could've sworn they were on the shelf...
 あれはね、もうほかの方の予約が入ってるの。,1,Those have already been reserved by someone else.
 今日のおすすめはこの本よ！,1,Today's recommendation is this book!
-『因縁と言の葉』？,1,“Karma and the Leaves of Words”?
+『因縁と言の葉』？,1,"""Karma and the Leaves of Words""?"
 そう！この本はね。なんて言ったらいいのかな……,1,Yes! This book is... how should I put it...
 "とにかくおすすめなの！
 共通語の勉強にもなるんだから！",1,"Anyway, I highly recommend it!
@@ -107573,8 +107573,8 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 チーム全体のEX会心率が上昇する。,1,Increases the EX Crit Rate of the entire team.
 ブレイク効率が上昇する（最大2スタック）。,1,Increases Break Efficiency (max 2 stacks).
 ブレイク効率が上昇する（最大4スタック）。,1,Increases Break Efficiency (max 4 stacks).
-貫撃・ダメージアップ,1,Piercing Strike・Damage Up
-強襲・ダメージアップ,1,Assault・Damage Up
+貫撃・ダメージアップ,1,Piercing Strike - Damage Up
+強襲・ダメージアップ,1,Assault - Damage Up
 エネルギー回復速度が上昇する。,1,Increases Energy Recovery Speed.
 ラーガアタック,1,Raga Attack
 攻撃力が上昇する。,1,Increases ATK.
@@ -108182,7 +108182,7 @@ And of course, that includes you, Starborn (Sei)."
 あらあら、それはまだ秘密よ。でも、いつか……あなたには言えるといいわね……",1,"I like flowers. I also like fluffy body pillows. And then, taking care of everyone—huh!? Oh no, why are you there?
 
 Um... this is, well...
-The ""<ruby=Starborn>Starborn</ruby>"" girl said this to me before, didn't she?
+""<ruby=Sei>Starborn</ruby>-chan"" said this to me before, didn't she?
 That maybe I'm always just leaning on someone else, and not leaning on my own feelings. So I did a little reflecting, and I was practicing saying out loud the things I like. So that I can properly convey my own feelings, you see.
 
 Who do I want to tell, and what...?
@@ -110547,7 +110547,7 @@ A simple, delicious taste with the aroma of wheat."
 結果は吉と出るか、凶と出るか？",1,"One of the following activates at random: Meal purchase limit +1, Dessert purchase limit +1, or Focus consumption during training +10%.
 Lasts 2 days.
 Will the result bring good fortune or ill?"
-幸運のお守り・縁結び,1,Lucky Charm・Matchmaking
+幸運のお守り・縁結び,1,Lucky Charm - Matchmaking
 "絆値獲得量+300%。
 効果は1日持続する。
 「仙狐さま」の祝福が付いているよ～",1,"Bond Points gained +300%.
@@ -110602,7 +110602,7 @@ It carries the blessing of the ""Senko-sama""~"
 リーフォの回響,1,Leafo's Echo
 あまキャベツの種。農地で育てると対応する品質のあまキャベツを収穫できる。,1,Sweet Cabbage seeds. Plant them in a field to harvest Sweet Cabbage of the corresponding quality.
 リリカが見つけた卵。星彩キボを孵化できる。,1,An egg found by Lilica. It can hatch a Prismatic Kibo.
-キボが因子【ファイター・卓越】を獲得する。,1,Kibo gains the factor 【Fighter・Excellence】.
+キボが因子【ファイター・卓越】を獲得する。,1,Kibo gains the factor 【Fighter - Excellence】.
 "キボとスターリンクするための証。
 限りなく完璧に近い星輝鉱を凝縮したカード。汚れのない澄み切った輝きは、まるで一切の雑音を削ぎ落とし、純粋な心の回響だけを残しているかのようだ。",1,"A proof for Star-Linking with Kibo.
 A card condensed from Starshine Ore of near-perfect purity. Its flawless, clear radiance seems to strip away all noise, leaving only the echo of a pure heart."
@@ -110838,23 +110838,23 @@ Enjoy the adventure!"
 ここを押して、小玉様がみんなと結んだ縁を確認しましょう！,1,Press here to check the bonds that Lady Xiaoyu has formed with everyone!
 <color={highlight}>締縁結</color>を使用すると、小玉さんと他の仲間の<color={highlight}>初期好感度</color>を上げられます,1,Using <color={highlight}>Bonding Knots</color> raises the <color={highlight}>initial Affinity</color> of Xiaoyu and other companions.
 なんどもプレイして、小玉さんにもっとたくさんの仲間と縁を結んでもらおう！,1,"Play again and again, and let Xiaoyu form bonds with even more companions!"
-栄光を象徴する<color={highlight}>「試練」</color>も解放されました。,1,The <color={highlight}>“Trial”</color> symbolizing glory has also been unlocked.
+栄光を象徴する<color={highlight}>「試練」</color>も解放されました。,1,"The <color={highlight}>""Trial""</color> symbolizing glory has also been unlocked."
 <color={highlight}>試練</color>を押してください。,1,Please press <color={highlight}>Trial</color>.
-「試練」では、達成済みエンディングのデータを使って、より強い敵に挑戦できます。,1,"In “Trial,” you can use data from completed endings to challenge stronger enemies."
+「試練」では、達成済みエンディングのデータを使って、より強い敵に挑戦できます。,1,"In ""Trial,"" you can use data from completed endings to challenge stronger enemies."
 <color={highlight}>エンディングを使用</color>を押してください。,1,Please press <color={highlight}>Use Ending</color>.
 最終的な試験ポイントはランキングに記録されるよ。最終順位も忘れずに確認してね！,1,Your final trial points will be recorded in the rankings. Don't forget to check your final rank!
-今回は、<color={highlight}>「勇をもって敵を退ける」</color>を選択しましょう！,1,"This time, let's choose <color={highlight}>“Repel the Enemy with Valor”</color>!"
+今回は、<color={highlight}>「勇をもって敵を退ける」</color>を選択しましょう！,1,"This time, let's choose <color={highlight}>""Repel the Enemy with Valor""</color>!"
 小玉さんと縁を結んだ仲間が増えたよ！,1,Xiaoyu has more companions bonded to her now!
 出発前に、忘れずに仲間を招待して手伝ってもらうにゃ！,1,"Before departing, don't forget to invite companions to help out, meow!"
 サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>修習サポート</color>が発生します,1,"When a support character's <color={highlight}>Affinity Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Training Support</color> will trigger."
 修行サポートは、今回の<color={highlight}>修習効果</color>を<color={highlight}>大幅に上昇</color>させます。,1,Training support will <color={highlight}>greatly increase</color> the <color={highlight}>training effects</color> of this session.
 仲間の協力で、小玉さんがどんな修行成果を得たか見てみよう！,1,Let's see what training results Xiaoyu achieved with the help of companions!
-星臨者！『天道の余塵』が開放されたのだ！さっそく見てみよう！,1,Starborn! “Remnants of the Heavenly Path” has been unlocked! Let's take a look!
+星臨者！『天道の余塵』が開放されたのだ！さっそく見てみよう！,1,"Starborn! ""Remnants of the Heavenly Path"" has been unlocked! Let's take a look!"
 いまいるステージをクリアすると報酬を獲得できて、より難易度の高いステージが解放される。,1,Clear your current stage to earn rewards and unlock a tougher one.
-『悠久の円環』のすべてのステージをクリアすると、さらに『潮汐の円環』も解放される。,1,Clear all stages of “Eternal Ring” to unlock “Tidal Ring” as well.
-『潮汐の円環』は常時解放されていて、一定周期でステージと報酬が入れ替わるのだ！,1,"“Tidal Ring” is always available, and its stages and rewards rotate at regular intervals!"
+『悠久の円環』のすべてのステージをクリアすると、さらに『潮汐の円環』も解放される。,1,"Clear all stages of ""Eternal Ring"" to unlock ""Tidal Ring"" as well."
+『潮汐の円環』は常時解放されていて、一定周期でステージと報酬が入れ替わるのだ！,1,"""Tidal Ring"" is always available, and its stages and rewards rotate at regular intervals!"
 周期ごとに、ステージの環境も変化する。,1,"The stage environments change with each cycle, too."
-よし、『創流の円環』に入って、最初の挑戦をはじめよう！,1,"Alright, let's enter “Ring of Creation” and begin the first challenge!"
+よし、『創流の円環』に入って、最初の挑戦をはじめよう！,1,"Alright, let's enter ""Ring of Creation"" and begin the first challenge!"
 <color={highlight}>マウント</color>を獲得したのだ。さっそく試してみよう！,1,You've obtained a <color={highlight}>mount</color>. Let's try it out!
 星臨者！ここでは現在のマップにいるすべてのキボファイトの<color={highlight}>ファイター</color>を見つけられるぞ。,1,Starborn! Here you can find all the <color={highlight}>fighters</color> in the current Kibo Duel map.
 このファイターを<color={highlight}>選択</color>してみよう。,1,Let's <color={highlight}>select</color> this fighter.
@@ -111492,11 +111492,11 @@ and may also grant long-term ""Opportunities"".</size>"
 メインクエスト「{0}」をクリアすると解放,1,"Unlocked by clearing Main Quest ""{0}"""
 芽吹の谷との出会い,1,Encounter with Sprout Valley
 メインストーリー依頼「{0}」をクリア,1,"Clear Main Story Request ""{0}"""
-因子の果実をあげる・2,1,Give Factor Fruit・2
-因子の実をあげる・3,1,Give Factor Fruit・3
+因子の果実をあげる・2,1,Give Factor Fruit 2
+因子の実をあげる・3,1,Give Factor Fruit 3
 ボス・メーガルムを倒す,1,Defeat the Boss Megalum
-星律の収集・芽吹の谷,1,Star Rhythm Collection・Sprout Valley
-星律の収集・フリス,1,Star Rhythm Collection・Fleece
+星律の収集・芽吹の谷,1,Star Rhythm Collection - Sprout Valley
+星律の収集・フリス,1,Star Rhythm Collection - Fleece
 レベル10のキボを1匹所持する,1,Own 1 Level 10 Kibo
 キボ5匹とスターリンクする,1,Star-Link with 5 Kibo
 レベル20のキボを1匹所持する,1,Own 1 Kibo at Level 20
@@ -114534,7 +114534,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
 ""Connected Bond"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 ファイアボールを放ってエネミーを攻撃する。さらに自身もファイアボールに変わってエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与える。自身のHPが高い時は会心率が上昇する。,1,"Fires a fireball to attack an enemy. Then transforms into a fireball and charges at the enemy, dealing <color=#d25556>Fire DMG</color>. Increases Crit Rate while own HP is high."
-ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,1,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up・Small"", increasing CRIT Rate by {2} (Duration: 16s)."
+ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,1,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up - Small"", increasing CRIT Rate by {2} (Duration: 16s)."
 ファイアボールを放った後、敵に突進し、<color=#d25556>火属性ダメージ</color>を与える。,1,"After launching a fireball, charges at enemies and deals <color=#d25556>Fire DMG</color>."
 "味方全員に付与されている継続ダメージ効果をすぐに解除し、与える木属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。",1,"Immediately removes the Damage Over Time effects applied to all allies and increases Wood Attribute DMG dealt by {0}. For every 100 EX Strength this Kibo has, an additional {1} is added to the increase, up to a maximum of {2} (Duration: 16s). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
 炎で範囲を掃射し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。炎が通った場所には残り火が残り、掃射が終わった後、爆発し、範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,1,"Sprays flames over an area, dealing up to <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Embers remain where the flames passed, and after the spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within the area."
@@ -114543,8 +114543,8 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 "前方へ回転しながら攻撃し、つららを放つ。命中したエネミーに最大で攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。最も遠い地点に達した後、力を爆発させ、攻撃力の{1}分の<color=#69c0bd>氷属性ダメージ</color>を与える。つららは地面に5秒間残り、エネミーに命中した時、1本につき攻撃力の{2}分の<color=#69c0bd>氷属性ダメージ</color>を与え、「ブルークリスタル」を付与する。
 「ブルークリスタル」：対象の攻撃力を{3}低下させる。付与したキボの攻撃力が100あるごとに低下量が{4}上乗せされ、最大{5}まで低下する（効果時間：16秒）。",1,"Attacks while spinning forward and launches icicles. Deals up to <color=#69c0bd>Ice DMG</color> equal to {0} of ATK to enemies hit. After reaching the farthest point, releases its power, dealing <color=#69c0bd>Ice DMG</color> equal to {1} of ATK. The icicles remain on the ground for 5s, and when they hit an enemy, each deals <color=#69c0bd>Ice DMG</color> equal to {2} of ATK and applies ""Blue Crystal"".
 ""Blue Crystal"": Reduces the target's ATK by {3}. For every 100 ATK the applying Kibo has, an additional {4} is added to the reduction, up to a maximum of {5} (Duration: 16s)."
-短く咆哮して「ブレイク効率アップ・小」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。,1,"Lets out a short roar to gain ""Break Efficiency Up・Small"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK."
-"短く咆哮して「ブレイク効率アップ・大」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中すると味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与し、再び体当たりして前方のエネミーに攻撃力の{2}分の<color=#d58a6c>地属性ダメージ</color>を与える。",1,"Lets out a short roar to gain ""Break Efficiency Up・Large"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK. On hit, grants 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link> to all allies, then charges again, dealing <color=#d58a6c>Earth DMG</color> equal to {2} of ATK to enemies ahead."
+短く咆哮して「ブレイク効率アップ・小」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。,1,"Lets out a short roar to gain ""Break Efficiency Up - Small"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK."
+"短く咆哮して「ブレイク効率アップ・大」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中すると味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与し、再び体当たりして前方のエネミーに攻撃力の{2}分の<color=#d58a6c>地属性ダメージ</color>を与える。",1,"Lets out a short roar to gain ""Break Efficiency Up - Large"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK. On hit, grants 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link> to all allies, then charges again, dealing <color=#d58a6c>Earth DMG</color> equal to {2} of ATK to enemies ahead."
 ララティの種を放ってエネミーに付着させる。5秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：4回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Releases Laratty's seed to attach to the enemy. Every 5 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 4). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 ララッポの種を放ってエネミーに付着させる。4秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：5回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Releases Larappo's seed to attach to the enemy. Every 4 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 5). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 領域を召喚する（効果時間：10秒）。領域内の味方の防御力を{0}上昇させ、このキボの防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する。さらに領域内の味方に「被回復効果上昇・小」を付与し、被回復効果を{3}上昇させる。,1,"Summon a field (duration: 10 seconds). Increase the DEF of allies within the field by {0}; for every 100 DEF this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2}. Additionally, grant allies within the field ""Healing Received Increase - Small"", increasing Healing Received by {3}."
@@ -115430,7 +115430,7 @@ It looks like it used to hold something."
 おぉーー回りだしたぞ！,1,Whoa—it's spinning!
 おぉーーこの制御台、上にある石の輪を回せるみたいだな！,1,Whoa—this control platform can spin the stone ring up top!
 「<ruby=システム再接続中……>「Sarklov Awaka」</ruby>」,1,"""<ruby=System reconnecting...>「Sarklov Awaka」</ruby>"""
-「<ruby=フェイルセーフ起動、冷却プログラム開始>「Naho Veky，Kraleyk Awaka……」</ruby>」,1,"""<ruby=Failsafe activated, cooling program initiated>“Naho Veky, Kraleyk Awaka...”</ruby>"""
+「<ruby=フェイルセーフ起動、冷却プログラム開始>「Naho Veky，Kraleyk Awaka……」</ruby>」,1,"""<ruby=Failsafe activated, cooling program initiated>""Naho Veky, Kraleyk Awaka...""</ruby>"""
 "うわああーー水浴びは嫌だ！
 ミィティ、はやく上に走れって！",1,"Uwaaah―― I don't want a bath!
 Mitty, run up, quick!"
@@ -116353,7 +116353,7 @@ Are you two hurt?"
 うーん……『神々』とか、言ってたような？,1,Hmm... Did they say something like 'Gods'?
 「「<ruby=大狼さま>古き意志</ruby>」はその願いに応え……」,1,「「The <ruby=Great Wolf>Ancient Will</ruby>」 answers that wish...」
 "「<ruby=くそっ>クーカ</ruby>」！やはりあの者たちのしわざだったか！
-いますぐ倒しに行くぞ！",1,"“<ruby=Kuso>Kuka</ruby>”! So it really was their doing after all!
+いますぐ倒しに行くぞ！",1,"""<ruby=Kuso>Kuka</ruby>""! So it really was their doing after all!
 We're going to take them down right now!"
 これから毎日言い続けるぞ！眠ってる時も耳元で叫んでやる――,1,"I'm going to keep saying it every day from now on! Even when you're asleep, I'll shout it in your ear――"
 "『消えぬ』とは、おそらく……
@@ -116725,12 +116725,12 @@ It's essential to life around here."
 名乗り合うのは、このあたりの礼儀,1,Exchanging names is the courtesy around here.
 本当にあの人が伝説の星臨者なの？,1,Is that person really the legendary Starborn?
 その日が来るのを楽しみにしてるよ。,1,I look forward to the day it comes.
-「<ruby=獣人語ならお話しできる？>Dyrjharta mal munu witta?</ruby>」,1,“<ruby=Can you speak Furrian?>Dyrjharta mal munu witta?</ruby>”
+「<ruby=獣人語ならお話しできる？>Dyrjharta mal munu witta?</ruby>」,1,"""<ruby=Can you speak Furrian?>Dyrjharta mal munu witta?</ruby>"""
 「<ruby=できる！やっと言ってることがわかったぞ！>Auur witta!</ruby>」,1,"""<ruby=I can! I finally understand what you're saying!>Auur witta!</ruby>"""
 「<ruby=『じっちゃんの頭』！>Formadyor kollor!</ruby>」,1,"""<ruby=『Gramps's Head』!>Formadyor kollor!</ruby>"""
 「<ruby=『チシキドゥル』！>Fraubarg doro!</ruby>」,1,"""<ruby='Chishiki Dur!' >Fraubarg doro!</ruby>"""
 『フリスへようこそ』,1,『Welcome to Fleece』
-「<ruby=『ウルの不思議な冒険』！>Heaulagr sekkardryg i Ur!</ruby>」,1,"""<ruby=“Ur's Wondrous Adventure”!>Heaulagr sekkardryg i Ur!</ruby>"""
+「<ruby=『ウルの不思議な冒険』！>Heaulagr sekkardryg i Ur!</ruby>」,1,"""<ruby=""Ur's Wondrous Adventure""!>Heaulagr sekkardryg i Ur!</ruby>"""
 <ruby=ええ、覚えたわ。またね、テララ。>Mukniir.Faravel Terara.</ruby>,1,"<ruby=Yes, I've memorized it. See you again, Terara.>Mukniir.Faravel Terara.</ruby>"
 <ruby=ふふ、そうじゃないわ。ただ……ひさしぶりにその名を聞いたものだから。>Hehe……einn hapa.Skipa margr daghr kalla neinn pik kamnae.</ruby>,1,"<ruby=Hehe, I do know that name. I just... haven't heard it in a long time.>Hehe...einn hapa. Skipa margr daghr kalla neinn pik kamnae.</ruby>"
 <ruby=この出会いをくれたソザンカさまに感謝しなければね。また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>,1,<ruby=We must be grateful to Sazanka-sama for granting us this meeting. I look forward to the day we meet again.>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>
