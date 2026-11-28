@@ -15157,7 +15157,7 @@ Let's meet outside the lord's residence tomorrow morning!"
 この鉱石……本当におなかを壊さない？,2,This ore... are you sure it won't give me an upset stomach?
 おなか、すぐぐーぐーになる。サクサクのやつ、おやつにする。,2,My tummy starts rumbling right away. I'll have the crispy one as a snack.
 べつのにする。もっとサクサクのおやつ。,2,I'll choose another one. A crunchier snack.
-村のみんな、いる！せーりんしゃ、どこ？,2,Everyone from the village is here! Where's the Starbon?
+村のみんな、いる！せーりんしゃ、どこ？,2,Everyone from the village is here! Where's Starbon?
 "……ソザンカさまの加護のもと、我らは百朔をさまよい、苦難を乗り越え……
 ついに芽吹の谷にたどり着き、定住したんじゃ。",2,"...Under Sozanka's protection, we wandered for a hundred cycles and overcame great hardship...
 until we finally reached Sprout Valley and settled here."
@@ -15174,7 +15174,7 @@ there's a shy kid like Katalua."
 "だが、あの子が持ってる代々伝わる盾こそ、
 その実力の証さ。",2,"But that heirloom shield she carries is
 proof of her true strength."
-見た目で見くびると、痛い目を見るぞ。,2,"If you underestimate them based on appearances, you'll be the one to pay for it."
+見た目で見くびると、痛い目を見るぞ。,2,"If you underestimate her based on appearances, you'll be the one to pay for it."
 星臨者さん！なんか手伝おうか？,2,Starborn! Can I help with anything?
 ちょっと話さない？,2,Can we talk for a minute?
 いまは大丈夫。,2,I'm good for now.
@@ -15244,10 +15244,10 @@ they document the history of this village..."
 In our customs, carving eyes and noses is not permitted..."
 "彼らがアウラの原初の姿に還り、
 再びソザンカさまの導きを受けられるよう願って……",2,"In the hope that they return to Aura's primal form
-and may receive Lord Sozanka's guidance once more..."
+and may receive Sozanka-sama's guidance once more..."
 "もしかしたら……彼らが心を改めれば、
 ソザンカさまが目鼻立ちを彫ってくださるかもしれません……",2,"Perhaps...
-if they repent, Sozanka might carve their eyes and noses for them..."
+if they repent, Sozanka-sama might carve their eyes and noses for them..."
 村長さんって……なんでも知ってますよね……,2,"The Village Chief... really does know everything, doesn't he..."
 "こっそり相談して決めたちょっとした計画も、
 つぎの日には、にこにこしながら見抜かれちゃうし。",2,"Even little plans we secretly talk over and decide on
@@ -59039,7 +59039,7 @@ it feels just like being at home..."
 そういえば、アビィは家を長く離れるのははじめて？,1,"Come to think of it, is this your first time away from home for so long, Abby?"
 "でも、ぜんぜん、さみしくない！
 せーりんしゃ、遊んでくれるから。",1,"But I'm not lonely at all!
-Because the Starbon plays with me."
+Because Starbon plays with me."
 ただ……森で飛んでたの、ちょっとなつかしい……,1,It's just... I kind of miss flying in the forest...
 "そっか……うーん、鷹の連峰なら、
 アビィも気持ちよく飛べそうだけど……",1,"I see... Hmm, if it's Hawk Range, I bet
@@ -59062,8 +59062,8 @@ I know you very well, I do!"
 "きみはもしかして特別なキボ？どうして喋れるの？
 それか、僕のほうに変化があって、キボの言葉がわかるようになったとか？|きみはもしかして特別なキボ？どうして喋れるの？
 それか、私のほうに変化があって、キボの言葉がわかるようになったとか？",1,"Are you perhaps a special Kibo? How can you talk?
-Or maybe something changed in me, and now I can understand Kibo's words?|Are you perhaps a special Kibo? How can you talk?
-Or maybe something changed in me, and now I can understand Kibo's words?"
+Or maybe something changed in me, and now I can understand Kibo speech?|Are you perhaps a special Kibo? How can you talk?
+Or maybe something changed in me, and now I can understand Kibo speech?"
 "キボはもともとしゃべれるぞ？
 星臨者よ、まさか寝ぼけてるのか？",1,"Kibo could always talk, you know?
 Starborn, are you still half asleep?"
@@ -59093,7 +59093,7 @@ I can see sparkling trails dancing in the moonlight...)"
 カタルと……モルフォーレ！,1,Katalua and... Phantomfly!
 フフフフフーン！やっぱりあたしの勝ち。,1,"Hehehehe-hoo! I knew it, I win."
 まずい、カタルが押されてる！,1,"Oh no, Katalua's being pushed back!"
-夢のなかでも現実でも、料理の腕はなかなかのものだ。|夢のなかでも現実でも、料理の腕はなかなかのものだよね。,1,"Whether in dreams or in reality, your Cooking skills are quite something.|Whether in dreams or in reality, your Cooking skills are quite something, aren't they?"
+夢のなかでも現実でも、料理の腕はなかなかのものだ。|夢のなかでも現実でも、料理の腕はなかなかのものだよね。,1,"Whether in dreams or in reality, your cooking skills are quite something.|Whether in dreams or in reality, your cooking skills are quite something, aren't they?"
 これならきっと、カタルも喜んでくれる。,1,I'm sure this will make Katalua happy too.
 あら、{playerName}じゃない。カタルに会いに来たの？,1,"Oh, if it isn't {playerName}. Did you come to see Katalua?"
 仲がいいわね～,1,You two are so close~
@@ -59110,7 +59110,7 @@ If you want to see her, head to the watchtower outside the village."
 （そろそろ交代時間だ。カタルに料理を渡しに行こう！）,1,(It's almost time for the shift change. I'll go bring Katalua some food!)
 うぅ……違うのだ……,1,Ugh... that's not right...
 う……ちょっとサクサク……でも、砂いり、ぺっぺっ。,1,"Mm... Kinda crunchy... But there's sand in it. Ptooey, ptooey."
-（不純物にあたっちゃったみたい）,1,(Looks like I bit into some impurities)
+（不純物にあたっちゃったみたい）,1,(Looks like she bit into some impurities)
 村のこと……,1,About the village...
 今後について,1,About the Future
 "皆シャルル村の物語に興味津々のようじゃな。
@@ -59151,13 +59151,13 @@ Hohho, that warms my heart."
 だから私たちは、「ソザンカのローブ」で驚きの気持ちを表すんだ。おもしろいでしょ！,1,"That's why we say ""Sozanka's Robe"" to express surprise. Funny, right?"
 いらっしゃい、いらっしゃい。,1,"Welcome, welcome."
 なにを考えてるの？,1,What are you thinking about?
-星臨者は気にならない？,1,Aren't you curious about the Starborn?
+星臨者は気にならない？,1,"Aren't you curious, Starborn?"
 "カルマーナは芽吹の谷のエネルギーの源なのに、
-こんなにも堂々と谷に立ってる。",1,"Kalamana is the Sprout Valley's source of energy,
+こんなにも堂々と谷に立ってる。",1,"Kalamana is Sprout Valley's source of energy,
 and yet it stands out in the open in the valley like this."
 周囲には柵もないし、見張りすら置かれてない。,1,"There's no fence around it, not even a guard posted."
 ああ、そのことか。,1,"Ah, that's what you mean."
-俺たちの伝説では、ソザンカは偉大なシャーマンだった。ある日のこと、世界をよりよく理解するために、自分の足であらゆる土地を感じ取ろうと決めたらしい。,1,"In our legend, Sozanka was a great Shaman. One day, to better understand the world, he decided to feel out every land with his own feet."
+俺たちの伝説では、ソザンカは偉大なシャーマンだった。ある日のこと、世界をよりよく理解するために、自分の足であらゆる土地を感じ取ろうと決めたらしい。,1,"In our legend, Sozanka was a great shaman. One day, to better understand the world, he decided to feel out every land with his own feet."
 そこで彼は旅立ったんだが、そのローブはとても長くてな。芽吹の谷を離れて一日一晩たっても、まだローブの裾が見えていた。,1,"So he set off on his journey, but his robe was so long that a day and a night after he had left Sprout Valley, the hem of his robe could still be seen."
 「そんなに長かったのか！」と、みんな口々に驚いた。,1,"""It was that long?!"" everyone exclaimed in surprise."
 だから俺たちは、「ソザンカのローブ」で驚きの気持ちを表すんだ。おもしろいだろう！,1,"That's why we say ""Sozanka's robe"" to express surprise. Fun, isn't it!"
@@ -59170,7 +59170,7 @@ so I figured I'd trade them with everyone."
 made out of those strange stones, right?"
 "村の年寄りが言うには、獣人がここへ移り住んだときには、
 もうあったらしいけど。",1,"The elders in the village say it was already there
-when the Furrian moved here."
+when the Furrians moved here."
 なかで貝殻を拾うこともあるんだよ。,1,Sometimes you can even pick up seashells inside.
 "うーん、もしかしたら、
 昔はものすごーく大きな村だったのかもしれないな。",1,"Hmm, maybe
@@ -59322,7 +59322,7 @@ Or will you be staying the night, po?"
 ありますポ！,1,We do-po!
 "人間にぴったりのダブルベッドルーム、
 ウッドエルフが好む森の葉のハンモックルーム、
-それに鬼人用の畳部屋もご用意していますポ！",1,"A double bedroom perfect for Humans,
+それに鬼人用の畳部屋もご用意していますポ！",1,"A double bedroom perfect for humans,
 a forest-leaf hammock room that Forest Elves love,
 and we even have a tatami room for Oni, po!"
 "世界中の皆さんに快適な滞在を提供することが、
@@ -59379,7 +59379,7 @@ is truly a blessing from the Goddess of Radiance for me."
 but items of special value basically don't come up."
 "珍品が出品される特別オークションは日程が決められず、
 数朔も待つ客がいるのはめずらしくないわ。",1,"Special auctions featuring rare items have no fixed schedule,
-and it's not unusual for customers to wait several months."
+and it's not unusual for customers to wait several cycles."
 もちろん、この申請書に記入してね。,1,"Of course, please fill out this application form."
 "手数料は落札された場合のみいただくので、
 その点はご安心を。",1,"The commission is charged only if the item sells,
@@ -59525,8 +59525,8 @@ Mine is a business of mutual benefit."
 深く関われば、そなたも不幸になるだろう。,1,"Get involved with me too deeply, and misfortune will befall you as well."
 皆シャルル村の物語に興味津々のようじゃな。ほっほ、嬉しいかぎりじゃ。,1,"You all seem quite curious about the tale of Charlulu Village. Hohoho, that pleases me greatly."
 "……ソザンカさまの加護のもと、我らは百朔をさまよい、苦難を乗り越え……
-ついに芽吹の谷へとたどり着き、定住した。",1,"...Under the protection of Lady Sozanka, we wandered the Hundred Shuo, overcame many hardships...
-and at last reached Sprout Valley, where we settled."
+ついに芽吹の谷へとたどり着き、定住した。",1,"...Under Sozanka-sama's protection, we wandered for a hundred cycles and overcame many hardships...
+until at last we reached Sprout Valley, where we settled."
 この子か？もう随分長くわしのそばに寄り添ってくれておる。,1,This one? It has been by my side for a good long while now.
 "言葉は通じなくとも、心を通わせることができる。
 キボとは本当に奇妙な生きものじゃのう。",1,"Even without shared words, our hearts can connect.
