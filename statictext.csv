@@ -529,7 +529,7 @@ DB74791F,指定する装備を選択してください,Select gear to assign.
 DBECD66E,"主人公のアクセサリーx1
 スタミナ薬x3","Main Character Accessory x1
 Stamina Potion x3"
-DC388929,まとめて購入,Buy Together
+DC388929,まとめて購入,Bulk Buy
 DCC55E4C,今週の購入上限：60,Weekly Purchase Limit: 60
 DCF57CCE,星旅の記録の新しい段階が解放されました,New Star Journey Log tier unlocked
 DD058A54,エンディングを切り替える,Switch Ending
@@ -1399,7 +1399,7 @@ Defeat in One Hit"
 4A2B3BEF,専用スキル,Exclusive Skill
 4A3350A0,レンズクロップ調整,Adjust Lens Crop
 4A4BA802,星の伝承,Star Lore
-4A5F1B30,推奨属性：,Recommended Element:
+4A5F1B30,推奨属性：,Rec. Element:
 4A697948,キボがいません,No Kibo
 4A7ECE96,装飾,Decorations
 4A9A45EC,素早く押して復活,Tap rapidly to revive.
@@ -1432,7 +1432,7 @@ Defeat in One Hit"
 4CEDCCA7,一括装備,Equip All
 4CFBF646,イベント説明,Event Info
 4D419CA9,使用中,Equipped
-4D4C08B8,マウントの速度,Mount Speed
+4D4C08B8,マウントの速度,Mount SPD
 4D4DDB12,この場所はまだ解放されていません,This area is still locked.
 4D8D329B,飛雄応援会,Feixiong Fan Club
 4D9EB4C3,販売中の商品はありません。,Nothing for sale.
