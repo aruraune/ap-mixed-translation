@@ -3404,7 +3404,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 依頼-蒼雷の護りⅠ,5,Request - Azure Thunder Ward I
 依頼-烈炎の護りⅠ,5,Request - Blazing Ward I
 クールタイム短縮,5,Cooldown Reduction
-支援,5,<size=75%>Support</size>
+支援,5,Support
 星極チャージの回復速度アップ,5,Star Apex Charge Recovery Rate Up
 チャージ攻撃の会心率アップ,5,Charged Attack CRIT Rate Up
 全属性ダメージ増幅上昇,5,All Elemental DMG Amp Up
@@ -6212,7 +6212,7 @@ HP +60"
 他プレイヤーの農園を訪問する,3,Visit Other Players' Farms
 トップス,3,Tops
 ボトムス,3,Bottoms
-生存,3,<size=75%>Tank</size>
+生存,3,Tank
 復活,3,Revival
 合成,3,Synthesize
 珍品アイテム,3,Rare Items
@@ -43925,21 +43925,21 @@ PrintScreenキー,1,Print Screen
 ファイトの奇跡,1,Miracle Match
 終結,1,Finish
 フリス道場,1,Fleece Dojo
-近接,1,<size=75%>Melee</size>
+近接,1,Melee
 近接攻撃が得意なキボ。,1,A Kibo that excels at melee attacks.
-遠隔,1,<size=75%>Ranged</size>
+遠隔,1,Ranged
 遠隔攻撃が得意なキボ。,1,A Kibo that excels at ranged attacks.
 生存能力が高いキボ。,1,A Kibo with high survivability.
 味方を回復できるキボ。,1,A Kibo that can heal allies.
 味方にさまざまなバフを付与できるキボ。,1,A Kibo that can apply various buffs to allies.
-持続,1,<size=75%>Steady</size>
+持続,1,Steady
 フィールド上で継続的にダメージを与えたり、回復できるキボ。,1,A Kibo that can deal damage or heal continuously while on the field.
 フィールド上で瞬間的に大ダメージを与えたり、回復できるキボ。,1,A Kibo that can instantly deal heavy damage or provide a burst of healing while on the field.
-成長,1,<size=75%>Growth</size>
+成長,1,Growth
 フィールド上で成長し続けるキボ。,1,A Kibo that keeps growing while on the field.
 敵に行動妨害効果を付与できるキボ。,1,A Kibo that can apply effects that disrupt enemy actions.
 味方を強化できるキボ。,1,A Kibo that can strengthen allies.
-弱体化,1,<size=75%>Debuff</size>
+弱体化,1,Debuff
 敵を弱体化できるキボ。,1,A Kibo that can weaken enemies.
 味方のエネルギーを回復できるキボ。,1,A Kibo that can restore allies' energy.
 味方に配置コストを提供できるキボ。,1,A Kibo that can provide Deployment Cost to allies.
@@ -123549,7 +123549,7 @@ and may grant a long-term Chance Encounter.</size>"
 フリスのフレイムラーガを倒す,1,Defeat the Flame King Raga in Fleece
 輝印の祭壇を自分よりうまく扱える者はいない！,1,Nobody can work the Luminous Seal Altar better than me!
 勝敗を忘れて楽しむファイト,1,The Joy of a Good Match
-行動妨害,1,<size=75%>Hinder</size>
+行動妨害,1,Hinder
 味方に配置コストを供給できるキボ。,1,A Kibo that can provide Deployment Cost to allies.
 "……
 『翼形巻』
