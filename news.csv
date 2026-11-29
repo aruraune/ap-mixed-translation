@@ -167,3 +167,19 @@ Yostar ID連携特典,Yostar ID Link Bonus
 ② テキスト更新,② Text Updates
 ・一部テキストの修正,・Corrected some text
 このたびは、ご不便をおかけしましたことをお詫び申し上げます。,We apologize for any inconvenience this may have caused.
+いつも『アズールプロミリア』をお楽しみいただき、誠にありがとうございます。,"Thank you very much for enjoying ""Azur Promilia."""
+現在、「プロフィールカード」（星臨者ご自身のプロフィール画面に関する機能）機能に,"We have confirmed an issue with the ""Profile Card"" feature"
+不具合が発生していることを確認しております。,(the feature for your own Starborn profile screen).
+本不具合への対応のため、現在、当該機能を一時的に停止しております。,"To address this issue, the feature has been temporarily disabled."
+機能の再開につきましては、不具合の修正が完了次第、対応いたします。,We will restore it as soon as the fix is complete.
+また、今回の不具合に対するお詫びにつきましては、,"As an apology for this issue,"
+後日ゲーム内メールにてお送りする予定です。,we will send a gift by in-game mail at a later date.
+星臨者の皆さまにはご不便をおかけしておりますことを、深くお詫び申し上げます。,We sincerely apologize to all Starborn for the inconvenience.
+11月29日 15:10に、データ更新を実施いたしました。,"On November 29 at 15:10, we released a data update."
+・特定の条件で、農園から退出するボタンを押しても正常に退出できない問題,"・Fixed an issue where, under certain conditions, pressing the button to leave the Farm did not let you leave"
+【クエスト】,[Quests]
+・一部のメインクエストでストーリーが正常に開始されず、クエストの進行に支障が生じる問題,"・Fixed an issue where the story did not start properly in some Main Quests, blocking quest progress"
+【画面表示・機能】,[Display & Features]
+・一部の画面で、機能や表示が正常に動作しない問題,・Fixed an issue where features or displays did not work properly on some screens
+【クライアント】,[Client]
+・一部の一時ファイルが蓄積し、ディスク使用量が増え続ける問題,・Fixed an issue where some temporary files piled up and disk usage kept growing
