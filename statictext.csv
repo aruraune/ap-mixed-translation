@@ -116,7 +116,7 @@ with little to show for it."
 2E68DD97,花ノ舞,Flower Dance
 2EACA079,時の流れを停止,Stop Time
 2F114899,神獣·霊蝶のタイトル,Divine Beast\xB7Spirit Butterfly Title
-2FD59848,孵化時に輝くキボが生まれる確率が上昇,Boosts the chance of hatching a Glowing Kibo.
+2FD59848,孵化時に輝くキボが生まれる確率が上昇,Boosts the chance of hatching a Shiny Kibo.
 2FF02A2E,すべてのスキルポイントをリセットしますか？,Reset all skill points?
 2FFAE7FA,キーワードを入力して心得ノードを検索,Search Mastery nodes by keyword
 3037E90A,イベント報酬キャラクター,Event Reward Character
@@ -1088,7 +1088,7 @@ Back later"
 2A0AAFB3,種をドラッグすると、小屋内の種の順番を変更できます。キボは種倉庫の順番どおりに植えます。,Drag seeds to reorder them in the hut. Kibo plant them in storage order.
 2A33BFE4,左目,Left Eye
 2A7930D4,必要条件,Requirements
-2A95BBAA,輝く,Shining
+2A95BBAA,輝く,Shiny
 2AB01E41,一般,General
 2AB87EB1,通常攻撃が命中すると、自身の攻撃力が4.5%上昇する（12秒間、最大1スタック）。,Basic attack hits raise own ATK by 4.5% for 12s. Max 1 stack.
 2AB8FC53,この特別な生き物はまだ見つかっていません,You haven't found this special creature yet.
@@ -2542,7 +2542,7 @@ B73CBF91,右側の既存因子を選択,Select an existing factor on the right.
 B745A844,任意の場所をタップして続ける,Tap anywhere to continue.
 B7870EA1,装備中のアニマがありません,No Anima equipped.
 B7A0B613,礼,Bow
-B7B221F2,輝くキボと異彩キボの職種評価上限は通常キボと同じです。,Shining and Variant Kibo have the same job rating cap as normal Kibo.
+B7B221F2,輝くキボと異彩キボの職種評価上限は通常キボと同じです。,Shiny and Variant Kibo have the same job rating cap as normal Kibo.
 B8596277,おまけ,Bonus
 B860D750,孵化を完了,Finish Hatching
 B8771BC6,AFFECTION,AFFECTION
