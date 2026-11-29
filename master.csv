@@ -3404,7 +3404,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 依頼-蒼雷の護りⅠ,5,Request - Azure Thunder Ward I
 依頼-烈炎の護りⅠ,5,Request - Blazing Ward I
 クールタイム短縮,5,Cooldown Reduction
-支援,5,Support
+支援,5,<size=75%>Support</size>
 星極チャージの回復速度アップ,5,Star Apex Charge Recovery Rate Up
 チャージ攻撃の会心率アップ,5,Charged Attack CRIT Rate Up
 全属性ダメージ増幅上昇,5,All Elemental DMG Amp Up
@@ -6119,7 +6119,7 @@ HP +60"
 デイリー依頼-千錘百錬Ⅳ,3,Daily Request - Hammer and Temper IV
 未熟な源脈の実,3,Unripe Wellspring Fruit
 熟した源脈の実,3,Ripe Wellspring Fruit
-機敏の実,3,Alert Fruit
+機敏の実,3,Agile Fruit
 ちょっとした物音にもすぐにこわばる実で、とても警戒心が強い。,3,Even the faintest sound makes this fruit tense up. It's always on guard.
 剛胆の実,3,Dauntless Fruit
 なにものも恐れないその姿。見ているだけで勇気が湧いてくる。,3,It looks utterly fearless. Just looking at it makes you feel braver.
@@ -6139,7 +6139,7 @@ HP +60"
 おとなしくじっとしている。転がるまえにも、しっかり考え込みそうだ。,3,It sits very still. You get the feeling it would think long and hard before even rolling over.
 興奮の実,3,Excitable Fruit
 果肉が皮のなかで元気よく跳ね回り、上下にぶつかってどんどんと音を立てている。,3,Its flesh bounces around so vigorously inside the rind that you can hear it thumping.
-軽妙の実,3,Lightfoot Fruit
+軽妙の実,3,Witty Fruit
 ふわりと軽く、いまにも風に乗って飛んでいきそうだ。,3,So light it seems ready to float away on the next breeze.
 攻撃的な実。顔にぶつけられないよう気をつけよう。,3,An aggressive fruit. Watch out or it'll hit you in the face.
 爽やかな実,3,Cheerful Fruit
@@ -6160,9 +6160,9 @@ HP +60"
 生命力にあふれ、まだまだ大きく育ちそうだ。,3,Bursting with life and likely to grow even bigger.
 素朴な実,3,Humble Fruit
 飾り気のない見た目なのに、不思議と安心感がある。,3,"Plain to look at, yet strangely comforting."
-頑強の実,3,Stalwart Fruit
+頑強の実,3,Hardy Fruit
 まっすぐ立ち、いくら押しても倒れない。,3,"It stands straight and won't topple, no matter how hard you push."
-執着の実,3,Tenacious Fruit
+執着の実,3,Single-Minded Fruit
 ひたすら、ひたすら続けていけば――,3,If you just keep at it...
 調和の実,3,Harmony Fruit
 どこに置いても自然になじみ、みんなの好みに合わせて香りまで変えてくれる。,3,It fits in wherever you put it. It even changes its fragrance to suit everyone around it.
@@ -6172,7 +6172,7 @@ HP +60"
 あなたの一番弱いところを、あっさりと見つけてしまう。ふふっ。,3,It finds your weakest spot in no time. Heh.
 強勢の実,3,Forceful Fruit
 相手と出会うまえから、すでに火花が散りそうな雰囲気だ。,3,It seems ready to strike sparks before it has even met an opponent.
-温厚の実,3,Good-Natured Fruit
+温厚の実,3,Gentle Fruit
 ずっしりと重みがある実で、頼もしさを感じる。,3,A satisfyingly heavy fruit that feels like something you can count on.
 強壮の実,3,Vigorous Fruit
 果肉はしっかりとしていて、健やかで美しい。,3,"Its flesh is firm, healthy, and beautiful."
@@ -6180,7 +6180,7 @@ HP +60"
 のんびり気まま。慌てるまえに、まずは日なたぼっこをしよう。,3,Carefree and in no hurry. Why rush when you can have a little nap in the sun?
 頑固の実,3,Stubborn Fruit
 なにかと張り合っているかのように硬い。,3,So hard it's as if it has something to prove.
-好戦の実,3,Combative Fruit
+好戦の実,3,Belligerent Fruit
 果汁が飛び散る！勝利のためなら手段は選ばない！,3,Juice goes flying! Anything to win!
 洞察の実,3,Insightful Fruit
 気のせいだろうか？なにもかもお見通しのように思える。,3,Is it just your imagination? It seems to see right through everything.
@@ -6212,7 +6212,7 @@ HP +60"
 他プレイヤーの農園を訪問する,3,Visit Other Players' Farms
 トップス,3,Tops
 ボトムス,3,Bottoms
-生存,3,Tank
+生存,3,<size=75%>Tank</size>
 復活,3,Revival
 合成,3,Synthesize
 珍品アイテム,3,Rare Items
@@ -7755,7 +7755,7 @@ Break Efficiency +8%."
 ピクセルの奇想,3,Pixel Whimsy
 農園の装飾,3,Farm Decorations
 追憶観測,3,Reminiscence Observation
-推奨,3,Recommended
+推奨,3,  Top Pick
 厳選星品,3,Handpicked Star Items
 伝書契約・余韻,3,Courier Contract: Afterglow
 異脈の星巣,3,Variant Nest
@@ -29658,7 +29658,7 @@ From ""Korokoro's Notes: Kibo Fruit"""
 キボが因子【健やか・優良】を獲得する。,1,"Grants the ""Healthy II"" Factor to a Kibo."
 キボが因子【素朴・優良】を獲得する。,1,"Grants the ""Down-to-Earth II"" Factor to a Kibo."
 キボが因子【頑強・優良】を獲得する。,1,"Grants the ""Hardy II"" Factor to a Kibo."
-キボが因子【執着・優良】を獲得する。,1,Kibo acquires the factor 'Obsession (Superior)'.
+キボが因子【執着・優良】を獲得する。,1,"Grants the ""Single-Minded II"" Factor to a Kibo."
 キボが因子【円満・優良】を獲得する。,1,"Grants the ""Agreeable II"" Factor to a Kibo."
 キボが因子【友好的・優良】を獲得する。,1,"Grants the ""Friendly II"" Factor to a Kibo."
 キボが因子【鋭敏・優良】を獲得する。,1,"Grants the ""Perceptive II"" Factor to a Kibo."
@@ -43925,21 +43925,21 @@ PrintScreenキー,1,Print Screen
 ファイトの奇跡,1,Miracle Match
 終結,1,Finish
 フリス道場,1,Fleece Dojo
-近接,1,Melee
+近接,1,<size=75%>Melee</size>
 近接攻撃が得意なキボ。,1,A Kibo that excels at melee attacks.
-遠隔,1,Ranged
+遠隔,1,<size=75%>Ranged</size>
 遠隔攻撃が得意なキボ。,1,A Kibo that excels at ranged attacks.
 生存能力が高いキボ。,1,A Kibo with high survivability.
 味方を回復できるキボ。,1,A Kibo that can heal allies.
 味方にさまざまなバフを付与できるキボ。,1,A Kibo that can apply various buffs to allies.
-持続,1,Steady
+持続,1,<size=75%>Steady</size>
 フィールド上で継続的にダメージを与えたり、回復できるキボ。,1,A Kibo that can deal damage or heal continuously while on the field.
 フィールド上で瞬間的に大ダメージを与えたり、回復できるキボ。,1,A Kibo that can instantly deal heavy damage or provide a burst of healing while on the field.
-成長,1,Growth
+成長,1,<size=75%>Growth</size>
 フィールド上で成長し続けるキボ。,1,A Kibo that keeps growing while on the field.
 敵に行動妨害効果を付与できるキボ。,1,A Kibo that can apply effects that disrupt enemy actions.
 味方を強化できるキボ。,1,A Kibo that can strengthen allies.
-弱体化,1,Debuff
+弱体化,1,<size=75%>Debuff</size>
 敵を弱体化できるキボ。,1,A Kibo that can weaken enemies.
 味方のエネルギーを回復できるキボ。,1,A Kibo that can restore allies' energy.
 味方に配置コストを提供できるキボ。,1,A Kibo that can provide Deployment Cost to allies.
@@ -102411,7 +102411,7 @@ Any excess will be lost."
 装備へ移動,1,Go to Gear
 プレイヤーの詳細を見る,1,View Player Details
 ボスダメージ,1,Boss Damage
-推奨レベル：,1,Rec. Level:
+推奨レベル：,1,Rec. Lv.
 {0}：開始地点のGeometryが無効です：{1},1,{0}: Invalid start point Geometry: {1}
 現在はマッチング受付時間外です。,1,Matchmaking is closed right now.
 購入分{0}+おまけ分{1},1,Purchased: {0} + Bonus: {1}
@@ -103264,7 +103264,7 @@ Let's give it a try!"
 パスワード：{1}",1,"ProximaInspector is already running. Stop it before rebuilding the service.
 {0}
 Password: {1}"
-推奨属性,1,Recommended Element
+推奨属性,1,Rec. Element
 キャラクター未所持,1,Character Not Owned
 公平モードではすべてのキボのレベルが最大まで引き上げられますが、そのほかの育成状況は引き継がれます。,1,Fair Mode raises all Kibo to max level. Other training progress is carried over.
 選択した装備に高レア装備が含まれています,1,High-rarity gear is included in the selection.
@@ -105648,7 +105648,7 @@ FINALSKILL,1,FINALSKILL
 空き枠がありません。先にマウントを1つ外してください。,1,No free slots. Remove a mount first.
 {0}適用中…,1,Applying {0}...
 この衣装を使用できるキボを所持していません。購入しますか？,1,You don't own a Kibo that can wear this outfit. Buy it anyway?
-総合評価,1,Overall Rating
+総合評価,1,Rating
 同名キボボーナス,1,Same-Name Kibo Bonus
 採集の心得システムで高品質な採集道具を獲得でき、採集効率を上げられます。,1,Unlock higher-quality tools through Gathering Mastery to gather more efficiently.
 欲しいものリスト：{0}×{1}　素材収集完了,1,Wishlist: {0} x{1}. Materials gathered.
@@ -121076,7 +121076,7 @@ EX強度上昇・大,3,EX Power Up (L)
 円満の実,3,Agreeable Fruit
 強気の実,3,Assertive Fruit
 気楽の実,3,Easygoing Fruit
-真摯の実,3,Diligent Fruit
+真摯の実,3,Earnest Fruit
 <color=#3f892e>元素の微粒子</color>の1日あたりの産出量が増加,3,Increases daily <color=#3f892e>Elemental Particles</color> output.
 "修行効果が3%上昇
 修行ごとに「洞察」が追加で1ポイント上昇。",3,"Training Effect +3%
@@ -121190,12 +121190,12 @@ Magatsumaru is staggered and much easier to Break."
 風銅の調達,3,Windcopper Collection
 軟らかい木の調達,3,Softwood Collection
 片塵石のブロックの供給,3,Shardstone Block Supply
-ぼろぼろの獣の皮の買取,3,Torn Hide Purchase
+ぼろぼろの獣の皮の買取,3,Tattered Hide Purchase
 綺麗な獣の皮の大量買取,3,Bulk Clean Hide Purchase
-空鉄の超大量買取,3,Bulk Skyiron Purchase
+空鉄の超大量買取,3,Massive Skyiron Purchase
 ぼろぼろの獣の皮の超大量買取,3,Massive Tattered Hide Purchase
 綺麗な獣の皮の超大量買取,3,Massive Clean Hide Purchase
-空鉄インゴットの超大量供給,3,Bulk Skyiron Ingot Supply
+空鉄インゴットの超大量供給,3,Massive Skyiron Ingot Supply
 製粉パイオニア,3,Milling Pioneer
 農園の建設・溶鉱炉,3,Farm Construction: Blast Furnace
 農園の建設・紡ぎ車,3,Farm Construction: Spinning Wheel
@@ -121692,40 +121692,40 @@ May the breeze always feel just right, and may every ""one more try"" end well."
 キボのEX強度潜在能力が上昇する。,1,Increases a Kibo's Sync Power Talent.
 キボが因子【剛胆・普通】を獲得する。,1,"Grants the ""Dauntless I"" Factor to a Kibo."
 キボが因子【勝気・普通】を獲得する。,1,"Grants the ""Competitive I"" Factor to a Kibo."
-キボが因子【勤勉・普通】を獲得する。,1,"Grants the ""Enterprising I"" Factor to a Kibo."
-キボが因子【軽妙・普通】を獲得する。,1,"Grants the ""Unruffled I"" Factor to a Kibo."
-キボが因子【武勇・普通】を獲得する。,1,"Grants the ""Spirited I"" Factor to a Kibo."
-キボが因子【不屈・普通】を獲得する。,1,"Grants the ""Steadfast I"" Factor to a Kibo."
+キボが因子【勤勉・普通】を獲得する。,1,"Grants the ""Diligent I"" Factor to a Kibo."
+キボが因子【軽妙・普通】を獲得する。,1,"Grants the ""Witty I"" Factor to a Kibo."
+キボが因子【武勇・普通】を獲得する。,1,"Grants the ""Valiant I"" Factor to a Kibo."
+キボが因子【不屈・普通】を獲得する。,1,"Grants the ""Indomitable I"" Factor to a Kibo."
 キボが因子【壮健・普通】を獲得する。,1,"Grants the ""Healthy I"" Factor to a Kibo."
 キボが因子【友好・普通】を獲得する。,1,"Grants the ""Friendly I"" Factor to a Kibo."
-キボが因子【温厚・普通】を獲得する。,1,"Grants the ""Compassionate I"" Factor to a Kibo."
+キボが因子【温厚・普通】を獲得する。,1,"Grants the ""Gentle I"" Factor to a Kibo."
 キボが因子【好戦・普通】を獲得する。,1,"Grants the ""Belligerent I"" Factor to a Kibo."
 キボが因子【洞察・普通】を獲得する。,1,"Grants the ""Insightful I"" Factor to a Kibo."
-キボが因子【真摯・普通】を獲得する。,1,"Grants the ""Diligent I"" Factor to a Kibo."
+キボが因子【真摯・普通】を獲得する。,1,"Grants the ""Earnest I"" Factor to a Kibo."
 キボが因子【剛胆・優良】を獲得する。,1,"Grants the ""Dauntless II"" Factor to a Kibo."
 キボが因子【勝気・優良】を獲得する。,1,"Grants the ""Competitive II"" Factor to a Kibo."
-キボが因子【勤勉・優良】を獲得する。,1,"Grants the ""Enterprising II"" Factor to a Kibo."
-キボが因子【軽妙・優良】を獲得する。,1,"Grants the ""Unruffled II"" Factor to a Kibo."
-キボが因子【武勇・優良】を獲得する。,1,"Grants the ""Spirited II"" Factor to a Kibo."
-キボが因子【不屈・優良】を獲得する。,1,"Grants the ""Steadfast II"" Factor to a Kibo."
+キボが因子【勤勉・優良】を獲得する。,1,"Grants the ""Diligent II"" Factor to a Kibo."
+キボが因子【軽妙・優良】を獲得する。,1,"Grants the ""Witty II"" Factor to a Kibo."
+キボが因子【武勇・優良】を獲得する。,1,"Grants the ""Valiant II"" Factor to a Kibo."
+キボが因子【不屈・優良】を獲得する。,1,"Grants the ""Indomitable II"" Factor to a Kibo."
 キボが因子【壮健・優良】を獲得する。,1,"Grants the ""Healthy II"" Factor to a Kibo."
 キボが因子【友好・優良】を獲得する。,1,"Grants the ""Friendly II"" Factor to a Kibo."
-キボが因子【温厚・優良】を獲得する。,1,"Grants the ""Compassionate II"" Factor to a Kibo."
+キボが因子【温厚・優良】を獲得する。,1,"Grants the ""Gentle II"" Factor to a Kibo."
 キボが因子【好戦・優良】を獲得する。,1,"Grants the ""Belligerent II"" Factor to a Kibo."
 キボが因子【洞察・優良】を獲得する。,1,"Grants the ""Insightful II"" Factor to a Kibo."
-キボが因子【真摯・優良】を獲得する。,1,"Grants the ""Diligent II"" Factor to a Kibo."
+キボが因子【真摯・優良】を獲得する。,1,"Grants the ""Earnest II"" Factor to a Kibo."
 キボが因子【剛胆・卓越】を獲得する。,1,"Grants the ""Dauntless III"" Factor to a Kibo."
 キボが因子【勝気・卓越】を獲得する。,1,"Grants the ""Competitive III"" Factor to a Kibo."
-キボが因子【勤勉・卓越】を獲得する。,1,"Grants the ""Enterprising III"" Factor to a Kibo."
-キボが因子【軽妙・卓越】を獲得する。,1,"Grants the ""Unruffled III"" Factor to a Kibo."
-キボが因子【武勇・卓越】を獲得する。,1,"Grants the ""Spirited III"" Factor to a Kibo."
-キボが因子【不屈・卓越】を獲得する。,1,"Grants the ""Steadfast III"" Factor to a Kibo."
+キボが因子【勤勉・卓越】を獲得する。,1,"Grants the ""Diligent III"" Factor to a Kibo."
+キボが因子【軽妙・卓越】を獲得する。,1,"Grants the ""Witty III"" Factor to a Kibo."
+キボが因子【武勇・卓越】を獲得する。,1,"Grants the ""Valiant III"" Factor to a Kibo."
+キボが因子【不屈・卓越】を獲得する。,1,"Grants the ""Indomitable III"" Factor to a Kibo."
 キボが因子【壮健・卓越】を獲得する。,1,"Grants the ""Healthy III"" Factor to a Kibo."
 キボが因子【友好・卓越】を獲得する。,1,"Grants the ""Friendly III"" Factor to a Kibo."
-キボが因子【温厚・卓越】を獲得する。,1,"Grants the ""Compassionate III"" Factor to a Kibo."
+キボが因子【温厚・卓越】を獲得する。,1,"Grants the ""Gentle III"" Factor to a Kibo."
 キボが因子【好戦・卓越】を獲得する。,1,"Grants the ""Belligerent III"" Factor to a Kibo."
 キボが因子【洞察・卓越】を獲得する。,1,"Grants the ""Insightful III"" Factor to a Kibo."
-キボが因子【真摯・卓越】を獲得する。,1,"Grants the ""Diligent III"" Factor to a Kibo."
+キボが因子【真摯・卓越】を獲得する。,1,"Grants the ""Earnest III"" Factor to a Kibo."
 簡素な造りのトーテム。特定のフィールド設備の建築に使用できる。,1,A simple totem used to build certain outdoor structures.
 ウッダ、リンディ、フォーリーの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Udda, Lindy, or Leafia."
 レイドスの源脈の育成に使用できる。,1,Used to develop the Wellspring of Reidos.
@@ -123543,7 +123543,7 @@ and may grant a long-term Chance Encounter.</size>"
 フリスのフレイムラーガを倒す,1,Defeat the Flame King Raga in Fleece
 輝印の祭壇を自分よりうまく扱える者はいない！,1,Nobody can work the Luminous Seal Altar better than me!
 勝敗を忘れて楽しむファイト,1,The Joy of a Good Match
-行動妨害,1,Hinder
+行動妨害,1,<size=75%>Hinder</size>
 味方に配置コストを供給できるキボ。,1,A Kibo that can provide Deployment Cost to allies.
 "……
 『翼形巻』
