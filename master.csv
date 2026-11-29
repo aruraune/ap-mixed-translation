@@ -7083,7 +7083,7 @@ Try the different camera features to take great photos!"
 <color={highlight}>ステラカードのレアリティ</color>、<color={highlight}>ターゲットのキボのHP</color>、<color={highlight}>いまの星識レベル</color>とか。,3,"For example, <color={highlight}>Stella Card rarity</color>, <color={highlight}>the target Kibo's HP</color>, and <color={highlight}>your Star Sense level</color>."
 星識レベルが低すぎると、<color={highlight}>スターリンクしたキボのレベルが一時的に低下しちゃう</color>こともある！,3,"If your Star Sense level is too low, <color={highlight}>a Kibo's level may drop temporarily after you Star-Link with it</color>!"
 でも、心配はいらないのだ！,3,But don't worry!
-<color={highlight}>星識レベルの条件を満たせば</color>、一時的に下がったキボのレベルも<color={highlight}>本来のレベルまで戻る</color>からな。,3,"<color={highlight}>If you meet the star awareness level conditions,</color>Even the temporarily lowered Kibo levels...<color={highlight}>Returning to your original level</color>...from here."
+<color={highlight}>星識レベルの条件を満たせば</color>、一時的に下がったキボのレベルも<color={highlight}>本来のレベルまで戻る</color>からな。,3,"<color={highlight}>If you meet the Star Sense Level conditions,</color> even the temporarily lowered Kibo levels... <color={highlight}>return to their original level</color>."
 よーし、それじゃ自由にスターリンクしてみるのだ！,3,"All right, go ahead and try Star-Linking!"
 共鳴の石台のレシピが解放されたのだ！,3,You've unlocked the recipe for the Resonance Pedestal!
 <color={highlight}>共鳴の石台のレシピ</color>を押してください,3,Tap the <color={highlight}>Resonance Pedestal recipe</color>.
@@ -7428,7 +7428,7 @@ for rewards in the shop!"
 だから、『資金』が足りないと<color={highlight}>修行できない</color>にゃ……,3,"If you run short of funds, you <color={highlight}>can't train</color>..."
 集中値が低い場合、修行で<color={highlight}>『暗中模索』</color>が発生する確率が上昇しちゃうの！,3,"Low Focus makes it more likely that <color={highlight}>""In the Dark""</color> will occur during training!"
 そんな時は<color={highlight}>『大道芸』</color>で気分転換するといいにゃ～,3,"When that happens, try a <color={highlight}>""Street Performance""</color> for a change of pace!"
-『大道芸』では<color={highlight}>資金を稼ぐ</color>ことができるの。気分転換をして<color={highlight}>疲労を和らげる</color>こともできちゃうよ！,3,"In the 'Daido Geijutsu' (street performances),<color={highlight}>Earning money</color>I can do that. I can refresh my mood.<color={highlight}>Relieve fatigue</color>You can do it too!"
+『大道芸』では<color={highlight}>資金を稼ぐ</color>ことができるの。気分転換をして<color={highlight}>疲労を和らげる</color>こともできちゃうよ！,3,"In ""Street Performances,"" you can <color={highlight}>earn money</color>. You can refresh your mood and <color={highlight}>relieve fatigue</color> too!"
 立ち止まるのと怠けるのは違うの。つぎに力を発揮するためなんだにゃ！,3,Taking a break isn't slacking off. It helps you do your best next time!
 もう<color={highlight}>出征日</color>がやって来ちゃったね！,3,It's <color={highlight}>expedition day</color> already!
 今日は千代さんが腕前を披露し、『凶獣』を狩る日！,3,Today's the day Chiyo shows what all that training can do and hunts the fiendbeast!
