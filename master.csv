@@ -6219,7 +6219,7 @@ HP +60"
 キボ育成,3,Kibo Growth
 伐採,3,Logging
 採鉱,3,Mining
-心得,3,Tips
+心得,3,Mastery
 好感度,3,Affinity
 パス経験値,3,Pass EXP
 対応するエリアの市場で取引を完了すると、その市場の評判ポイントを獲得できる。,3,Complete trades in a region's market to earn Renown Points for that market.
@@ -6694,8 +6694,8 @@ Kibo with a fixed assignment appear locked in the management panel."
 "一部の敵は複数の部位を持ち、部位によって防御性能が異なります。
 脆い部位を攻撃すると、大ダメージを与えられます。",3,"Some enemies have several targetable parts with different defenses.
 Attack a weak part to deal heavy damage."
-星識レベルを上げると、一定数の<color={highlight}>心得ポイント</color>を獲得できます。,3,Raise your Star Sense level to earn <color={highlight}>Knowledge Points</color>.
-心得ポイントを消費することで、<color={highlight}>心得</color>を習得できます。心得により各種作業能力が強化され、農園での作業効率が大幅に上昇します。,3,Spend Knowledge Points to unlock <color={highlight}>Mastery upgrades</color>. They improve various work abilities and make your farm more efficient.
+星識レベルを上げると、一定数の<color={highlight}>心得ポイント</color>を獲得できます。,3,Raise your Star Sense level to earn <color={highlight}>Mastery Points</color>.
+心得ポイントを消費することで、<color={highlight}>心得</color>を習得できます。心得により各種作業能力が強化され、農園での作業効率が大幅に上昇します。,3,Spend Mastery Points to unlock <color={highlight}>Mastery upgrades</color>. They improve various work abilities and make your farm more efficient.
 各主要都市には<color={highlight}>エリアクエストセンター</color>があり、各地の<color={highlight}>エリアクエスト</color>が記録されています。,3,Each major city has an <color={highlight}>Area Quest Center</color> that keeps track of local <color={highlight}>Area Quests</color>.
 エリアクエストを完了すると<color={highlight}>豪華な報酬</color>を獲得でき、キャラクターやキボの成長をより効率的に進められます。,3,Complete Area Quests for <color={highlight}>generous rewards</color> that help you raise your characters and Kibo faster.
 "冒険中に<color={highlight}>星祝</color>を入手できます。キャラクターに授けることで、<color={highlight}>キャラクター能力</color>や<color={highlight}>スキル</color>を強化できます。
@@ -11404,7 +11404,7 @@ Reason: {0}"
 イベントリクエストのパラメータに誤りがあります。,2,Invalid event request parameter.
 購入機能は現在利用できません。,2,Purchasing is currently unavailable.
 名前変更機能は現在利用できません。,2,Name changes are currently unavailable.
-心得ポイントが不足しています。,2,Not enough Knowledge Points.
+心得ポイントが不足しています。,2,Not enough Mastery Points.
 受け取ることができません。,2,Unable to claim.
 キボは旅行中のため、お別れできません。,2,You can't release a Kibo while it's traveling.
 アイテムが不足しています。エンディングを迎えると、解放アイテムを獲得できます。,2,Not enough items. Reach an ending to earn the unlock item.
@@ -12202,7 +12202,7 @@ If you're too close, you'll be hit by Magatsumaru's <color={highlight}>counterat
 <color={highlight}>活躍</color>ボタンを押してください,2,Tap <color={highlight}>Activity</color>.
 <color={highlight}>バッグ</color>ボタンを押してください,2,Tap <color={highlight}>Bag</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>農園本部</color>を開く,2,Press <actionkey>UI/Submit</actionkey> to open <color={highlight}>Farm HQ</color>.
-<color={highlight}>心得</color>ボタンを押してください。,2,Tap <color={highlight}>Tips</color>.
+<color={highlight}>心得</color>ボタンを押してください。,2,Tap <color={highlight}>Mastery</color>.
 <color={highlight}>ヘルプ</color>ボタンを押してください,2,Tap <color={highlight}>Help</color>.
 <color={highlight}>キボ図鑑</color>ボタンを押してください,2,Tap <color={highlight}>Kibo Codex</color>.
 <color={highlight}>星源の庭</color>ボタンを押してください。,2,Tap <color={highlight}>Star Garden</color>.
@@ -36865,7 +36865,7 @@ If you're too close, you'll be hit by Magatsumaru's <color={highlight}>counterat
 <color={highlight}>イベント</color>ボタンを押してください,1,Tap <color={highlight}>Events</color>.
 <actionkey>GamepadUI/Common_RStickMove</actionkey> で<color={highlight}>イベント</color>を選択,1,Use <actionkey>GamepadUI/Common_RStickMove</actionkey> to select <color={highlight}>Events</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>バッグ</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open the <color={highlight}>Bag</color>.
-<actionkey>UI/Submit</actionkey> で<color={highlight}>心得</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open <color={highlight}>Tips</color>.
+<actionkey>UI/Submit</actionkey> で<color={highlight}>心得</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open <color={highlight}>Mastery</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>ヘルプ</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open <color={highlight}>Help</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>キボ図鑑</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open the <color={highlight}>Kibo Codex</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>星源の庭</color>を開く,1,Press <actionkey>UI/Submit</actionkey> to open the <color={highlight}>Star Garden</color>.

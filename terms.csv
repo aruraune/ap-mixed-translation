@@ -540,7 +540,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ウィンディール,,,,,,,Windire,CPDD (user approved list)
 幽光の鱗,,,,,,,Ghost-Light Scale,CPDD (user approved list)
 鱗殻の果実,,,,,,,Scale Shell Fruit,CPDD (user approved list)
-心得ポイント,,,,,,,Knowledge Points,CPDD (user approved list)
+心得ポイント,,,,,,,Mastery Points,torikushiii reviewed (user 2026-11-30)
 晦冥の星砂,,,,,,,Dusklight Stardust,CPDD (user approved list)
 秘文の円盤,,,,,,,Esoteric Script Disk,CPDD (user approved list)
 閃耀のステラカード,,,,,,,Dazzling Stella Card,torikushiii reviewed (user pick 2026-11-27; Moomo 1.7.3)
@@ -681,3 +681,4 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 支援,,,,,,,Support,"user pick 2026-11-29 (role 支援 = Support, tag アシスト = Assist)"
 アシスト,,,,,,,Assist,"user pick 2026-11-29 (role 支援 = Support, tag アシスト = Assist)"
 輝く,,,,,,,Shiny,user pick 2026-11-29 (luk-gg)
+心得,,,,,,,Mastery,torikushiii reviewed (user 2026-11-30)
