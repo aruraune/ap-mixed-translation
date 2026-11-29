@@ -19104,7 +19104,7 @@ Lv.,2,Lv.
 速さ,2,Spd
 ファイトへ,2,Go to Fight
 プリセット,2,Preset
-[オプション],2,(Optional)
+[オプション],2,(Choice)
 今期の購入制限：{0}/{1},2,Period limit: {0}/{1}
 編成編集,2,Edit Party
 ダンジョンから退出しますか？,2,Leave the dungeon?
