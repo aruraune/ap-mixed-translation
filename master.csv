@@ -4866,7 +4866,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 陰陽調和,4,Yin-Yang Harmony
 蛟龍戯珠,4,Dragon Plays with Pearl
 よろけ耐性アップ,4,Stagger RES Up
-意志,4,Willpower
+意志,4,Resolve
 歳月が運ぶ果実,4,Fruit of the Years
 餓竜のブレス,4,Ravenous Dragon's Breath
 大食いアビィ,4,Abby's Big Appetite
@@ -7706,7 +7706,7 @@ Break Efficiency +8%."
 作業用のキボを派遣・2,3,Dispatch Farm Kibo 2
 迫り来る影,3,Looming Shadows
 美食は言葉に勝る,3,Food Speaks Louder Than Words
-幼き翼,3,Fledgling Wings
+幼き翼,3,Young Wings
 夢を捕らえる者,3,Dreamcatcher
 洋館の怪影,3,The Manor's Phantom
 ボス挑戦Ⅰ,3,Boss Challenge I
@@ -18423,7 +18423,7 @@ banner,2,banner
 フレンドのメモを編集,2,Edit Friend Memo
 写真カスタムテンプレート名,2,Photo Custom Template Name
 エリアレベル報酬受取,2,Claim Area Level Rewards
-サブクエスト『「キボファイトをはじめよう！」』クリア後解放,2,"Unlocks after completing the side quest ""Let's Try Kibo Duel!"""
+サブクエスト『「キボファイトをはじめよう！」』クリア後解放,2,"Unlocks after completing the side quest ""Let's Start Kibo Duel!"""
 読物図鑑,2,Readables Codex
 キャラクター図鑑,2,Character Codex
 敵対ユニット図鑑,2,Enemy Codex
@@ -33299,14 +33299,14 @@ A higher Bond Level unlocks the Chance Encounter ""Rika's Help"", which reduces 
 絆レベルが上がると、機縁「リカの協力」を獲得でき、「メイメイハウス」の商品価格が下がる。",1,"Training stat gain +12%. Training Support Chance +20%.
 Training Support Effect +10%.
 Slightly increases the chance of help during training.
-A higher Bond Level unlocks the Chance Encounter ""Rika's Help"", which reduces ""Mei Mei's House"" prices."
+A higher Bond Level unlocks the Chance Encounter ""Rika's Help"", which reduces ""Mei Mei House"" prices."
 フェデリカは千代の修行状況をより深く知り、千代の休息と食事の予定についても新たな提案をした。,1,"As Federica learned more about Chiyo's training, she offered new suggestions for when to rest and eat."
 "修行時のステータス獲得量+16%。修行サポートの発動確率+60%。
 修行サポートの効果+15%。
 「メイメイハウス」の商品価格-15%。
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Training stat gain +16%. Training Support Chance +60%.
 Training Support Effect +15%.
-""Mei Mei's House"" prices -15%.
+""Mei Mei House"" prices -15%.
 Slightly increases the chance of help during training."
 ティナはかつて千代と物々交換した縁を心に留めており、千代の修行に力を貸すことにした。,1,Tina remembered the bond she formed with Chiyo over a trade and decided to help with her training.
 "修行時のステータス獲得量+8%。
@@ -50923,7 +50923,7 @@ Spring longing, written on a single slip of paper, drifts down among the blossom
 一紙に綴る春の恋心は花の間に舞い降り、幾千もの赤い縁は夢のほとりで結ばれる。
 「プロミリア漫遊記」報酬",1,"Evening mist colors the peach branches, and a crimson talisman carries a wish.
 Spring longing, written on a single slip of paper, drifts down among the blossoms. A thousand red threads tie themselves at the edge of a dream.
-Reward from ""Promilia Travelogue"""
+Reward from ""Promilia Travel Log"""
 「幽庭の浮き舟」,1,"""A Boat in the Quiet Garden"""
 アイコン「幽庭の浮き舟」,1,"Icon: ""A Boat in the Quiet Garden"""
 「シンフォーリア・幽庭浮舟」の装飾を獲得で解放,1,"Unlocked by obtaining the ""Symphoria: A Boat in the Quiet Garden"" decoration"
@@ -50978,7 +50978,7 @@ If you seek a place in bloom, the peach blossoms here will open for you."
 もし君が花咲く場所を求めるなら、ここの桃の花は君のために咲くだろう。
 「プロミリア漫遊記」報酬",1,"A fox's tail brushes a thousand-year dream. A smiling girl asks about an old bond.
 If you seek a place in bloom, the peach blossoms here will open for you.
-Reward from ""Promilia Travelogue"""
+Reward from ""Promilia Travel Log"""
 「制覇！芽吹の谷」,1,"""Sprout Valley Conquered!"""
 アイコンフレーム「制覇！芽吹の谷」,1,"Icon Frame: ""Sprout Valley Conquered!"""
 芽吹の谷地区のキボファイトレベルMAXで解放,1,Unlocks at max Kibo Duel level in Sprout Valley
@@ -51045,7 +51045,7 @@ Unlocked by reaching ""Legend"" rank in the Star Crown Cup. (Expires at the end 
 静かな池一面に、散った花々の囁きをたたえて。,1,A quiet pond holding the whispers of fallen flowers.
 "静かなる池一面、落花の囁きをたたえて。
 「プロミリア漫遊記」報酬",1,"A quiet pond holding the whispers of fallen flowers.
-Reward from ""Promilia Travelogue"""
+Reward from ""Promilia Travel Log"""
 青紫の絢爛,1,Violet Splendor
 バックボード「青紫の絢爛」,1,"Backdrop: ""Violet Splendor"""
 "トッティライト
@@ -51067,7 +51067,7 @@ Ornament"
 すべての想いには、行き着く場所がある。,1,Every feeling has somewhere to go.
 "すべての想いには、行き着く場所がある。
 「プロミリア漫遊記」報酬",1,"Every feeling has somewhere to go.
-Reward from ""Promilia Travelogue"""
+Reward from ""Promilia Travel Log"""
 星旅の終わり,1,Journey's End
 スタンド「星旅の終わり」,1,"Stand: ""Journey's End"""
 諸般の武芸,1,Martial Arts Mastery
@@ -51552,7 +51552,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 メインストーリー「狼の導き」を完了する,1,"Complete the main story quest ""The Wolf's Guidance"""
 5種類の異なるキボとスターリンクする,1,Star-Link with 5 different species of Kibo
 共鳴の石台で特殊なステラカードを10枚製作する,1,Craft 10 Special Stella Cards at a Resonance Pedestal
-サブクエスト「キボファイトをはじめよう！」をクリアする,1,"Unlocks after completing the side quest ""Let's Try Kibo Duel!"""
+サブクエスト「キボファイトをはじめよう！」をクリアする,1,"Unlocks after completing the side quest ""Let's Start Kibo Duel!"""
 星旅の記録のポイントを100獲得する,1,Earn 100 points in the Star Journey Log
 星識レベルを19にする,1,Reach Star Sense Lv. 19
 10種類の異なるキボとスターリンクする,1,Star-Link with 10 different species of Kibo
@@ -99837,7 +99837,7 @@ Lv.MAX未満,1,Below Max Lv.
 星識レベル13に達し、クエスト「大金持ちへの第一歩！」を達成すると解放されます。,1,"Unlocks after reaching Star Sense Lv. 13 and completing the quest ""The First Step to a Fortune!"""
 寮の入力欄,1,Dorm Text Field
 星の律動収集,1,Collect Star Rhythms
-サブクエスト「「キボファイトをはじめよう！」」をクリアする,1,"Unlocks after completing the side quest ""Let's Try Kibo Duel!"""
+サブクエスト「「キボファイトをはじめよう！」」をクリアする,1,"Unlocks after completing the side quest ""Let's Start Kibo Duel!"""
 メインストーリー依頼「1-5 民の繁栄」を達成すると解放,1,"Unlocks after completing Main Story Request ""1-5: Prosperity""."
 キボファイトのチュートリアル,1,Kibo Duel Tutorial
 プロフィールカード-シーン編集入力欄,1,Profile Card - Scene Text Field
@@ -107554,7 +107554,7 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 再ロール回数,1,Reroll Count
 インフォストリーム獲得調整値,1,Infostream Gain Adjustment
 インフォストリーム量,1,Infostream Amount
-プレミアム漫遊記のすべての内容が含まれています。,1,Includes everything in the Premium Travelogue.
+プレミアム漫遊記のすべての内容が含まれています。,1,Includes everything in the Premium Travel Log.
 キボ20匹とスターリンクする,1,Star-Link with 20 Kibo
 特異体のキボを3匹、倒すかスターリンクする,1,Defeat or Star-Link with 3 Special Kibo
 "「流光の稜片」を20,000個消費する",1,"Consume 20,000 ""Flowing Light Prisms"""
@@ -111218,14 +111218,14 @@ The wolves who remain here await the moment they set out once more.
 <size=24>Long-term</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>Clear the specified quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei"", the 5-star Anima ""Peipei - In Training"", and ""Peipei - Bamboo-Listening Hermitage"".</size>
+<size=24>Clear the specified quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei"", the 5-star Anima ""Peipei - In Training"", and ""Peipei: Whispering Bamboo Retreat"".</size>
 
 <size=26><b>◆Requirements◆</b></size>
 <size=24>Complete ""Move Forward"" in the quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>Once ""Wanderer in Training"" begins, 1 set of quests unlocks each day, up to a maximum of 7 sets. When the number of quests the Starborn has completed meets the requirements, you can claim ★5 character ""Peipei"" x1 and 5-star Anima ""Peipei - In Training"" x1.
-Complete the Day 7 quests to obtain ""Peipei - Bamboo-Listening Hermitage"", which includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
+Complete the Day 7 quests to obtain ""Peipei: Whispering Bamboo Retreat"", which includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
 "<size=26><b>◆開催期間◆</b></size>
 <size=24>長期開催</size>
 
@@ -111265,7 +111265,7 @@ When Star Journey Log Points reach 300, you can obtain ""Timeweaver's Vow"" ×1.
 <size=26><b>◆イベント報酬◆</b></size>
 <size=24>お試しステージの挑戦をクリアすると、イベント画面でお試しステージ報酬を受け取ることができます。各お試しステージの報酬は、イベント期間中に1回のみ受け取れます。
 すでに該当キャラクターの入門訓練ステージをクリアしている星臨者は、イベント画面から直接そのキャラクターのお試しステージ報酬を受け取ることができます。</size>",1,"<size=26><b>◆Requirements◆</b></size>
-<size=24>Clear the ""Move Forward"" step of the quest ""Encounter with Sprout Valley""</size>
+<size=24>Clear the ""Keep moving forward"" step of the quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>The Starborn can play trial stages as many times as they like using a fixed team that includes the selected trial character.
@@ -111313,20 +111313,20 @@ If the Courier Contract's valid period exceeds 150 days, it cannot be renewed."
 
 【注意事項】
 特殊な状況により「プレミアム漫遊記」や「漫遊記追憶」を重複購入した場合、または「プレミアム漫遊記」から「漫遊記追憶」へアップグレードした場合、即時獲得報酬は重複せず、購入価格相当の星虹が直接返還されます。
-当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",1,"【Promilia Travelogue】
+当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。",1,"【Promilia Travel Log】
 This travelogue records the Footprints travelers have carved in Promilia. And now, your Footprints too shall be carved there...
-When each season's Promilia Travelogue begins, the Basic Travelogue is unlocked by Default.
-Starborn can obtain more rewards by purchasing the ""Premium Travelogue"" or ""Travelogue Recollection"".
+When each season's Promilia Travel Log begins, the Basic Travelogue is unlocked by Default.
+Starborn can obtain more rewards by purchasing the ""Premium Travel Log"" or ""Travelogue Recollection"".
 
 【Travelogue Quest Description】
 Starborn can earn Mile Points by completing Travelogue Quests, raising the Travelogue level to obtain more rewards.
 Travelogue Quests include Daily Quests, Weekly Quests, and Season Quests. Note that Mile Points from Season Quests do not count toward the weekly point cap.
 Daily Quests refresh every day at 04:00 server time, and Weekly Quests refresh every Monday at 04:00 server time.
-Each season's Promilia Travelogue cannot be raised further once its level reaches the cap.
+Each season's Promilia Travel Log cannot be raised further once its level reaches the cap.
 
 【Notes】
-If you purchase the ""Premium Travelogue"" or ""Travelogue Recollection"" more than once due to special circumstances, or upgrade from the ""Premium Travelogue"" to the ""Travelogue Recollection"", the instant rewards will not be duplicated, and Star Rainbow equivalent to the purchase price will be returned directly.
-When the current Promilia Travelogue ends, any unclaimed Travelogue level rewards will be lost. Please pay attention to the Travelogue's end time."
+If you purchase the ""Premium Travel Log"" or ""Travelogue Recollection"" more than once due to special circumstances, or upgrade from the ""Premium Travel Log"" to the ""Travelogue Recollection"", the instant rewards will not be duplicated, and Star Rainbow equivalent to the purchase price will be returned directly.
+When the current Promilia Travel Log ends, any unclaimed Travelogue level rewards will be lost. Please pay attention to the Travelogue's end time."
 "<size=26><b>◆参加条件◆</b></size>
 <size=24>クエスト「芽吹の谷との出会い」の「先へ進む」をクリア</size>
 
@@ -111335,7 +111335,7 @@ When the current Promilia Travelogue ends, any unclaimed Travelogue level reward
 イベント内容は7日間に分けて順次解放・更新されます。イベント内容が解放される前に星臨者がすでにスターリンクしたキボもポイントにカウントされます。
 
 リストにあるキボを探してスターリンクし、レポートを整理して報酬を受け取りましょう！</size>",1,"<size=26><b>◆Participation Conditions◆</b></size>
-<size=24>Clear ""Proceed"" in the Quest ""Encounter with Sprout Valley""</size>
+<size=24>Clear ""Keep moving forward"" in the Quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>During the event period of ""Kibo Scouts"", Starborns can earn points by Star-Linking with designated Kibo. When your daily target points reach a certain amount, you can receive the corresponding rewards.
@@ -120129,7 +120129,7 @@ By delivering the collected Star Rhythm to the nearest Star Vessel Node, you can
 <size=24>Permanent</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
-<size=24>Clear the main story ""First Time in Sprout Valley""</size>
+<size=24>Clear the main story ""First Steps in Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>After the event begins, log in to the game each day from 04:00 (server time) to receive a login bonus. The event ends once all login bonuses have been claimed.</size>"
@@ -120171,14 +120171,14 @@ By delivering the collected Star Rhythm to the nearest Star Vessel Node, you can
 <size=24>Long-term</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>Clear designated quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei,"" the 5-star Anima ""Peipei - In Training,"" and ""Peipei - Bamboo-Listening Hermitage.""</size>
+<size=24>Clear designated quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei,"" the 5-star Anima ""Peipei - In Training,"" and ""Peipei: Whispering Bamboo Retreat.""</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
-<size=24>Clear ""Move Onward"" in the quest ""First Time in Sprout Valley""</size>
+<size=24>Clear ""Keep moving forward"" in the quest ""First Steps in Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>Once ""Wanderer in Training"" begins, one set of quests unlocks each day, up to 7 sets. When the number of quests a Starborn has completed meets the requirements, you can receive the ★5 character ""Peipei"" x1 and the 5-star Anima ""Peipei - In Training"" x1.
-Complete the Day 7 quests to obtain ""Peipei - Bamboo-Listening Hermitage."" It includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
+Complete the Day 7 quests to obtain ""Peipei: Whispering Bamboo Retreat."" It includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
 "<size=26><b>◆イベント情報◆</b></size>
 <size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！
 多額の債務を抱える源千代には、この賞金がどうしても必要です。しかし、最近「朧影」を抜くことに成功したばかりの彼女は、まだその力をうまく扱えません……
