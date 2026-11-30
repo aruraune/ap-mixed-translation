@@ -3632,7 +3632,7 @@ Log"
 まだ方向の定まっていない記憶の痕跡。初心者観測、常設キャラクター観測、および常設アニマ観測を呼び寄せる触媒として使用できる。,5,"A trace of memory that has yet to take shape. Used for Beginner Pulls, Standard Character Pulls, and Standard Anima Pulls."
 使用すると、キャラクターまたはアニマに経験値を500与える。,5,Use to grant 500 EXP to a character or Anima.
 すこし甘い星満の果実10個,5,Mildly Sweet Starfilled Fruit x10
-星彩の恩恵のキボのタマゴ,5,Starlight Blessed Kibo Egg
+星彩の恩恵のキボのタマゴ,5,Starlit Blessed Kibo Egg
 健康な恩恵のキボのタマゴ,5,Healthy Blessed Kibo Egg
 5,5,5
 7,5,7
@@ -3645,7 +3645,7 @@ Ctrl,5,Ctrl
 ごろごろグラゴ,5,Rolling Grago
 潜影探し,5,Spot the Hidden Umi
 輝くキボ,5,Shiny Kibo
-星彩キボ,5,Starlight Kibo
+星彩キボ,5,Starlit Kibo
 キボの相棒,5,Kibo Partner
 ドッグファイト,5,Dogfight
 珍種のキボ,5,Rare Kibo
@@ -5027,7 +5027,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 デイリー依頼,4,Daily Requests
 90,4,90
 <color=#62749d>異彩</color>,4,<color=#62749d>Variant</color>
-<color=#615a7e>星彩</color>,4,<color=#615a7e>Starlight</color>
+<color=#615a7e>星彩</color>,4,<color=#615a7e>Starlit</color>
 木,4,Wood
 個体としては弱いが、とにかく数が多い凶獣。群れで行動し、知性はなく、まるで敵の体力を削ぐことが存在意義であるかのように動く。なぜこれほど弱い敵が数え切れないほど駆逐されながらも絶滅しないのか、真剣に考えたことのある者はほとんどいないようだ。,4,"Weak on their own, these fiendbeasts make up for it in numbers. They roam in packs, showing no signs of intelligence and acting as if they exist solely to wear their enemies down. Few people seem to have given much thought to why such weak foes have never died out, despite being wiped out in countless numbers."
 ディーガルム,4,Deegarm
@@ -5239,7 +5239,7 @@ HP +800."
 衝動的,4,Impulsive
 冒険家,4,Adventurer
 未知のキボが孵化するタマゴ。,4,An egg that hatches into an unknown Kibo.
-リリカが見つけたタマゴ。星彩のキボが孵化する。,4,An egg found by Lilica. Hatches into a Starlight Kibo.
+リリカが見つけたタマゴ。星彩のキボが孵化する。,4,An egg found by Lilica. Hatches into a Starlit Kibo.
 普通のキボのタマゴ・火,4,Common Kibo Egg (Fire)
 普通のキボのタマゴ・水,4,Common Kibo Egg (Water)
 "水属性のキボが孵化する普通のキボのタマゴ。
@@ -6389,9 +6389,9 @@ S,3,S
 メインストーリー,3,Main Story
 特殊なキボのタマゴ・火,3,Special Kibo Egg (Fire)
 幻惑するような彩りを放つ霊精。装備強化に使用できる。,3,Iridescent Spirit Essence with a dazzling play of color. Used to enhance gear.
-キボとスターリンクするための証。使用すると必ずスターリンクが成功し、そのキボが星彩または異彩キボになる。,3,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlight or Variant.
+キボとスターリンクするための証。使用すると必ずスターリンクが成功し、そのキボが星彩または異彩キボになる。,3,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlit or Variant.
 夢のように幻想的な小さな糸の束。アニマを織るために使用できる。,3,A small bundle of thread as ethereal as a dream. Used to weave Anima.
-リリカが見つけたタマゴ。星彩キボを孵化できる。,3,An egg found by Lilica. Hatches into a Starlight Kibo.
+リリカが見つけたタマゴ。星彩キボを孵化できる。,3,An egg found by Lilica. Hatches into a Starlit Kibo.
 Tab,3,Tab
 ！,3,!
 =,3,=
@@ -6898,9 +6898,9 @@ If you can't find a Kibo Egg while exploring, <color={highlight}>wait 3 days</co
 見逃さないよう、注意しておきましょう。",3,"A <color={highlight}>special cue</color> appears when a Shiny Kibo is nearby.
 Stay alert so you don't miss it."
 アマルテイアやセレーシャなどの特別な存在は<color={highlight}>自然には輝く姿になりません</color>。星臨者さん、気をつけてくださいね。,3,"Keep in mind, Starborn: special Kibo such as Amaltheia and Seresha <color={highlight}>don't naturally appear in Shiny form</color>."
-フィールドには時折<color={highlight}>星彩</color>を放つキボが現れます。それは間違いなくレアなキボです。,3,"Occasionally, a Kibo in the wild gives off a <color={highlight}>Starlight glow</color>. That's a sure sign you've found a rare Kibo."
+フィールドには時折<color={highlight}>星彩</color>を放つキボが現れます。それは間違いなくレアなキボです。,3,"Occasionally, a Kibo in the wild gives off a <color={highlight}>Starlit glow</color>. That's a sure sign you've found a rare Kibo."
 "星彩キボが近くにいると、<color={highlight}>特別なヒント</color>が表示されます。
-見逃さないよう、注意しておきましょう。",3,"A <color={highlight}>special prompt</color> appears when a Starlight Kibo is nearby.
+見逃さないよう、注意しておきましょう。",3,"A <color={highlight}>special prompt</color> appears when a Starlit Kibo is nearby.
 Keep an eye out for it."
 フィールドを探索していると、時折散らばった<color={highlight}>星の律動</color>を見つけることがあります。,3,"As you explore, you may find <color={highlight}>Star Rhythms</color> scattered across the world."
 各地の星の律動を集めて<color={highlight}>融合</color>させると、<color={highlight}>星の律動レベルをアップ</color>させ、対応したレベルの報酬を受け取ることができます。,3,Collect Star Rhythms and <color={highlight}>fuse</color> them to <color={highlight}>raise your Star Rhythm level</color> and claim rewards for each level.
@@ -6947,7 +6947,7 @@ Once built, they <color={highlight}>boost</color> gathering facilities on your f
 幻域獣,3,Phantom Realm Beast
 プロミリア大陸の探索中、<color={highlight}>幻域チャレンジ</color>に挑み、強力な<color={highlight}>「幻域獣」</color>と戦えます。,3,"While exploring Promilia, take on a <color={highlight}>Phantom Realm Challenge</color> to fight a powerful <color={highlight}>""Phantom Realm Beast""</color>."
 "<color={highlight}>週にスターリンクできる「幻域獣」は1体のみ</color>です。幻域チャレンジでは星彩や輝く「幻域獣」は出現しません。
-幻域チャレンジに勝利した後、再挑戦には<color={highlight}>1分間待つ</color>必要があります。",3,"<color={highlight}>You can Star-Link with only one Phantom Realm Beast per week</color>. No Starlight or Shiny Phantom Realm Beasts appear in these challenges.
+幻域チャレンジに勝利した後、再挑戦には<color={highlight}>1分間待つ</color>必要があります。",3,"<color={highlight}>You can Star-Link with only one Phantom Realm Beast per week</color>. No Starlit or Shiny Phantom Realm Beasts appear in these challenges.
 After winning a Phantom Realm Challenge, <color={highlight}>wait 1 minute</color> before trying again."
 マウントおやつ袋,3,Mount Snack Bag
 マウントおやつ袋に食物を補充しておけば、マウントの満腹度が足りなくなったとき、自動で食べてくれます。,3,Fill the Mount Treat Bag with food. Your mount will eat automatically when its Fullness runs low.
@@ -11128,8 +11128,8 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 異彩の個体が孵化する確率がアップ。,2,Increases the chance of hatching a Variant Kibo.
 異彩の個体が孵化する。,2,A Variant Kibo will hatch.
 <color=#6d5c4e>輝く</color>,2,<color=#6d5c4e>Shiny</color>
-星彩の個体が孵化する確率がアップ。,2,Increases the chance of hatching a Starlight Kibo.
-星彩の個体が孵化する。,2,A Starlight Kibo will hatch.
+星彩の個体が孵化する確率がアップ。,2,Increases the chance of hatching a Starlit Kibo.
+星彩の個体が孵化する。,2,A Starlit Kibo will hatch.
 イースガルは嗅覚が鋭く、身のこなしも俊敏である。体にはいくつもの鋭い氷柱状の物体を備える。野生の個体は常に群れで行動し、互いに助け合い、秩序正しく首領狼の命令に従う。一方、飼い慣らされた個体は忠誠心に厚く機敏なよき相棒となり、冷静かつ迅速に指示を遂行できる。,2,"Ysgar have a keen sense of smell, move nimbly, and bear several sharp, icicle-like growths. Wild Ysgar always travel in packs, helping each other and following the lead wolf's orders with discipline. Tame Ysgar make loyal, agile companions that follow instructions calmly and swiftly."
 水のある環境を好んでふわふわと浮いており、湖や渓流、雨水に溶け込もうとする。結果的に失敗してしまうが、なんどでも健気に挑戦を続けている。,2,"Rainy float contentedly wherever there's water. They try to blend into lakes, streams, or puddles of rainwater. They always fail, but they keep trying in earnest."
 タイダレストはある意味では、水の意志の化身ともいえる。強大な力を手に入れたタイダレストだが、温厚なところは変わっておらず、性質は優しく和やかな雰囲気を好む。,2,"In a sense, Tidalest embody the will of water. Great power has done nothing to change their gentle disposition. Kindly by nature, they prefer peaceful surroundings."
@@ -11345,7 +11345,7 @@ Yellowda may get lost in thought, but it never frets. It has a remarkably detach
 怨念に満ちたボマーク,2,Vengeful Bomark
 怨念に満ちたボールモウ,2,Vengeful Ballmou
 臆病な赤蠍団のメンバー,2,Timid Red Scorpion Member
-星彩のガヤック,2,Starlight Gayak
+星彩のガヤック,2,Starlit Gayak
 ボアラーガはこの世界に広く生息する雑食性のキボ。丸々とした体と頭部の前方にある奇妙な角、背中にある独特なたてがみが暴れん坊の印象を与えている。,2,"An omnivorous Kibo found all over the world. Its round body, odd horn at the front of its head, and distinctive mane down its back give Boaraga a rowdy look."
 "『ルダリス』は知的種族がこの凶獣につけた数多ある呼び名のひとつにすぎない。
 言い伝えによれば、かつてこの存在はより輝かしい名をもって世界を跋扈し、その軍勢が向かうさきでは城塞が焼き尽くされ、その目が向けられたさきでは王国が滅んだという。そのため、生き残った者たちは真の名を禁忌とし、決して口にしなくなった。そして長い歳月を経て、その名は歴史のなかに埋もれてしまった。",2,"""Rudalis"" is only one of the many names the sapient peoples have given this fiendbeast.
@@ -11432,7 +11432,7 @@ Reason: {0}"
 <color=#3f892e>鏡鉄採鉱場</color>で<color=#3f892e>鏡鉄</color>の1日あたりの産出量アップ,2,<color=#3f892e>Mirror Iron Mine</color>: Increases daily <color=#3f892e>Mirror Iron</color> output.
 <color=#3f892e>空鉄採鉱場</color>で<color=#3f892e>空鉄</color>の1日あたりの産出量アップ,2,<color=#3f892e>Skyiron Mine</color>: Increases daily <color=#3f892e>Skyiron</color> output.
 輝くキボの出現確率上昇,2,Shiny Kibo appear more often.
-星彩キボの出現確率上昇,2,Starlight Kibo appear more often.
+星彩キボの出現確率上昇,2,Starlit Kibo appear more often.
 スターリンク成功率が上昇,2,Increases Star Link success rate.
 効率アップ設備を建設,2,Build a Boost Facility
 マップ探索,2,Map Exploration
@@ -12420,7 +12420,7 @@ Healing Bonus +12%."
 餌場で産出されるキボの卵に<color=#ef903d>輝く</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Shiny</color> trait
 <color=#ef903d>新鮮な獣肉</color>の1日あたりの産出量<color=#ef903d>+18</color>,2,Daily <color=#ef903d>Fresh Game Meat</color> output <color=#ef903d>+18</color>
 <color=#ef903d>新鮮な鳥肉</color>の1日あたりの産出量<color=#ef903d>+18</color>,2,Daily <color=#ef903d>Fresh Poultry</color> output <color=#ef903d>+18</color>
-餌場で産出されるキボの卵に<color=#ef903d>星彩</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Starlight</color> trait
+餌場で産出されるキボの卵に<color=#ef903d>星彩</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Starlit</color> trait
 <color=#ef903d>ぼろぼろの獣の皮</color>の1日あたりの産出量<color=#ef903d>+72</color>,2,Daily <color=#ef903d>Tattered Hide</color> output <color=#ef903d>+72</color>
 チシキの丸木舟,2,Chishiki Dugout Canoe
 かがり火の柱,2,Brazier Pillar
@@ -13335,7 +13335,7 @@ HPチェイン,2,HP Chain
 防御力チェイン,2,DEF Chain
 普通の恩恵のキボのタマゴ,2,Common Blessed Kibo Egg
 普通の豊穣のキボのタマゴ,2,Common Bountiful Kibo Egg
-星彩の豊穣キボのタマゴ,2,Starlight Bountiful Kibo Egg
+星彩の豊穣キボのタマゴ,2,Starlit Bountiful Kibo Egg
 リリカが見つけたタマゴ。より強い才能を持ったキボが孵化する。,2,An egg found by Lilica. Hatches into a Kibo with stronger talents.
 火属性のキボが孵化するタマゴ。,2,An egg that hatches into a Fire Kibo.
 水属性のキボが孵化するタマゴ。,2,An egg that hatches into a Water Kibo.
@@ -18391,7 +18391,7 @@ banner,2,banner
 キボ謎解きホイール,2,Kibo Puzzle Wheel
 農作業-除去,2,Farming - Removal
 農作業-耕作放棄,2,Farming - Abandonment
-輝く星彩キボ,2,Shiny Starlight Kibo
+輝く星彩キボ,2,Shiny Starlit Kibo
 農園本部-生産施設,2,Farm HQ - Production Facility
 農園本部-畑小屋,2,Farm HQ - Field Hut
 星識レベル10に達し、クエスト「はじめての芽吹の谷」を達成すると解放されます。,2,"Unlocks after reaching Star Sense Lv. 10 and completing the quest ""First Steps in Sprout Valley""."
@@ -19048,7 +19048,7 @@ Lv.,2,Lv.
 このキボへの本日の餌やりによる好感度は上限に達しています。,2,You've reached today's Affinity limit from feeding this Kibo.
 数量,2,Quantity
 未使用,2,Unused
-星彩はありません（Test）,2,No Starlight coloration (Test)
+星彩はありません（Test）,2,No Starlit coloration (Test)
 ：キボの謎解きスキルを発動,2,: Use Kibo Puzzle Skill
 選択解除,2,Deselect
 アップグレード中,2,Upgrading
@@ -19204,7 +19204,7 @@ ErrCodeID,2,ErrCodeID
 キボの満腹度が足りないため、生産を一時停止しています。,2,Production paused because Kibo Fullness is too low.
 このキボとお別れしてもよろしいですか？,2,Release this Kibo?
 無料受け取り,2,Claim Free
-必ず星彩または異彩のキボが孵化する,2,Guaranteed to hatch a Starlight or Variant Kibo.
+必ず星彩または異彩のキボが孵化する,2,Guaranteed to hatch a Starlit or Variant Kibo.
 最大レベルに達しました,2,Max level reached.
 購入へ,2,Buy
 序章を開始する,2,Start Prologue
@@ -19269,7 +19269,7 @@ systemId:{0} は解放済みです。解放条件を表示する必要はあり�
 クールタイム,2,Cooldown
 送信,2,Send
 このキボは<color=#ff7e6d>{0}</color>に装備されています。装備を外して選択しますか？,2,This Kibo is equipped by <color=#ff7e6d>{0}</color>. Unequip it and select it?
-星彩確定タマゴは星彩ステラカードを選択できませんので、もう一度選び直してください。,2,Eggs guaranteed to hatch a Starlight Kibo can't be paired with a Starlight Stella Card. Choose another card.
+星彩確定タマゴは星彩ステラカードを選択できませんので、もう一度選び直してください。,2,Eggs guaranteed to hatch a Starlit Kibo can't be paired with a Starlit Stella Card. Choose another card.
 <color=#4e95c2>[{0}]</color>からの招待,2,Invitation from <color=#4e95c2>[{0}]</color>
 <color=#FF7E6D>出撃中のキボ</color> が含まれています。このキボとお別れしてもよろしいですか？,2,Your selection includes a <color=#FF7E6D>deployed Kibo</color>. Release it?
 チャージ攻撃を発動し、「ニャンニャンラッシュ」を獲得する {0}/{1},2,"Use a charged attack to gain ""Meow Rush."" {0}/{1}"
@@ -20350,18 +20350,18 @@ It will Cut,1,It Will Cut
 激激激レア,1,Beyond Ultra Rare
 異彩キボ50体とスターリンクする,1,Star-Link with 50 Variant Kibo
 幸先がよい,1,A Promising Start
-星彩キボとスターリンクする,1,Star-Link with a Starlight Kibo
+星彩キボとスターリンクする,1,Star-Link with a Starlit Kibo
 終わりよければすべてよし,1,All's Well That Ends Well
-星彩キボ10体とスターリンクする,1,Star-Link with 10 Starlight Kibo
+星彩キボ10体とスターリンクする,1,Star-Link with 10 Starlit Kibo
 群星の輝き,1,A Sky Ablaze with Stars
-星彩キボ50体とスターリンクする,1,Star-Link with 50 Starlight Kibo
+星彩キボ50体とスターリンクする,1,Star-Link with 50 Starlit Kibo
 輝くキボとスターリンクする,1,Star-Link with a Shiny Kibo
 目を閉じてないと,1,Better Close Your Eyes
 輝くキボ10体とスターリンクする,1,Star-Link with 10 Shiny Kibo
 これはめずらしい,1,Now That's Rare
 輝く異彩キボとスターリンクする,1,Star-Link with a Shiny Variant Kibo
 これはもっとめずらしい,1,Now That's Even Rarer
-輝く星彩キボとスターリンクする,1,Star-Link with a Shiny Starlight Kibo
+輝く星彩キボとスターリンクする,1,Star-Link with a Shiny Starlit Kibo
 霧のなかから星雲を望む,1,A Nebula Through the Mist
 ネビュリオンとスターリンクする,1,Star-Link with Nebulion
 舞い降りたピンクの子,1,A Little Pink Arrival
@@ -20390,13 +20390,13 @@ It will Cut,1,It Will Cut
 保護条約からの警告,1,Conservation Notice
 うっかり異彩キボを1体倒してしまう,1,Accidentally defeat a Variant Kibo
 保護条約からの厳重警告,1,Conservation Warning
-うっかり星彩キボを1体倒してしまう,1,Accidentally defeat a Starlight Kibo
+うっかり星彩キボを1体倒してしまう,1,Accidentally defeat a Starlit Kibo
 保護条約からの厳格警告,1,Final Conservation Warning
 うっかり輝くキボを1体倒してしまう,1,Accidentally defeat a Shiny Kibo
 うっかり？それともわざと？,1,"""An Accident? Or on Purpose?"""
 うっかり輝く異彩キボを1体倒してしまう,1,Accidentally defeat a Shiny Variant Kibo
 わざと？それともうっかり？,1,"""On Purpose? Or an Accident?"""
-うっかり輝く星彩キボを1体倒してしまう,1,Accidentally defeat a Shiny Starlight Kibo
+うっかり輝く星彩キボを1体倒してしまう,1,Accidentally defeat a Shiny Starlit Kibo
 迎え撃つ！全軍、続け！,1,"""All Troops, With Me!"""
 異なるキボを合計100種類編成し、戦闘に参加する,1,Take 100 different species of Kibo into battle in total
 ポテンシャル大解放,1,Potential Unleashed
@@ -28728,7 +28728,7 @@ May there always be a road home when you look back, and a new road opening ahead
 満ちあふれるスターリンクの輝きを宿したカード。繊細で温かな輝光が静かに揺らめき、まだ言葉にしていない想いまでもが、お互いに届くかのようだ。,1,"A card brimming with the light of Star Link. Its delicate, warm glow gently flickers, as though even unspoken feelings could reach the other heart."
 凝縮されたスターリンクの輝きを宿したカード。揺るぎない光は澄み切っており、そこに宿る並外れた絆の力を示している。,1,"A card that holds the concentrated light of Star Link. Its steady, clear glow reveals the exceptional power of the bond within."
 完璧に近いスターリンクの輝きが凝縮されたカード。澄みきった無垢な輝きは、まるですべての雑音を取り除き、純粋な心の共鳴音だけを残しているかのようだ。,1,"A card holding the almost perfect, concentrated light of Star Link. Its pure radiance seems to hush every stray sound until only the resonance between hearts remains."
-キボとスターリンクするための証。使用するとスターリンクは必ず成功し、そのキボが星彩または異彩のキボとなる。,1,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlight or Variant.
+キボとスターリンクするための証。使用するとスターリンクは必ず成功し、そのキボが星彩または異彩のキボとなる。,1,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlit or Variant.
 移り変わる彩りの輝きを封じこめた神秘的なカード。絶えず流転する色鮮やかな光は、まるで幻のようで、キボの特別な姿を引き出すかもしれない。,1,"A mysterious card that holds a shifting spectrum of light. Its vivid, ever-changing glow looks like an illusion and may bring out a special form in a Kibo."
 チケット,1,Ticket
 寒悠悠の弦音,1,Han Youyou's Chord
@@ -30533,7 +30533,7 @@ The rich soil nourishes the seeds and brings them to life."
 幻彩の流砂,1,Iridescent Quicksand
 ショップで『幻彩のステラカード』と交換できます。,1,"Exchange in the shop for an ""Iridescent Stella Card."""
 流れる光は夢幻のようで、まるで手のなかへと包み込まれた星雲のようだ。,1,"Light flows through it like a dream, as if a whole nebula were cupped in your hands."
-星彩または異彩キボとお別れして獲得,1,Obtained by releasing Starlight or Variant Kibo
+星彩または異彩キボとお別れして獲得,1,Obtained by releasing Starlit or Variant Kibo
 工業ポイント,1,Industry Points
 『心得』の習得に使用できる能力ポイント。職工の心得の熟練度が上昇することで入手できる。,1,"Ability points used to learn ""Mastery."" Earned by raising Crafting Mastery."
 職工の心得の熟練度上昇で入手,1,Raise Crafting Mastery
@@ -30855,12 +30855,12 @@ Chp.Ⅳ,1,Chp.Ⅳ
 輝く個体が孵化する確率がアップ。,1,Increases the chance of hatching a Shiny Kibo.
 輝く確定,1,Shiny Guaranteed
 輝く個体が孵化する。,1,A Shiny Kibo will hatch.
-星彩確率+,1,Starlight Chance +
-星彩確定,1,Starlight Guaranteed
+星彩確率+,1,Starlit Chance +
+星彩確定,1,Starlit Guaranteed
 レア異彩確率+,1,Rare Variant Chance +
 レア異彩確定,1,Rare Variant Guaranteed
-レア星彩確率+,1,Rare Starlight Chance +
-レア星彩／異彩確定,1,Rare Starlight / Variant Guaranteed
+レア星彩確率+,1,Rare Starlit Chance +
+レア星彩／異彩確定,1,Rare Starlit / Variant Guaranteed
 無属性,1,Non-elemental
 火属性,1,Fire Attribute
 風属性,1,Wind
@@ -36308,7 +36308,7 @@ DAY7,1,DAY7
 大会の旅跡,1,Tournament Journal
 狩猟の祭典,1,Hunting Festival
 旅立ちのギフト,1,Departure Gift
-<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。,1,"Rewards include <color=#ef903d>Glittering Trace ×20</color>, <color=#ef903d>Rainbow Crystal ×1000</color>, <color=#ef903d>Untouched Trace ×20</color>, and the <color=#ef903d>Kibo ""Starlight Yellowda""</color>."
+<color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。,1,"Rewards include <color=#ef903d>Glittering Trace ×20</color>, <color=#ef903d>Rainbow Crystal ×1000</color>, <color=#ef903d>Untouched Trace ×20</color>, and the <color=#ef903d>Kibo ""Starlit Yellowda""</color>."
 7日間ログインボーナス,1,7-Day Login Bonus
 ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。,1,"Claim login bonuses to earn rewards including the <color=#ef903d>★4 character ""Nono""</color>, <color=#ef903d>Untouched Trace ×10</color>, and the <color=#ef903d>mount ""Bouncy Adventurer""</color>."
 成長クエスト,1,Growth Quests
@@ -42865,7 +42865,7 @@ Any ""Gleam Shards"" you still have will be removed when the ""Starlight Shop"" 
 キボの孵化,1,Hatch Kibo Eggs
 フィールドで拾ったり、農園の餌やり場や危機討伐ショップで入手したりしたキボのタマゴは、農園で孵化させることができます。,1,Hatch Kibo Eggs at the farm. Find eggs in the wild or get them from the farm's feeding area or the Crisis Hunt Shop.
 幻域チャレンジ,1,Phantom Realm Challenge
-フィールドに出現する幻域獣に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,1,Defeat a Phantom Realm Beast in the field for a chance to Star-Link. Starlight and Shiny Kibo don't appear in the Phantom Realm. You can Star-Link with up to one Phantom Realm Kibo per week.
+フィールドに出現する幻域獣に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,1,Defeat a Phantom Realm Beast in the field for a chance to Star-Link. Starlit and Shiny Kibo don't appear in the Phantom Realm. You can Star-Link with up to one Phantom Realm Kibo per week.
 キボを追跡,1,Track Kibo
 「キボ図鑑」でキボの生息地を確認し、キボが出没する時間と場所を把握しましょう,1,"Check a Kibo's habitat in the ""Kibo Codex"" to learn where and when it appears."
 上級ステラカードを使用,1,Use Higher-Quality Stella Cards
@@ -48284,13 +48284,13 @@ GI品質,1,GI Quality
 『異彩のキボ』が出現中！,1,"""Variant Kibo"" Spotted!"
 『輝くキボ』が出現中！,1,"""Shiny Kibo"" Spotted!"
 『輝く異彩キボ』出没中！,1,"""Shiny Variant Kibo"" Sighted!"
-『星彩のキボ』が出現中！,1,"""Starlight Kibo"" Spotted!"
-『輝く星彩キボ』　出没中！,1,"""Shiny Starlight Kibo"" Sighted!"
+『星彩のキボ』が出現中！,1,"""Starlit Kibo"" Spotted!"
+『輝く星彩キボ』　出没中！,1,"""Shiny Starlit Kibo"" Sighted!"
 『異彩のキボ』が消えたケロ！,1,"The ""Variant Kibo"" Is Gone! Ribbit!"
 『輝くキボ』が消えたケロ！,1,"The ""Shiny Kibo"" Is Gone! Ribbit!"
 『輝く異彩のキボ』が消えたケロ！,1,"The ""Shiny Variant Kibo"" Is Gone! Ribbit!"
-『星彩のキボ』が消えちゃったケロ！,1,"The ""Starlight Kibo"" Is Gone! Ribbit!"
-『輝く星彩のキボ』が消えたケロ！,1,"The ""Shiny Starlight Kibo"" Is Gone! Ribbit!"
+『星彩のキボ』が消えちゃったケロ！,1,"The ""Starlit Kibo"" Is Gone! Ribbit!"
+『輝く星彩のキボ』が消えたケロ！,1,"The ""Shiny Starlit Kibo"" Is Gone! Ribbit!"
 メルトレイク畔の誘い,1,An Invitation to Melt Lake
 『凶獣ハンター大会』開催！,1,"The ""Fiendbeast Hunter Tournament"" Begins!"
 やめておこう……,1,Let's leave it alone...
@@ -49879,23 +49879,23 @@ A Kibo that rare won't stick around past {2}, ribbit!"
 "星臨者、注意してほしいケロ！
 {0}で星彩の{1}の目撃情報が出たんだケロ！時間があるなら、探しに行ってみて！
 こんなに希少なキボは{2}以降はいなくなるケロ！",1,"Heads up, Starborn, ribbit!
-There's been a sighting at {0}: a Starlight {1}, ribbit! If you have time, go look for it!
+There's been a sighting at {0}: a Starlit {1}, ribbit! If you have time, go look for it!
 A Kibo that rare won't stick around past {2}, ribbit!"
 "星臨者、注意してほしいケロ！
 {0}で輝く星彩の{1}の目撃情報が出たんだケロ！時間があるなら、探しに行ってみて！
 こんなに希少なキボは{2}以降はいなくなるケロ！",1,"Heads up, Starborn, ribbit!
-There's been a sighting at {0}: a Shiny Starlight {1}, ribbit! If you have time, go look for it!
+There's been a sighting at {0}: a Shiny Starlit {1}, ribbit! If you have time, go look for it!
 A Kibo that rare won't stick around past {2}, ribbit!"
 星臨者、おめでとうケロ！異彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Variant {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
 星臨者、おめでとうケロ！輝く{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Shiny {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
 星臨者、おめでとうケロ！輝く異彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Shiny Variant {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
-星臨者、おめでとうケロ！星彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Starlight {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
-星臨者、おめでとうケロ！輝く星彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Shiny Starlight {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
+星臨者、おめでとうケロ！星彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Starlit {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
+星臨者、おめでとうケロ！輝く星彩の{0}はとても希少なんだケロ！まさか本当にスターリンクするなんて、さすが星臨者だケロ！コロコロもびっくりだケロ！,1,"Congratulations, Starborn, ribbit! A Shiny Starlit {0} is incredibly rare, ribbit! You really managed to Star-Link with it! That's our Starborn! Even Korokoro is surprised, ribbit!"
 ケロ！星臨者は異彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Variant {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
 ケロ！星臨者は輝く{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Shiny {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
 ケロ！星臨者は輝く異彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Shiny Variant {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
-ケロ！星臨者は星彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Starlight {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
-ケロ！星臨者は輝く星彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Shiny Starlight {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
+ケロ！星臨者は星彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Starlit {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
+ケロ！星臨者は輝く星彩の{0}を逃してしまったのかケロ？それはもったいない！でも大丈夫、つぎにまた希少なキボが現れたら、コロコロがまた教えにくるケロ！,1,"Ribbit! Did the Shiny Starlit {0} get away, Starborn? What a shame! Don't worry. Next time a rare Kibo shows up, Korokoro will come tell you again! Ribbit!"
 "ねえ、侠客さん。うち、メルトレイクのほとりでこっそり昼寝するのにぴったりの場所を見つけたんだ。
 芝生はメイメイハウスのプリンみたいに柔らかくて、その上に寝転がると、狐みたいな雲が見えてね、うちにそっくりなの！
 あ、言っておくけど、うちは最近食べるのをすこし控えてるから、あの雲よりはもうすこしほっそりしているはず……
@@ -49996,285 +49996,285 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 耕作を終了 <actionkey>GamepadUI/GamepadUI_Option</actionkey>,1,Done Editing <actionkey>GamepadUI/GamepadUI_Option</actionkey>
 配置キャンセル <actionkey>GamepadUI/GamepadUI_Option</actionkey>,1,Cancel Placement <actionkey>GamepadUI/GamepadUI_Option</actionkey>
 寮を出る 長押し<actionkeyhold>GamepadUI/MainInput_LeaveHome</actionkeyhold>,1,Hold: Leave Dorm <actionkeyhold>GamepadUI/MainInput_LeaveHome</actionkeyhold>
-星彩のシュネルフ,1,Starlight Schnelf
+星彩のシュネルフ,1,Starlit Schnelf
 異彩のレイニィ,1,Variant Rainy
-星彩のレイニィ,1,Starlight Rainy
+星彩のレイニィ,1,Starlit Rainy
 レインエルは水を操るのが得意で、あらゆる液体と親和性が高く、手足のように水流を操って象ることができる。,1,Rainel excels at controlling water and has an affinity for liquids of all kinds. It can shape currents as easily as moving its own limbs.
 異彩のレインエル,1,Variant Rainel
-星彩のレインエル,1,Starlight Rainel
+星彩のレインエル,1,Starlit Rainel
 タイダレストはある意味では、水の意志の化身ともいえる。強大な力を手に入れたが、温厚なところは変わっておらず、性質は優しく和やかな雰囲気を好む。,1,"Tidalest could be called the embodiment of the will of water. Though it has gained immense power, it remains gentle and easygoing and prefers peaceful surroundings."
 異彩のタイダレスト,1,Variant Tidalest
-星彩のタイダレスト,1,Starlight Tidalest
-星彩のフィフィ,1,Starlight Fifi
+星彩のタイダレスト,1,Starlit Tidalest
+星彩のフィフィ,1,Starlit Fifi
 ファイエルは炎を放ち、自身と周辺環境の温度をコントロールすることができるが、まだ慣れていないため、温度は不規則に変化してしまう。,1,"Firel can release flames and control both its own temperature and that of its surroundings. It still hasn't quite mastered this, so temperatures can fluctuate unpredictably."
-星彩のファイエル,1,Starlight Firel
+星彩のファイエル,1,Starlit Firel
 イグネストはある意味では、火の意志の化身ともいえる。その炎は永遠に尽きることはない。性格はより激しく執拗になり、ひとたび衝突すれば、徹底的に戦う覚悟が必要だ。,1,"Ignest could be called the embodiment of the will of fire. Its flames never go out. Its temperament has grown fiercer and more relentless. If you cross one, be ready to fight to the bitter end."
-星彩のイグネスト,1,Starlight Ignest
-星彩のモフンガ,1,Starlight Mohunga
-星彩のイースガル,1,Starlight Ysgar
+星彩のイグネスト,1,Starlit Ignest
+星彩のモフンガ,1,Starlit Mohunga
+星彩のイースガル,1,Starlit Ysgar
 フィンヴォルフの特筆すべき特徴は、翼のように背に生えた氷柱状のなにかだ。好き嫌いはなく、群れの活動に向いている。たとえば適切なフォーメーションで寒風を防いで、暖を取りながら冬を過ごすなど、助け合うことで過酷な自然環境を乗り越えることができる。,1,"A Luporime's most striking feature is the winglike growth of icicles on its back. Unfussy by nature, it is well suited to life in a pack. By helping one another, Luporimes withstand harsh conditions, forming ranks to block the bitter wind and keep warm through winter."
-星彩のフィンヴォルフ,1,Starlight Luporime
-星彩のキャベッコ,1,Starlight Birdling
+星彩のフィンヴォルフ,1,Starlit Luporime
+星彩のキャベッコ,1,Starlit Birdling
 異彩のキャバード,1,Variant Cabbird
-星彩のキャバード,1,Starlight Cabbird
+星彩のキャバード,1,Starlit Cabbird
 異彩のボアラーガ,1,Variant Boaraga
-星彩のボアラーガ,1,Starlight Boaraga
-星彩のアズドラーン,1,Starlight Azudran
+星彩のボアラーガ,1,Starlit Boaraga
+星彩のアズドラーン,1,Starlit Azudran
 異彩のカメレウス,1,Variant Camereus
-星彩のカメレウス,1,Starlight Camereus
+星彩のカメレウス,1,Starlit Camereus
 異彩のフラーメ,1,Variant Flamme
-星彩のフラーメ,1,Starlight Flamme
+星彩のフラーメ,1,Starlit Flamme
 異彩のイグニープ,1,Variant Igneep
-星彩のイグニープ,1,Starlight Igneep
+星彩のイグニープ,1,Starlit Igneep
 勇ましく湾曲した巨大な角と、体躯を覆う濃密な体毛が特徴のキボ。その身に燃え盛る激しい炎は、火属性の星脈エネルギーが顕現したもの。訓練すれば出力を調整できるようになり、大規模な火災も起こさなくなる。,1,"This Kibo is distinguished by its large, imposing curved horns and thick coat. The fierce flames that sweep over its body are Fire energy from the Star Vessel made manifest. With training, it can regulate their intensity and keep them from starting large fires."
 異彩のブレイオス,1,Variant Breios
-星彩のブレイオス,1,Starlight Breios
+星彩のブレイオス,1,Starlit Breios
 異彩のアイロ,1,Variant Airo
-星彩のアイロ,1,Starlight Airo
+星彩のアイロ,1,Starlit Airo
 異彩のトリマンダ,1,Variant Trimanda
-星彩のトリマンダ,1,Starlight Trimanda
+星彩のトリマンダ,1,Starlit Trimanda
 異彩のギガンシャウラ,1,Variant Giganshaula
-星彩のギガンシャウラ,1,Starlight Giganshaula
-星彩のハルウ,1,Starlight Halu
-星彩のハルシィ,1,Starlight Halcy
-星彩のハルシヨン,1,Starlight Lepidelic
+星彩のギガンシャウラ,1,Starlit Giganshaula
+星彩のハルウ,1,Starlit Halu
+星彩のハルシィ,1,Starlit Halcy
+星彩のハルシヨン,1,Starlit Lepidelic
 異彩のツーモ,1,Variant Tsumo
-星彩のツーモ,1,Starlight Tsumo
-星彩のツリィフ,1,Starlight Tsulief
+星彩のツーモ,1,Starlit Tsumo
+星彩のツリィフ,1,Starlit Tsulief
 異彩のツルネフィ,1,Variant Tsurnefi
-星彩のツルネフィ,1,Starlight Tsurnefi
-星彩のロッコロ,1,Starlight Roccolo
-星彩のセンザロ,1,Starlight Senzaro
+星彩のツルネフィ,1,Starlit Tsurnefi
+星彩のロッコロ,1,Starlit Roccolo
+星彩のセンザロ,1,Starlit Senzaro
 グランザロスは宝探しの能力に極めて優れ、地中の貴金属や貴重な宝石を掘り出すことができる。飼いならして友情を築ければ、思いがけない富を手にできるかもしれない。ただし、探し求める宝物が、単に興味を惹かれただけのガラクタにすぎないこともある。,1,"Granzalos is an exceptionally gifted treasure hunter, able to dig precious metals and valuable gems out of the ground. Tame one and earn its friendship, and you may come into unexpected wealth. Just remember that what it considers treasure can be nothing more than junk that caught its eye."
-星彩のグランザロス,1,Starlight Granzalos
-星彩のグリファ,1,Starlight Griffa
-星彩のグリフォン,1,Starlight Griffon
-星彩のウィングリフ,1,Starlight Wingriff
+星彩のグランザロス,1,Starlit Granzalos
+星彩のグリファ,1,Starlit Griffa
+星彩のグリフォン,1,Starlit Griffon
+星彩のウィングリフ,1,Starlit Wingriff
 異彩のチョノコ,1,Variant Chonoko
-星彩のチョノコ,1,Starlight Chonoko
-星彩のサラマンド,1,Starlight Salamand
-星彩のホークル,1,Starlight Hawkle
+星彩のチョノコ,1,Starlit Chonoko
+星彩のサラマンド,1,Starlit Salamand
+星彩のホークル,1,Starlit Hawkle
 どれほど劣悪な天候であろうと、スカイホークは激しい気流の変化のなかを思う存分飛び回ることを好む。寝るときは雲の合間でわずかに休息をとるくらいだ。,1,"However foul the weather, Skyhawk loves to fly to its heart's content through wildly shifting currents. When it sleeps, it only pauses briefly among the clouds."
-星彩のスカイホーク,1,Starlight Skyhawk
+星彩のスカイホーク,1,Starlit Skyhawk
 異彩のピョンルー,1,Variant Pyonru
-星彩のピョンルー,1,Starlight Pyonru
+星彩のピョンルー,1,Starlit Pyonru
 フライリーの翼は長く、しっぽの先端には毒素を蓄える結晶がある。見た目は笑っているように見えるが、その毒を侮ってはいけない。,1,"Flyly has long wings and a crystal at the tip of its tail that stores toxins. It may look as if it's smiling, but don't underestimate that poison."
 異彩のフライリー,1,Variant Flyly
-星彩のフライリー,1,Starlight Flyly
+星彩のフライリー,1,Starlit Flyly
 異彩のメテオール,1,Variant Staray
-星彩のメテオール,1,Starlight Staray
+星彩のメテオール,1,Starlit Staray
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖北部で探せます。,1,"You haven't discovered this Kibo yet. Look north of Shadow Cliff, Sprout Valley."
-星彩のエレキリー,1,Starlight Electrily
-星彩のエレキカッター,1,Starlight Electrocutter
+星彩のエレキリー,1,Starlit Electrily
+星彩のエレキカッター,1,Starlit Electrocutter
 "タナはルルカの一番のパートナーだ。すこし気性が荒いところはあるが、とても賢く、だれよりも忠実である。
 百朔前、タナは北の寒冷地から芽吹の谷へとやってきた。そしてこの地でルルカと出会い、互いに親密なパートナーとなった。
 以来、フィンヴォルフもまたこの地に根を下ろすようになったのだ。",1,"Tana is Luruka's closest partner. A little hot-tempered, but very clever and more loyal than anyone.
 A hundred cycles ago, Tana came to Sprout Valley from the cold lands in the north. There Tana met Luruka, and the two became close companions.
 Ever since, Luporimes have made this land their home as well."
-星彩のペガサスノヴァ,1,Starlight Pegasus Nova
-星彩のスノボウ,1,Starlight Snowbow
-星彩のスノウミー,1,Starlight Snowmy
+星彩のペガサスノヴァ,1,Starlit Pegasus Nova
+星彩のスノボウ,1,Starlit Snowbow
+星彩のスノウミー,1,Starlit Snowmy
 シャルビットは俊敏な上、氷雪を操る力を備える。寒冷な環境下では戦闘能力がさらに向上し、自分より強大な敵を前にしても十分に戦うことができる。,1,"Sharbit is agile and possesses the power to control ice and snow. In cold environments, his combat abilities improve further, allowing him to fight powerful enemies even before him."
-星彩のシャルビット,1,Starlight Sharbit
+星彩のシャルビット,1,Starlit Sharbit
 ライカウモは全身が厚い毛に覆われている。鈍重そうな見た目をしているが、動きは俊敏で勢いがある。普段は穏やかで、自分からほかのキボに攻撃を仕掛けることはない。だが、ひとたび怒り出せば、制御不能の戦車と化すだろう。,1,"Thick fur covers Raikaumo from head to toe. It looks lumbering, but it's swift and moves with considerable force. Normally it's calm and never picks a fight with other Kibo. Make it angry, though, and it turns into a runaway war chariot."
-星彩のライカウモ,1,Starlight Raikaumo
-星彩のグラゴ,1,Starlight Grago
-星彩のアルマロ,1,Starlight Almaro
-星彩のマグマロス,1,Starlight Magmalos
+星彩のライカウモ,1,Starlit Raikaumo
+星彩のグラゴ,1,Starlit Grago
+星彩のアルマロ,1,Starlit Almaro
+星彩のマグマロス,1,Starlit Magmalos
 "普段は食べることと寝ること以外では、土を掘り返して回るのが一番好きで、そのためノノに『ブルル』と名付けられた。
 皮が分厚く非常に丈夫。密林にも岩山にも適応できる。たとえ荷物を背負っていても逃げ足の速さは落ちず、まさに探検の良き相棒だ。
 なぜかいっこうに成長の兆しが見られず、ほかのチョノコが次第にボアラーガへと成長していくなかでも、ブルルは依然として丸っこくてかわいい幼年期の姿のままである――もしかすると、心がいつまでも若々しいからなのかもしれない……",1,"Aside from eating and sleeping, there's nothing this Kibo likes better than digging up the ground. That's why Nono named it ""Bunbun.""
 Tough and thick-skinned, it does well in dense forests or rocky mountains. Even with a load on its back it can beat a quick retreat, making it an excellent exploring companion.
 For some reason, it shows no sign of growing up. Other Chonoko gradually grow into Boaraga, but Bunbun is as round and cute as ever. Perhaps it's because Bunbun is always young at heart..."
 スウィーガの体はしなやかで、動きはすばやい。荒野ではありふれたキボの一種だ。まだ幼く、個体としての能力はそれほど目立たないが、群れで行動して狩りをする習性により、恐ろしい捕食者の地位にいる。,1,"Sweega is supple and quick, and a common sight in the wilderness. A young Sweega doesn't stand out on its own, but these Kibo travel and hunt in packs, making them formidable predators."
-星彩のスウィーガ,1,Starlight Sweega
+星彩のスウィーガ,1,Starlit Sweega
 異彩のメロウミー,1,Variant Melomey
-星彩のメロウミー,1,Starlight Melomey
-星彩のドロゲコ,1,Starlight Drogeco
-星彩のフォローグ,1,Starlight Folrog
+星彩のメロウミー,1,Starlit Melomey
+星彩のドロゲコ,1,Starlit Drogeco
+星彩のフォローグ,1,Starlit Folrog
 攻撃性は強くないが、ひねくれていて薄暗く涼しい場所を好む。ほかの生物を積極的に襲うことはないが、こちらから手を出せば水びたしにされるかもしれない。,1,"It isn't particularly aggressive, but it's contrary by nature and prefers cool, dim places. It won't go out of its way to attack other creatures, but if you make the first move, you might get soaked."
-星彩のシードロ,1,Starlight Seadro
+星彩のシードロ,1,Starlit Seadro
 ほかの生物を威圧するために、石などの素材を集めて新しい体を作ろうとする。みずから攻撃を仕掛けることはないが、ひとたび敵意を向けられれば、岩壁すら粉砕する水流で攻撃されるだろう。,1,"It gathers stone and other materials to build itself a new body and intimidate other creatures. It won't strike first, but meet it with hostility and it can lash out with a current powerful enough to smash a rock wall."
-星彩のシーロック,1,Starlight Searock
-星彩のラズリン,1,Starlight Lazulin
+星彩のシーロック,1,Starlit Searock
+星彩のラズリン,1,Starlit Lazulin
 "ラザドゥーナは外の世界への好奇心にあふれ、冒険を渇望している。
 飛行能力と自衛能力が高まり、ドラゴンとしての威圧感もすこしずつ備わりはじめ、ほかのキボたちが本能的な恐れを抱くようになってくる。",1,"Lazaduna is full of curiosity about the world beyond and hungers for adventure.
 It gets better at flying and defending itself, and gradually takes on a dragon's imposing presence, inspiring instinctive fear in other Kibo."
-星彩のラザドゥーナ,1,Starlight Lazaduna
+星彩のラザドゥーナ,1,Starlit Lazaduna
 その性格は孤高で冷淡であり、時折だれも近づけないよう氷の壁を張ることがある。,1,"Aloof and cold, it sometimes puts up walls of ice to keep everyone away."
-星彩のアイシィ,1,Starlight Icy
+星彩のアイシィ,1,Starlit Icy
 アイシエルは氷を操るのが得意で、頼もしい冷気の供給源だが、その恩恵を受けるためにはアイシエルに受け入れられる必要があり、一般的には大変難しいとされる。,1,"Icel excels at controlling ice and is a reliable source of cold. To benefit from it, though, you first have to earn Icel's acceptance, which is widely considered quite difficult."
-星彩のアイシエル,1,Starlight Icel
+星彩のアイシエル,1,Starlit Icel
 フローゼストはある意味では、氷の意志の化身ともいえる。あらゆる静止と冷気の象徴であり、いかなる熱でもその体が溶けることはないため、最も完璧で最も冷酷な元素の化生とされている。,1,"In a sense, Frozest embodies the will of ice. A symbol of stillness and cold, its body cannot be melted by any heat. It is considered the most perfect and most merciless of elemental incarnations."
-星彩のフローゼスト,1,Starlight Frozest
+星彩のフローゼスト,1,Starlit Frozest
 "キラミィの魔力は主に星の光から得られている。そのため、夜はできるだけ多くの星の光を集め、胸の宝珠に蓄える。
 キラミィの成長に星の光は欠かせない。多くの星の光を浴びるほど、毛並みがなめらかになり、しっぽのさきも輝くようになる。",1,"Kirami draws most of its magic from starlight. At night it gathers as much as it can and stores it in the jewel on its chest.
 Starlight is vital to Kirami's growth. The more it basks in the light, the smoother its coat becomes, and the tip of its tail begins to shine."
-星彩のキラミィ,1,Starlight Kirami
+星彩のキラミィ,1,Starlit Kirami
 "スターミィはキラミィよりずっと大きく、胸の宝珠も目立つ。星灯りをより多く蓄えることができ、光がいっぱいになると輝きを放つ。
 スターミィは優雅で、ふさふさの長いしっぽは銀河のように淡く輝き、ちょこんと座る姿は淑女のような気品がある。しかし、実のところ……",1,"Starmy are much larger than Kirami, with more prominent gems on their chests. They can store more starlight and begin to glow when they've taken in all they can hold.
 Starmy are graceful, with long, bushy tails that shine faintly like a galaxy. Sitting primly, they have the poise of a lady. But in truth..."
-星彩のスターミィ,1,Starlight Starmy
+星彩のスターミィ,1,Starlit Starmy
 このキボはまだ発見されていません。フリス-ハーベストバレー南東部で探せます。,1,"You haven't discovered this Kibo yet. Look for it in southeastern Harvest Valley, Fleece."
 異彩のハーチャ,1,Variant Harcha
-星彩のハーチャ,1,Starlight Harcha
+星彩のハーチャ,1,Starlit Harcha
 フーモは体重がとても軽く、普段は風に乗ってあてもなくフワフワと漂っている。時々、通りすがりのキボに軽くぶつかってしまうこともあるらしい。,1,"Fumo are so light that they usually float wherever the wind takes them. Apparently, they sometimes bump gently into passing Kibo."
-星彩のフーモ,1,Starlight Fumo
-星彩のフリィフ,1,Starlight Fulief
-星彩のフルネフィ,1,Starlight Furnefi
+星彩のフーモ,1,Starlit Fumo
+星彩のフリィフ,1,Starlit Fulief
+星彩のフルネフィ,1,Starlit Furnefi
 行き先を決めず風に乗って気まぐれに放浪するのが好き。風の向かうほうこそ、ウィンディの行きたい場所ともいえる。,1,Windy like to wander on a whim with the wind and no destination in mind. Wherever the wind is going is exactly where Windy want to be.
-星彩のウィンディ,1,Starlight Windy
+星彩のウィンディ,1,Starlit Windy
 ウィンデルは風を操るのが得意で、性格も風のように軽やかだ。しぐさのひとつひとつが優雅で、その軽やかな姿を見た者はだれもが息を呑む。,1,"Windel control the wind and are as easygoing as a breeze. Every gesture is graceful, and anyone watching them move so lightly can't help but catch their breath."
-星彩のウィンデル,1,Starlight Windel
-星彩のテンペスト,1,Starlight Tempest
-星彩のホーミィ,1,Starlight Homey
-星彩のワオッキー,1,Starlight Waokey
-星彩のグルマンク,1,Starlight Gurumonk
+星彩のウィンデル,1,Starlit Windel
+星彩のテンペスト,1,Starlit Tempest
+星彩のホーミィ,1,Starlit Homey
+星彩のワオッキー,1,Starlit Waokey
+星彩のグルマンク,1,Starlit Gurumonk
 異彩のドゥル,1,Variant Dur
-星彩のドゥル,1,Starlight Dur
+星彩のドゥル,1,Starlit Dur
 異彩のガドリ,1,Variant Gadori
-星彩のガドリ,1,Starlight Gadori
+星彩のガドリ,1,Starlit Gadori
 異彩のガヤック,1,Variant Gayak
 "ブロンの茶色い体毛は、大きな硬い甲羅に覆われている。流線型の背中を包み込むこの甲殻は高い防御力を発揮し、幼いころのまだ柔らかい骨格がダメージを受けにくくしている。
 ブロンは穏やかな性格で、時おり「ブロンブロン」と落石のような音を発する。実は胸腔の共鳴によるもので、その名の由来にもなっている。",1,"A large, hard shell covers the Bron's brown fur. It curves around the back, providing excellent protection for the still-soft bones of a young Bron.
 Bron are gentle and sometimes make a rumbling noise like falling rocks: ""Bron, bron."" The sound resonates in their chest and is the source of their name."
-星彩のブロン,1,Starlight Bron
-星彩のブローモル,1,Starlight Bromol
+星彩のブロン,1,Starlit Bron
+星彩のブローモル,1,Starlit Bromol
 とても内気なキボ。反応も鈍く、基本的に攻撃してくることはない。危険を察知すると、丸くなり硬い殻で身を守る。宝石を食べる習性があり、鉱山で働く者たちの頭痛の種になっている。,1,"A very shy Kibo. Slow to react, Rubitz rarely attack. When they sense danger, they curl up inside their hard shell. Their habit of eating gemstones has long been a headache for miners."
-星彩のルビッツ,1,Starlight Rubitz
+星彩のルビッツ,1,Starlit Rubitz
 宝石に火属性の星脈エネルギーを溜めこみ、触るとチクチクする温かいキボ。鉱脈にある宝石の気配にとても敏感。鉱脈を掘ったとき、穴の空いている場所があれば、ルビートルによって作られたものと考えてほぼ間違いない。,1,"Rubeetle store Fire Star Vessel energy in gemstones, giving them a warm, prickly feel to the touch. They are highly sensitive to gemstones in ore veins. If you mine a vein and find holes in it, a Rubeetle almost certainly made them."
-星彩のルビートル,1,Starlight Rubeetle
-星彩のクリムゾル,1,Starlight Crimzol
-星彩のウッディ,1,Starlight Woody
+星彩のルビートル,1,Starlit Rubeetle
+星彩のクリムゾル,1,Starlit Crimzol
+星彩のウッディ,1,Starlit Woody
 ウッデルは草木を操るのが得意で、身のこなしも軽やかだ。頭部にあるふたつの三つ葉は頭の動きに合わせてピョコピョコ動き、元気がないときはしおれて垂れ下がる。普通の植物よりもずっと柔らかそうだ。,1,Woodel are adept at manipulating plants and move with a light step. The pair of clover leaves on their heads bob whenever they move and droop when they're feeling low. They look much softer than ordinary leaves.
-星彩のウッデル,1,Starlight Woodel
-星彩のバインデスト,1,Starlight Vindest
+星彩のウッデル,1,Starlit Woodel
+星彩のバインデスト,1,Starlit Vindest
 異彩のピーチィ,1,Variant Peachy
-星彩のピーチィ,1,Starlight Peachy
+星彩のピーチィ,1,Starlit Peachy
 異彩のメルッポ,1,Variant Melppo
-星彩のメルッポ,1,Starlight Melppo
+星彩のメルッポ,1,Starlit Melppo
 スカーレックは燃える炎のような美しい羽根を持ち、尾羽には不思議な模様がある。翼を広げたときの巨大な姿だけで一部の敵を威圧でき、頑丈な翼を二度羽ばたかせるだけで、気流と自身の力を利用して次々と激しい炎を生み出せる。,1,"Scarleck have beautiful feathers like dancing flames, with mysterious patterns on their tails. Their sheer size with wings outspread is enough to intimidate some enemies. With just two beats of their powerful wings, they harness the air currents and their own strength to unleash burst after burst of flame."
 異彩のスカーレック,1,Variant Scarleck
-星彩のスカーレック,1,Starlight Scarleck
-星彩のリーモ,1,Starlight Reemo
-星彩のルリィフ,1,Starlight Rulief
+星彩のスカーレック,1,Starlit Scarleck
+星彩のリーモ,1,Starlit Reemo
+星彩のルリィフ,1,Starlit Rulief
 ルルネフィは気位が高く、正義感の強い性格。竪琴は袋のような形に成長し、なかには雷属性の星脈エネルギーが充満している。弱い者がいじめられているのを見ると、相手がだれであろうとみずからの『正義を貫く』ために雷を召喚し、『懲罰』を与える。,1,"Rulnefi has a high-spirited personality and a strong sense of justice. The harp grows into a bag-like shape, filled with Star Vessel energy from lightning attributes. When he sees the weak being bullied, he summons thunder to uphold justice, no matter who the opponent is, and imposes punishment."
-星彩のルルネフィ,1,Starlight Rulnefi
+星彩のルルネフィ,1,Starlit Rulnefi
 このキボはまだ発見されていません。芽吹の谷-霧隠れの森東部で探せます。,1,"You haven't discovered this Kibo yet. Look for it in the eastern Mist-Veiled Forest, Sprout Valley."
-星彩のラファウ,1,Starlight Rafau
+星彩のラファウ,1,Starlit Rafau
 "ラディーバは落ち着いた性格で、おとなびた風格を持つ。知性ある種族と仲間になっても高い独立性を保つのは、誇り高い天性ゆえかもしれない。だが、その本質はとても忠実で頼もしい。
 雷を操る技は完璧と言っていい。力強い攻撃と素早い動きを組み合わせ、敵に大きなダメージを与えるため、戦場では非常に脅威となる。",1,"Radiva are calm and carry themselves with maturity. It may be natural pride that keeps them independent even after befriending intelligent beings, but at heart they're deeply loyal and dependable.
 Their command of lightning is all but perfect. Powerful attacks and lightning-quick movement let them deal tremendous damage, making them an intimidating presence on the battlefield."
-星彩のラディーバ,1,Starlight Radiva
+星彩のラディーバ,1,Starlit Radiva
 サンディの頭部にはふたつの小さな玉が浮いている。これは放電するための主な器官で、動きに合わせてぴょこぴょこと動く。,1,Thundy's head has two small beads floating on it. These are the main organs for discharging and move in sync with the movement.
-星彩のサンディ,1,Starlight Thundy
+星彩のサンディ,1,Starlit Thundy
 サンデルは雷の力を引き寄せ、操ることができ、落ち着いた雰囲気や変わり映えしない環境を嫌うため、音や眩しい光でその静けさを破ろうとする。,1,"Thundel draw in lightning and bend it to their will. They dislike tranquil, unchanging surroundings and do their best to break the stillness with noise or brilliant flashes."
-星彩のサンデル,1,Starlight Thundel
-星彩のヴォルテスト,1,Starlight Voltest
-星彩のチーキィ,1,Starlight Cheeky
-星彩のニャバット,1,Starlight Titterbat
-星彩のチェシャバット,1,Starlight Cheshabat
+星彩のサンデル,1,Starlit Thundel
+星彩のヴォルテスト,1,Starlit Voltest
+星彩のチーキィ,1,Starlit Cheeky
+星彩のニャバット,1,Starlit Titterbat
+星彩のチェシャバット,1,Starlit Cheshabat
 このキボはまだ発見されていません。フリス-迷跡の森で探せます。,1,"You haven't discovered this Kibo yet. Look for it in the Forest of Lost Trails, Fleece."
 ディディはいつも思索家のような姿勢で、土の粒の変化や自然の周期について考えている。もっとも、常に考え事をしているわけではなく、ただ動きたくないだけのときもある。,1,"Didi always maintain a contemplative attitude, thinking about the changes in soil particles and nature's cycles. Though he's not always thinking; sometimes he just doesn't want to move."
-星彩のディディ,1,Starlight Didi
-星彩のモルフォーレ,1,Starlight Phantomfly
+星彩のディディ,1,Starlit Didi
+星彩のモルフォーレ,1,Starlit Phantomfly
 ブルーダはバランス感覚が悪く、いつも手足がちぐはぐに動いてしまったり、水上で泳いでいたかと思えば頭から水中に突っ込んでしまったりする。だが、前向きな性格で、芝生の上で日光を浴びながら眠るのが好き。夢を見ながら思わず「グワグワ」と笑い出してしまうこともあるようだ。,1,"Bluda have a poor sense of balance. Their limbs get tangled up, and one moment they're paddling on the surface, the next they're plunging in headfirst. They're optimistic and love to nap in the sun on the grass. They sometimes let out a merry ""quack, quack"" in their dreams."
 異彩のブルーダ,1,Variant Bluda
-星彩のブルーダ,1,Starlight Bluda
+星彩のブルーダ,1,Starlit Bluda
 異彩のブルーシィグナ,1,Variant Blue Signa
-星彩のブルーシィグナ,1,Starlight Blue Signa
+星彩のブルーシィグナ,1,Starlit Blue Signa
 異彩のトランゴ,1,Variant Trango
-星彩のトランゴ,1,Starlight Trango
-星彩のキノカ,1,Starlight Kinoka
-星彩のブラウディ,1,Starlight Browdy
-星彩のファウンディ,1,Starlight Foundy
+星彩のトランゴ,1,Starlit Trango
+星彩のキノカ,1,Starlit Kinoka
+星彩のブラウディ,1,Starlit Browdy
+星彩のファウンディ,1,Starlit Foundy
 "フィドロの外見は火鉢を思わせる。
 おとなしく、旅する者たちの間では自然の照明として重宝されている……ただし、好奇心旺盛な彼らが不意に近づいてきて、火傷しないよう気をつけよう。",1,"Fidro look like braziers.
 Docile Fidro are prized by travelers as a natural source of light... though a curious one may wander close without warning, so mind the burns."
-星彩のフィドロ,1,Starlight Fidro
-星彩のフィーロック,1,Starlight Firock
+星彩のフィドロ,1,Starlit Fidro
+星彩のフィーロック,1,Starlit Firock
 異彩のグルル,1,Variant Gururu
-星彩のグルル,1,Starlight Gururu
-星彩のモーニャ,1,Starlight Monya
-星彩のメラリード,1,Starlight Melareed
+星彩のグルル,1,Starlit Gururu
+星彩のモーニャ,1,Starlit Monya
+星彩のメラリード,1,Starlit Melareed
 レオバーンドは身のこなしがすばやく、走る速度が非常にはやい。気配を隠して獲物を待ち伏せし、鋭い爪と牙で敵を一撃で仕留めることもある。独立心が強く、自分に近づくすべてのキボに強い警戒心を持ち、よく活動するエリアを自分の縄張りとしている。,1,"Leoburn are agile and exceptionally fast runners. They hide their presence and ambush prey, sometimes bringing it down with a single strike of their sharp claws and fangs. Fiercely independent, they are wary of every Kibo that comes near and treat their roaming grounds as their territory."
-星彩のレオバーンド,1,Starlight Leoburn
+星彩のレオバーンド,1,Starlit Leoburn
 とても個体数がすくなく、幽霊のように行動が謎めいたキボ。体には変化することのない複雑で美しい文様がある。独特の美的センスの持ち主で、湾曲する線が滑らかで、エッジが規則的であるほど美しいと感じるのだとか。,1,"A rare Kibo whose movements are as mysterious as a ghost's. Its body bears intricate, beautiful patterns that never change. It is said to have a peculiar eye for beauty, preferring curves as smooth and edges as regular as possible."
 異彩のネビュリオン,1,Variant Nebulion
-星彩のネビュリオン,1,Starlight Nebulion
+星彩のネビュリオン,1,Starlit Nebulion
 このキボはまだ発見されていません。芽吹の谷で探せます。,1,You haven't discovered this Kibo yet. Look for it in Sprout Valley.
 異彩のキングラーガ,1,Variant King Raga
-星彩のキングラーガ,1,Starlight King Raga
+星彩のキングラーガ,1,Starlit King Raga
 "竜王時代の遺跡を探索していると、気づかないうちにこの構造体に狙われているかもしれない。
 感覚が鋭く、動きもはやい。劣勢になるとメイズキーパーは撤退したふりをして、ひそかにほかの構造体を呼び寄せ、取り囲んでくる。",1,"While exploring ruins from the Dragon King's era, you might be targeted by this construct without even realizing it.
 It has keen senses and moves quickly. When at a disadvantage, a Maze Keeper may feign retreat and quietly call other constructs to surround you."
-星彩のモーモ,1,Starlight Moomo
-星彩のフレイモ,1,Starlight Flaimo
-星彩のタウリック,1,Starlight Taurick
-星彩のフラウ,1,Starlight Frau
-星彩のボールモウ,1,Starlight Ballmou
+星彩のモーモ,1,Starlit Moomo
+星彩のフレイモ,1,Starlit Flaimo
+星彩のタウリック,1,Starlit Taurick
+星彩のフラウ,1,Starlit Frau
+星彩のボールモウ,1,Starlit Ballmou
 フルーフォウスの首回りの毛の下には特殊な構造をした毛の層があり、気流を十分に受けるとすばやく膨張して輪を作り出す。その形はまるでドーナツのようで、ふんわりと柔らかい。細長くトゲに覆われたしっぽは、フルーフォウスが隠し持つ秘密の武器である。,1,"Beneath the fur around its neck, Flufous has a special layer of hair that quickly puffs into a ring when enough air passes through it. The ring is soft and fluffy, like a donut. Its long, slender tail, covered in spines, is its secret weapon."
-星彩のフルーフォウス,1,Starlight Flufous
-星彩のチーコ,1,Starlight Chiko
-星彩のティーガ,1,Starlight Teaga
-星彩のガルティガー,1,Starlight Galtigar
-星彩のリーフォ,1,Starlight Leafo
-星彩のフラテール,1,Starlight Flattail
+星彩のフルーフォウス,1,Starlit Flufous
+星彩のチーコ,1,Starlit Chiko
+星彩のティーガ,1,Starlit Teaga
+星彩のガルティガー,1,Starlit Galtigar
+星彩のリーフォ,1,Starlit Leafo
+星彩のフラテール,1,Starlit Flattail
 "クローネックは優雅で気高い。頭にあるつややかな角は、このキボが完全に成熟した証で、自分の角をとても誇りに思っており、堂々と歩き回ってはほかのキボたちの羨望の的になっている。
 クローネックは植物と精神的につながることができ、植物が枯れる気配に気づくと、みずからの力で癒やす。まるで森の精のような、癒やしの存在である。",1,"Kronek are graceful and regal. Their glossy horns are a sign of full maturity. They take great pride in them and walk tall, the envy of other Kibo.
 Kronek form a spiritual connection with plants and can sense when one is about to wither. They use their own power to heal it, just like a kindly forest spirit."
-星彩のクローネック,1,Starlight Kronek
-星彩のビリバー,1,Starlight Billiver
-星彩のウェイバー,1,Starlight Waver
+星彩のクローネック,1,Starlit Kronek
+星彩のビリバー,1,Starlit Billiver
+星彩のウェイバー,1,Starlit Waver
 マスティーバの称号はみずから名乗るものではなく、作品によってそのエリアのキボたちを征服することで、彼らから『授けられる』尊称だ。姿は威厳と落ち着きが増しているが、性質は穏やかで謙虚。自分に合う巣穴を持たないキボを見かけると、そのキボにふさわしい美しく精巧な住処を手掛けてやる。,1,"Mustiva don't claim their title themselves. It's an honor ""bestowed"" by the local Kibo after winning them over with their creations. They have grown more stately and composed, but remain gentle and humble. When a Mustiva finds a Kibo without a suitable burrow, it builds a beautiful, intricately crafted home to suit it."
-星彩のマスティーバ,1,Starlight Mustiva
+星彩のマスティーバ,1,Starlit Mustiva
 ボマークは気性が荒く、面白半分で仲間と群れて水上の船を攻撃する。うっかり転んだり、強い衝撃を受けたりすると、体内のエネルギーが不安定になり、爆発を引き起こす。爆発しても自身はほとんど傷つかないものの、近くにいるキボは爆発に巻き込まれやすい。,1,"Bomark are ill-tempered and gang up on boats for fun. If one trips or takes a hard knock, the energy inside it becomes unstable and sets off an explosion. A Bomark barely gets a scratch from the blast, but any Kibo nearby is likely to get caught in it."
-星彩のボマーク,1,Starlight Bomark
+星彩のボマーク,1,Starlit Bomark
 レイジャークは力強く、鋭い鮫の腕と強靭な後ろ脚を持ち、泳ぐスピードはとてもはやく、威風堂々としている。水のなかを猛スピードで泳ぐのが大好きだが、夢中になりすぎて水上の船にぶつかることもよくあり、その硬い頭で船に穴を開けてしまう。子どものころのようにおもしろがってぶつかっているわけではないが、水上の旅行者たちに甚大な被害をもたらしている。,1,"Powerful and imposing, Rageshark have sharp sharklike arms, sturdy hind legs, and tremendous swimming speed. They love tearing through the water, but get so carried away that they often ram boats and punch holes right through the hull with their hard heads. They're no longer doing it for fun as they did when young, but they still cause enormous trouble for anyone traveling by water."
-星彩のレイジャーク,1,Starlight Rageshark
-星彩のメイルジャーク,1,Starlight Maelshark
+星彩のレイジャーク,1,Starlit Rageshark
+星彩のメイルジャーク,1,Starlit Maelshark
 このキボはまだ発見されていません。ファランタの好感度を上げると入手できます。,1,You haven't discovered this Kibo yet. Raise your Bond Level with Faridah to obtain it.
 異彩のクック,1,Variant Kuku
-星彩のクック,1,Starlight Kuku
+星彩のクック,1,Starlit Kuku
 異彩のクックル,1,Variant Kukul
-星彩のクックル,1,Starlight Kukul
+星彩のクックル,1,Starlit Kukul
 異彩のクックルク,1,Variant Kukulk
-星彩のクックルク,1,Starlight Kukulk
+星彩のクックルク,1,Starlit Kukulk
 このキボはまだ発見されていません。シャルの好感度を上げると入手できます。,1,You haven't discovered this Kibo yet. Raise your Bond Level with Shalle to obtain it.
 異彩のモフリーネ,1,Variant Downybrinny
-星彩のモフリーネ,1,Starlight Downybrinny
+星彩のモフリーネ,1,Starlit Downybrinny
 このキボはまだ発見されていません。フリスで探せます。,1,You haven't discovered this Kibo yet. Look for it in Fleece.
-星彩の笑般若,1,Starlight Grinmask
-星彩の憤怨坊,1,Starlight Wrathmask
-星彩の獄鬼面,1,Starlight Hellmask
-星彩のシュラーク,1,Starlight Shurak
-星彩のニャアホ,1,Starlight Nyahoo
-星彩のニィトール,1,Starlight Owlnighter
+星彩の笑般若,1,Starlit Grinmask
+星彩の憤怨坊,1,Starlit Wrathmask
+星彩の獄鬼面,1,Starlit Hellmask
+星彩のシュラーク,1,Starlit Shurak
+星彩のニャアホ,1,Starlit Nyahoo
+星彩のニィトール,1,Starlit Owlnighter
 体重が驚くほど軽いキボで、風が吹けばすぐに飛び立っていく。噂によると、一部の個体は幼いころに大陸一周旅行を達成し、海風に吹かれるまま海上へ出て、やがて世界の果てまで到達したらしい。,1,"This Kibo is so light that a puff of wind can lift it away. Rumor has it that some Popoty circled the continent when they were little, then let the sea breeze carry them out over the waves to the very edge of the world."
-星彩のポポティ,1,Starlight Popoty
-星彩のホワッポ,1,Starlight Whoappo
+星彩のポポティ,1,Starlit Popoty
+星彩のホワッポ,1,Starlit Whoappo
 異彩のナイトフォール,1,Variant Vespervamp
-星彩のナイトフォール,1,Starlight Vespervamp
-星彩のアマルテイア,1,Starlight Amalteia
+星彩のナイトフォール,1,Starlit Vespervamp
+星彩のアマルテイア,1,Starlit Amalteia
 このキボはまだ発見されていません。フリス-メルトレイク東部で探せます。,1,"You haven't discovered this Kibo yet. Look for it in eastern Melt Lake, Fleece."
-星彩のピカリン,1,Starlight Picarin
-星彩のフィアール,1,Starlight Fiar
-星彩のスピークル,1,Starlight Speekle
-星彩のピアッド,1,Starlight Piad
-星彩のフログーレ,1,Starlight Frogure
+星彩のピカリン,1,Starlit Picarin
+星彩のフィアール,1,Starlit Fiar
+星彩のスピークル,1,Starlit Speekle
+星彩のピアッド,1,Starlit Piad
+星彩のフログーレ,1,Starlit Frogure
 フログレーミはとても自信に満ちており、周囲の音波の流れを操り、強力な音域を作り出すことができる。この音域内では、だれの立てる音もフログレーミの音をかき消せない――いつもこの豪胆なやり方で、周囲にみずからの登場を知らしめるのだ！,1,Frogremi are brimming with confidence. They control the sound waves around them to create a powerful zone where no other sound can drown them out. That's how they make sure everyone knows they've arrived!
-星彩のフログレーミ,1,Starlight Frogremi
-星彩のモーキュン,1,Starlight Mokyun
-星彩のクロディーメ,1,Starlight Clodime
-星彩のグレイニー,1,Starlight Grainy
-星彩のグレナード,1,Starlight Grenard
-星彩のグレイターグ,1,Starlight Graintarg
-星彩のポニーロ,1,Starlight Ponylo
-星彩のヘヴィーロ,1,Starlight Heavylo
+星彩のフログレーミ,1,Starlit Frogremi
+星彩のモーキュン,1,Starlit Mokyun
+星彩のクロディーメ,1,Starlit Clodime
+星彩のグレイニー,1,Starlit Grainy
+星彩のグレナード,1,Starlit Grenard
+星彩のグレイターグ,1,Starlit Graintarg
+星彩のポニーロ,1,Starlit Ponylo
+星彩のヘヴィーロ,1,Starlit Heavylo
 このキボはまだ発見されていません。フリス-メルトレイク-東南部で探せます。,1,"You haven't discovered this Kibo yet. Look for it in southeastern Melt Lake, Fleece."
 スキャークの両手は木の枝でできていて、幼体期にはまだ自分の体を自由に操ることができず、麦畑のあいだを飛びまわるので、ピョンピョンとあちこち跳ねまわるカカシのように見える。遠目から見て、本物のカカシと見間違える者もいるが、近くで観察すれば顔に目鼻立ちがあることがわかる――縫い付けられたように曲がった眉と目、そして永遠に変わらない笑顔が。,1,"Scareclaw have hands made of twigs and little control over their bodies when young. As they flit through wheat fields, they look like scarecrows hopping about. From a distance, some people mistake them for the real thing. Get close and you'll see their faces: crooked brows and eyes that look stitched on, and a smile that never changes."
-星彩のスキャーク,1,Starlight Scareclaw
-星彩のオータミット,1,Starlight Autamit
+星彩のスキャーク,1,Starlit Scareclaw
+星彩のオータミット,1,Starlit Autamit
 "赤蠍団のなかでも最も無法なメンバーは、ただ喧嘩っ早いだけでなく、策略にも長けている。
 ただ、実力の話となれば、こいつらは決して手を抜かず、仕事に出るたびに必ず山ほどの戦利品を持ち帰ってくる。そのため、こうした御しがたい暴徒たちの扱いは、リーダーの器量を測る試金石となっている。",1,"The most lawless members of the Red Scorpion are quick to pick a fight and gifted at scheming.
 When it comes to doing the job, though, they never hold back, and every outing brings in a mountain of loot. Keeping those unruly thugs in line is a true test of a leader's ability."
@@ -50283,13 +50283,13 @@ When it comes to doing the job, though, they never hold back, and every outing b
 モーレンは、『天空の雷の王』を意味する『アザレイ』という名を、このキボに与えた。",1,"From an early age, Azaley showed gifts that set this Kibo apart from other Rafau.
 While other Rafau rely on adults for protection and retreat at the first sign of danger, Azaley has always had a fierce pride and an instinct to rule over a territory.
 Morwyn named this Kibo ""Azaley"", meaning ""the king of lightning in the sky."""
-星彩のウッダ,1,Starlight Udda
-星彩のリンディ,1,Starlight Lindy
+星彩のウッダ,1,Starlit Udda
+星彩のリンディ,1,Starlit Lindy
 "成熟期を迎えると、フォーリーが守護する苗木も天を突くような大樹へと成長する。みずからが守護する樹木の頂上に簡素な木の小屋を建て、ほとんどの時間をそこで過ごす。そこから周囲の森を観察し、守護しているのだ。
 フォーリーは静かな環境を好み、性格も穏やかだが、故意に環境を壊す者には激しく怒る。そうした者を茨の蔓で木の枝に吊るし、相手が非を認めるまで下ろそうとしない。",1,"By the time a Foley reaches maturity, the sapling it guards has grown into a towering tree. It builds a simple wooden hut at the top and spends most of its time there. From there it watches over the surrounding forest.
 Foley are gentle and like quiet places, but anyone who deliberately harms the environment earns their wrath. They hang the culprit from a branch with thorny vines and refuse to let them down until they admit what they did wrong."
-星彩のフォーリー,1,Starlight Foley
-星彩のセレーシャ,1,Starlight Seresha
+星彩のフォーリー,1,Starlit Foley
+星彩のセレーシャ,1,Starlit Seresha
 "苦境のなかにいたリリィのもとへ、ハイディはやわらかな雪のひとひらのように、ふいに舞い降りてきた。
 どんな新しいものを目にしても好奇心から首をかしげて観察し、困難にぶつかっても落ち込むことなく、すぐに元気を取り戻す。
 幼獣でありながら、すでに守護本能が芽生えている。眠っているあいだも警戒を解かず、物音を感じ取ればすぐにリリィを起こす。
@@ -50302,48 +50302,48 @@ Still young, Heidi already has a protective streak and stays alert even while sl
 "鏡花州の薄暗い場所で誕生した、ふたつでひとつの特殊なキボ。互いに一定以上離れることができない性質を持つが、それでも自分たちだけで半日以上飽きることなく戯れ続ける。
 学習能力が高く好奇心も旺盛で、通りすがりの者を興味津々に観察する。その結果、相手は怯えて慌てて逃げ出してしまうのだが、おかげでさまざまな表情を学ぶことができた。また、逃げ惑う者が叫ぶ「お化けだ」という言葉を、長い間自分たちの名前だと思い込んでいた。",1,"Inky & Chalky are a special pair of Kibo born in the shadows of Jinghua Cape. They can't move too far apart, but they can play together for more than half a day without ever getting bored.
 They're quick learners and endlessly curious about passersby. People tend to flee in fright when they notice they're being watched, which at least has taught the pair a wide range of expressions. For a long time, they thought ""It's a ghost!"" was their name, because that's what people shouted as they ran away."
-星彩の小黒小白,1,Starlight Inky & Chalky
-星彩の黒白無安,1,Starlight Inkchalk Haunt
+星彩の小黒小白,1,Starlit Inky & Chalky
+星彩の黒白無安,1,Starlit Inkchalk Haunt
 異彩のバッティ,1,Variant Batty
-星彩のバッティ,1,Starlight Batty
+星彩のバッティ,1,Starlit Batty
 異彩のニィバット,1,Variant Niybat
-星彩のニィバット,1,Starlight Niybat
+星彩のニィバット,1,Starlit Niybat
 "完全に成体期に入ったシェディーバは、各能力が大幅に向上しているが、性格はさらに内気になってしまっている。見知らぬ相手に出会うと、体をすっぽりと包み込み、一目散に逃げ出してしまう。
 しかし、気心の知れた同族の前では、洞窟の壁にある一番居心地のいい場所を譲るよう要求するなど、いくぶん横柄でわがままな態度を見せることもある。",1,"Shadiva, now in full adulthood, has significantly improved her abilities, but her personality has become even shyer. When she meets an unfamiliar person, she wraps her body completely and flees instantly.
 However, in front of close relatives, he sometimes shows a somewhat arrogant and selfish attitude, such as demanding that he give up the most comfortable spot on the cave wall."
 異彩のシェディーバ,1,Variant Shadiva
-星彩のシェディーバ,1,Starlight Shadiva
-星彩のライドン,1,Starlight Raithump
-星彩のメーフィ,1,Starlight Mephi
+星彩のシェディーバ,1,Starlit Shadiva
+星彩のライドン,1,Starlit Raithump
+星彩のメーフィ,1,Starlit Mephi
 メーフォンは昼間、クロディーメの群れの近くで活動する。夢中で草を食べる姿を見て、多くの小型キボは警戒心を解いてメーフォンのそばにやってきては一緒に戯れることもしばしば。しかし夜になると、メーフォンの凶暴な本性があらわになる。メーフォンに対して無防備でいれば、またたく間に獲物になってしまうだろう。ただ、経験の浅いメーフォンのなかには、昼間に草を食べすぎたせいで牙が鈍くなってしまった者もいるらしい……,1,"By day, Maefon stay close to Clodime herds. When small Kibo see one grazing contentedly, they often drop their guard and come over to play. At night, the Maefon's savage nature comes out. Anyone who lets their guard down around one can become prey in the blink of an eye. Some inexperienced Maefon, however, have apparently dulled their fangs by eating too much grass during the day..."
-星彩のメーフォン,1,Starlight Maefon
+星彩のメーフォン,1,Starlit Maefon
 "メーウルフは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーウルフは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
 不思議なことに、これほど凶暴なメーウルフであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。",1,"Maewolf has fur long enough to cover its eyes and claws. It gives off such a dangerous aura that most Kibo are too afraid to approach. At night it reveals its true form: its long, silky fur stands on end, exposing a vicious glare and sharp claws. Its claw strikes are so devastating that anything it sets its sights on has little chance of survival.
 Curiously, for all its ferocity, Maewolf never attacks the Clodime that live nearby."
-星彩のメーウルフ,1,Starlight Maewolf
+星彩のメーウルフ,1,Starlit Maewolf
 "ミミックはずる賢くも臆病なキボで、宝箱に取り憑いて生きている。宝箱が出現するさまざまな場所をうろつき、勤勉なガラクタ拾いのように、探検者たちが落としていったものを集めている。
 人の種族から見ればなんの価値もない『ゴミ』でも、ミミックにとってはすべて大切なコレクションなのである。時折それらを取り出しては眺めたり弄んだりして、満足そうに不気味な笑い声を上げている。",1,"Mimic is a cunning but timid Kibo that lives by possessing treasure chests. It prowls around places where chests appear, diligently scavenging whatever explorers drop along the way.
 What people dismiss as worthless ""Junk"" is all part of a treasured collection to Mimic. From time to time, it takes out a piece to admire or play with and lets out a satisfied, eerie laugh."
-星彩のミミック,1,Starlight Mimic
-星彩のツイーチ,1,Starlight Tweech
-星彩のホーミーロウ,1,Starlight Homiro
+星彩のミミック,1,Starlit Mimic
+星彩のツイーチ,1,Starlit Tweech
+星彩のホーミーロウ,1,Starlit Homiro
 "青華の幼狐は小柄で、毛並みも柔らかい。しっぽの先にある炎のようなピンク色の毛束が一番の特徴だ。
 幼体期の青華の幼狐は、もっとも活発で悪戯好きな時期だ。遊び好きの食いしん坊で、ゆっくりと舞い落ちる桃の花びらであれ、せいろに入ったほかほかの包子であれ、すぐさま熱い視線を向けてしまう。綺華の霊狐や夢華の九尾が目を光らせていなければ、あっという間につぎからつぎへと騒動を引き起こすだろう。",1,"Bluebloom Kit is small and soft-furred, with a flame-shaped tuft of pink fur at the tip of its tail.
 This is the liveliest, most mischievous stage of its life. Playful and greedy, it fixes an eager eye on everything from drifting peach petals to steaming buns in a bamboo steamer. Unless Silkbloom Spiritfox and Dreambloom Nine-Tail keep watch, the little kits will cause one uproar after another in no time."
-星彩の青華の幼狐,1,Starlight Bluebloom Kit
+星彩の青華の幼狐,1,Starlit Bluebloom Kit
 "綺華の霊狐は成長を経て、よりしなやかで優雅になった。毛並みは濃密に、しっぽは3本に、そして身にまとう緋色の毛はますます鮮やかになっている。これらはその力がより強大になった証である。
 自分に憧れる青華の幼狐たちの前では、綺華の霊狐は成熟して落ち着きのある優雅な振る舞いを見せる。でも、子ぎつねたちから離れると、とたんにやんちゃな一面をのぞかせる――子ぎつねのあどけなさは抜けたものの、まだ完全には成熟していないようだ。",1,"As Silkbloom Spiritfox grows, it becomes more supple and graceful. A thicker coat, 3 tails, and an even brighter shade of crimson are all signs of its growing power.
 Around the Bluebloom Kits that look up to it, Silkbloom Spiritfox acts mature, composed, and elegant. As soon as the kits are out of sight, its mischievous side comes out. It may have shed its youthful innocence, but it hasn't entirely grown up."
-星彩の綺華の霊狐,1,Starlight Silkbloom Spiritfox
-星彩の夢華の九尾,1,Starlight Dreambloom Nine-Tail
+星彩の綺華の霊狐,1,Starlit Silkbloom Spiritfox
+星彩の夢華の九尾,1,Starlit Dreambloom Nine-Tail
 かつては【ルダリス】の最も忠実で勇敢な部下だったが、いまはその最も凶悪で残忍な爪牙となった。【ルダリス】の後を追い暴虐をなす彼らは、いまもなお【ルダリス】の傍らにはあるものの、もはや使命のためでも忠誠のためでもなく、ただ純粋な破壊と殺戮のためだけに動いている。,1,"Once the most loyal and courageous soldiers in the service of ""Rudalis,"" they are now the fiendbeast's most vicious and brutal enforcers. Still at the side of ""Rudalis,"" they follow their master and wreak havoc. They no longer fight for duty or loyalty, but solely for the sake of destruction and slaughter."
 赤蠍団小隊の隊長。隊では『親分』と呼ばれている。豪商から強奪を働いているが、実際は奪った金品を底辺で暮らす者たち、特に子どもたちを助けるために使っている。武器は爆破式パイルバンカー。単発かつ単体に対する瞬間的なダメージは高いが、持続的に火力を出せない。再度使用するには火薬の装填が必要なうえ、熱が冷めるまでしばらく時間を置かねばならない。,1,"The captain of a Red Scorpion squad, known to its members as ""Boss."" Ezio robs wealthy merchants and uses the stolen money and valuables to help the poorest people, especially children. Ezio wields an explosive pile bunker. A single shot hits one target for heavy damage, but it can't sustain that power. It must be reloaded with powder and given time to cool before it can fire again."
 ヴィヴィアンのグリフォン,1,Vivian's Griffon
 サピッツは小柄で、活発かつやんちゃな性格をしており、鉱石を好む。いつも小さな爪で地面をあちこち掘り返しては、その欠片を探している。採掘の技術はまだ未熟で泥だらけになってしまうが、ほんの小さな鉱物の粒を見つけただけでも大いに興奮する。ときには鉱石の周りに小さな穴を掘って眠り込み、みずからも鉱石のように環境へ溶け込もうとすることすらある。,1,"Sapitz is petite, active, and mischievous, and prefers ores. He always digs up the ground with his small claws, searching for fragments. His mining skills are still immature and covered in mud, but even finding tiny mineral grains can excite him greatly. Sometimes he even digs small holes around the ore to sleep, trying to blend into the environment like an ore."
-星彩のサピッツ,1,Starlight Sapitz
+星彩のサピッツ,1,Starlit Sapitz
 サピーラスは鉱石を掘ることを好む。前足の肉球で岩層越しに地下の鉱物を感知でき、みずから新たな鉱脈を探索する。岩の構造の脆い部分を見抜く驚異的な直感を備えており、人間の鉱夫よりもはやく鉱脈を見つけ出す場合が多い。すでに、基本的な回転採掘の技術は習得している。体を球状に丸め、高速回転しながら岩壁ごと鉱石を砕き割り、そのなかから欠片を手に入れる。,1,"Sapphiras prefers to dig ore. With his front paw paw paws, he can detect underground minerals through rock layers and explores new veins on his own. He possesses an incredible intuition to spot fragile rock structures and often finds veins more quickly than human miners. He has already mastered basic rotational mining techniques. He rounds his body into a spherical shape, spins at high speed, crushes ore across the rock wall, and obtains fragments from it."
-星彩のサピーラス,1,Starlight Sapphiras
-星彩のコボルターグ,1,Starlight Cobaltag
+星彩のサピーラス,1,Starlit Sapphiras
+星彩のコボルターグ,1,Starlit Cobaltag
 フラミーはミィティと共に育ち、彼女の感情にとても敏感だ。ミィティが苦しんでいるときはいつも激しく羽ばたき、火花を散らして、心の暗雲を振り払おうとする。フラミーは、ミィティを守ろうとする気持ちが人一倍強い。彼女が落ち込んでいたり弱っていたりするときにだれかが近づけば、すかさず羽を逆立て、翼を広げ、火花を放って威嚇する。,1,"Flammy grew up with Mitty and is keenly attuned to her feelings. Whenever Mitty is in distress, Flammy beats its wings furiously and scatters sparks, trying to dispel the clouds over her heart. Few are more determined to protect Mitty than Flammy. If someone approaches when she's down or weak, Flammy bristles, spreads its wings, and sends out a shower of sparks to warn them off."
 "通常、糖鳥はいつも群れで行動するが、糖啾は方向音痴のため同族についていけず、よくはぐれてしまう。ただ、そのことで焦ることはまったくないようで、悠然と花の蜜を吸い、おなかがいっぱいになると、草むらに倒れ込んでぐっすり眠ってしまう。
 なかなか肝が据わっており、ほかの種族への好奇心が警戒心を上回る。
@@ -50366,44 +50366,44 @@ Over time, Kaea grew into a dependable Star Link companion, helping Anais treat 
 このキボはまだ発見されていません。アニスの好感度を上げると入手できます。,1,You haven't discovered this Kibo yet. Raise your Bond Level with Anais to obtain it.
 キクギはおとなしく、のんびりとした性格で、いつもゆったりとしている。でも、緊急時やスターリンクのパートナーであるカタルが危険に晒されたときは、別人のような攻撃性を見せ、動きも見違えるほどすばやくなる。,1,"Kikugi is gentle and easygoing, always taking things slow. But in an emergency, or when its Star Link partner Katalua is in danger, it turns fierce as if it were a different creature and moves startlingly fast."
 ベルベットは活発な性格で、いつもまわりの仲間に励ましと幸運をもたらす。頭のリボンと首の鈴はメイプルが着けてくれたおそろいのもの。ベルベットはこれをメイプルからの特別扱いだと思っていて、とても大切にしている。,1,Lively Velvet brings encouragement and good luck to everyone nearby. The ribbon on Velvet's head and the bell around Velvet's neck are matching accessories from Maple. Velvet sees them as a sign of Maple's special affection and treasures them dearly.
-星彩のドラフィ,1,Starlight Draphy
-星彩のドラフォルグ,1,Starlight Draforg
-星彩のドラグブレイズ,1,Starlight Drablaze
+星彩のドラフィ,1,Starlit Draphy
+星彩のドラフォルグ,1,Starlit Draforg
+星彩のドラグブレイズ,1,Starlit Drablaze
 "チョフコは勇猛で、外の世界への好奇心が強く、あちこちに体当たりするのが好きだ。
 刺激を受けると体内から熱い炎を放ち、頭や体の一部の毛を燃やして敵を威嚇する。",1,"Chofuko is bold, curious about the world beyond, and fond of ramming into things.
 When provoked, it gives off searing flames, setting patches of fur on its head and body alight to intimidate its foes."
-星彩のチョフコ,1,Starlight Chofuko
+星彩のチョフコ,1,Starlit Chofuko
 "フィアラーガは突進を得意とするだけでなく、燃え盛る鬣を持っているため、敵に重度の火傷を負わせることもできる。さらに、フィアラーガが突進したあとは一時的に、燃え上がる炎の道が残る。
 一方、非戦闘状態では岩のそばによく集まり、下がっていく体の余熱を地熱と交じり合わせている。その悠然とした光景は、戦闘時の暴走からは想像もできない。",1,"Fireraga excels at charging, and its blazing mane can inflict severe burns. Wherever it charges, a trail of fire lingers for a short time.
 Out of combat, Fireraga often gather near rocks, letting their fading body heat mingle with warmth from the ground. It's a tranquil sight you'd hardly imagine after seeing them rampage in battle."
-星彩のフィアラーガ,1,Starlight Fireraga
-星彩のフレイムラーガ,1,Starlight Flame Raga
+星彩のフィアラーガ,1,Starlit Fireraga
+星彩のフレイムラーガ,1,Starlit Flame Raga
 このキボはまだ発見されていません。フリス-迷跡の森東部で探せます。,1,"You haven't discovered this Kibo yet. Look for it in the eastern Forest of Lost Trails, Fleece."
-星彩のフィアーク,1,Starlight Fearclaw
+星彩のフィアーク,1,Starlit Fearclaw
 "ニートミットはみずから認めた領域を探し求め、鋭く巨大な鎌を地面に突き刺して領域の主権を宣言する。幼年期には『怯えながら守る』だけだったが、いまや『確固として見守る』ようになったのだ。
 ニートミットは、小型の闇属性の生きものたちが自身の体に棲みつくことを許している。そうした生きものに対して、常に大らかで静かだ――あるいは、孤独な幼体期から本当の意味で、まだ抜け出せていないのかもしれない。",1,"Nightmit searches for a territory it deems worthy and stakes its claim by driving a giant, sharp scythe into the ground. As a youngster it could only ""guard in fear."" Now it ""stands watch, unshaken.""
 Nightmit lets small Dark creatures make their homes on its body. It is always gentle and quiet with them. Perhaps it has never truly left its lonely youth behind."
-星彩のニートミット,1,Starlight Nightmit
-星彩のカラベッコ,1,Starlight Pepperling
-星彩のカラバード,1,Starlight Pepperbird
-星彩のララティ,1,Starlight Larati
+星彩のニートミット,1,Starlit Nightmit
+星彩のカラベッコ,1,Starlit Pepperling
+星彩のカラバード,1,Starlit Pepperbird
+星彩のララティ,1,Starlit Larati
 "ララッポはララティの成熟形態だ。全身は柔らかな雷の綿毛に覆われており、触れるとかすかに電気を感じる。まるでふわふわと浮かぶ小さな雷雲のような姿をしている。
 ララッポは空気中の湿気と雷を吸収することで、身体の大きさを調節できる。湿気を吸い込んだときは身体が丸く膨らみ、浮遊する速度は落ちるが、安定感が増す。逆に放電するときは身体がすこし小さくなり、速度が増す。その姿は、軽やかな雷光のように夜空をよぎっていく。",1,"Larappo is Larati's mature form. Soft down charged with Lightning covers its whole body, giving a faint tingle when touched. It looks like a tiny thundercloud drifting through the air.
 Larappo can change its size by absorbing moisture and lightning from the air. Moisture makes it swell into a ball, slowing its flight but making it steadier. When it discharges electricity, it shrinks slightly and speeds up, darting across the night sky like a flash of lightning."
-星彩のララッポ,1,Starlight Larappo
+星彩のララッポ,1,Starlit Larappo
 妖刀である『禍津丸』は、宿主の精神と魂を貪ってその力を得るだけでなく、宿主を失った後も戦闘を続けることができる。刀身に宿るすべての『<ruby=スーニヤ>妖力</ruby>』を解放し、百鬼を集めて躯を形成すると、みずから構築した結界に相手を引きずり込んで、終わりのない殺し合いを愉しむのだ。,1,"The cursed blade ""Magatsumaru"" draws power by devouring its host's mind and soul, and can keep fighting even after losing its host. It releases all the ""<ruby=fiendish power>Sunya</ruby>"" within its blade and gathers a host of spirits to form a body. It then drags its opponent inside a barrier of its own making, where it delights in an endless fight to the death."
 ジェイディオンは極寒の氷海の深淵に生息していて、遠隔攻撃と術を扱う技巧に長けている。未知の探索を好み、深海に沈んだ人工物にも興味を示す。野生のジェイディオンが陸に姿を現すことはめったにない。,1,Jadeion lives in the deepest waters of icy seas and excels at ranged attacks and spellwork. It loves to explore the unknown and takes an interest in artifacts that have sunk into the deep. Wild Jadeion rarely come ashore.
-星彩のジェイディオン,1,Starlight Jadeion
+星彩のジェイディオン,1,Starlit Jadeion
 "蒜絨の体から振り落とされる羽粉は刺激臭を放ち、ぶつかったときに羽粉が大量に舞い落ちることでにおいはさらにきつくなる。蒜絨はこの方法を利用して、敵を退けている。
 性格は総じてマイペースで、大半の時間は土に潜って眠っている。解決困難な事態に遭遇するとあっさりと諦めるため、辰王朝の諺では事なかれ主義の者を蒜絨に喩えることがある。",1,"The dust Garlicfluff sheds from its feathers gives off a pungent odor. A collision sends a cloud of dust into the air, making the smell even stronger. Garlicfluff uses this to drive off its enemies.
 Carefree by nature, it spends most of its time buried in the soil asleep. When it runs up against a problem it can't easily solve, it gives up at once. There's a saying in the Chen Dynasty comparing people who would rather avoid trouble to Garlicfluff."
-星彩の蒜絨,1,Starlight Garlicfluff
+星彩の蒜絨,1,Starlit Garlicfluff
 "蒜鳥の体は弾力があり、羽毛もふかふかで柔らかい。軽く触れただけで刺激臭のある羽粉を大量に振り落とすため、敵を追い払うのが得意。
 蒜鳥はかなり怒りっぽく、ちょっとしたことで怒って地面を跳ねまわる。しかし、忘れっぽいためなぜ怒っていたのかすぐに忘れてしまい、ほかのことに興味を移してしまう。",1,"Garlicbird's body is springy, and its feathers are soft and fluffy. Even a light touch makes it shed plenty of pungent feather dust, so it's good at driving enemies away.
 Garlicbird is quite short-tempered and bounces around in anger at the smallest slight. It's forgetful, though, and soon has no idea what upset it. Then something else catches its interest."
-星彩の蒜鳥,1,Starlight Garlicbird
-星彩のイエローダ,1,Starlight Yellowda
-星彩のイエローアルビ,1,Starlight Yellow Albi
+星彩の蒜鳥,1,Starlit Garlicbird
+星彩のイエローダ,1,Starlit Yellowda
+星彩のイエローアルビ,1,Starlit Yellow Albi
 超伝導体,1,Superconductor
 ダメージ増加系,1,Damage Boost
 特殊効果系,1,Special Effects
@@ -99770,7 +99770,7 @@ Lv.MAX未満,1,Below Max Lv.
 逸才,1,Exceptional
 天賦の才,1,Prodigious
 異彩,1,Variant
-星彩,1,Starlight
+星彩,1,Starlit
 輝く,1,Shiny
 相乗り可能,1,Passengers Allowed
 相乗り不可,1,No Passengers
@@ -102366,7 +102366,7 @@ High Speed"
 閃耀のウミィカー,1,Radiant Umi Car
 究極のウミィカー,1,Ultimate Umi Car
 ピィピィカー,1,Pippi Car
-星彩のウミィカー,1,Starlight Umi Car
+星彩のウミィカー,1,Starlit Umi Car
 星空の不思議なタマゴ・フリス,1,Starry Wonder Egg: Fleece
 星空の不思議なタマゴ・芽吹の谷,1,Starry Wonder Egg: Sprout Valley
 髪,1,Hair
@@ -102545,7 +102545,7 @@ A small effort can go a long way."
 生産リストにキボが必要なレシピがあるため、選択を変更できません。,1,A recipe in the queue needs this Kibo. You can't change your selection.
 導流ボールを配置,1,Place the Flow Orb
 現在獲得済みの{0}はありません。,1,You haven't obtained any {0} yet.
-{0}を使用すると必ず「異彩・星彩キボ」が生成され、孵化結果（異彩を含む）を永続的に上書きされます。また、消費したアイテムは返還されません。,1,"Using {0} guarantees a ""Variant/Starlight Kibo"" and permanently overrides the hatch result, including any Variant. Used items won't be refunded."
+{0}を使用すると必ず「異彩・星彩キボ」が生成され、孵化結果（異彩を含む）を永続的に上書きされます。また、消費したアイテムは返還されません。,1,"Using {0} guarantees a ""Variant/Starlit Kibo"" and permanently overrides the hatch result, including any Variant. Used items won't be refunded."
 データ削除を伴うクローズドβテスト版のため、最終的な品質を表すものではありません。,1,This is a closed beta with a data wipe. It doesn't reflect the final game's quality.
 リソースを確認,1,Check Resources
 ログアップロード,1,Upload Logs
@@ -103655,7 +103655,7 @@ You're guaranteed to get it within <color=#4D92E7>{1}</color> pulls."
 進行度報酬,1,Progress Rewards
 伝書契約の期間中、取引所での{0}収益増加：,1,Bonus {0} revenue from the Exchange while the Courier Contract is active:
 攻撃ボタンを押して強化通常攻撃を1回発動する {0}/{1},1,Press Attack to use an enhanced normal attack once. {0}/{1}
-幻域獣のスターリンク回数は毎週共通です。今週すでにいずれかの幻域獣とスターリンクした場合、他の幻域獣とはスターリンクできません。また、フィールドに出現する幻域獣には、異彩・輝く個体・星彩個体は出現しません。,1,"Phantom Realm Beasts share a weekly Star Link limit. Once you Star-Link with one, you can't Star-Link with another that week. Wild Phantom Realm Beasts never appear as Variant, Shiny, or Starlight."
+幻域獣のスターリンク回数は毎週共通です。今週すでにいずれかの幻域獣とスターリンクした場合、他の幻域獣とはスターリンクできません。また、フィールドに出現する幻域獣には、異彩・輝く個体・星彩個体は出現しません。,1,"Phantom Realm Beasts share a weekly Star Link limit. Once you Star-Link with one, you can't Star-Link with another that week. Wild Phantom Realm Beasts never appear as Variant, Shiny, or Starlit."
 "
 フロントエンド計算:",1,"
 Frontend Calculation:"
@@ -104011,7 +104011,7 @@ WRONG,1,WRONG
 ファイトスキル[{0}]を解放,1,Unlock Fight Skill [{0}]
 最近のマルチプレイ履歴,1,Recent Multiplayer History
 増加,1,Increase
-このキボは輝く星彩キボです。本当にお別れしてもよろしいですか？,1,This is a Shiny Starlight Kibo. Release it anyway?
+このキボは輝く星彩キボです。本当にお別れしてもよろしいですか？,1,This is a Shiny Starlit Kibo. Release it anyway?
 現在は撮影モードではありません。,1,You're not in Photo Mode.
 通常攻撃で刻印を消費し、エネミーにダメージを与える {1}/{2}回,1,Use normal attacks to consume Marks and damage enemies. {1}/{2}
 リソース事前ダウンロード,1,Preload Resources
@@ -104887,7 +104887,7 @@ ProximaInspectorを終了しました。,1,ProximaInspector closed.
 星虹が不足しているため、交換できません。,1,Not enough Starbow to exchange.
 育成したキボの種族外見は、主要遺伝元（{0}{1}）と同じです。本当によろしいですか？,1,The resulting Kibo will look like the primary donor ({0}{1}). Continue?
 マルチモード中、現在のエリアではこのコンテンツをプレイできません。,1,This content isn't available in co-op in this area.
-このキボは星彩キボです。本当にお別れしてもよろしいですか？,1,Release this Starlight Kibo?
+このキボは星彩キボです。本当にお別れしてもよろしいですか？,1,Release this Starlit Kibo?
 削除したいボイスパックを選択してください。,1,Select a voice pack to delete.
 現在ホイールを編集できないため、自動で保存しました。,1,The wheel can't be edited now. Changes were saved automatically.
 最高★ランク：{0},1,Highest ★ Rank: {0}
@@ -105479,7 +105479,7 @@ QUEST,1,QUEST
 入れ替える,1,Swap
 小玉の修行方針を選択してください。,1,Choose Xiaoyu's training focus.
 現在の段階,1,Current Tier
-輝くキボや異彩・星彩キボであっても、キボの職種評価には影響しません。,1,"Being Shiny, Variant, or Starlight doesn't affect a Kibo's Job Rating."
+輝くキボや異彩・星彩キボであっても、キボの職種評価には影響しません。,1,"Being Shiny, Variant, or Starlit doesn't affect a Kibo's Job Rating."
 最大レベルに達しています,1,Max Level Reached
 今日,1,Today
 残り{0}時間,1,{0}h left
@@ -106406,9 +106406,9 @@ Lv.86 - Lv.100,1,Lv.86 - Lv.100
 煌めく星の明滅地点,1,Shining Kibo Sighting
 噂の輝くキボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Shiny Kibo is said to appear around here. Go take a look if you're interested!
 噂の輝く異彩のキボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Shiny Variant Kibo is said to appear around here. Go take a look if you're interested!
-星彩の星の明滅地点,1,Starlight Kibo Sighting
-噂の星彩キボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Starlight Kibo is said to appear around here. Go take a look if you're interested!
-噂の輝く星彩キボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Shiny Starlight Kibo is said to appear around here. Go take a look if you're interested!
+星彩の星の明滅地点,1,Starlit Kibo Sighting
+噂の星彩キボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Starlit Kibo is said to appear around here. Go take a look if you're interested!
+噂の輝く星彩キボはこのあたりに出没するらしい。興味があれば、すぐ見に行こう！,1,The rumored Shiny Starlit Kibo is said to appear around here. Go take a look if you're interested!
 非常にレアなキボが現れました。すぐ見に行きましょう。,1,A very rare Kibo has appeared. Go take a look!
 落日の空に逆さに浮かぶ朽ちた尖塔。時の砂の隙間から、かつての幻影がゆっくりと滲み出す……,1,"A crumbling spire hangs upside down in the sunset sky. Through gaps in the sands of time, visions of the past slowly seep through..."
 "農園に駐在するパミーの種の行商、リリカが開いたお店。さまざまな種を販売している。
@@ -107513,8 +107513,8 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 編成に資質が「天賦の才」のキボを3匹入れる,1,"Put 3 Kibo whose Aptitude is ""Natural Talent"" in your lineup"
 異彩キボ10匹とスターリンクする,1,Star-Link with 10 Variant Kibo.
 異彩キボ50匹とスターリンクする,1,Star-Link with 50 Variant Kibo.
-星彩キボ10匹とスターリンクする,1,Star-Link with 10 Starlight Kibo.
-星彩キボ50匹とスターリンクする,1,Star-Link with 50 Starlight Kibo.
+星彩キボ10匹とスターリンクする,1,Star-Link with 10 Starlit Kibo.
+星彩キボ50匹とスターリンクする,1,Star-Link with 50 Starlit Kibo.
 輝くキボ10匹とスターリンクする,1,Star-Link with 10 Shiny Kibo.
 同種のキボ50匹とスターリンクする,1,Star-Link with 50 Kibo of the same species
 同種のキボ100匹とスターリンクする,1,Star-Link with 100 Kibo of the same species
@@ -107528,10 +107528,10 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 キャベッコまたはキャバード30匹とスターリンクする,1,Star-Link with 30 Birdling or Cabbird
 ブルーダまたはブルーシィグナ30匹とスターリンクする,1,Star-Link with 30 Bluda or Blue Signa
 うっかり異彩キボを1匹倒してしまう,1,Accidentally defeat 1 Variant Kibo
-うっかり星彩キボを1匹倒してしまう,1,Accidentally defeat 1 Starlight Kibo
+うっかり星彩キボを1匹倒してしまう,1,Accidentally defeat 1 Starlit Kibo
 うっかり輝くキボを1匹倒してしまう,1,Accidentally defeat 1 Shiny Kibo
 うっかり輝く異彩キボを1匹倒してしまう,1,Accidentally defeat 1 Shiny Variant Kibo
-うっかり輝く星彩キボを1匹倒してしまう,1,Accidentally defeat 1 Shiny Starlight Kibo
+うっかり輝く星彩キボを1匹倒してしまう,1,Accidentally defeat 1 Shiny Starlit Kibo
 キボを1匹、進化させずにレベル100までレベルアップさせる,1,Level up 1 Kibo to Level 100 without evolving it
 イベント「花逢ひの縁契りて」で、1つのエンディング内で15人の修行協力者を解放する,1,"In the event ""Bonds in Bloom,"" unlock 15 training collaborators within a single ending"
 イベント「花逢ひの縁契りて」で、協力者の輝くキボを1匹解放する,1,"In the event ""Bonds in Bloom,"" unlock 1 collaborator's Shiny Kibo"
@@ -108756,11 +108756,11 @@ gatesessionが消失しました。,1,gatesession has been lost.
 【星臨の弦響】アイテム,1,【Starlink Chord Echo】Item
 芽吹の谷-飛行権限解放,1,Sprout Valley - Flight Permission Unlocked
 芽吹の谷での輝くキボの出現確率が上昇,1,Increases the appearance rate of Shiny Kibo in Sprout Valley
-芽吹の谷での星彩キボの出現確率が上昇,1,Increases the appearance rate of Starlight Kibo in Sprout Valley
+芽吹の谷での星彩キボの出現確率が上昇,1,Increases the appearance rate of Starlit Kibo in Sprout Valley
 芽吹の谷でのスターリンク成功率が上昇,1,Increases Star Link success rate in Sprout Valley
 フリス-飛行権限解放,1,Fleece - Flight Permission Unlocked
 フリスでの輝くキボの出現確率が上昇,1,Increases the appearance rate of Shiny Kibo in Fleece
-フリスでの星彩キボの出現確率が上昇,1,Increases the appearance rate of Starlight Kibo in Fleece
+フリスでの星彩キボの出現確率が上昇,1,Increases the appearance rate of Starlit Kibo in Fleece
 フリスでのスターリンク成功率が上昇,1,Increases Star Link success rate in Fleece
 使用後、チーム全体の攻撃力が30増加する（300秒間）。,1,"After use, increases the whole team's ATK by 30 (for 300 seconds)."
 使用後、チーム全体のブレイク効率が10%増加する（300秒間）。,1,"After use, increases the whole team's Break Efficiency by 10% (for 300 seconds)."
@@ -110612,7 +110612,7 @@ Blessed by the ""Fairy Fox"" herself~"
 モーモの回響,1,Moomo's Echo
 リーフォの回響,1,Leafo's Echo
 あまキャベツの種。農地で育てると対応する品質のあまキャベツを収穫できる。,1,Sweet Cabbage seeds. Plant them in a field to harvest Sweet Cabbage of the corresponding quality.
-リリカが見つけた卵。星彩キボを孵化できる。,1,An egg found by Lilica. It can hatch a Starlight Kibo.
+リリカが見つけた卵。星彩キボを孵化できる。,1,An egg found by Lilica. It can hatch a Starlit Kibo.
 キボが因子【ファイター・卓越】を獲得する。,1,Kibo gains the factor 【Fighter - Excellence】.
 "キボとスターリンクするための証。
 限りなく完璧に近い星輝鉱を凝縮したカード。汚れのない澄み切った輝きは、まるで一切の雑音を削ぎ落とし、純粋な心の回響だけを残しているかのようだ。",1,"A proof for Star-Linking with Kibo.
@@ -111498,7 +111498,7 @@ and may also grant long-term ""Opportunities"".</size>"
 <size=26><b>◆Event Rules◆</b></size>
 <size=24>Once the event begins, log in each day to claim the login reward.</size>"
 メインクエスト／サブクエストをクリアする,1,Clear Main Quests / Sub Quests
-フィールドに出現する幻域兽に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,1,"Challenge and defeat Phantom Realm beasts in the field for a chance to Star-Link with them. No Starlight or Shiny Kibo appear in Phantom Realms, and you can Star-Link with up to 1 Phantom Realm Kibo per week."
+フィールドに出現する幻域兽に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,1,"Challenge and defeat Phantom Realm beasts in the field for a chance to Star-Link with them. No Starlit or Shiny Kibo appear in Phantom Realms, and you can Star-Link with up to 1 Phantom Realm Kibo per week."
 珍跡キボの獲得,1,Obtaining Rare Trace Kibo
 「農園本部」-「キラキラ珍品」で、輝くコインを使用して必要な商品を購入しよう,1,"Use Shining Coins to buy what you need at ""Farm HQ"" - ""Sparkle Curios"""
 「農園本部」-「キラキラ珍品」で、輝くコインを使用してトーテムを購入・アップグレードできます。購入後はステータスを強化できます。,1,"At ""Farm HQ"" - ""Sparkle Curios,"" you can use Shining Coins to buy and upgrade Totems. Once purchased, they can boost your stats."
@@ -113879,9 +113879,9 @@ They are extremely wary in unfamiliar surroundings and may turn aggressive. They
 Her lightning-manipulating skills can only be called perfect. By combining powerful attacks with swift movement to deal heavy damage to enemies, she is a tremendous threat on the battlefield."
 サンディの頭部にはふたつの小さな玉が浮いている。頭部にはふたつの小さな玉が浮いている。これは放電するための主な器官で、動きに合わせてぴょこぴょこと動く。,1,"Thundy has two small orbs floating above its head. These are its main organs for discharging electricity, and they bob up and down as it moves."
 土霊っ子はいつも思索家のような姿勢で、土の粒の変化や自然の周期について考えている。もっとも、常に考え事をしているわけではなく、ただ動きたくないだけのときもある。,1,"The Earth Sprite always sits in the pose of a thinker, pondering changes in grains of soil and the cycles of nature. That said, it isn't always lost in thought. Sometimes it just doesn't feel like moving."
-星彩のチーモ,1,Starlight Chimo
+星彩のチーモ,1,Starlit Chimo
 フィーロックはフィドロ時代の穏やかな性格を受け継いでおり、自らほかの者を襲うことはない。しかし怒りを買えば、たちまち危険な姿に豹変し、高温の炎を宿した無数の岩を操って敵めがけて放つ。,1,"Firock retain the calm disposition they had as Fidro and rarely start a fight. Anger one, though, and it quickly turns dangerous, hurling countless rocks wreathed in searing flames at its enemy."
-星彩のペロットル,1,Starlight Perotl
+星彩のペロットル,1,Starlit Perotl
 ティーガは鋭い牙が生え、尻尾は微かな魔力が凝集して鋭い氷柱を作り出している。真っ白な毛皮には灰青色の模様が散りばめられ、よりしなやかですらりとした体つきになった。爪やその他の部位はまだまだ成長段階だが、すでに俊敏な身のこなしと優れた狩猟技術を見せている。,1,"Teaga has sharp fangs, and its tail condenses faint magic into sharp icicles. Its pure white fur is dotted with grayish-blue patterns, and its body has become more supple and slender. Its claws and other parts are still growing, but it already shows agile movement and excellent hunting skills."
 レイジャークは力強く、鋭い鮫の腕と強靭な後ろ脚を持ち、泳ぐスピードはとても速く、威風堂々としている。水のなかを猛スピードで泳ぐのが大好きだが、夢中になりすぎて水上の船にぶつかることもよくあり、その硬い頭で船に穴を開けてしまう。子どものころのようにおもしろがってぶつかっているわけではないが、水上の旅行者たちに甚大な被害をもたらしている。,1,"Rageshark has powerful, sharp shark arms and sturdy hind legs. It swims very fast and carries itself with majestic bearing. It loves swimming through the water at breakneck speed, but often gets so carried away that it crashes into ships on the surface, punching holes in them with its hard head. It no longer collides for fun as it did when it was young, yet it still causes enormous damage to travelers on the water."
 シュラークは刺激を求め、勝利に強くこだわる性質を持つ。速度、持久力、動きの難易度、環境の妨害など、あらゆる面で他者と競い合う。勝てば活気づき、負ければうなだれる――だがそれも、次の競争の知らせが届くまでのこと。,1,"Shurak craves stimulation and is obsessed with winning. It competes with others in every way: speed, endurance, difficulty of moves, interference from the environment. It brightens up when it wins and hangs its head when it loses, but only until word of the next competition arrives."
@@ -113920,7 +113920,7 @@ Whenever it sees something new, it tilts its head and studies it with curiosity,
 "メーガルムは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーガルムは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
 不思議なことに、これほど凶暴なメーガルムであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。",1,"Megarm has long hair that covers its eyes and claws. Many Kibo fear the dangerous aura it gives off and refuse to approach. At night, Megarm reveals its true form: its long, silky fur bristles, exposing a vicious gaze and sharp claws. Its claw strikes are fearsome, and those marked as its prey have almost no way to survive.
 Strangely, even a creature as ferocious as Megarm never attacks the herds of Clodime living near its habitat."
-星彩のメーガルム,1,Starlight Megalm
+星彩のメーガルム,1,Starlit Megalm
 "青華の幼狐は小柄で、毛並みも柔らかい。しっぽの先にある炎のようなピンク色の毛束が一番の特徴だ。
 幼体期の青華の幼狐は、もっとも活発でいたずら好きな時期だ。遊び好きの食いしん坊で、ゆっくりと舞い落ちる桃の花びらであれ、せいろに入ったほかほかの包子であれ、すぐさま熱い視線を向けてしまう。綺華の霊狐や夢華の九尾が目を光らせていなければ、あっという間につぎからつぎへと騒動を引き起こすだろう。",1,"The Bluebloom Kit is small in stature with soft fur. Its most distinctive feature is the flame-like tuft of pink fur at the tip of its tail.
 In its Young Form, the Bluebloom Kit is at its most active and mischievous. A playful glutton, it will immediately fix a heated gaze on anything—whether slowly drifting peach petals or piping-hot buns in a steamer basket. If the Silkbloom Spiritfox and the Dreambloom Nine-Tail were not keeping watch, it would surely cause one commotion after another in no time."
@@ -113946,7 +113946,7 @@ Metsa never set out to tame Reidos. Even so, it always chooses to walk beside he
 伝説によれば、ドラグブレイズに認められた者はその背への騎乗が許され、移動する火山を駆るがごとく、灼熱のマグマと火の海を進み抜けることができるという。",1,"Drablaze rules over volcanoes and magma. Its sturdy shell can withstand any heat, and its fiery breath melts solid rock.
 Noble and never cruel, Drablaze guards its fiery domain and preserves the balance there. Unless provoked, it won't leave its territory of its own accord.
 Legend has it that anyone who earns Drablaze's approval may ride on its back, crossing blazing magma and seas of fire as if riding a moving volcano."
-星彩のユラカカシ,1,Starlight Yurakakashi
+星彩のユラカカシ,1,Starlit Yurakakashi
 "ニートミットは自ら認めた領域を探し求め、鋭く巨大な鎌を地面に突き刺して領域の主権を宣言する。幼年期には『怯えながら守る』だけだったが、いまや『確固として見守る』ようになったのだ。
 ニートミットは、小型の闇属性の生きものたちが自身の体に棲みつくことを許している。そうした生きものに対して、常に大らかで静かだ――あるいは、孤独な幼体期から本当の意味で、まだ抜け出せていないのかもしれない。",1,"Nightmit searches for a territory it deems worthy and stakes its claim by driving a giant, sharp scythe into the ground. As a youngster it could only ""guard in fear."" Now it ""stands watch, unshaken.""
 Nightmit lets small Dark creatures make their homes on its body. It is always gentle and quiet with them. Perhaps it has never truly left its lonely youth behind."
@@ -113966,7 +113966,7 @@ Its personality is generally easygoing, and it spends most of its time burrowed 
 However, underestimate them for that reason and you will regret it.
 Yellowda is a highly enlightened Kibo that may sink into thought, but never into worry."
 あざと可愛い,1,Coy and Cute
-星彩の豊壌キボのタマゴ,1,Starlight Fertile Soil Kibo Egg
+星彩の豊壌キボのタマゴ,1,Starlit Fertile Soil Kibo Egg
 希少な豊壌キボのタマゴ,1,Rare Fertile Soil Kibo Egg
 健康な豊壌キボのタマゴ,1,Healthy Fertile Soil Kibo Egg
 普通のキボのタマゴ・土,1,Ordinary Kibo Egg - Earth
@@ -120944,7 +120944,7 @@ Increases the chance of help during training."
 アッパーカットで敵を空中に打ち上げ、その後落下して地面に叩きつけ、敵に最大で攻撃力の{0}分の<color=#cfb55d>光属性ダメージ</color>を与え、地面に光属性の印を残す。しばらくすると印が爆発し、攻撃力の{1}分の<color=#cfb55d>光属性ダメージ</color>を与える。さらに「霊光狂閃」を獲得し、自身とパートナーの光属性ダメージと会心ダメージを15%増加させる（16秒間）。,5,"Launches the enemy with an uppercut, then drops and slams the ground, dealing up to {0} of ATK as <color=#cfb55d>Light DMG</color> and leaving a Light Sigil on the ground. After a short delay, the Sigil explodes, dealing {1} of ATK as <color=#cfb55d>Light DMG</color>. Also gains ""Spiritlight Flurry"", increasing Light DMG and CRIT DMG for self and partner by 15% for 16s."
 氷属性ダメージ増加,4,Ice DMG Up
 料理効果：防御力+100,4,Food: DEF +100
-キボとスターリンクするための証。使用するとスターリンクは必ず成功し、そのキボが星彩または異彩キボとなる。,4,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlight or Variant.
+キボとスターリンクするための証。使用するとスターリンクは必ず成功し、そのキボが星彩または異彩キボとなる。,4,Used to Star-Link with a Kibo. Guarantees a successful Star Link and makes the Kibo Starlit or Variant.
 農園で源脈の果樹を収穫すると獲得,4,Obtained by harvesting Wellspring Fruit trees on the farm
 猛者の実,4,Formidable Fruit
 推奨：Lv.20,4,Recommended: Lv. 20
@@ -121247,7 +121247,7 @@ HP<color=#B07373>%s</color>増加,2,HP Up: <color=#B07373>%s</color>
 ★{0}で{1} ・難易度{2}をクリアする,2,Clear with ★{0} in {1} on difficulty {2}
 キャラクター突破|アニマ突破|スキルレベルアップ,2,Character Breakthrough|Anima Breakthrough|Skill Level-Up
 異彩の個体が孵化する確率が上昇する。,2,Increases the chance of hatching a Variant Kibo.
-星彩の個体が孵化する確率が上昇する。,2,Increases the chance of hatching a Starlight Kibo.
+星彩の個体が孵化する確率が上昇する。,2,Increases the chance of hatching a Starlit Kibo.
 教義と信仰に篤い教会騎士。おもな任務は、燿光聖教会が異端の邪悪とみなす者への捜査・審判・裁決である。異を唱える者の監禁や処刑も担う。彼らはみんな、燿光聖教会に忠誠を誓う一方でロージア帝国の王権を蔑視しており、教会が帝国貴族を威圧するための重要な戦力となっている。,2,"Church knights devoted to their faith and doctrine. Their chief duty is to investigate, try, and pass judgment on those the Church of the Highest Light deems wicked heretics. They also imprison or execute dissenters. They all swear allegiance to the Holy Church of Radiance and hold the Rosia Empire's crown in contempt, making them a formidable means for the Church to intimidate the imperial nobility."
 敬虔な信仰心を持つ教会騎士。おもな任務は、燿光聖教会が異端の邪悪とみなす者への捜査・審判・裁決である。異を唱える者の監禁や処刑も担う。彼らはみんな、燿光聖教会に忠誠を誓う一方でロージア帝国の王権を蔑視しており、教会が帝国貴族を威圧するための重要な戦力となっている。,2,"A devout church knight. The knight's chief duties are to investigate, try, and pass judgment on those the Church of the Highest Light deems wicked heretics. These knights also imprison or execute dissenters. They all swear allegiance to the Holy Church of Radiance, but hold the sovereignty of the Rosia Empire in contempt. The church relies on them to intimidate the imperial nobility."
 アイテムが不足しているため、エンディングを迎えて獲得してください。,2,Not enough items. Reach an ending to earn the unlock item.
@@ -121457,7 +121457,7 @@ Guide the Kibo out of the way, then collect the scattered materials and treasure
 共鳴する光の波動,2,Resonant Waves of Light
 餌やり場で産出されるキボのタマゴに<color=#ef903d>高個体値</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>High Potential</color> trait
 餌やり場で産出されるキボのタマゴに<color=#ef903d>輝く</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Shiny</color> trait
-餌やり場で産出されるキボのタマゴに<color=#ef903d>星彩</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Starlight</color> trait
+餌やり場で産出されるキボのタマゴに<color=#ef903d>星彩</color>の特性が付く確率が上昇する,2,Kibo eggs from the Feeding Ground are more likely to have the <color=#ef903d>Starlit</color> trait
 職種が<color=#ef903d>「手作業」</color>のキボが設備でレシピに従って製作する際、製作効率が<color=#ef903d>10%</color>上昇する。,2,"When Kibo with the <color=#ef903d>""Handiwork""</color> job craft from recipes at a facility, production efficiency increases by <color=#ef903d>10%</color>."
 キボが<color=#ef903d>「風銅採鉱場」「閃錫採鉱場」「鏡鉄採鉱場」「空鉄採鉱場」</color>などの採集設備で作業する時、満腹度の消費が<color=#ef903d>10%</color>減少する,2,"When Kibo work at gathering facilities such as <color=#ef903d>""Windcopper Mine"", ""Glint Tin Mine"", ""Mirror Iron Mine"", and ""Skyiron Mine""</color>, Fullness consumption decreases by <color=#ef903d>10%</color>."
 <color=#ef903d>「共鳴の石台」</color>でレシピに従って製作する際、製作効率が<color=#ef903d>10%</color>上昇する。,2,"When crafting from recipes at the <color=#ef903d>""Resonance Pedestal""</color>, production efficiency increases by <color=#ef903d>10%</color>."
@@ -121531,9 +121531,9 @@ It took me quite a while to explain that one to the sheriff..."
 オーダーボードで注文を1件完了する,2,Complete 1 order on the Order Board
 シャルに潤いトマトのオムレツを味見してもらう,2,Have Shalle try the Juicy Tomato Omelet
 集めた食材を使って、いろいろなおいしい料理を作れます。,2,Use the ingredients you've gathered to make all sorts of delicious dishes.
-星彩確定タマゴには星彩ステラカードを使用できません。別のカードを選択してください。,2,Eggs guaranteed to hatch a Starlight Kibo can't be paired with a Starlight Stella Card. Choose another card.
+星彩確定タマゴには星彩ステラカードを使用できません。別のカードを選択してください。,2,Eggs guaranteed to hatch a Starlit Kibo can't be paired with a Starlit Stella Card. Choose another card.
 お手伝いキボを選択,2,Select a Kibo Training Partner
-必ず星彩または異彩キボが孵化する,2,Guaranteed to hatch a Starlight or Variant Kibo.
+必ず星彩または異彩キボが孵化する,2,Guaranteed to hatch a Starlit or Variant Kibo.
 ホルンの子分,2,Horn's Underling
 会心率<color=#B07373>%s</color>上昇,1,CRIT Rate Up: <color=#B07373>%s</color>
 会心ダメージ<color=#B07373>%s</color>増加,1,CRIT DMG Up: <color=#B07373>%s</color>
@@ -121754,8 +121754,8 @@ The rich soil nourishes the seeds and brings them to life."
 通常異彩確率+,1,Standard Variant Chance +
 通常異彩確定,1,Standard Variant Guaranteed
 輝く個体が孵化する確率が上昇する。,1,Increases the chance of hatching a Shiny Kibo.
-通常星彩確率+,1,Standard Starlight Chance +
-通常星彩確定,1,Standard Starlight Guaranteed
+通常星彩確率+,1,Standard Starlit Chance +
+通常星彩確定,1,Standard Starlit Guaranteed
 該当する着替えの設定が見つかりません。,1,The outfit configuration was not found.
 対応する着替えの部位が見つかりません。,1,The outfit slot was not found.
 着替えの部位タイプに誤りがあります。,1,Invalid outfit slot type.
@@ -124802,7 +124802,7 @@ May your journey through Promilia go well."
 揉めごとを解決するには,1,Settling Disputes
 『異彩キボ』が出現中！,1,"""Variant Kibo"" Spotted!"
 『輝く異彩キボ』が出現中！,1,"""Shiny Variant Kibo"" Sighted!"
-『輝く星彩キボ』が出現中！,1,"""Shiny Starlight Kibo"" Sighted!"
+『輝く星彩キボ』が出現中！,1,"""Shiny Starlit Kibo"" Sighted!"
 『異彩キボ』が消えたケロ！,1,"The ""Variant Kibo"" Is Gone! Ribbit!"
 『輝く異彩キボ』が消えたケロ！,1,"The ""Shiny Variant Kibo"" Is Gone! Ribbit!"
 世界は広いよ。きっと、きみが覚えておきたいと思える瞬間がある。一緒に見つけよう。,1,It's a big world. I'm sure there are moments you'll want to remember. Let's find them together.
