@@ -5865,7 +5865,7 @@ EX強度アップ・大,3,EX Power Up (L)
 エネルギー回復速度上昇,3,Energy Recovery Rate Up
 豊穣の祝福,3,Blessing of Abundance
 HPが継続的に回復する。,3,Continuously recovers HP.
-反震,3,Countershock
+反震,3,Recoil
 崩勢,3,Stance Collapse
 遊んじゃおうよ！,3,Let's Play!
 火精の炎環,3,Fire Sprite's Flame Ring
@@ -6490,13 +6490,13 @@ Deployment Points <color={highlight}>gradually replenish</color> during the figh
 "キボファイトでは、属性の相性も重要な要素です。
 キボを選択した後、敵の頭上に表示されるヒントで<color={highlight}>有利</color>か<color={highlight}>不利</color>かを確認できます。",3,"Elemental matchups matter in Kibo Duel.
 Select a Kibo and check the prompt above the enemy to see whether it has an <color={highlight}>advantage</color> or <color={highlight}>disadvantage</color>."
-畑小屋で、<color={highlight}>種まき、水やり、収穫の役割を持つキボ</color>を派遣しておくと、キボたちは自動的に作物の栽培を始めます。,3,"Dispatch <color={highlight}>Kibo that can sow, water, and harvest</color> to the Field Hut. They'll start growing crops automatically."
+畑小屋で、<color={highlight}>種まき、水やり、収穫の役割を持つキボ</color>を派遣しておくと、キボたちは自動的に作物の栽培を始めます。,3,"Dispatch <color={highlight}>Kibo that can sow, water, and harvest</color> to the Farm Hut. They'll start growing crops automatically."
 "キボに畑仕事を手伝ってもらうには、あらかじめ種を<color={highlight}>種倉庫</color>に入れておく必要があります。
 キボは<color={highlight}>種を配置した順</color>に種まきを行います。",3,"Put seeds in <color={highlight}>Seed Storage</color> before Kibo can help with farm work.
 They'll sow seeds in <color={highlight}>the order you placed them</color>."
 "準備が整えば、あとは安心してフィールドを冒険しましょう。
 種と満腹度が十分にあれば、キボたちはどんどん作物を収穫して畑小屋に運んでくれます。",3,"Once everything's ready, you're free to head out and explore.
-As long as the Kibo have enough seeds and Fullness, they'll keep harvesting crops and bringing them to the Field Hut."
+As long as the Kibo have enough seeds and Fullness, they'll keep harvesting crops and bringing them to the Farm Hut."
 "キボを一定時間牧場に配置すると、それぞれに対応した生産物を生み出します。
 キボによって生産できるアイテムはさまざまです。",3,"Leave Kibo at the ranch for a while and they'll produce items.
 Different Kibo produce different items."
@@ -7440,7 +7440,7 @@ for rewards in the shop!"
 なんどもプレイして、もっとたくさんの『狩猟ポイント』を獲得しよう！,3,"Play again to earn more ""Hunting Points""!"
 『試練』では、達成済みエンディングのステータスを使って、より強い獲物を狩れるんだにゃ！,3,"In ""Trials,"" you can use the stats from an ending you've reached to hunt tougher prey!"
 最終的な出征ポイントは冒険者ギルドのランキングに記録されるよ。試練の最終順位も忘れずに確認してね！,3,Your final expedition score goes on the Adventurers' Guild leaderboard. Remember to check your final trial rank!
-今回は、<color={highlight}>『居合』</color>を選択してみよう！,3,"Let's try <color={highlight}>""Draw Cut""</color> this time!"
+今回は、<color={highlight}>『居合』</color>を選択してみよう！,3,"Let's try <color={highlight}>""Quick Draw""</color> this time!"
 千代さんが巡り会ったよき友が増えたよ。,3,Chiyo's made more close friends!
 出発前に、忘れずによき友を冒険へ誘うにゃ！,3,"Before setting out, remember to invite your close friends along!"
 見て。千代さんと知り合ったよき友が助けに来てくれたにゃ！,3,Look! One of Chiyo's close friends has come to help!
@@ -7461,10 +7461,10 @@ for rewards in the shop!"
 残りはつぎの出征後に払えばいいにゃ！,3,Pay the rest after the next expedition!
 こんなお得な機会は逃せないよ。千代さん、安心して買ってね！,3,"This deal is too good to miss. Go ahead and buy it, Chiyo!"
 新たなスタートで、千代さんは<color={highlight}>新しい剣技</color>を解放したよ！,3,A fresh start unlocked <color={highlight}>new sword skills</color> for Chiyo!
-これらの剣技は<color={highlight}>『居合』</color>スタートのときだけ解放されるの。,3,"These sword skills only unlock when you start with <color={highlight}>""Draw Cut""</color>."
+これらの剣技は<color={highlight}>『居合』</color>スタートのときだけ解放されるの。,3,"These sword skills only unlock when you start with <color={highlight}>""Quick Draw""</color>."
 うまく活用して、千代さんを大会最強の参加者に育てよう！,3,Put them to good use and make Chiyo the toughest contender in the tournament!
 千代さん、<color={highlight}>『万物を剣とする』</color>エンディング達成おめでとう！でも、『凶獣ハンター大会』はまだ終わりじゃないにゃ～,3,"Chiyo, <color={highlight}>congratulations on reaching the ""All Things Are Swords"" ending</color>! The ""Fiendbeast Hunter Tournament"" isn't over yet, though!"
-<color={highlight}>『居合』</color>、<color={highlight}>『制敵』</color>、<color={highlight}>『返し刀』</color>、<color={highlight}>『心眼』</color>は最初から<color={highlight}>ハードモード</color>が解放されてる。,3,"<color={highlight}>""Draw Cut""</color>, <color={highlight}>""Subdue Foes""</color>, <color={highlight}>""Counterstrike""</color>, and <color={highlight}>""Mind's Eye""</color> all have <color={highlight}>Hard Mode</color> unlocked from the start."
+<color={highlight}>『居合』</color>、<color={highlight}>『制敵』</color>、<color={highlight}>『返し刀』</color>、<color={highlight}>『心眼』</color>は最初から<color={highlight}>ハードモード</color>が解放されてる。,3,"<color={highlight}>""Quick Draw""</color>, <color={highlight}>""Subdue Foes""</color>, <color={highlight}>""Counterstrike""</color>, and <color={highlight}>""Mind's Eye""</color> all have <color={highlight}>Hard Mode</color> unlocked from the start."
 千代さんは<color={highlight}>初期資金が増え</color>、<color={highlight}></color>より難しい出征に挑むことになるよ！,3,Chiyo gets <color={highlight}>more starting funds</color> and will face <color={highlight}></color> tougher expeditions!
 準備を整えて、より高難易度の挑戦に立ち向かってみてね～,3,Get ready to take on tougher challenges!
 新規イラスト、新規モデル,3,New Art and Model
@@ -9014,7 +9014,7 @@ EXダメージ上昇,2,EX DMG Up
 継続回復を得て、移動速度上昇,2,Grants continuous HP recovery and increases Movement Speed.
 陣符の呪詛,2,Formation Talisman Curse
 退場・ジャンプ不可,2,Cannot Switch or Jump
-湿気,2,Damp
+湿気,2,Soaked
 フルパワー,2,Full Power
 イースガルの斬撃,2,Ysgar's Slash
 フィンヴォルフの斬撃,2,Luporime's Slash
@@ -18393,7 +18393,7 @@ banner,2,banner
 農作業-耕作放棄,2,Farming - Abandonment
 輝く星彩キボ,2,Shiny Starlit Kibo
 農園本部-生産施設,2,Farm HQ - Production Facility
-農園本部-畑小屋,2,Farm HQ - Field Hut
+農園本部-畑小屋,2,Farm HQ - Farm Hut
 星識レベル10に達し、クエスト「はじめての芽吹の谷」を達成すると解放されます。,2,"Unlocks after reaching Star Sense Lv. 10 and completing the quest ""First Steps in Sprout Valley""."
 農園本部-フィールド採集,2,Farm HQ - Field Gathering
 農園本部-派遣キボ,2,Farm HQ - Dispatch Kibo
@@ -18689,7 +18689,7 @@ Head for the tavern and look for anyone suspicious."
 ピーチィ1体とスターリンクする,2,Star-Link with 1 Peachy
 グルル1体とスターリンクする,2,Star-Link with 1 Gururu
 除去,2,Remove
-畑小屋を作成し、設置する,2,Build and place a Field Hut
+畑小屋を作成し、設置する,2,Build and place a Farm Hut
 キボの食堂を作成し、設置する,2,Craft and place a Kibo Dining Hall
 任意の料理をキボの食堂に追加する,2,Add any dish to the Kibo Dining Hall
 歌声が聞こえる,2,Listen to the singing
@@ -18714,7 +18714,7 @@ Head for the tavern and look for anyone suspicious."
 農園でキボの食堂を建設し、配置する,2,Build and place a Kibo Dining Hall on the farm
 調理鍋で普通のポポクッキー（小）を4つ作る,2,Make 4 Plain Popo Cookies (Small) at a Cooking Pot
 普通のポポクッキー（小）を4つキボの食堂に入れる,2,Put 4 Plain Popo Cookies (Small) in the Kibo Dining Hall
-任意のキボを畑小屋に派遣する,2,Dispatch any Kibo to the Field Hut
+任意のキボを畑小屋に派遣する,2,Dispatch any Kibo to the Farm Hut
 天道の塔を調べる,2,Investigate the Tower of the Heavenly Path
 エンカクと話す,2,Talk to Enkaku
 村長に新しい靴を渡す,2,Give the Village Chief the new shoes
@@ -31288,8 +31288,8 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 キボ小屋はロックされています。,1,The Kibo Hut is locked.
 キボ小屋が存在しません。,1,This Kibo Hut doesn't exist.
 収集が進行中です。,1,Collection is in progress.
-このエリアには別の畑小屋が設置されています。,1,There's already another Field Hut in this area.
-このエリアには畑小屋が設置されていません。,1,There is no Field Hut in this area.
+このエリアには別の畑小屋が設置されています。,1,There's already another Farm Hut in this area.
+このエリアには畑小屋が設置されていません。,1,There is no Farm Hut in this area.
 キボは中枢に配置済みです。,1,This Kibo is already assigned to the core.
 キボは中枢に配置されていません。,1,This Kibo isn't assigned to the core.
 農園本部は現在利用できません。,1,Farm HQ is unavailable.
@@ -31722,7 +31722,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 この農地ではキボによる収穫ができません。,1,Kibo can't harvest this plot.
 この農地にはすでに水やりがされています。,1,This plot has already been watered.
 現在の種類の農地では、この操作はできません。,1,This action isn't available for this type of farmland.
-栽培に必要な面積が大きすぎる種は、畑小屋に入れられません。,1,Seeds that need more space can't be put in the Field Hut.
+栽培に必要な面積が大きすぎる種は、畑小屋に入れられません。,1,Seeds that need more space can't be put in the Farm Hut.
 採集設備の次のレベルが見つかりません。,1,The gathering facility's next level couldn't be found.
 ワールド採集の設定が見つかりません。,1,World gathering configuration not found.
 場所採集の設定が見つかりません。,1,Site gathering configuration not found.
@@ -37724,7 +37724,7 @@ Others let their minds go blank as the stone turns round and round, until they c
 各種食材を加工できる製粉所。農園内の適切なエリアに設置可能。,1,A Flour Mill for processing various ingredients. Can be placed in suitable areas on the Farm.
 "キボが住み込みをしながら、畑仕事を手伝う設備。農園内の適切なエリアに設置できる。
 畑仕事は好きだけど、開墾で疲れるのは嫌？収穫は好きだけど、種まきや水やりで忙しいのは嫌？大丈夫！この畑小屋さえ建設すれば、キボが手伝いに来てくれる！",1,"A facility where Kibo can live and help with farm work. Can be placed in suitable areas on the Farm.
-Love farming but hate wearing yourself out tilling the soil? Like harvesting but too busy to sow and water? Don't worry! Build a Field Hut and the Kibo will come lend a hand!"
+Love farming but hate wearing yourself out tilling the soil? Like harvesting but too busy to sow and water? Don't worry! Build a Farm Hut and the Kibo will come lend a hand!"
 より上級の鉱石インゴット、木炭、炎核を焼成できる溶鉱炉。農園内の適切なエリアに設置可能。,1,"A furnace for producing higher-grade ore ingots, charcoal, and Flame Cores. Can be placed in suitable areas on the Farm."
 高級皮革を製造できるなめし革工房。農園内の適切なエリアに設置可能。,1,A Tannery for making high-grade leather. Can be placed in suitable areas on the Farm.
 高級の織物を製造できる紡績機。農園内の適切なエリアに設置可能。,1,A spinning machine for making high-grade textiles. Can be placed in suitable areas on the Farm.
@@ -37964,14 +37964,14 @@ Metal prices are still climbing. Buy prices for goods made by processing </color
 手作業,1,Handiwork
 種まき時に果樹以外の種を消費しない確率が{0}上昇する,1,Chance to save seeds when sowing increases by {0} for crops other than fruit trees.
 収穫時に追加で果樹以外の種を獲得する確率が{0}上昇する,1,Chance to gain extra seeds when harvesting increases by {0} for crops other than fruit trees.
-畑小屋に派遣すると種まきを手伝い、<color=#767770>{0}</color>の確率で果樹以外の種を消費しない,1,"When dispatched to a Field Hut, helps sow crops with a <color=#767770>{0}</color> chance to save seeds other than fruit tree seeds."
+畑小屋に派遣すると種まきを手伝い、<color=#767770>{0}</color>の確率で果樹以外の種を消費しない,1,"When dispatched to a Farm Hut, helps sow crops with a <color=#767770>{0}</color> chance to save seeds other than fruit tree seeds."
 収穫を手伝う際、追加で果樹以外の種を獲得する確率が<color=#767770>{0}</color>上昇,1,"When helping harvest crops other than fruit trees, the chance to gain extra seeds increases by <color=#767770>{0}</color>."
 種の回収,1,Seed Recovery
 種の収穫,1,Seed Harvest
 回収確率+{0},1,Recovery Chance +{0}
 種獲得確率+{0},1,Seed Gain Chance +{0}
 作物の成長速度が{0}上昇する。,1,Crop growth speed increases by {0}.
-畑小屋に派遣すると、水やりを手伝い、作物の成長速度が<color=#767770>{0}</color>上昇する。,1,"When dispatched to a Field Hut, helps water crops and increases their growth speed by <color=#767770>{0}</color>."
+畑小屋に派遣すると、水やりを手伝い、作物の成長速度が<color=#767770>{0}</color>上昇する。,1,"When dispatched to a Farm Hut, helps water crops and increases their growth speed by <color=#767770>{0}</color>."
 作物への水やり,1,Watering Crops
 成長速度+{0},1,Growth Speed +{0}
 世話,1,Tending
@@ -38324,7 +38324,7 @@ HPのトーテム3,1,HP Totem 3
 キボが<color=#ef903d>「溶鉱炉」</color><color=#ef903d>「精錬所」</color>でレシピに従って製作する際、<color=#ef903d>5%</color>の確率で鉱石が<color=#ef903d>1個</color>返還される。,1,"When Kibo craft from recipes at the <color=#ef903d>""Blast Furnace""</color> or <color=#ef903d>""Refinery""</color>, there is a <color=#ef903d>5%</color> chance to refund <color=#ef903d>1</color> piece of ore."
 キボが<color=#ef903d>「溶鉱炉」</color><color=#ef903d>「精錬所」</color>でレシピに従って製作する際、鉱石が返還される確率が<color=#ef903d>10%</color>アップする。,1,"When Kibo craft from recipes at the <color=#ef903d>""Blast Furnace""</color> or <color=#ef903d>""Refinery""</color>, the chance to recover ore increases by <color=#ef903d>10%</color>."
 農牧の発展,1,Developing farming and ranching
-キボが<color=#ef903d>「畑小屋」</color>で作業時、満腹度の消費<color=#ef903d>-10%</color>,1,"When Kibo work at the <color=#ef903d>""Field Hut""</color>: Fullness consumption <color=#ef903d>-10%</color>."
+キボが<color=#ef903d>「畑小屋」</color>で作業時、満腹度の消費<color=#ef903d>-10%</color>,1,"When Kibo work at the <color=#ef903d>""Farm Hut""</color>: Fullness consumption <color=#ef903d>-10%</color>."
 成熟した農作物を収穫時、追加で獲得する農作物の数が<color=#ef903d>2個</color>にアップ,1,Harvesting mature crops can now yield <color=#ef903d>2</color> extra crops.
 <color=#ef903d>「キボの食堂」</color>に入れた食物から得られる満腹度<color=#ef903d>+10%</color>,1,"Fullness from food in the <color=#ef903d>""Kibo Dining Hall""</color> <color=#ef903d>+10%</color>"
 キボが<color=#ef903d>「牧場」</color>で産出を<color=#ef903d>30回</color>完了するごとに、ランダムで<color=#ef903d>「追加産出」</color>を<color=#ef903d>1つ</color>獲得,1,"When Kibo work at the <color=#ef903d>""Ranch""</color>, every <color=#ef903d>30</color> production cycles grants <color=#ef903d>""Bonus Output""</color> with <color=#ef903d>1</color> random item."
@@ -47792,8 +47792,8 @@ May your journey go well."
 "親愛なる星臨者へ：
 現在の『伝書契約』の有効期限が近づいています。
 契約期間中、ホーミーロウは毎日あなたに温かい旅の補給品をお届けし、遠方からの小さな響きを伝えてくれます。引き続き本サービスのご利用をご希望の場合は、期限が終了する前に契約の更新をお忘れなくお願いいたします。
-旅はまだ終わりません。パミー郵便局はいつもあなたのそばにいます。",1,"Dear Star Visitors:
-The expiration date of the current 'delivery contract' is approaching.
+旅はまだ終わりません。パミー郵便局はいつもあなたのそばにいます。",1,"Dear Starborn:
+The expiration date of the current ""Courier Contract"" is approaching.
 During the contract period, Homiro will deliver warm travel supplies to you daily, conveying small sounds from afar. If you wish to continue using this service, please don't forget to renew your contract before the deadline ends.
 The journey isn't over yet. Pammy Post Office will always be by your side."
 『伝書契約』終了のお知らせ,1,"""Courier Contract"" Expired"
@@ -99509,16 +99509,16 @@ the ingredients for the Popo Cookies ready for you!"
 あの子たちが食べに来るのを待つだけ！",1,"Once they're baked, put them in the Kibo Dining Hall,
 then just wait for the Kibo to come eat!"
 まずは作業台に行こう。,1,"First, let's head to the workbench."
-<color=#3266b4>『畑小屋』</color>を選んで、製作開始！,1,"Select <color=#3266b4>""Field Hut""</color> and start crafting!"
-ちょうどいい場所を選んで、『畑小屋』を配置してみて。,1,"Find a good spot and place the ""Field Hut."""
+<color=#3266b4>『畑小屋』</color>を選んで、製作開始！,1,"Select <color=#3266b4>""Farm Hut""</color> and start crafting!"
+ちょうどいい場所を選んで、『畑小屋』を配置してみて。,1,"Find a good spot and place the ""Farm Hut."""
 "『畑小屋』に行けば<color=#3266b4>対応する能力があるキボ</color>を<color=#3266b4>派遣</color>して、
-いろんなお仕事を任せられるよ。",1,"At the ""Field Hut,"" you can <color=#3266b4>assign Kibo with the right skills</color> by choosing <color=#3266b4>Dispatch</color>,
+いろんなお仕事を任せられるよ。",1,"At the ""Farm Hut,"" you can <color=#3266b4>assign Kibo with the right skills</color> by choosing <color=#3266b4>Dispatch</color>,
 then give them all sorts of jobs!"
 "ボス、小麦の種がまだすこし残ってるんだ！
 ボスにあげるよ！",1,"Boss, I've still got a few wheat seeds left!
 Here, you can have them!"
 "<color=#3266b4>種</color>は畑小屋に入れておけば
-キボたちが植えてくれるからね",1,"Leave the <color=#3266b4>seeds</color> in the Field Hut,
+キボたちが植えてくれるからね",1,"Leave the <color=#3266b4>seeds</color> in the Farm Hut,
 and the Kibo will plant them for you."
 『キボの食堂』に食べものを置くのも忘れないようにね！,1,"Don't forget to leave food in the ""Kibo Dining Hall""!"
 "キボたちは食べものがなくなると、おなかが空いて動けなくなっちゃう！
@@ -99991,7 +99991,7 @@ Lv.MAX未満,1,Below Max Lv.
 『消えないかがり火』があってこそ、大狼さまは目を向けてくださる。しかし、いったいどうすれば火を絶やさずにいられるのか、カークはいまだ途方に暮れていた……,1,"Only an ""Undying Bonfire"" can draw the Great Wolf's attention. Kirk still had no idea how to keep the flames burning..."
 テララは村の大通り沿いに立てられたクエスト掲示板の前に立っている。星臨者に何か話したいことがあるようだ……,1,Terara stood before the Bulletin Board on the village's main street. She seemed to have something to tell the Starborn...
 簡易クラフト-ベタベタ弾を製作,1,Quick Craft: Craft Sticky Shot
-農園に畑小屋がありません。,1,Your Farm has no Field Hut.
+農園に畑小屋がありません。,1,Your Farm has no Farm Hut.
 エリアクエストを開く,1,Open Area Quests
 簡易クラフト-普通のステラカード,1,Quick Craft: Normal Stella Card
 農園に畑がありません。,1,Your Farm has no Field.
@@ -105997,7 +105997,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 <color=#4F525D>（好感度が</color><color=#27AE89>{0}</color><color=#4F525D>に到達）</color>,1,<color=#4F525D>(Affinity reaches </color><color=#27AE89>{0}</color><color=#4F525D>)</color>
 攻撃ボタンを長押しして防御姿勢を取り、3秒経過するか攻撃を受けた後にボタンを離して反撃する {0}/{1},1,"Hold Attack to guard, then release after 3s or a hit to counterattack. {0}/{1}"
 対戦相手が公平モード無効化を拒否しました（廃棄）,1,Your opponent declined to disable Fair Mode. (Unused)
-{0} 畑小屋,1,{0} Field Hut
+{0} 畑小屋,1,{0} Farm Hut
 現在のハンターレベルは<color=#e7782d>{0}</color>、今回の出征の推奨レベルは<color=#e7782d>{1}</color>です。狩猟難度は<color=#e7782d>高め</color>です。,1,Current Hunter Level: <color=#e7782d>{0}</color>. Recommended for this expedition: <color=#e7782d>{1}</color>. Hunting difficulty is <color=#e7782d>high</color>.
 プロフィールカードを見る,1,View Profile Card
 ~作成~,1,~Create~
@@ -114472,7 +114472,7 @@ Laceration: The target takes <color=#83959d>Non-Attribute DMG</color> equal to {
 Every 3 times this Skill is activated, Summons a Gate of Dark Shadows above self. The gate releases a large number of dark stars, then releases 1 giant dark star, dealing up to {1} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies.
 Every 6 times this Skill is activated, releases 1 additional Charged Dark Star. After hitting an enemy, it explodes within a certain time, dealing <color=#7d5bbc>Dark DMG</color> equal to {2} of ATK. It then fires multiple dark stars, dealing up to {3} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies."
 フィールド上のキャラクタークターを1回回復し、攻撃力の{0}分のHPを回復する。,1,"Heals Characters on the field once, restoring HP equal to {0} of ATK."
-スキルを発動するたびに、味方全員に「縁」を付与し、与える火属性ダメージを増加させる。「縁」1スタックにつき火属性ダメージが0.3%増加し、付与者のEX強度が100あるごとにさらに0.2%増加する。1スタックあたりの増加量は最大3%（効果時間：16秒）。9スタックに達した後、「繋がる縁」を獲得し、与える火属性ダメージがさらに5%増加する。,1,"Each time a skill is used, grants ""Bond"" to all allies, increasing the Fire DMG they deal. Each stack of ""Bond"" increases Fire DMG by 0.3%, and increases by a further 0.2% for every 100 EX Strength of the one who applied it. The increase per stack is capped at 3% (Duration: 16s). After reaching 9 stacks, gains ""Linked Bonds,"" increasing Fire DMG dealt by a further 5%."
+スキルを発動するたびに、味方全員に「縁」を付与し、与える火属性ダメージを増加させる。「縁」1スタックにつき火属性ダメージが0.3%増加し、付与者のEX強度が100あるごとにさらに0.2%増加する。1スタックあたりの増加量は最大3%（効果時間：16秒）。9スタックに達した後、「繋がる縁」を獲得し、与える火属性ダメージがさらに5%増加する。,1,"Each time a skill is used, grants ""Bond"" to all allies, increasing the Fire DMG they deal. Each stack of ""Bond"" increases Fire DMG by 0.3%, and increases by a further 0.2% for every 100 EX Strength of the one who applied it. The increase per stack is capped at 3% (Duration: 16s). After reaching 9 stacks, gains ""Interwoven Bonds,"" increasing Fire DMG dealt by a further 5%."
 地属性の味方の攻撃力を増幅する。増幅量はこのキボの防御力の30%分となる。,1,Amplifies the ATK of Earth allies. The amplification equals 30% of this Kibo's DEF.
 風属性の味方の攻撃力を増幅する。増幅量はこのキボの攻撃力の10%分となる。,1,Amplifies the ATK of Wind allies. The amplification equals 10% of this Kibo's ATK.
 パートナーが戦闘不能になった時、パートナーを復帰させ、このキボのHP上限の30%分だけパートナーのHPを回復する（戦闘中1回限り）。,1,"When the partner is incapacitated, revives the partner and restores their HP by 30% of this Kibo's max HP (Once per battle)."
@@ -114570,19 +114570,19 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Poison"": Every 1 second, deals Non-Attribute DMG equal to {5} of the inflicting Kibo's ATK to the target, ignoring DEF (max 9 stacks, duration: 30 seconds)."
 "炎を1つ集めてエネミーを攻撃し、命中した時、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。味方全員に「縁」を3スタック付与する。すでに「繋がる縁」がある場合、霊狐の炎をさらに2つ放ち、1つにつき範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。
 「縁」：1スタックにつき与える火属性ダメージが{2}増加する。付与したキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。
-「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 1 flame and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 3 stacks of ""Bond"". If ""Connected Bond"" is already active, releases 2 additional Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
+「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 1 flame and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 2 additional Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
-""Connected Bond"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
+""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 "炎を3つ集めてエネミーを攻撃し、1つにつき命中したエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つと「縁」を3スタック付与する。すでに「繋がる縁」がある場合、霊狐の炎を2つ、強化した霊狐の炎を1つ追加で放ち、1つにつき範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。
 「縁」：1スタックにつき与える火属性ダメージが{2}増加する。付与したキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。
-「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 3 flames and attacks an enemy; each deals <color=#d25556>Fire DMG</color> equal to {0} of ATK to the enemy hit. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Connected Bond"" is already active, releases 2 additional Spirit Fox Flames and 1 enhanced Spirit Fox Flame, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
+「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 3 flames and attacks an enemy; each deals <color=#d25556>Fire DMG</color> equal to {0} of ATK to the enemy hit. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 2 additional Spirit Fox Flames and 1 enhanced Spirit Fox Flame, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
-""Connected Bond"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
+""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 "炎を9つ集めてエネミーを攻撃し、命中した時、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つと「縁」を3スタック付与する。すでに「繋がる縁」がある場合、強化した霊狐の炎を3つ追加で放ち、1つにつき範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。
 「縁」：1スタックにつき与える火属性ダメージが{2}増加する。付与したキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。
-「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 9 flames and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Connected Bond"" is already active, releases 3 additional enhanced Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
+「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。",1,"Gathers 9 flames and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 3 additional enhanced Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
-""Connected Bond"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
+""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 ファイアボールを放ってエネミーを攻撃する。さらに自身もファイアボールに変わってエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与える。自身のHPが高い時は会心率が上昇する。,1,"Fires a Fireball at enemies, then becomes a Fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color>. Gains CRIT Rate while this Kibo's HP is high."
 ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,1,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up - Small"", increasing CRIT Rate by {2} (Duration: 16s)."
 ファイアボールを放った後、敵に突進し、<color=#d25556>火属性ダメージ</color>を与える。,1,"After launching a fireball, charges at enemies and deals <color=#d25556>Fire DMG</color>."
@@ -125184,8 +125184,8 @@ While off-field, restores 25 Energy to self every second."
 "キボの特殊スキルを発動するたび、味方キボに「縁」を3スタック付与する。
 「縁」：所持者の火属性ダメージが、1スタックにつき3%増加する（16秒間：最大9スタック）。9スタックに達すると、追加で「繋がる縁」を獲得する（16秒間）。
 「繋がる縁」：所持者の火属性ダメージが追加で20%増加する。",1,"Each use of a Kibo Special Skill grants allied Kibo 3 stacks of ""Bond"".
-""Bond"": Increases the bearer's Fire DMG by 3% per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains ""Gathered Bonds"" for 16s.
-""Gathered Bonds"": The bearer deals an additional 20% Fire DMG."
+""Bond"": Increases the bearer's Fire DMG by 3% per 1 stack. Lasts 16s, max 9 stacks. At 9 stacks, also gains ""Interwoven Bonds"" for 16s.
+""Interwoven Bonds"": The bearer deals an additional 20% Fire DMG."
 "自身のHPが低いほど、攻撃力が上昇する。
 待機状態の時、自身のエネルギーを継続的に回復する。
 敵に闇属性ダメージを与えた時、自身と敵に「腐食」を1スタックずつ付与する。
@@ -125351,14 +125351,14 @@ If the enemy has ""Burn"", inflicts ""Soaked"". If the enemy has ""Soaked"", inf
 「腐食」：毎秒、効果保持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Detonates energy around self, dashes forward, and slashes enemies for up to 341% of ATK as <color=#7d5bbc>Dark DMG</color>. Finishes by detonating nearby flames for up to 121% of ATK as <color=#7d5bbc>Dark DMG</color> and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of ""Corrosion"", removes all ""Corrosion"" stacks and deals DMG equal to 25% of the target's Max HP.
 ""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
 "霊狐の炎を1つ凝縮して敵を攻撃し、最大で攻撃力の60%分の<color=#d25556>火属性ダメージ</color>を与える。「繋がる縁」を獲得している場合、霊狐の炎をさらに2つ放ち、最大で攻撃力の120%分の<color=#d25556>火属性ダメージ</color>を与える。
-「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as <color=#d25556>Fire DMG</color>. While ""Gathered Bonds"" is active, fires 2 additional spiritfox flames for up to 120% of ATK as <color=#d25556>Fire DMG</color>.
-""Gathered Bonds"": Further increases Fire DMG dealt by 20%."
+「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as <color=#d25556>Fire DMG</color>. While ""Interwoven Bonds"" is active, fires 2 additional spiritfox flames for up to 120% of ATK as <color=#d25556>Fire DMG</color>.
+""Interwoven Bonds"": Further increases Fire DMG dealt by 20%."
 "霊狐の炎を3つ凝縮して敵を攻撃し、最大で攻撃力の180%分の<color=#d25556>火属性ダメージ</color>を与える。「繋がる縁」を獲得している場合、霊狐の炎をさらに2つと強化された霊狐の炎を1つ放ち、最大で攻撃力の211%分の<color=#d25556>火属性ダメージ</color>を与える。
-「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Gathers 3 spirit fox flames to attack enemies, dealing up to 180% of ATK as <color=#d25556>Fire DMG</color>. While ""Gathered Bonds"" is active, fires 2 additional spirit fox flames and 1 enhanced spirit fox flame, dealing up to 211% of ATK as <color=#d25556>Fire DMG</color>.
-""Gathered Bonds"": The bearer deals an additional 20% Fire DMG."
+「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Gathers 3 spirit fox flames to attack enemies, dealing up to 180% of ATK as <color=#d25556>Fire DMG</color>. While ""Interwoven Bonds"" is active, fires 2 additional spirit fox flames and 1 enhanced spirit fox flame, dealing up to 211% of ATK as <color=#d25556>Fire DMG</color>.
+""Interwoven Bonds"": The bearer deals an additional 20% Fire DMG."
 "霊狐の炎を9つ凝縮して敵を攻撃し、最大で攻撃力の540%分の<color=#d25556>火属性ダメージ</color>を与える。「繋がる縁」を獲得している場合、強化された霊狐の炎をさらに3つ放ち、最大で攻撃力の273%分の<color=#d25556>火属性ダメージ</color>を与える。
-「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Gathers 9 spirit fox flames to attack enemies, dealing up to 540% of ATK as <color=#d25556>Fire DMG</color>. While ""Gathered Bonds"" is active, fires 3 additional enhanced spirit fox flames, dealing up to 273% of ATK as <color=#d25556>Fire DMG</color>.
-""Gathered Bonds"": The bearer deals an additional 20% Fire DMG."
+「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Gathers 9 spirit fox flames to attack enemies, dealing up to 540% of ATK as <color=#d25556>Fire DMG</color>. While ""Interwoven Bonds"" is active, fires 3 additional enhanced spirit fox flames, dealing up to 273% of ATK as <color=#d25556>Fire DMG</color>.
+""Interwoven Bonds"": The bearer deals an additional 20% Fire DMG."
 "エネルギーを爆発させて周囲の敵を攻撃し、「束縛」を付与する。さらに敵を斬撃し、<color=#7d5bbc>闇属性ダメージ</color>を与え、敵が受ける闇属性ダメージを増加させる。敵に「腐食」が10スタック以上付与されている場合、追加で大量の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 「束縛」：対象を移動できなくする。
 「腐食」：毎秒対象に無属性ダメージと固定ダメージを与える（スタック可）。",1,"Releases a burst of energy that strikes nearby enemies and inflicts ""Bind"". Then slashes enemies, dealing <color=#7d5bbc>Dark DMG</color> and increasing the Dark DMG they take. Deals heavy additional <color=#7d5bbc>Dark DMG</color> to enemies with at least 10 stacks of ""Corrosion"".
@@ -125411,11 +125411,11 @@ Each time this Kibo Special Skill hits, restores HP equal to 3% of own ATK per 1
 「腐食」：毎秒、対象に対象のHP上限0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで累積し、10秒間持続する。",1,"Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as <color=#7d5bbc>Dark DMG</color>. If an enemy hit has ""Corrosion"", deals additional <color=#7d5bbc>Dark DMG</color> equal to 24% of ATK per 1 stack of ""Corrosion"".
 ""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
 "敵に突進し、最大で攻撃力の316%の<color=#d25556>火属性ダメージ</color>を与え、「燃焼」効果を付与する（16秒間）。
-「燃焼」：1秒ごとに付与者の攻撃力の4%の<color=#d25556>火属性ダメージ</color>を与える。",1,"Charges at enemies, dealing up to 316% of ATK as <color=#d25556>Fire DMG</color> and inflicting ""Scorch"" for 16s.
-""Scorch"": Deals <color=#d25556>Fire DMG</color> equal to 4% of the source's ATK every 1s."
+「燃焼」：1秒ごとに付与者の攻撃力の4%の<color=#d25556>火属性ダメージ</color>を与える。",1,"Charges at enemies, dealing up to 316% of ATK as <color=#d25556>Fire DMG</color> and inflicting ""Burn"" for 16s.
+""Burn"": Deals <color=#d25556>Fire DMG</color> equal to 4% of the source's ATK every 1s."
 "敵に向かって転がりながら突進し、最大で攻撃力の316%の<color=#d25556>火属性ダメージ</color>を与える。最後に体を叩きつけ、命中した敵に最大で攻撃力の336%の<color=#d25556>火属性ダメージ</color>を与え、「燃焼」効果を付与する。16秒間持続。
-「燃焼」：1秒ごとに付与者の攻撃力の4%の<color=#d25556>火属性ダメージ</color>を与える。",1,"Rolls into enemies, dealing up to 316% of ATK as <color=#d25556>Fire DMG</color>. Finishes with a body slam, dealing up to 336% of ATK as <color=#d25556>Fire DMG</color> and inflicting ""Scorch"" for 16s.
-""Scorch"": Deals <color=#d25556>Fire DMG</color> equal to 4% of the source's ATK every 1s."
+「燃焼」：1秒ごとに付与者の攻撃力の4%の<color=#d25556>火属性ダメージ</color>を与える。",1,"Rolls into enemies, dealing up to 316% of ATK as <color=#d25556>Fire DMG</color>. Finishes with a body slam, dealing up to 336% of ATK as <color=#d25556>Fire DMG</color> and inflicting ""Burn"" for 16s.
+""Burn"": Deals <color=#d25556>Fire DMG</color> equal to 4% of the source's ATK every 1s."
 飛び上がった後、敵に向かって急降下して地面に衝突し、敵に命中した時、攻撃力208%の<color=#d25556>火属性ダメージ</color>を与え、敵の受ける火属性ダメージを20%増加させる（16秒間）。,1,"Flies up, then dives at enemies and crashes into the ground. On hit, deals <color=#d25556>Fire DMG</color> equal to 208% of ATK and increases the Fire DMG enemies take by 20% for 16s."
 前方に跳び上がって敵を追撃し、体内の炎を集めて瞬時に爆燃させる。爆発により敵に攻撃力434%分の<color=#d25556>火属性ダメージ</color>を与え、敵が受ける火属性ダメージを20%増加させる（16秒間）。,1,"Pounces forward after enemies, gathering the flames within and igniting them in a flash. The explosion deals <color=#d25556>Fire DMG</color> equal to 434% of ATK to enemies and increases the Fire DMG they take by 20% for 16s."
 空中でチャージした後、前方に突進し、命中した敵に<color=#74bc74>木属性ダメージ</color>を与える。敵に命中した時、刺激性の煙を残し、煙に触れた敵が受ける木属性ダメージを増加させる。,1,"Charges in the air, then rushes forward, dealing <color=#74bc74>Wood DMG</color> to enemies hit. On hit, leaves acrid smoke that increases the Wood DMG taken by enemies who touch it."
