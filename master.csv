@@ -182,7 +182,7 @@ EX強度,347,EX Power
 "【実装対象外／【P3后置】新芽山谷_长支线_万应灵药.xlsx】
 ",94,"【Not Implemented／【P3 Postponed】Sprout Valley_Long Side Quest_Panacea.xlsx】
 "
-ウル,92,Ur
+ウル,92,Uru
 イベントに参加する,92,Join the Event
 "【実装対象外／【P3】弗利斯_长支线_暴躁的雷冠牦.xlsx】
 ",92,"【Not Implemented／【P3】Felis_Long Side Quest_Grumpy Thunder-Crowned Yak.xlsx】
@@ -4772,7 +4772,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 保守的な翼人長老,5,Conservative Wingfolk Elder
 うん、行こう。,5,"Yeah, let's go."
 みんな……,5,Everyone...
-狼王ウル,5,Wolf King Ur
+狼王ウル,5,Wolf King Uru
 アイオリアン,5,Aiolian
 悩むパミー,5,Worried Pammy
 傲慢な声,5,Arrogant Voice
@@ -4937,7 +4937,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 フレイモ,4,Flaimo
 ウェイバー,4,Waver
 クックルク,4,Kukulk
-大狼ウル,4,Great Wolf Ur
+大狼ウル,4,Great Wolf Uru
 グレイニー,4,Grainy
 バッティ,4,Batty
 シェディーバ,4,Shadiva
@@ -7109,8 +7109,8 @@ Try the different camera features to take great photos!"
 <color={highlight}>ファイトポイントが0になる</color>と、<color={highlight}>ファイト失敗</color>になるから、気をつけろよ！,3,"If your <color={highlight}>Fight Points hit zero</color>, <color={highlight}>you lose the fight</color>. Watch out!"
 それから、キボファイトには制限時間もあるんだ。,3,"There's a time limit in Kibo Duel, too."
 カウントダウンが終わった時、<color={highlight}>ファイトポイントの多いほう</color>が<color={highlight}>勝ち</color>だ！,3,"When time runs out, <color={highlight}>whoever has more Fight Points</color> <color={highlight}>wins</color>!"
-よし、じゃあアタシは<color={highlight}>氷属性のウル</color>を出すぞ。ウルはすっごく強いんだ！,3,"All right, I'll send out <color={highlight}>my Ice Kibo, Ur</color>. Ur's really strong!"
-だけど、弱点もある。,3,But even Ur has a weakness.
+よし、じゃあアタシは<color={highlight}>氷属性のウル</color>を出すぞ。ウルはすっごく強いんだ！,3,"All right, I'll send out <color={highlight}>my Ice Kibo, Uru</color>. Uru's really strong!"
+だけど、弱点もある。,3,But even Uru has a weakness.
 有利に進めたいなら、<color={highlight}>風属性のハーチャ</color>を出撃させてみろ！,3,"Want the upper hand? Try sending out <color={highlight}>Harcha, a Wind Kibo</color>!"
 どーだ？カンタンだろ？,3,"See? Pretty easy, right?"
 ほら、<color={highlight}>つぎのキボ</color>も呼んでみろ！,3,"Go on, summon <color={highlight}>your next Kibo</color>!"
@@ -8038,7 +8038,7 @@ Using the power of her Tushan clan, Xiaoyu saw that the thread of ""Bond"" tied 
 ゴンドーロで、一行はルビーナの行方を探りはじめた……,3,The group began looking for Ruby in Gondoro...
 "星臨者は選択を終え、伝説のキボとスターリンクした。
 見たことのないキボを前に、フィンヴォルフのウルは大興奮する。その様子を見たテララは『キボファイト』をしようと星臨者に持ちかけた……",3,"The Starborn made their choice and Star-Linked with a legendary Kibo.
-The sight of an unfamiliar Kibo thrilled Ur. Noticing the Luporime's excitement, Terara challenged the Starborn to a ""Kibo Duel""..."
+The sight of an unfamiliar Kibo thrilled Uru. Noticing the Luporime's excitement, Terara challenged the Starborn to a ""Kibo Duel""..."
 "数が多いですが……
 一匹ずつ確実に仕留めましょう！",3,"There are a lot of them...
 Let's take them down one at a time!"
@@ -9925,7 +9925,7 @@ Meeting the Starborn made me want to see the world outside the village.
 あっ、もしあの水晶の湖に入るなら、そんときはアタシも呼んでくれよな！",2,"You know that huge blue crystal you see as soon as you leave the village? Looks like it's blooming?
 The big one in the valley!
 
-The animals are really lively around there, so I take Ur hunting a lot.
+The animals are really lively around there, so I take Uru hunting a lot.
 Oh, if you're going in that lake by the crystal, call me, all right?"
 "翼が生えてるヤツらがいるけどさ、別にあんなのちっとも羨ましくないから！
 アタシだって、うんと高く跳べば、アイツらとおんなじ景色が見えるし！",2,"Some folks have wings, sure. Doesn't make me jealous one bit!
@@ -13101,13 +13101,13 @@ Lily"
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖の遺跡付近で出会えます。,2,"You haven't discovered this Kibo yet. Look near the ruins at Shadow Cliff, Sprout Valley."
 このキボはまだ発見されていません。芽吹の谷-風導の森で探せます。,2,"You haven't discovered this Kibo yet. Look for it in Windlean Woodland, Sprout Valley."
 "勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。
-勇敢で恐れを知らず、どんな危険にも怯むことのないウルは、頼りになる忠実な相棒だ。",2,"A brave, powerful Luporime. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond.
-Bold and fearless, Ur never shrinks from danger and is a loyal companion you can count on."
+勇敢で恐れを知らず、どんな危険にも怯むことのないウルは、頼りになる忠実な相棒だ。",2,"A brave, powerful Luporime. Uru grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond.
+Bold and fearless, Uru never shrinks from danger and is a loyal companion you can count on."
 "狼の群れの意志の力が降臨し、ウルは大きな成長を遂げた。
 体はひときわ大きくなり、毛色もさらに豊かで華麗なものとなった。遠吠えによって狼族の同胞の幻影を召喚し、戦闘に加えさせることができる。群れ全体の共鳴が最大に達すると、氷雪の力が天候を変えるほどになる。
-いま、ウルは祖先の生きた大地を駆けている。その鼓動は狼の群れと重なり合い、時を越えた思念が、ついにこの地で形を成した。",2,"The will of the wolf pack came down upon Ur, bringing about a great transformation.
-Ur grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather.
-Now Ur runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here."
+いま、ウルは祖先の生きた大地を駆けている。その鼓動は狼の群れと重なり合い、時を越えた思念が、ついにこの地で形を成した。",2,"The will of the wolf pack came down upon Uru, bringing about a great transformation.
+Uru grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather.
+Now Uru runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here."
 このキボはまだ発見されていません。フリス-ハーベストバレーで探せます。,2,"You haven't discovered this Kibo yet. Look for it in Harvest Valley, Fleece."
 精神衰弱,2,Mental Fatigue
 平和主義,2,Pacifist
@@ -14301,9 +14301,9 @@ Then Symphoria appeared and, together with the Starborn, wiped out the pack."
 To deal with the toxic fog for good, the Starborn collected materials nearby, built a windmill, and blew away all the fog from the spores."
 "幸いなことに翼衛戦士たちを率いたザンクが近くを通りかかり、勢いに乗る進化教団を退けることに成功する。
 星臨者への恩に報いるため、翼人たちはシャルル村との境を越えるというリスクを冒し、力を合わせてケガをしたウルを村まで送り届けた。",2,"Fortunately, Zank and the Wingguard Warriors were passing by and drove back the Evolutionary Order.
-To repay the Starborn, the Wingfolk risked crossing the border into Charlulu Village and worked together to carry the injured Ur back."
+To repay the Starborn, the Wingfolk risked crossing the border into Charlulu Village and worked together to carry the injured Uru back."
 "テララはルルカに、ウルが駆け付けることができたのは、謎めいた狼の遠吠えに引き寄せられたからだと伝えた。
-それを聞いたルルカは、謎めいた過去の記憶をぼんやりと思い出した……",2,"Terara told Luruka that a mysterious wolf howl had drawn Ur there.
+それを聞いたルルカは、謎めいた過去の記憶をぼんやりと思い出した……",2,"Terara told Luruka that a mysterious wolf howl had drawn Uru there.
 At that, Luruka dimly recalled a strange memory from her past..."
 "星臨者たちは洞窟のなかで目を覚まし、またしてもモルフォーレのイタズラに引っかかったことを知る。
 どうやら今度は友達のナイトフォールを巻き込んで、星臨者にリベンジを果たそうとしているようだ……",2,"The Starborn and the others woke in a cave and realized they'd fallen for another of Phantomfly's tricks.
@@ -14332,7 +14332,7 @@ fast fiendbeast. Keep your guard up."
 "ふぅ～！気持ちいい空気だな♪
 ひさしぶりに解放的な気分だ！",2,"Phew! What lovely fresh air♪
 I haven't felt this free in ages!"
-そうだろ、ウル！,2,"Right, Ur?"
+そうだろ、ウル！,2,"Right, Uru?"
 "まずは大狼さまの像のとこに行くぞ。
 昨日はちゃんと探せなかっただろ。なんか見逃してるかもしれない。",2,"First, let's go to the Great Wolf's statue.
 We didn't get a proper look yesterday. We might've missed something."
@@ -14749,7 +14749,7 @@ We should hurry, too!"
 ルダリスは禁域の最深部にいます……,2,Rudalis is at the deepest part of the Forbidden Zone...
 ついに決戦のときか。やってやるのだ！,2,So it's finally time for the showdown. Let's do this!
 わたしも……頑張る！,2,I'll... do my best too!
-ウル、また一緒に戦おう！,2,"Ur, let's fight together again!"
+ウル、また一緒に戦おう！,2,"Uru, let's fight together again!"
 "みんなでかかるぞ！
 ルダリスにアタシらの力を思い知らせてやるんだ！",2,"Everybody, together!
 Let's show Rudalis what we're made of!"
@@ -18550,7 +18550,7 @@ CVテキスト表示,2,CV Text Display
 苦労して探し回ったものの、役立つ手がかりは見つからなかったようだ。それどころか、またしても森の火事を防ぐことになった。ちょうど近くにテララがよく使う臨時の野営地があったため、一行はそこへ向かい、すこし休むことにした。,2,"Despite searching high and low, the group found no useful clues and wound up preventing another forest fire. One of Terara's usual campsites was nearby, so they went there to rest."
 新しい一日がはじまった。昨日の農作業の計画と成果を村長に報告しよう。,2,A new day dawned. Tell the Village Chief what you planned and accomplished on the Farm yesterday.
 目を覚ました民兵は重要な手がかりをもたらした。正体不明の部外者の一団が、いつの間にか森の奥深くに妙な野営地を設営していたというのだ。もしかすると、近頃谷で起きた一連の事件は、すべて彼らに関係しているのだろうか……,2,"When the militia came to, they shared a vital clue. A group of unidentified outsiders had built a strange camp deep in the forest without anyone noticing. Could they be behind everything that's happened in the valley lately?"
-翼人の加勢もあって、星臨者と仲間たちは無事進化教団を退けた。だが、ルルカをかばってフィンヴォルフのウルが瀕死状態に陥ってしまった。いまは急いでウルを村まで送り届け、回復させるのが先決だろう……,2,"With the Wingfolk's help, the Starborn and friends drove off the Evolutionary Order. But Ur the Luporime was gravely wounded while protecting Luruka. The first priority is to get Ur back to the village for treatment..."
+翼人の加勢もあって、星臨者と仲間たちは無事進化教団を退けた。だが、ルルカをかばってフィンヴォルフのウルが瀕死状態に陥ってしまった。いまは急いでウルを村まで送り届け、回復させるのが先決だろう……,2,"With the Wingfolk's help, the Starborn and friends drove off the Evolutionary Order. But Uru the Luporime was gravely wounded while protecting Luruka. The first priority is to get Uru back to the village for treatment..."
 『星臨者の野菜肉団子』に必要な素材はすべて揃った。つぎはリリカが準備してくれた食材を使って、作りはじめよう。,2,"Everything needed for the ""Starborn's Vegetable Meatballs"" is ready. Use the ingredients Lilica put together and start cooking."
 採集ポイント周辺の凶獣を難なく撃退した。,2,The fiendbeasts around the gathering site were driven off without much trouble.
 夜の闇のなか、ルルカが星臨者の部屋の扉をそっと叩いた。今夜のタナは丸く澄んだ輝きを放ち、夜景を眺めるにはまさに絶好の機会だ。彼女は星臨者を、とっておきの夜景スポットへと誘う……なにか伝えたいことがあるのかもしれない。,2,"That night, Luruka knocked softly at the Starborn's door. Tana was full and bright, perfect for taking in the night view. Luruka invited the Starborn to her favorite spot to see it. Perhaps she had something to say..."
@@ -18725,7 +18725,7 @@ Head for the tavern and look for anyone suspicious."
 行商の状況を確認する,2,Check on the peddler
 地面の痕跡を調べる,2,Examine the tracks on the ground
 引き続きトランゴを探す,2,Keep looking for Trango
-ウルが見つけた場所へ向かう,2,Go to the spot Ur found
+ウルが見つけた場所へ向かう,2,Go to the spot Uru found
 荘園へ向かう,2,Go to the estate
 農園に入る,2,Enter the Farm
 フリス市街に到着する,2,Reach the city of Fleece
@@ -18771,7 +18771,7 @@ Head for the tavern and look for anyone suspicious."
 採鉱場の奥を調べる,2,Investigate the depths of the mine
 サピッツを追い払う,2,Drive off the Sapitz
 アルマロの力を借りて、鉱車を突き飛ばす,2,Ask Almaro to push the minecart aside
-ウルについていき、疑わしい者を見つける,2,Follow Ur and find the suspect
+ウルについていき、疑わしい者を見つける,2,Follow Uru and find the suspect
 墜落現場に戻る,2,Return to the crash site
 墜落地点に潜入する,2,Sneak into the crash site
 現場から逃れる,2,Escape the scene
@@ -22130,10 +22130,10 @@ Perhaps Abby and some Kibo have more in common than you'd think..."
 村民は口を揃えてこう言う。「子どもと一緒に遊んでると、子どもより夢中になっちゃうんだ」。テララはだれもが認める大人気のガキ大将。そして、当のテララはそれを自慢に思っている。「それって、遊ぶのが一番うまいってことだろ？」,1,"Every villager says the same thing: ""When she plays with the kids, she gets more carried away than they do."" Terara is the undisputed leader of the pack and proud of it. ""That just means I'm the best at playing, right?"""
 腰に下げた角笛,1,The Horn at Her Hip
 腰に下げた角笛は、テララが誇る戦利品だ。襲いかかってきたキングラーガをはじめて追い払い、村の平和を守ったとき、折れた牙をエンカクが角笛にしてくれたのだ。それは『最強のハンター』の伝説が幕を開けたことを記念するものであった。,1,"The horn at Terara's hip is a trophy she wears with pride. When she first drove off an attacking King Raga and kept the village safe, Enkaku made her a horn from its broken tusk. It marked the beginning of the legend of ""The Strongest Hunter."""
-ウルの虫歯,1,Ur's Cavity
+ウルの虫歯,1,Uru's Cavity
 "テララは小さいころから自分の食べものをなんでも、大事な相棒のウルに分け与えていた。子どもがみんな大好きなアメだって例外ではない。
-村でキボの体調を管理しているおじさんは、『ウルに虫歯がある理由』を最後まで知ることはなかった。",1,"From the time she was little, Terara shared everything she ate with her dear companion Ur. That included the candy every kid loves.
-The man who looks after the village Kibo never did find out ""why Ur had a cavity."""
+村でキボの体調を管理しているおじさんは、『ウルに虫歯がある理由』を最後まで知ることはなかった。",1,"From the time she was little, Terara shared everything she ate with her dear companion Uru. That included the candy every kid loves.
+The man who looks after the village Kibo never did find out ""why Uru had a cavity."""
 馬鹿は風邪を引かない,1,Fools Don't Catch Colds
 小さいころから山谷や森のなかを駆け回っていたテララは、体がとても丈夫で、めったに病気になることはない。だが、彼女は「馬鹿は風邪を引かない」という言葉をとても嫌っている――アタシは絶対に、ぜーったいに馬鹿なんかじゃないからな！,1,"Terara grew up racing through hills, valleys, and forests. She's as tough as they come and hardly ever gets sick. But she can't stand the saying ""Fools Don't Catch Colds."" There's no way, no way at all, that she's a fool!"
 もふもふの大きなしっぽ,1,A Big Fluffy Tail
@@ -23005,7 +23005,7 @@ It's up to something!"
 待って、なんか新しい敵の匂いが……,1,Wait. I smell another enemy...
 な、なんだこれ……,1,Wh-what is this...?
 ふん、悪いヤツは必ず滅びるんだ！,1,Hmph. The bad guys always go down!
-ウル、任せたぞ！,1,"Take it from here, Ur!"
+ウル、任せたぞ！,1,"Take it from here, Uru!"
 違う違う！,1,"No, no! That's not it!"
 癒しの力を……もっと……,1,I need... more healing power...
 落ち着きました。みなさんはどうですか……？,1,I'm feeling calmer now. How are the rest of you...?
@@ -26365,7 +26365,7 @@ Leave all the grilling to me!"
 "やった！好きなだけ肉が食べられる日が来たぞ！
 ルルカは肉をおいしく焼いてくれるし、ウルに乗って村中を駆け回っても叱られないし！
 なあ、今日は時間あるか？へへっ、いっしょに楽しもう！",1,"Yes! Today's the day I get to eat all the meat I want!
-Luruka grills it just right, and I can ride Ur all over the village without getting yelled at!
+Luruka grills it just right, and I can ride Uru all over the village without getting yelled at!
 Hey, you free today? Heh. Let's have some fun!"
 もう焼き魚の匂いが……,1,I can smell the grilled fish already...
 こいつぅううう！,1,Why you little...!
@@ -29919,8 +29919,8 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 蒜絨、蒜鳥の源脈の育成に使用できる。,1,Used to develop the Wellspring of Garlicfluff or Garlicbird.
 イエローダの共鳴,1,Yellowda Resonance
 イエローダ、イエローアルビの源脈の育成に使用できる。,1,Used to develop the Wellspring of Yellowda or Yellow Albi.
-ウルの共鳴,1,Ur Resonance
-ウルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Ur.
+ウルの共鳴,1,Uru Resonance
+ウルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Uru.
 ブルルの共鳴,1,Bunbun Resonance
 ブルルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Bunbun.
 パモーラの共鳴,1,Pamora Resonance
@@ -29928,8 +29928,8 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 キャベッコの源脈の育成に使用できる。,1,Used to develop the Wellspring of Birdling.
 ロイレーの共鳴,1,Royle Resonance
 ロイレーの源脈の育成に使用できる。,1,Used to develop the Wellspring of Royle.
-大狼ウルの共鳴,1,Great Wolf Ur Resonance
-大狼ウルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Great Wolf Ur.
+大狼ウルの共鳴,1,Great Wolf Uru Resonance
+大狼ウルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Great Wolf Uru.
 アザレイの共鳴,1,Azaley Resonance
 アザレイの源脈の育成に使用できる。,1,Used to develop the Wellspring of Azaley.
 ハイディの共鳴,1,Heidi Resonance
@@ -30954,12 +30954,12 @@ The great armor is said to have belonged to a senior retainer of House Gen. Loya
 しかし、このように突然活性化された琥珀は、短期的に強烈なカルマの波動を放って周囲の生物を惹きつけてしまい、琥珀をめぐる争いを引き起こす。そうして琥珀が修復されるあいだ、破壊されずに守られることになる。",1,"The flow of the Star Vessel changes over time. Once-rich Star Vessel Nodes lose their glow and become Star Vessel Amber, crystals weathered by the winds of time that hold a record of the past.
 When the Starborn touches the amber, the Karma within them reactivates its remaining Star Vessel energy, restoring its glow.
 Sudden reactivation sends out a brief, powerful pulse of Karma that draws nearby creatures and sparks a fight over the amber. While it restores itself, the amber must be protected from destruction."
-タナの子孫の勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。勇敢で恐れ知らずで、どんな危険にも怯まないウルは、タナと同じように忠実で頼りになる。,1,"A brave and powerful Luporime descended from Tana. Ur grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond. Fearless in the face of any danger, Ur is as loyal and dependable as Tana."
+タナの子孫の勇ましく力強いフィンヴォルフ。幼いころからハンターのテララとともにシャルル村で育ち、深い絆で結ばれている。勇敢で恐れ知らずで、どんな危険にも怯まないウルは、タナと同じように忠実で頼りになる。,1,"A brave and powerful Luporime descended from Tana. Uru grew up in Charlulu Village alongside the hunter Terara, and the two share a deep bond. Fearless in the face of any danger, Uru is as loyal and dependable as Tana."
 "狼の群れの意志が力となって降臨し、ウルはめざましい成長を遂げた。
 体はひときわ大きくなり、毛並みは色とりどりに輝き、いっそう華麗さを増した。遠吠えによって同胞たちの幻影を召喚し、戦闘に加えることができる。狼の群れ全体の共鳴が最大に達したときは、操る氷雪の力はエリア全体の天候すら変えてしまうほどだ。
-祖先がかつて暮らした大地を、いまはウルが駆ける。その鼓動は狼の群れと重なり合う。時を越えた思念が、ついにここで具現化したのだ。",1,"The will of the wolf pack descended as a surge of power, and Ur grew at a remarkable pace.
-Ur's body grew larger and more magnificent, with a coat shimmering in many colors. A howl can summon phantoms of the other wolves to join the fight. When the whole pack resonates in harmony, Ur wields enough power over ice and snow to change the weather across the area.
-Ur now runs across the land once home to generations of wolves, heart beating in time with the pack. A will that endured through the ages has finally taken form."
+祖先がかつて暮らした大地を、いまはウルが駆ける。その鼓動は狼の群れと重なり合う。時を越えた思念が、ついにここで具現化したのだ。",1,"The will of the wolf pack descended as a surge of power, and Uru grew at a remarkable pace.
+Uru's body grew larger and more magnificent, with a coat shimmering in many colors. A howl can summon phantoms of the other wolves to join the fight. When the whole pack resonates in harmony, Uru wields enough power over ice and snow to change the weather across the area.
+Uru now runs across the land once home to generations of wolves, heart beating in time with the pack. A will that endured through the ages has finally taken form."
 サピッツは小柄で、活発かつやんちゃな性格をしており、鉱石を好む。いつも小さな爪で地面をあちこち掘り返しては、その欠片を探している。採掘の技術はまだ未熟で泥だらけになってしまうが、ほんの小さな鉱物の粒を見つけただけでも大いに興奮する。時には鉱石の周りに小さな穴を掘って眠り込み、みずからも鉱石のように環境へ溶け込もうとすることすらある。,1,"Sapitz is petite, active, and mischievous, and prefers ores. He always digs up the ground with his small claws to find fragments. His mining skills are still immature and muddy, but even the slightest mineral grain can excite him greatly. Sometimes he even digs small holes around the ore to sleep, trying to blend into the environment like an ore."
 サピーラスは鉱石を掘ることを好む。前足の肉球で岩層越しに地下の鉱物を感知でき、新たな鉱脈を探索する。岩の構造の脆い部分を見抜く驚異的な直感を備えており、鉱員よりもはやく鉱脈を見つけ出すことが多い。すでに、基本的な回転採掘の技術は習得していて、体を球状に丸め、高速回転しながら岩壁ごと鉱石を砕き割り、そのなかからかけらを手に入れる。,1,"Sapphiras prefers to dig ore. With his front paw paw paws, he can detect underground minerals through rock layers and explore new veins. He has an incredible intuition to spot fragile rock structures, often finding veins more than miners. He has already mastered basic rotational mining techniques, rounding his body into a spherical shape, spinning at high speed, crushing ore across the rock walls, and obtaining fragments from it."
 "完全に成体期に入ったシェディーバは、各能力が大幅に向上しているが、性格までさらに内気になってしまっている。見知らぬ相手に出会うと、体をすっぽりと包み込み、一目散に逃げ出してしまう。
@@ -41874,24 +41874,24 @@ HPのトーテム3,1,HP Totem 3
 イエローアルビの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Yellow Albi's Talents to Rank B
 イエローアルビの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Yellow Albi's Talents to Rank A
 イエローアルビの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Yellow Albi's Talents to Rank S
-ウルのアクティブスキルを3回発動する,1,Use Ur's Active Skill 3 times
-ウルのアクティブスキルを10回発動する,1,Use Ur's Active Skill 10 times
-ウルのアクティブスキルを15回発動する,1,Use Ur's Active Skill 15 times
-ウルのアクティブスキルを25回発動する,1,Use Ur's Active Skill 25 times
-ウルのアクティブスキルを50回発動する,1,Use Ur's Active Skill 50 times
-ウルのレベルを30にする,1,Raise Ur to Lv. 30
-ウルのレベルを50にする,1,Raise Ur to Lv. 50
-ウルのレベルを60にする,1,Raise Ur to Lv. 60
-ウルのレベルを70にする,1,Raise Ur to Lv. 70
-ウルのレベルを80にする,1,Raise Ur to Lv. 80
-ウルのレベルを90にする,1,Raise Ur to Lv. 90
-ウルのレベルを100にする,1,Raise Ur to Lv. 100
-ウルの絆レベルを2にする,1,Raise Ur's Bond Level to 2
-ウルの絆レベルを4にする,1,Raise Ur's Bond Level to 4
-ウルの絆レベルを6にする,1,Raise Ur's Bond Level to 6
-ウルの絆レベルを8にする,1,Raise Ur's Bond Level to 8
-ウルの絆レベルを9にする,1,Raise Ur's Bond Level to 9
-ウルの絆レベルを10にする,1,Raise Ur's Bond Level to 10
+ウルのアクティブスキルを3回発動する,1,Use Uru's Active Skill 3 times
+ウルのアクティブスキルを10回発動する,1,Use Uru's Active Skill 10 times
+ウルのアクティブスキルを15回発動する,1,Use Uru's Active Skill 15 times
+ウルのアクティブスキルを25回発動する,1,Use Uru's Active Skill 25 times
+ウルのアクティブスキルを50回発動する,1,Use Uru's Active Skill 50 times
+ウルのレベルを30にする,1,Raise Uru to Lv. 30
+ウルのレベルを50にする,1,Raise Uru to Lv. 50
+ウルのレベルを60にする,1,Raise Uru to Lv. 60
+ウルのレベルを70にする,1,Raise Uru to Lv. 70
+ウルのレベルを80にする,1,Raise Uru to Lv. 80
+ウルのレベルを90にする,1,Raise Uru to Lv. 90
+ウルのレベルを100にする,1,Raise Uru to Lv. 100
+ウルの絆レベルを2にする,1,Raise Uru's Bond Level to 2
+ウルの絆レベルを4にする,1,Raise Uru's Bond Level to 4
+ウルの絆レベルを6にする,1,Raise Uru's Bond Level to 6
+ウルの絆レベルを8にする,1,Raise Uru's Bond Level to 8
+ウルの絆レベルを9にする,1,Raise Uru's Bond Level to 9
+ウルの絆レベルを10にする,1,Raise Uru's Bond Level to 10
 ブルルのアクティブスキルを3回発動する,1,Use Bunbun's Active Skill 3 times
 ブルルのアクティブスキルを10回発動する,1,Use Bunbun's Active Skill 10 times
 ブルルのアクティブスキルを15回発動する,1,Use Bunbun's Active Skill 15 times
@@ -41946,24 +41946,24 @@ HPのトーテム3,1,HP Totem 3
 ロイレーの絆レベルを8にする,1,Raise Royle's Bond Level to 8
 ロイレーの絆レベルを9にする,1,Raise Royle's Bond Level to 9
 ロイレーの絆レベルを10にする,1,Raise Royle's Bond Level to 10
-大狼ウルのアクティブスキルを3回発動する,1,Use Great Wolf Ur's Active Skill 3 times
-大狼ウルのアクティブスキルを10回発動する,1,Use Great Wolf Ur's Active Skill 10 times
-大狼ウルのアクティブスキルを15回発動する,1,Use Great Wolf Ur's Active Skill 15 times
-大狼ウルのアクティブスキルを25回発動する,1,Use Great Wolf Ur's Active Skill 25 times
-大狼ウルのアクティブスキルを50回発動する,1,Use Great Wolf Ur's Active Skill 50 times
-大狼ウルのレベルを30にする,1,Raise Great Wolf Ur to Lv. 30
-大狼ウルのレベルを50にする,1,Raise Great Wolf Ur to Lv. 50
-大狼ウルのレベルを60にする,1,Raise Great Wolf Ur to Lv. 60
-大狼ウルのレベルを70にする,1,Raise Great Wolf Ur to Lv. 70
-大狼ウルのレベルを80にする,1,Raise Great Wolf Ur to Lv. 80
-大狼ウルのレベルを90にする,1,Raise Great Wolf Ur to Lv. 90
-大狼ウルのレベルを100にする,1,Raise Great Wolf Ur to Lv. 100
-大狼ウルの絆レベルを2にする,1,Raise Great Wolf Ur's Bond Level to 2
-大狼ウルの絆レベルを4にする,1,Raise Great Wolf Ur's Bond Level to 4
-大狼ウルの絆レベルを6にする,1,Raise Great Wolf Ur's Bond Level to 6
-大狼ウルの絆レベルを8にする,1,Raise Great Wolf Ur's Bond Level to 8
-大狼ウルの絆レベルを9にする,1,Raise Great Wolf Ur's Bond Level to 9
-大狼ウルの絆レベルを10にする,1,Raise Great Wolf Ur's Bond Level to 10
+大狼ウルのアクティブスキルを3回発動する,1,Use Great Wolf Uru's Active Skill 3 times
+大狼ウルのアクティブスキルを10回発動する,1,Use Great Wolf Uru's Active Skill 10 times
+大狼ウルのアクティブスキルを15回発動する,1,Use Great Wolf Uru's Active Skill 15 times
+大狼ウルのアクティブスキルを25回発動する,1,Use Great Wolf Uru's Active Skill 25 times
+大狼ウルのアクティブスキルを50回発動する,1,Use Great Wolf Uru's Active Skill 50 times
+大狼ウルのレベルを30にする,1,Raise Great Wolf Uru to Lv. 30
+大狼ウルのレベルを50にする,1,Raise Great Wolf Uru to Lv. 50
+大狼ウルのレベルを60にする,1,Raise Great Wolf Uru to Lv. 60
+大狼ウルのレベルを70にする,1,Raise Great Wolf Uru to Lv. 70
+大狼ウルのレベルを80にする,1,Raise Great Wolf Uru to Lv. 80
+大狼ウルのレベルを90にする,1,Raise Great Wolf Uru to Lv. 90
+大狼ウルのレベルを100にする,1,Raise Great Wolf Uru to Lv. 100
+大狼ウルの絆レベルを2にする,1,Raise Great Wolf Uru's Bond Level to 2
+大狼ウルの絆レベルを4にする,1,Raise Great Wolf Uru's Bond Level to 4
+大狼ウルの絆レベルを6にする,1,Raise Great Wolf Uru's Bond Level to 6
+大狼ウルの絆レベルを8にする,1,Raise Great Wolf Uru's Bond Level to 8
+大狼ウルの絆レベルを9にする,1,Raise Great Wolf Uru's Bond Level to 9
+大狼ウルの絆レベルを10にする,1,Raise Great Wolf Uru's Bond Level to 10
 アザレイのアクティブスキルを3回発動する,1,Use Azaley's Active Skill 3 times
 アザレイのアクティブスキルを10回発動する,1,Use Azaley's Active Skill 10 times
 アザレイのアクティブスキルを15回発動する,1,Use Azaley's Active Skill 15 times
@@ -44004,7 +44004,7 @@ Nature also holds beings that arise from none of the known elements and are weak
 獣人の伝統的な信仰において、ウルは『勇気と力』の象徴であり、タナは『魂と精神』の具現とされています。ウルの威厳はあまねく闇を払い、タナの輝きはすべての迷える魂を救うのです。かつて世界が混乱に呑まれ、大地が荒廃した時代、我々の先祖はタナが満ちる夜に仲間を集めて盛大な宴を開きました。 
 そして力を得て、心を癒し、勇気を奮わせ、魂を清めたのです。タナの火祭りは同胞の信念と意志をひとつにまとめてくれます。そんなふうに先祖たちは支え合いながら最も暗く過酷な時代を乗り越えてきました。そしていまも変わらず、我々はタナの輝きのなかにアウラの導きを見て、力を得ることができるのです。
 ……",1,"...
-In traditional Furrian belief, Ur stands for ""courage and strength,"" and Tana embodies ""soul and spirit."" Ur's majesty dispels all darkness, and Tana's light saves every wandering soul. Long ago, when the world fell into chaos and the land lay desolate, our ancestors gathered their companions on the night Tana waxed full and held a great feast.
+In traditional Furrian belief, Uru stands for ""courage and strength,"" and Tana embodies ""soul and spirit."" Uru's majesty dispels all darkness, and Tana's light saves every wandering soul. Long ago, when the world fell into chaos and the land lay desolate, our ancestors gathered their companions on the night Tana waxed full and held a great feast.
 There they gained strength, soothed their hearts, mustered their courage, and purified their souls. Tana's Fire Festival brings the faith and will of our people together. By supporting one another in this way, our ancestors endured the darkest and harshest age. Even now, as then, we see the guidance of the Aura in Tana's radiance and draw strength from it.
 ..."
 "遥か昔、狼の群れは自由にこの地を駆け巡っていた。大狼は強く、威厳に満ち、太陽すらその力を恐れた。 略奪の獣は狼たちに頭を垂れさせて暗闇のなかを彷徨わせようと、草原を灼熱の炎で焼き尽くし、森の生きものの居場所を奪った。大狼は子どもたちをくわえて、燃え上がる炎を飛び越え、南に向かって駆け出した。
@@ -44099,7 +44099,7 @@ Uncle Adaiya (...) went to (...) for treatment. I hope (...) gets better soon. I
 (The last paragraph is blurred by water and illegible.)
 
 (6)
-My sister asked if I wanted to ""Star-Link"" with Snowga like Terara and Ur. I said, ""No.""
+My sister asked if I wanted to ""Star-Link"" with Snowga like Terara and Uru. I said, ""No.""
 I don't care about fighting. I've got my own way of doing things.
 ""Star Link"" matters, but Snowga's my dear friend even without a bond like that."
 村民-バルプ,1,Villager - Balpu
@@ -44483,15 +44483,15 @@ Hey, everyone! Stay away from the village gate. I only made it back this time be
 ソザンカは植物たちに語りかけたが、返ってくるのは沈黙だけだった。そのとき、悪戯好きなクローネックが鳴き声をあげた。クローネックはソザンカに、植物たちは芽吹くことを拒んでいるのではなく、長く氷に閉じ込められていたせいで力を失ってしまっただけだと教えた。クローネックはみずからの力を深く埋もれた種に分け与え、優しく語りかけて慰めた。種はついに力を得て、震えながら土を破り、氷を押し上げて割った。
 そしてクローネックはリーフォとフラテールを連れて、長い永久凍土の道を歩き出した。彼らは目にした植物すべてに優しく語りかけてみずからの力を分け与え、再び土を破って生きる力と勇気を取り戻させた。氷はすこしずつ砕けていったが、クローネックたちは次第に弱っていった。それでもクローネックたちは最後の種が芽吹くまで励まし続けた。
 再び錦朔が訪れたとき、大地はそよ風の息吹を取り戻していた。クローネックとその群れは柔らかな草原に横たわり、口元に幸せそうな笑みを浮かべたまま永遠の眠りへと落ちていった。",1,"<lbcenterDesc><b>Those Who Lit a Flame That Would Not Die in the Dark</b></lbcenterDesc>The ancient marauding beast Falman Chacha brought the everlasting ""Calamity of Darkness.""
-Falman Chacha climbed to a high peak, devoured Ur, and covered the land in darkness. In darkness, marauding beasts grow stronger.
-Light could only return if Falman Chacha were defeated and forced to spit out Ur. The Furrians lost their bearings in the dark. Unable to find Falman Chacha, they were gravely wounded by the marauding beasts' attacks. The Taurick gathered to save them and kindled an undying flame that lit the night like day. By its light they showed the way forward.
+Falman Chacha climbed to a high peak, devoured Uru, and covered the land in darkness. In darkness, marauding beasts grow stronger.
+Light could only return if Falman Chacha were defeated and forced to spit out Uru. The Furrians lost their bearings in the dark. Unable to find Falman Chacha, they were gravely wounded by the marauding beasts' attacks. The Taurick gathered to save them and kindled an undying flame that lit the night like day. By its light they showed the way forward.
 But the marauding beasts followed the flame and fell upon the Taurick. One after another fell in the dark, torn apart by the beasts. The flames over their heads flickered, until the once-mighty herd was little more than embers. Even then, they did not turn back. The last Taurick led its companions to the summit and defeated Falman Chacha with its own flame. Then it dwindled to a small ember and went out. Of the Taurick herd, only one young Moomo remained.
-The vanquished Falman Chacha spat out Ur before fleeing. By then all Ur's power had been drained, leaving nothing but a blackened, hollow shell. The last Moomo climbed inside Ur and rekindled the fire with its own faint flame. The fallen Taurick became Aura and rose up to Ur. Thus the land had light again.
+The vanquished Falman Chacha spat out Uru before fleeing. By then all Uru's power had been drained, leaving nothing but a blackened, hollow shell. The last Moomo climbed inside Uru and rekindled the fire with its own faint flame. The fallen Taurick became Aura and rose up to Uru. Thus the land had light again.
 <lbcenterDesc><b>Those Who Made a Dam of Their Bodies in the Waters of the Dead</b></lbcenterDesc>Though defeated, the wicked marauding beast Falman Chacha had not given up on destroying the land.
 Falman Chacha brought a new calamity upon the land, the ""Calamity of the Flood."" A mighty flood surged forth and swallowed the land.
 The water-loving Billiver rejoiced at first, until they tasted the salt in the waters. Those were the tears of the Furrians who had lost their families in the flood. The Billiver hated that taste and, thinking of the Furrians' grief, began to build a dam with them. But the flood was fiercer than they had imagined. No matter how hard the Billiver gnawed through trees to build the dam, greater waves came crashing in.
 One Billiver dived beneath the water and found the cause of the flood: a great hole beneath the earth, torn open by Falman Chacha's bite. The boundary between the living world above and the world of the dead below had split, and all the waters of ""Puche"" were pouring through. The waters of the dead would swallow every living thing and leave nothing on the surface. Mere wood and stone could never fill the hole. Mustiva led the Billiver and Waver into the depths, and they plugged it with their own bodies. It was their greatest feat of building and a testament to their unity.
-Once the hole was plugged and the waters of the dead stopped flowing into the living world, Ur evaporated the excess water, and the rivers withdrew to their banks. The Billiver dam still towered over the land, but the Billiver themselves were nowhere to be seen.
+Once the hole was plugged and the waters of the dead stopped flowing into the living world, Uru evaporated the excess water, and the rivers withdrew to their banks. The Billiver dam still towered over the land, but the Billiver themselves were nowhere to be seen.
 <lbcenterDesc><b>Those Who Brought Flowers to the Frozen Road</b></lbcenterDesc>Once the land followed the natural turn of the Bloom Cycle and Harvest Cycle. Plants slept beneath the soil in the Harvest Cycle, sprouted and flowered in the Bloom Cycle, and by the next Bloom Cycle bore fruit that filled the land. But Falman Chacha brought the ""Calamity of Frost,"" breathing a thick layer of ice over the land that would not melt. Afraid of the cold, the plants burrowed deep into the earth and refused to sprout again. Thus the Bloom Cycle ceased to come.
 Sozanka asked the Elder Spirit, ""How are we to break the ice and bring back the warm days?"" The Elder Spirit answered, ""Only the strength of new growth can break the ice.""
 Sozanka spoke to the plants, but only silence came back. Then a mischievous Kronek cried out. The Kronek told Sozanka that the plants were not refusing to sprout. They had simply lost their strength after so long beneath the ice. The Kronek shared its strength with a deeply buried seed and comforted it with gentle words. At last the seed found its strength. Trembling, it broke through the soil, pushed against the ice, and cracked it.
@@ -44624,7 +44624,7 @@ III. Recording and managing observations
 門の上に懸けよ。
 風が吹き抜けるとき、おのずと遠き世の音が聞こえてくるだろう。
 ……",1,"...
-It was dug from the brown earth, and Ur's light clad it in gold.
+It was dug from the brown earth, and Uru's light clad it in gold.
 A devout shaman offered it to the bonfire, and the song and drums resounded to the ends of heaven.
 Light from the scorching flames rose into the night, and with the smoke came the whisper of the great spirits:
 From distant Sogatar to Puche, the vast waters bind heaven to earth.
@@ -47967,9 +47967,9 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 メテオールの鞍,1,Staray Saddle
 メテオールに騎乗するための鞍。,1,A saddle for riding Staray.
 メテオールの体型に合わせて作られた鞍。メテオールの背中のラインにフィットし、乗り手とメテオールがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,"A saddle designed to match Staray's body shape. It fits Staray's back line, allowing both the rider and Staray to enjoy a wonderful riding journey."
-ウルの鞍,1,Ur Saddle
-ウルに騎乗するための鞍。,1,A saddle for riding Ur.
-ウルの体型に合わせて作られた鞍。ウルの背中のラインにフィットし、乗り手とウルがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Ur. It follows the curve of its back so rider and Kibo can enjoy the journey together.
+ウルの鞍,1,Uru Saddle
+ウルに騎乗するための鞍。,1,A saddle for riding Uru.
+ウルの体型に合わせて作られた鞍。ウルの背中のラインにフィットし、乗り手とウルがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Uru. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ライカウモの鞍,1,Raikaumo Saddle
 ライカウモに騎乗するための鞍。,1,A saddle for riding Raikaumo.
 ライカウモの体型に合わせて作られた鞍。ライカウモの背中のラインにフィットし、乗り手とライカウモがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Raikaumo. It follows the curve of its back so rider and Kibo can enjoy the journey together.
@@ -50589,7 +50589,7 @@ Born from the Star Vessel, this pure life holds an unknown power of nature and w
 小玉イベント（Lv.80）-クックルク,1,Xiaoyu Lv. 80: Kukulk
 小玉イベント（Lv.80）-スカイホーク,1,Small Tama Event (Level 80) - Skyhawk
 小玉イベント（Lv.80）-フログレーミ,1,Xiaoyu Lv. 80: Frogremi
-ルダリスボス戦 – 大狼ウル,1,Rudalis: Great Wolf Ur
+ルダリスボス戦 – 大狼ウル,1,Rudalis: Great Wolf Uru
 カメレウス系,1,Camereus Family
 サラマンド系,1,Salamand Family
 メロウミー系,1,Melomey Family
@@ -51220,7 +51220,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 ハチミツパンケーキ,1,Honey Pancakes
 金麦ミルクの朝食,1,Golden Wheat and Milk Breakfast
 <color=#DD8D4B>瞬間的な高火力</color>を発揮し、刻印を消費せずに大きなダメージを与えられる。,1,<color=#DD8D4B>Deals huge burst damage</color> in an instant without consuming Marks.
-破壊,1,Breaker
+破壊,1,Break
 <color=#DD8D4B>ブレイク</color>を得意とし、刻印を安定して消費することでエネミーの<color=#DD8D4B>体勢ゲージを大きく削る</color>。,1,Excels at <color=#DD8D4B>Break</color>: steadily consumes Marks to <color=#DD8D4B>deplete a large chunk of the enemy's Posture Gauge</color>.
 猛攻,1,Onslaught
 <color=#DD8D4B>安定した火力</color>を持ち、<color=#DD8D4B>高いダメージを与え</color>ながら刻印を素早く消費し、さらに大きなダメージを与える。,1,"Has <color=#DD8D4B>steady damage output</color>, <color=#DD8D4B>dealing high damage</color> while quickly consuming Marks for even bigger hits."
@@ -52721,7 +52721,7 @@ Can trigger while off-field.[6]"
 連潮の激流,1,Tidal Torrent
 エレキリーの突撃,1,Electrily's Charge
 エレキカッターの衝撃,1,Electrocutter's Impact
-ウルの斬撃,1,Ur Slash
+ウルの斬撃,1,Uru Slash
 フィンヴォルフの突撃,1,Luporime Charge
 桃花の舞,1,Peach Blossom Dance
 小桃の体当たり,1,Xiaotao's Ram
@@ -52875,7 +52875,7 @@ Can trigger while off-field.[6]"
 ニャアホの狩爪,1,Nyahoo's Hunting Claws
 ニィトールの突撃,1,Owlnighter's Charge
 シャドウダイブ,1,Shadow Dive
-大狼ウル-専用伐採,1,Great Wolf Ur - Exclusive Logging
+大狼ウル-専用伐採,1,Great Wolf Uru - Exclusive Logging
 治癒の疾風,1,Healing Gale
 ポポティの突撃,1,Popoty's Charge
 ホワッポの突撃,1,Whoappo's Charge
@@ -54462,7 +54462,7 @@ With barely a glance or a gesture, she deftly passes on the secret to bringing w
 彼女のたゆまぬ努力により、かつては異境の地だったこの場所に、あたたかな農園が築かれた。",1,"A stream that never stops flowing becomes a mighty river. Small branches become a sturdy levee.
 Through her tireless work, this once unfamiliar place has become a welcoming Farm."
 "ウルの輝きが木の葉をすり抜け、収穫の果実をおいしそうに照らし出す。
-待ちきれず、ひと口かじりついた小さき者がいても、森の女神はただ優しく微笑むのだろう。",1,"Ur's glow filters through the leaves, making the freshly picked fruit look even more delicious.
+待ちきれず、ひと口かじりついた小さき者がいても、森の女神はただ優しく微笑むのだろう。",1,"Uru's glow filters through the leaves, making the freshly picked fruit look even more delicious.
 If some little creature couldn't wait and stole a bite, the goddess of the forest would surely just smile."
 『キラキラ』を捕まえて,1,"Catch the ""Sparkles"""
 "お宝探検隊の目には、至るところが輝く宝物に見える。
@@ -54636,9 +54636,9 @@ The Starborn vowed to find Symphoria, Abby and Lumi."
 She prayed for Sozanka-sama's protection so the Starborn could reunite with their friends soon."
 "村を出てすぐ、一行は大きな鳴き声を耳にする。現れたのは、テララのキボ――フィンヴォルフの『ウル』だった。
 テララの話によると、大狼の像の下で星臨者を発見し、シャルル村まで運んでくれたのはウルだったのだという。
-一行が話していると、ウルはなにかを嗅ぎつけたように、すばやく草むらのなかに飛び込んだ。後を追った星臨者が目にしたのは行方不明だったはずのルミィで……",1,"Just outside the village, the group heard a loud cry. It was Terara's Kibo, a Luporime named ""Ur.""
-Terara explained that Ur had found the Starborn under the statue of the Great Wolf and carried them to Charlulu Village.
-As they talked, Ur caught a scent and darted into the bushes. The Starborn followed and found Lumi, who had been missing..."
+一行が話していると、ウルはなにかを嗅ぎつけたように、すばやく草むらのなかに飛び込んだ。後を追った星臨者が目にしたのは行方不明だったはずのルミィで……",1,"Just outside the village, the group heard a loud cry. It was Terara's Kibo, a Luporime named ""Uru.""
+Terara explained that Uru had found the Starborn under the statue of the Great Wolf and carried them to Charlulu Village.
+As they talked, Uru caught a scent and darted into the bushes. The Starborn followed and found Lumi, who had been missing..."
 みんなの話を聞くことで星臨者が空から、星とともに落ちてきたことがわかった……,1,"From what everyone told them, the Starborn learned they had fallen from the sky with a star..."
 "ルミィと合流した一行がさらに先へ進むと、ほどなくして謎めいた巨大なキボの祭壇が現れた。
 それは『谷の守護者』と呼ばれるキボで、願いを捧げるとよいことが起こるという。
@@ -54650,7 +54650,7 @@ The Starborn closed their eyes and made a silent wish. Across the ages, a legend
 はぐれた仲間を探す星臨者のため、ルルカはシャーマンの力を使い、危険を承知で森の祖霊を呼び出して問いかけた……,1,"To help the Starborn find their missing friends, Luruka used her shamanic powers to summon and question an ancestral spirit of the forest, despite the danger..."
 御霊はシンフォーリアたちの居場所を明かさず、星臨者の運命も見通せなかった。それどころか、シャルル村の行く末に、不吉な予言を残した……,1,"The Elder Spirit gave no answer about where Symphoria and the others were and couldn't see the Starborn's fate. Instead, it delivered an ominous prophecy about Charlulu Village's future..."
 御霊の予言は、すぐに現実となった。森から凶獣の群れが現れ、一行へ襲いかかる。,1,The Elder Spirit's prophecy soon came true. A pack of fiendbeasts burst out of the forest and attacked the group.
-凶獣を倒した一行だったが、御霊の召喚で力を使い果たしたルルカは、すっかり弱っていた。ルルカをウルの背に乗せ、村長の家へ戻ることに……,1,"The group defeated the fiendbeasts, but summoning the Elder Spirit had drained Luruka's strength. They helped her onto Ur's back and headed to the Village Chief's house..."
+凶獣を倒した一行だったが、御霊の召喚で力を使い果たしたルルカは、すっかり弱っていた。ルルカをウルの背に乗せ、村長の家へ戻ることに……,1,"The group defeated the fiendbeasts, but summoning the Elder Spirit had drained Luruka's strength. They helped her onto Uru's back and headed to the Village Chief's house..."
 "鍛冶屋を訪れた星臨者は、村の鍛冶師エンカクと、その弟子モモに出会った。
 エンカクは道具の入った袋を渡すと、思わせぶりな様子で裏山へ行くよう告げた。そこに村長が待っているという。",1,"At the smithy, the Starborn met the village blacksmith, Enkaku, and his apprentice, Momo.
 Enkaku handed them a bag of tools and cryptically sent them up the hill behind the village, where the Village Chief was waiting."
@@ -54785,7 +54785,7 @@ For reasons of their own, the Order was using Sunya to transform the valley's lo
 Outraged, Luruka stepped in to put a stop to it."
 "罪のないキボを救い出そうとしたルルカだが、進化教団の凶獣によって追いつめられてしまう。
 絶体絶命のときにウルが現れ、身を挺してルルカを庇う。だが、そのせいでウルは凶獣に傷を負わされてしまう。",1,"Luruka tried to rescue the innocent Kibo, but the Evolutionary Order's fiendbeasts cornered her.
-Just when all seemed lost, Ur rushed in and shielded Luruka, taking a wound from a fiendbeast in the process."
+Just when all seemed lost, Uru rushed in and shielded Luruka, taking a wound from a fiendbeast in the process."
 翼人たちの義理深さは多くの獣人を感心させた。星臨者は近々おいしいものを携えて風隠れ岩に行くことを約束した……,1,The Wingfolk's loyalty impressed many of the Furrians. The Starborn promised to bring something delicious to Windbreak Weir soon...
 "進化教団の存在を聞かされた村長は、深い懸念を抱いた。
 村長は星臨者に、翼人と獣人を結ぶ架け橋になってほしいと願う。
@@ -54799,7 +54799,7 @@ The Starborn went to see Titi and Nono for help finding the right seasonings..."
 "星臨者からヒントを得て、ルルカは『薬膳料理』を作ってみようとする。それは薬草と料理を融合させた料理だったが、評価はさんざんだった。
 一方、星臨者はティティとノノからもらった豆板醤を使い、シンゲツイモなどの収穫物で『野菜肉団子』を作り、非常に喜ばれた。",1,"Taking a cue from the Starborn, Luruka tried making ""medicinal cooking"" by using medicinal herbs in her dishes. It went over terribly.
 Meanwhile, the Starborn used Titi and Nono's chili bean paste, New Moon Potatoes and other crops to make ""vegetable meatballs."" Everyone loved them."
-星臨者は野菜肉団子を携えてウルのお見舞いに行く。そこへみんなも集まり出して、楽しい食事の時間を過ごした。,1,"The Starborn brought vegetable meatballs on a visit to Ur. The others started to gather, and everyone enjoyed a meal together."
+星臨者は野菜肉団子を携えてウルのお見舞いに行く。そこへみんなも集まり出して、楽しい食事の時間を過ごした。,1,"The Starborn brought vegetable meatballs on a visit to Uru. The others started to gather, and everyone enjoyed a meal together."
 星臨者は村の民兵たちに野菜肉団子を振る舞い、さらにそれを贈りものとして、翼人と獣人の協力を取りつけようと考えた。,1,The Starborn served vegetable meatballs to the village militia. They hoped a gift of meatballs would also help bring the Wingfolk and Furrians together.
 誇り高い翼人たちに偏見を捨ててもらうため、星臨者と村長は、ちょっとした策をひそかに練った……,1,The Starborn and the Village Chief quietly hatched a plan to help the proud Wingfolk set their prejudices aside...
 鷹主の指示で、モールが星臨者たちをもてなすことになった。,1,"At the Hawkguard's direction, Mol hosted the Starborn and their companions."
@@ -54817,8 +54817,8 @@ Faridah saw the bigger picture. Impressed by the idea, she promised to help pers
 Titi and Nono, merchants who had traveled far and wide, were chosen to deliver the vegetable meatballs."
 シャルル村に戻った星臨者は、ティティとノノに野菜肉団子を運んで欲しいとお願いした……,1,"Back in Charlulu Village, the Starborn asked Titi and Nono to deliver the vegetable meatballs..."
 "テララから悪い知らせがもたらされた。ウルの傷がスーニヤの侵蝕を受け、状態が悪化しているという。
-シンフォーリアの提案で、ウルを救う方法を見つけるためにイグドラシルのガーデナーに会いに行くことにした。",1,"Terara brought bad news. Sunya's Erosion had infected Ur's wound, and Ur was getting worse.
-At Symphoria's suggestion, the group decided to ask the Gardener who tended Yggdrasil how to save Ur."
+シンフォーリアの提案で、ウルを救う方法を見つけるためにイグドラシルのガーデナーに会いに行くことにした。",1,"Terara brought bad news. Sunya's Erosion had infected Uru's wound, and Uru was getting worse.
+At Symphoria's suggestion, the group decided to ask the Gardener who tended Yggdrasil how to save Uru."
 "ガーデナーを探す道中、一行は見覚えのある鱗粉攻撃を受けて、次々に昏睡状態になってしまう。
 眠りに落ちたルルカは、夢のなかで再びあのシャーマンの過去に触れた……",1,"On their way to find the Gardener, the group was hit by a familiar cloud of wing dust. One by one, they fell into a deep sleep.
 In her dream, Luruka caught another glimpse of the shaman's past..."
@@ -54827,7 +54827,7 @@ In her dream, Luruka caught another glimpse of the shaman's past..."
 メーツァの丁寧な説明で星臨者の疑問は解消され、さらにアビィが竜人であることも知る。
 ルルカがメーツァにウルを助けてほしいと願うと、メーツァは快くスーニヤの侵蝕に効く薬を差し出した……",1,"Metsa, the gentle, kind Gardener, was waiting in the Garden of Evergreen.
 She answered the Starborn's questions, and they learned that Abby was a Dragonkin.
-When Luruka begged Metsa to help Ur, she gladly offered a remedy for Sunya's Erosion..."
+When Luruka begged Metsa to help Uru, she gladly offered a remedy for Sunya's Erosion..."
 "朗報をもってシャルル村へ戻ろうとしていた星臨者だったが、凶獣の襲撃を知って足を止める。
 数人の翼人が襲撃によって負傷したが、風隠れ岩の薬草の備蓄は底をついていた。
 ミィティが薬草採取を引き受け、ファランタはとても心配そうに見送る。
@@ -54909,8 +54909,8 @@ The Starborn remembered sensing Sunya near the Tower of the Heavenly Path, a rui
 Before they parted, it entrusted the scale to the Starborn and foretold that they would meet again..."
 現実に戻った星臨者は、見聞きしたことを仲間に伝えた。だが、だれにも心当たりはない。ひとまず、遺跡のスーニヤを浄化することにした。,1,"Back in the waking world, the Starborn told their companions what they'd seen and heard. No one knew what to make of it. They decided to clear the Sunya from the ruins first."
 "シャルル村へ戻り、ルルカがメーツァの薬を使ったことで、ウルの傷口のスーニヤの侵蝕は間一髪で抑えられた。
-ウルの容態が安定したことを確認し、一行はルルカと一時別れて、状況を報告するため村長の家へと向かう。",1,"Back in Charlulu Village, Luruka used Metsa's remedy just in time to stop Sunya's Erosion from spreading through Ur's wound.
-Once Ur was stable, the group left Luruka to look after Ur and went to the Village Chief's house to report what had happened."
+ウルの容態が安定したことを確認し、一行はルルカと一時別れて、状況を報告するため村長の家へと向かう。",1,"Back in Charlulu Village, Luruka used Metsa's remedy just in time to stop Sunya's Erosion from spreading through Uru's wound.
+Once Uru was stable, the group left Luruka to look after Uru and went to the Village Chief's house to report what had happened."
 村長は、星臨者がエヴァーガーデンで経験した話を聞き終えると、森の女神からの依頼と民兵隊からの報告を結びつけ、谷の事態は一刻を争うと結論づけた。こうして、村民たちを集めて対策を練り、先手を打つ決断をした。,1,"After hearing what the Starborn had experienced in the Garden of Evergreen, the Village Chief connected the forest goddess's request with the militia's report. There was no time to lose. He decided to gather the villagers, make a plan and strike first."
 "村民たちはシャルル村の広場に集まった。ラルは、民兵隊と凶獣との戦況を村長に報告する。
 厳しい現状を受け、村長は百朔前の戦争を語りはじめた。シャーマンが己を犠牲に狼神を呼び、勝利を得た戦いのことを……",1,"The villagers gathered in Charlulu Village's square, where Ral briefed the Village Chief on the militia's fight against the fiendbeasts.
@@ -55012,7 +55012,7 @@ As the Starborn watched, the Wingfolk and Furrians stood side by side once more.
 カルマドレイナーを壊す計画をみんなに伝えたあと、村長と数名の神鷹翼衛が聖樹の楔を守るために残った。星臨者はほかの仲間とともに、意を決して禁域へ向かった――,1,"After telling everyone the plan to destroy the Karma Drainer, the Village Chief and several of the Wingguard stayed behind to protect the Sacred Tree Wedge. The Starborn, together with the rest of their companions, resolved themselves and headed for the forbidden zone—"
 禁区へ足を踏み入れようとしたそのとき、空からシャドウブレイズが舞い降り、一行の行く手を阻んだ。,1,"Just as the group was about to enter the forbidden zone, Shadow Blaze swooped down and blocked their way."
 シャドウブレイズとの戦いで、一行の足は大きく遅れていた。ファランタとミィティは、その場に残って相手を引き受けることにする。星臨者は心配しながらも、厳しい状況のなか、先へ進むしかなかった。,1,"The fight with Shadow Blaze had cost the group precious time. Faridah and Mitty decided to stay behind and keep it occupied. The Starborn worried about them, but with the situation so dire, they had to press on."
-そのころ、ルルカの家では、ウルが遠くのスーニヤの渦を警戒していた。チルルと子どもたちは、意識を失ったルルカを見守っている……,1,"Meanwhile, from Luruka's house, Ur kept a wary eye on the distant Sunya vortex. Chilul and the children watched over the unconscious Luruka..."
+そのころ、ルルカの家では、ウルが遠くのスーニヤの渦を警戒していた。チルルと子どもたちは、意識を失ったルルカを見守っている……,1,"Meanwhile, from Luruka's house, Uru kept a wary eye on the distant Sunya vortex. Chilul and the children watched over the unconscious Luruka..."
 渦のなかのスーニヤのエネルギーがカルマを侵食していく。幸いにもメーツァが、スーニヤを退けて浄化することができる『聖樹の護符』を持ってきた。一行はその加護を頼りにさらに深部を探索することにした……,1,"Inside the vortex, Sunya began to erode the group's Karma. Fortunately, Metsa had brought a ""Sacred Tree Talisman"" that could repel and cleanse Sunya. Under its protection, the group ventured deeper..."
 "シンフォーリアはスーニヤが噴出している3つの地点を特定し、3つのカルマドレイナーの存在を突き止めた。
 ターゲットは明らかになった。一行は計画の実行に取りかかる。",1,"Symphoria pinpointed three places where Sunya was gushing out and confirmed the presence of three Karma Drainers.
@@ -55037,7 +55037,7 @@ Just then, the one who'd put Luruka into a coma reappeared. The seal was about t
 そのあとに続いたのは、耳をつんざく爆発音と、谷に百朔もの苦しみをもたらした『災厄』だった。",1,"Before the group could react, a streak of light shot out from where the ""Sealing Cocoon"" had been...
 A deafening explosion followed, and with it came the ""calamity"" that had brought the valley a hundred cycles of suffering."
 "駆けつけたルルカとウルが、みんなを爆発から守った。短くも喜びにあふれた再会に、その場の全員が勇気づけられる。
-ルダリスは、すでに繭を破って現れていた。この先に待つのは、間違いなく困難な戦いだ。",1,"Luruka and Ur rushed in and shielded everyone from the blast. Their reunion was brief, but it lifted everyone's spirits.
+ルダリスは、すでに繭を破って現れていた。この先に待つのは、間違いなく困難な戦いだ。",1,"Luruka and Uru rushed in and shielded everyone from the blast. Their reunion was brief, but it lifted everyone's spirits.
 Rudalis had already broken out of the cocoon. A difficult fight lay ahead."
 "星臨者と仲間たちは励まし合い、ルルカに誓いを立てた。ルルカもまた、みずからの命を星臨者に託す。
 みんなは心を結ぶ儀式で信念をひとつにし、最後の決戦に備えた。",1,"The Starborn and their companions rallied one another and made a pledge to Luruka. In turn, Luruka entrusted her life to the Starborn.
@@ -55050,8 +55050,8 @@ Countless memories rekindled her fighting spirit and gave her the strength to br
 This time, the shaman's prayer was answered."
 追い詰められたルダリスは、瀕死になってもなお抗った……だが、消滅する寸前、星臨者に最期の願いを告げた――もう一度、あの竜の鱗を見せてほしいと。,1,"Cornered and near death, Rudalis fought on. Just before he faded away, he asked one last thing of the Starborn: to see the dragon scale again."
 竜の鱗から、威厳あるシークリッドの姿が現れた。彼女はみずからの手でルダリスの体を消し去り、谷は再び夜明けを迎えた……,1,"The imposing figure of Seaclid emerged from the dragon scale. She made Rudalis's body vanish with her own hands, and dawn broke over the valley once more..."
-ウルは鋭く異変を察し、前へ駆け出した。,1,Ur sensed something was wrong and bolted ahead.
-カードを操る女が再び姿を現し、その隙にウルの体から大狼の力を抜き取った。,1,The woman who wielded cards reappeared and seized the chance to draw the Great Wolf's power out of Ur.
+ウルは鋭く異変を察し、前へ駆け出した。,1,Uru sensed something was wrong and bolted ahead.
+カードを操る女が再び姿を現し、その隙にウルの体から大狼の力を抜き取った。,1,The woman who wielded cards reappeared and seized the chance to draw the Great Wolf's power out of Uru.
 すぐに追いたい気持ちはあったが、みんなの体力は限界だった。いまは村へ戻り、休むことが先決だ……,1,"The group wanted to give chase at once, but they were exhausted. For now, they had to return to the village and rest..."
 "肩を並べて戦い、生死をともにしたことで、獣人と翼人のわだかまりは消えた。
 そして、命を慰める祭礼、新たなはじまりを祝う宴……芽吹の谷に暮らすすべての者のための、タナの火祭りが幕を開ける――",1,"Having fought side by side and faced death together, the Furrians and Wingfolk let go of their old grievances.
@@ -55156,10 +55156,10 @@ Amid the blast and deafening roar, the damaged pedestal was miraculously restore
 テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and his Trango, startled by the Red Scorpion Gang's attack, ran off. The party discussed the Red Scorpion Gang's background and learned that they are a loosely organized band of thieves who stir up trouble all over.
 Terara decided to help Raven find his Trango. And to verify the Starborn's identity, Lily promptly joined the search party too."
 最初にトランゴと出会った場所に戻ると、案の定、地面にはいくつか痕跡が残されていた……,1,"The group returned to where they had first met the Trango and found tracks on the ground, just as they had expected..."
-一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのグリファのキボ『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the place where the party's trail-following ended, Terara and Lily, in perfect sync, thought of asking Kibo for help. And so Ur and Lily's Griffa Kibo, Heidi, set off on the search together."
-声を頼りにウルのいる場所へやって来ると、一行はあのトランゴの群れと、ひとりの見知らぬ獣人を目撃した……,1,The group followed the sound to Ur and spotted the Trango with a Furrian they didn't recognize...
+一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのグリファのキボ『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the place where the party's trail-following ended, Terara and Lily, in perfect sync, thought of asking Kibo for help. And so Uru and Lily's Griffa Kibo, Heidi, set off on the search together."
+声を頼りにウルのいる場所へやって来ると、一行はあのトランゴの群れと、ひとりの見知らぬ獣人を目撃した……,1,The group followed the sound to Uru and spotted the Trango with a Furrian they didn't recognize...
 "星臨者はウルのそばでトランゴを見つけた。そこにはちょうど、獣人語を話せるアニスも居合わせていた。テララは荷物を取り戻すと、ルルカが調合した秘語の霊薬を飲んだが、効果はあらわれなかった。
-トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",1,"The Starborn found the Trango beside Ur. Anais, who spoke Furrian, happened to be there as well. Terara retrieved the cargo and took the potion Luruka had made to help her understand the Common tongue, but it didn't work.
+トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",1,"The Starborn found the Trango beside Uru. Anais, who spoke Furrian, happened to be there as well. Terara retrieved the cargo and took the potion Luruka had made to help her understand the Common tongue, but it didn't work.
 The Trango still refused to follow strangers, so Anais led them back to the peddler."
 "トランゴはようやく行商ラベンのもとへと戻った。別れ際、アニスとテララは互いに名乗り合い、久しぶりにソザンカという名を耳にした。この会話を通して、テララは芽吹の谷の外の獣人について認識を新たにした。
 夜が深まるなか、ラベンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Trango finally returned to the merchant Raven. At the parting moment, Anais and Terara introduced themselves to each other, hearing the name Sozanka for the first time in a while. Through this conversation, Terara gained a renewed awareness of the Furrians outside Sprout Valley.
@@ -55175,7 +55175,7 @@ As the night deepened, Raven led the party to a nearby manor and suggested renti
 ナナチャはキャスベルに一行のもてなしを任せ、みずからは領主に知らせに向かった。一行は邸宅内でしばらく待つことになった。,1,Nanacha left Cathbelle to look after the guests and went to inform Lady Helwen. The group waited inside the manor.
 "一行は領主邸で待ちながら、ナナチャが準備したフリス特産のデザートを堪能した。しかし、テララはすこし落ち着かない様子だった。
 豪華で立派な邸宅よりも、彼女とウルは芽吹の谷の環境のほうが好きなのかもしれない……",1,"While waiting at Fleece Lord's Manor, the group enjoyed the local sweets Nanacha had prepared. Terara, however, looked uneasy.
-Perhaps she and Ur felt more at home in Sprout Valley than in the grand manor..."
+Perhaps she and Uru felt more at home in Sprout Valley than in the grand manor..."
 ルミィはフリス特産のペペアメを味わい、その独特の甘酸っぱさに惹きつけられた。,1,Lumi tried Fleece's famous Pepe Candy and took a liking to its unusual sweet-and-sour flavor.
 一行は領主『鉄輪夫人』の肖像画を目にし、間近に迫った面会を思って、少なからず緊張を覚えるのだった。,1,"The group caught sight of a portrait of the lord, the ""Iron Wheel Lady,"" and felt no small amount of nervousness at the thought of the meeting soon to come."
 邸宅内でもモーキュンが働いているのを見て、ルミィはフリスの者たちとキボの親密な関係に感心した。,1,"Seeing Mokyun at work inside the manor too, Lumi was impressed by how closely the people of Fleece lived and worked with Kibo."
@@ -55404,7 +55404,7 @@ The kind of wandering hero Xiaoyu had only ever seen in picture books was beginn
 "ルルカを診た村長は、ゆっくり休めば回復すると告げる。
 凶獣の再来は村長に百朔前の厳しい戦いを思い出させた。村長は星臨者に鍛冶屋に行って、あるものを取ってくるよう頼んだ。",1,"The Village Chief examined Luruka and said she'd recover with plenty of rest.
 The return of the fiendbeasts reminded the Chief of the fierce battle a hundred cycles earlier. The Chief asked the Starborn to fetch something from the smithy."
-テララを倒すと、存分に楽しんだウルは、星臨者を大狼の像まで乗せていってくれるという。,1,"After the Starborn defeated Terara, Ur had enjoyed the fight so much that the Luporime offered them a ride to the statue of the Great Wolf."
+テララを倒すと、存分に楽しんだウルは、星臨者を大狼の像まで乗せていってくれるという。,1,"After the Starborn defeated Terara, Uru had enjoyed the fight so much that the Luporime offered them a ride to the statue of the Great Wolf."
 カタルからもらった装備を身につけ、一行は霧隠れの森へ進んだ。,1,"Wearing the gear Katalua gave them, the group pressed on into the Mist-Veiled Forest."
 謎の野営地を探す途中、一行は巨大な竜王時代の遺跡を見つけた。だが、安全を考え、いまは近づかないことにした……,1,"While looking for the mysterious camp, the group found enormous ruins dating back to the Dragon King's era. For safety, they decided to keep their distance for now..."
 "星臨者が目を開けると、景色はすっかり変わっていた。
@@ -55412,7 +55412,7 @@ The return of the fiendbeasts reminded the Chief of the fierce battle a hundred 
 Alone in an empty world, the Starborn began to walk..."
 少女が力尽き、倒れようとした瞬間、星臨者は駆け寄った。ただの幻だと思っていたのに、両手はたしかに彼女を受け止めた。フードがゆっくり滑り落ちる。そこにあったのは、ルルカの顔だった……,1,"As the girl ran out of strength and began to fall, the Starborn rushed to her side. They had thought she was just a vision, but they caught her in their arms. Her hood slipped back, revealing Luruka's face..."
 昏睡状態のルルカは、脳内を孤独に彷徨っていた……茫然とするなか、温かなカルマが次第に現れ、静かにルルカの傍で彼女を守り続けるのであった……,1,"Comatose, Luruka wandered alone through her own mind. As she reeled in confusion, warm Karma gradually appeared and stayed by her side, quietly keeping her safe..."
-タナとウルの声で、ルルカは目を覚ました。信念と闘志を取り戻したルルカは、チルルに短く礼を述べると、ウルとともに戦場へ向かった――,1,"Tana and Ur's voices woke Luruka. With her resolve and fighting spirit restored, she briefly thanked Chilul and headed to the battlefield with Ur."
+タナとウルの声で、ルルカは目を覚ました。信念と闘志を取り戻したルルカは、チルルに短く礼を述べると、ウルとともに戦場へ向かった――,1,"Tana and Uru's voices woke Luruka. With her resolve and fighting spirit restored, she briefly thanked Chilul and headed to the battlefield with Uru."
 点将台の守衛が居峡関の鎮塞の宝『大寰鐘』を紹介すると、星臨者は、小玉が術を使ったときにもこの鐘が共鳴していたことを思い出した。,1,"A guard at the muster platform introduced the ""Great Bell of the Realm,"" which protected Juxia Pass. The Starborn remembered hearing the bell resonate when Xiaoyu used her magic."
 休憩中の新兵たちは、教官が星臨者の目覚ましい活躍を受けて追加訓練を命じたと噂し、今後の訓練がさらに厳しくなるのではと心配していた。,1,Recruits on a break heard that the instructor had ordered extra drills after the Starborn's remarkable performance. They worried that training would get even tougher.
 後方支援の兵士は戦熊キボを丹精込めて世話し、戦場でしっかり活躍してくれることを願っていた。,1,"A support soldier took great care of the Warbear Kibo, hoping they'd do well on the battlefield."
@@ -55707,9 +55707,9 @@ But..."
 "星臨者の力か……
 試してみる価値はあるのだ！",1,"The Starborn's power, huh...?
 It's worth a try!"
-ウルが興奮してる？,1,Is Ur excited?
+ウルが興奮してる？,1,Is Uru excited?
 ああ！このあたりでは、村のみんながキボに乗ってよく競ってるんだ。,1,Yeah! Folks from the village often race their Kibo around here.
-ほら、ちょうどそこでやってるだろ？ウルも混ざりたいのかもな。,1,"Look, they're racing right over there. Maybe Ur wants to join in."
+ほら、ちょうどそこでやってるだろ？ウルも混ざりたいのかもな。,1,"Look, they're racing right over there. Maybe Uru wants to join in."
 "フンフン、おもしろそうなのだ！
 急いでなければやってみたかったけど……",1,"Ooh, that looks fun!
 I'd give it a try if we weren't in a hurry..."
@@ -55723,7 +55723,7 @@ Something just flashed by!"
 Did you see its <color=#fed196>unusual color</color>?"
 "アタシが追跡する！
 ウル、行くぞ！オマエのはやさを見せてやれ！",1,"I'll track it down!
-Come on, Ur! Show them how fast you are!"
+Come on, Uru! Show them how fast you are!"
 "ドゥルは視力が弱いからな。 
 じっとして動かなければ、警戒されることはない。",1,"Dur don't see well.
 If you stand still, they won't notice you."
@@ -55731,7 +55731,7 @@ If you stand still, they won't notice you."
 だから、音を立てないように動かないと。",1,"Their hearing, though... That's sharp.
 We'll have to move without making a sound."
 "ウル、身をかがめて静かに歩くんだ。
-ゆっくり近づこう……",1,"Ur, crouch down and walk quietly.
+ゆっくり近づこう……",1,"Uru, crouch down and walk quietly.
 Let's get closer, nice and slow..."
 ふむふむ、やっと頼れるハンターらしいところが見られたのだ。,1,Mm-hmm. Now you're finally acting like a hunter we can count on.
 ドゥルを捕獲するときのコツは、静かにそーっと……,1,The trick to catching a Dur is to stay quiet and move slooowly...
@@ -55759,7 +55759,7 @@ You crude little wolf-tail girl!"
 コイツよりもたくさん凶獣を倒さないと！",1,"Come on, Flammy!
 We've gotta take down more fiendbeasts than her!"
 "行くぞ、ウル！
-こんなヤツに負けてられない！",1,"Let's go, Ur!
+こんなヤツに負けてられない！",1,"Let's go, Uru!
 I'm not losing to someone like her!"
 "これが若さか……戦闘中に
 騒々しくケンカできるなんてな。",1,"Ah, to be young...
@@ -55897,7 +55897,7 @@ I won't let you get away with it!"
 その隙にヤツらを倒すのだ！",1,"I'll keep Luruka safe.
 Take them down while I've got her covered!"
 "ルルカとウルを傷つけたな……
-許さないぞ！",1,"You hurt Luruka and Ur...
+許さないぞ！",1,"You hurt Luruka and Uru...
 You'll pay for that!"
 "うぅ！わたしがシャーマンさまを
 守れなかったせいで……",1,"Ngh! This happened because
@@ -55930,7 +55930,7 @@ Try each dish and tell me honestly if you like it.|Terara, I'd like you to taste
 Try each dish and tell me honestly if you like it."
 "ええ……？アタシがやんのか？
 でも、いまはおなか空いてないし……ウルがあんな状態じゃ食欲なんて……",1,"Huh...? You want me to do it?
-I'm not hungry... I don't feel like eating with Ur like this..."
+I'm not hungry... I don't feel like eating with Uru like this..."
 まったく！いつもなら「肉！肉！」ってうるさいくせに！,1,"Come on! You usually won't stop yelling ""Meat! Meat!"""
 "へこんでおなかを空かせてるなんて、らしくないのだ。
 星臨者の料理のウデはそこそこってとこだけど、気分転換になるぞ！",1,"Moping around on an empty stomach isn't like you.
@@ -55939,14 +55939,14 @@ The Starborn's a decent cook. It'll take your mind off things!"
 よし、調味料が手に入ったな！さっそく行って――,1,"Great, we've got the seasonings! Now let's—"
 あれ……そこにいるのルルカじゃない？,1,Wait... Isn't that Luruka over there?
 "ウルの食べるものを用意してあげたくて……
-はやく回復できるように精をつけなくては。",1,"I wanted to make some food for Ur...
+はやく回復できるように精をつけなくては。",1,"I wanted to make some food for Uru...
 She needs to build up her strength so she can recover."
 星臨者さまはどうされたのですか？,1,"What brings you here, Starborn?"
 料理の研究、そして調味料をもらうまでの経緯をルルカに話した。,1,I told Luruka about my cooking experiments and how we'd found the seasonings.
 畑で育てた食材で新しい料理を作る、ですか……,1,"Making new dishes with ingredients grown in the field, you say..."
 "もしかして、薬草と食べものを組み合わせたら、
 ウルの回復を助ける料理を作ることもできるのでしょうか。",1,"I wonder if we could combine herbs with food
-to make something that helps Ur recover."
+to make something that helps Uru recover."
 それは、『薬膳料理』って言うんだよ。,1,"That's called ""medicinal cooking."""
 "『薬膳料理』……ですか？
 星臨者さまはやはりもの知りなのですね。",1,"""Medicinal cooking""...?
@@ -55988,7 +55988,7 @@ That's a matter of honor and pride for me."
 "落ち着いて、テララ。
 なにがあったの？",1,"Calm down, Terara.
 What happened?"
-家に来てくれ！ウルが！,1,Come to my house! Something's happened to Ur!
+家に来てくれ！ウルが！,1,Come to my house! Something's happened to Uru!
 ……モルフォーレの仲間？,1,...One of Phantomfly's friends?
 待ち伏せだなんて、ひきょーだぞ！,1,An ambush? That's cheating!
 このキボは……ナイトフォールです！,1,This Kibo... It's a Vespervamp!
@@ -56553,7 +56553,7 @@ Phantomfly, King Raga, Spithorn, and Giganshaula."
 強敵を迎え撃つんだから、ちゃんと準備をしてから出発するんだよ！,1,"You'll be up against a tough enemy, so make sure you're ready before you leave!"
 さっそくはじめよう！,1,Let's get started right away!
 "ウルがペニーの匂いを感じとったみたいだ。
-つまりここらへんまで来てたってことだな。",1,"Ur seems to have picked up Penny's scent.
+つまりここらへんまで来てたってことだな。",1,"Uru seems to have picked up Penny's scent.
 That means Penny came this way."
 村から出たのは確実みたいだね……もうすこし先まで行ってみよう。,1,"Penny definitely left the village, then... Let's keep going."
 テララおねえちゃん、探しに来てくれてありがとう……,1,"Terara-nee, thank you for coming to find me..."
@@ -57624,21 +57624,21 @@ Going in through the gate? What a well-mannered hoe!"
 なあ星臨者、村の入口へ行こう。,1,"Come on, Starborn. Let's head to the village entrance."
 星臨者、あそこを見ろ。だれか座ってるみたいだ！,1,"Starborn, look over there! Someone's sitting there!"
 って、あれは……カタルか！？,1,Wait... Is that Katalua!?
-さあ行くぞ。ウルが新しい痕跡を見つけたみたいだ！,1,Come on! Looks like Ur found more tracks!
+さあ行くぞ。ウルが新しい痕跡を見つけたみたいだ！,1,Come on! Looks like Uru found more tracks!
 見ろ、あのツーモたちがなにか囲んでるけど……あれって、クワか？,1,"Look, those Tsumo are gathered around something... Is that the hoe?"
 クワについた蜜の粉に引き寄せられたようだな。ツーモたちの好奇心は並じゃないのだ。,1,The nectar dust on the hoe must have drawn them here. Tsumo are extraordinarily curious.
 いたずら好きなツーモたちだな。よし、さっさとクワを取り返すぞ！,1,"Mischievous little Tsumo! Right, let's get that hoe back!"
 クワを取り返したよ！,1,We got the hoe back!
 よし。戻って報告するのだ。,1,Good. Let's go back and report.
 さすが星臨者さん。あっという間に一面を耕しちゃった……,1,That's our Starborn! You tilled the whole field in no time...
-ウル、土をアタシのほうへ飛ばすなよ！,1,Ur! Stop kicking dirt at me!
-……これで間違いない、ってウルは言ってる。,1,...Ur says this is definitely the spot.
+ウル、土をアタシのほうへ飛ばすなよ！,1,Uru! Stop kicking dirt at me!
+……これで間違いない、ってウルは言ってる。,1,...Uru says this is definitely the spot.
 ……コホン、それじゃ……なあ星臨者、まずアンタが見てみるか……？,1,"...Ahem. Well... Starborn, would you like to look first...?"
 『恩恵石』は砂の下に隠れてるかもしれないからな。よく探すんだぞ。,1,"The ""Blessing Stone"" might be under the sand. Look carefully."
 ねえ、一個見つけたよ……星臨者さん、見て！,1,"I found one... Look, Starborn!"
 んー……石の真ん中の部分はなんなのだ……なんだか見覚えがあるが……,1,Hmm... What's that in the middle of the stone...? It looks familiar...
 やった、ついに集まったよ……！,1,Hooray! We've finally got them all...!
-ウル、よくやったぞ！,1,"Ur, well done!"
+ウル、よくやったぞ！,1,"Uru, well done!"
 はぁ……疲れたのだ……はやく帰るぞ、星臨者。,1,"Sigh... I'm exhausted... Let's hurry home, Starborn."
 第一の試練は……『初翼の試練』だ。,1,"The first trial is... the ""Trial of First Flight""."
 キボに乗り、5ヶ所すべての光る点を通過し、空島に到達すれば合格となる。,1,Ride a Kibo through all five glowing points and reach the floating island to pass.
@@ -58442,7 +58442,7 @@ All right. Next time I'll let her help and keep an eye on her."
 しかも傷ひとつないぞ！",1,"Whoa! You got all these soft feathers in no time...
 And not a mark on any of them!"
 "このまえ来たときはウルと一緒にやったんだけど、
-どうしても羽根を傷つけちゃって……",1,"Ur and I tried it last time I came here,
+どうしても羽根を傷つけちゃって……",1,"Uru and I tried it last time I came here,
 but we kept damaging the feathers..."
 へへっ、あとは紐を作れる草を集めたら終わりだ！,1,"Hehe! Now we just need some grass to make cord, and we're done!"
 材料、ぜんぶ集まったな！付き合ってくれて助かった！,1,That's everything we need! Thanks for coming with me!
@@ -60288,7 +60288,7 @@ More room to show what you can do, Boss!"
 I can't wait to see what you do with the Farm."
 "{playerName}、ちょっと来い！
 ウルのために考えた新技を披露するぞ！",1,"{playerName}, get over here a sec!
-I wanna show you Ur's new move!"
+I wanna show you Uru's new move!"
 勢いがあるね！,1,You've got     some fire!
 すごくいい感じ！,1,Looks great!
 "だろだろ～？{playerName}はわかってるな！
@@ -60322,7 +60322,7 @@ You've gotta keep winning and climb to the top!"
 "焦るなって！リーグは長いんだから。
 きっとそのうち戦うことになる！",1,"What's the rush? There's a lot of the league left.
 We'll go up against each other sooner or later!"
-そんときは、ウルとアタシの全力を見せてやる！,1,"And when we do, Ur and I will show you what we've got!"
+そんときは、ウルとアタシの全力を見せてやる！,1,"And when we do, Uru and I will show you what we've got!"
 "ボス！いらっしゃい！
 収穫を手伝いに来てくれたの？",1,"Hey, Boss! Good to see you!
 Here to help with the harvest?"
@@ -61899,7 +61899,7 @@ How many Clodime are in the field now, ribbit?"
 シャルル村の屋台がある通りで、取り引きに関わる口論を目撃した。,1,I witnessed an argument over a deal on Charlulu Village's market street.
 みんなが村の外に集まり、完璧に準備が整った。,1,"Everyone gathered outside the village, and the preparations were perfectly complete."
 カルマーナと呼ばれる水晶がこの地に再び生命を与えた。それは、ソザンカの恩恵でもあった。,1,"The crystal called Kalamana restored life to this land. This, too, was a blessing from Sozanka."
-一行のまえに飛び出してきたウルは、ルミィとの再会の喜びまでもたらしてくれた。,1,"Ur sprang out in front of us, bringing a joyful reunion with Lumi as well."
+一行のまえに飛び出してきたウルは、ルミィとの再会の喜びまでもたらしてくれた。,1,"Uru sprang out in front of us, bringing a joyful reunion with Lumi as well."
 祭壇に秘められている遠い過去の記憶と、共鳴できそうな気がする……,1,I felt I could resonate with the memories of the distant past hidden in the altar...
 星臨者は彫像から3つの気配を感じた。そのなかから一体を仲間に選ぶことができるようだ。,1,The Starborn sensed three presences from the statue. It seems one of them can be chosen as a companion.
 テララたちは、突然目のまえに現れた不思議なキボに強い興味を抱いた。,1,Terara and the others were very intrigued by the mysterious Kibo that suddenly appeared before them.
@@ -61908,7 +61908,7 @@ How many Clodime are in the field now, ribbit?"
 森のなかにある一風変わった彫刻はシャルル村のトーテムで、村の木彫り師チルルの手によるものだという。,1,"I learned that the unusual sculpture in the forest was a totem of Charlulu Village, made by Chilul, the village woodcarver."
 ルルカはシャーマンの力で、森の御霊を呼び出した。,1,Luruka used her shamanic powers to summon the Spirit of the Forest.
 御霊の姿は消えてしまったが、星臨者はまだ疑問を感じていた。,1,"The Elder Spirit vanished, but I still had questions."
-ウルが凶獣の気配を察知し、みんなで応戦することにした。,1,"Ur sensed a fiendbeast nearby, and we decided to fight it together."
+ウルが凶獣の気配を察知し、みんなで応戦することにした。,1,"Uru sensed a fiendbeast nearby, and we decided to fight it together."
 みんなを守ったルルカは力尽きてしまう。話し合い、ひとまず村に帰ることにした。,1,"Luruka exhausted herself protecting us. After talking it over, we decided to return to the village for now."
 幸いルルカの体に大きな異常はなかった。凶獣が出現したことを村長に伝えると、村長は過去の記憶を思い出したようだ。,1,"Fortunately, Luruka was not seriously hurt. When I told the Village Chief about the fiendbeast, it seemed to stir memories of his past."
 鍛冶工房に行き、エンカクとモモから村長が準備を依頼していた道具を受け取った。,1,I went to the smithy and collected the tools the Village Chief had asked Enkaku and Momo to prepare.
@@ -62388,12 +62388,12 @@ They're great at finding shortcuts through the woods, too."
 can take half a day."
 でも、それもキボと心が通じ合ってこそ！,1,But first you've got to understand each other!
 "まあ、ウルの一番の親友はアタシだけど。
-アンタなら気持ちよく走らせることができるはずだ！",1,"I'm still Ur's best friend, of course.
-But I bet you can get Ur running nice and easy!"
+アンタなら気持ちよく走らせることができるはずだ！",1,"I'm still Uru's best friend, of course.
+But I bet you can get Uru running nice and easy!"
 "ウルの足の動きに集中するんだ。
 そうすれば、大狼さまの像に
-一番はやくたどり着く道を見つけてくれるぞ！",1,"Watch the way Ur's paws move.
-Do that and Ur will show you the quickest way
+一番はやくたどり着く道を見つけてくれるぞ！",1,"Watch the way Uru's paws move.
+Do that and Uru will show you the quickest way
 to the statue of the Great Wolf!"
 いっくぞ～！ウヴァ！,1,Here we gooo! Uva!
 最強のハンターにとっては大自然こそ生きる場所なんだ！,1,The best hunter in the world belongs out in the wild!
@@ -62446,9 +62446,9 @@ The whole place was full of poison mist a minute ago..."
 なにか薬を作ったのかも？,1,Maybe they made some kind of medicine?
 "お姉ちゃん、星臨者さま、<color=#fed196>家に行きましょう。</color>
 ウルの手当てをしなければ！",1,"Sis, Starborn, <color=#fed196>let's go home</color>.
-We need to tend to Ur's wounds!"
+We need to tend to Uru's wounds!"
 "ああ！ウル、もうすぐ家に着く。
-もう大丈夫だからな……",1,"Yeah! We're almost home, Ur.
+もう大丈夫だからな……",1,"Yeah! We're almost home, Uru.
 You're gonna be all right..."
 "進化教団のせいで……
 アイツらのこと、<color=#fed196>じっちゃんにも伝えに行こう</color>。",1,"It's all the Evolutionary Order's fault...
@@ -63130,7 +63130,7 @@ are vital to Fleece!"
 ほんとに止まったらただのバカじゃない！",1,"What kind of idiot would stop
 just because you told them to?!"
 うぅ、みんな待って！追いつけないよ！,1,Wait for me! I can't keep up!
-ほら！ウルに乗れ！,1,Here! Get on Ur!
+ほら！ウルに乗れ！,1,Here! Get on Uru!
 うん！ありがとう！,1,Yeah! Thanks!
 あいつ、町のなかに逃げ込んだぞ！,1,They ran into town!
 重そうな服を着てるくせに、ずいぶん走るのがはやいな！,1,Pretty quick for someone wearing all those heavy clothes!
@@ -63251,7 +63251,7 @@ would come in handy for finding Kibo!"
 すごくいい匂いだ！",1,"This spice stuff, or whatever it's called...
 Smells amazing, too!"
 "ウル！
-しっかり追跡するんだぞ！",1,"Ur!
+しっかり追跡するんだぞ！",1,"Uru!
 Follow that trail!"
 "行き止まりだね……
 きっとこの近くにいるはずだよ！",1,"A dead end...
@@ -63987,7 +63987,7 @@ A few thousand cycles can change the way a species looks."
 "この2本の角を見るに竜人っぽいけど、
 背後にある光輪は……うーん、天穹を征服して『<ruby=太陽>ウル</ruby>』と
 肩を並べられると思ってたんだろうな。",1,"Those two horns make it look like a Dragonkin.
-But that halo behind it... Hmm, they must've thought that by conquering the heavens, they and ""<ruby=sun>Ur</ruby>""
+But that halo behind it... Hmm, they must've thought that by conquering the heavens, they and ""<ruby=sun>Uru</ruby>""
 would stand as equals."
 空を目指したのか……翼人と似てるな。,1,They wanted to reach the sky... Just like the Wingfolk.
 "翼人のほうが現実的なのだ……どれほど崇高な志を持っていても、
@@ -64054,7 +64054,7 @@ How did they ever build this thing...?"
 "あたしが知る限り、
 これでも竜王時代の像のなかでは小さいほうなのだ。",1,"From what I've seen,
 this one's small for a statue from the Dragon King's era."
-よく見たら、この像の手にも『<ruby=太陽>ウル</ruby>』があるんだな。,1,"Look closer and there's a ""<ruby=sun>Ur</ruby>"" in this statue's hand, too."
+よく見たら、この像の手にも『<ruby=太陽>ウル</ruby>』があるんだな。,1,"Look closer and there's a ""<ruby=sun>Uru</ruby>"" in this statue's hand, too."
 落ちないように気をつけるのだ～,1,Careful you don't fall~
 こんくらいの距離、ラクショーだって！,1,A jump like this? Piece of cake!
 草のおかげで助かったぁ……ありがと。,1,That grass saved me... Thanks.
@@ -65883,18 +65883,18 @@ So we'll need to set up a ""Kibo Dining Hall,"" too."
 ここにいたのか。星臨者、いい知らせがあるんだ！,1,"There you are, Starborn! I've got good news!"
 "ふふーん、よーく聞けよ。
 これからはアンタをウルに乗せて移動することにしたんだ！",1,"Heh, listen up.
-From now on, you can ride Ur to get around!"
-またウルに負担をかけちゃうね……,1,So I'll be leaning on Ur again...
+From now on, you can ride Uru to get around!"
+またウルに負担をかけちゃうね……,1,So I'll be leaning on Uru again...
 "そんな、心配すんなって。
 ウルはだれかを乗せて、すごいはやさで走れるのが自慢なんだ。",1,"Aw, don't worry about that.
-Ur's proud of running super fast with a rider!"
-ほら、すっごく喜んでるだろ？,1,See? Ur's thrilled!
+Uru's proud of running super fast with a rider!"
+ほら、すっごく喜んでるだろ？,1,See? Uru's thrilled!
 だけど、乗るまえに専用の『鞍』を用意しないとな。,1,"But before you ride, we'll need to make a ""Saddle"" that fits."
-ウルはふかふかしてるけど、『鞍』が必要なの？,1,"Ur's already so fluffy. Do I really need a ""Saddle""?"
+ウルはふかふかしてるけど、『鞍』が必要なの？,1,"Uru's already so fluffy. Do I really need a ""Saddle""?"
 "もちろん。『鞍』ってのは、
 それぞれのキボの体型に合わせて作るもんなんだ。",1,"Of course. A ""Saddle""
 has to fit the shape of the Kibo it's made for."
-『鞍』があれば、ウルだってアンタを乗せて動きやすくなるぞ。,1,"A ""Saddle"" will make it easier for Ur to carry you."
+『鞍』があれば、ウルだってアンタを乗せて動きやすくなるぞ。,1,"A ""Saddle"" will make it easier for Uru to carry you."
 なるほどね。うん、作ってみよう！,1,"I see. Alright, let's make one!"
 "『鞍』の製作には作業台が必要なんだけど……
 あっ！もう作ってあるんだな。それなら、話がはやい。",1,"You'll need a Workbench to make a ""Saddle""...
@@ -66389,7 +66389,7 @@ I-I promise!"
 これほど回復がはやいのは、きっと<color=#fed196>『<ruby=万物の神>ソザンカさま</ruby>』</color>のご加護ですね。",1,"Ahem... Anyway!
 You must have healed so quickly thanks to the blessing of <color=#fed196>""<ruby=God of All Things>Sozanka-sama</ruby>""</color>."
 "お姉ちゃんとウルが森であなたを見つけて、
-ここに運んだときにはひどいケガで……",1,"My sister and Ur found you in the forest.
+ここに運んだときにはひどいケガで……",1,"My sister and Uru found you in the forest.
 You were badly hurt when they brought you here..."
 "体内のカルマもひどく乱れていたので、
 助からないかも……と心配しました。",1,"The Karma in your body was in turmoil, too.
@@ -66433,7 +66433,7 @@ Hmm... How about ""Heart-Fluttering Elixir of Magic Words""?"
 苦労して森から運んだ甲斐があった。",1,"Oh, right.
 If you're up on your feet, I guess you're doing okay now, huh?
 Good thing we went to all the trouble of hauling you out of the forest."
-アタシとウルのおかげだな、へへっ！,1,"It's all thanks to me and Ur, hehe!"
+アタシとウルのおかげだな、へへっ！,1,"It's all thanks to me and Uru, hehe!"
 "見つけたときは息もたえだえって感じで。
 いまにも『<ruby=死後の世界>プチェ</ruby>』に行っちゃいそうだったんだぞ～",1,"When I found you, you were barely breathing.
 I thought you were about to go straight to ""Puche""!"
@@ -66448,7 +66448,7 @@ A girl with long ears, a tiny one, and a blue dragon.|Thanks... By the way, did 
 A girl with long ears, a tiny one, and a blue dragon."
 "んー……見てないなぁ。あんときは、ウルにぐいぐい引っ張られて
 大狼さまの像んとこに連れて行かれて……
-そしたらそこに、アンタがひとりで倒れてたからさ。てきとーにここまで引きずって――",1,"Hmm... I didn't see them. Ur kept tugging at me
+そしたらそこに、アンタがひとりで倒れてたからさ。てきとーにここまで引きずって――",1,"Hmm... I didn't see them. Uru kept tugging at me
 and led me to the statue of the Great Wolf...
 You were lying there all alone, so I just dragged you back here—"
 あっ！いや、アンタを運ぶの、ほんとーに大変だったんだぞ！,1,"Oh! I mean, carrying you was seriously hard work!"
@@ -66887,16 +66887,16 @@ It still scares me a little, actually."
 まったく、どこに行ってたんだ？ははっ。",1,"Ha ha! There, there.
 Where have you been, huh?"
 "こちらはお姉ちゃんのキボ、ウルです。
-あなたを村に運んだのもこの子なんですよ。",1,"This is Ur, my sister's Kibo.
-Ur's the one who carried you to the village."
+あなたを村に運んだのもこの子なんですよ。",1,"This is Uru, my sister's Kibo.
+Uru's the one who carried you to the village."
 "大丈夫、ウルはアンタのことをもう仲間だと思ってる。
-ほら、触ってみろ。気持ちいいぞ！",1,"Don't worry. Ur already thinks of you as a friend.
-Go on, pet Ur. Feel how soft that fur is!"
-ウルは警戒心が強いはずでは……,1,I thought Ur was wary of strangers...
+ほら、触ってみろ。気持ちいいぞ！",1,"Don't worry. Uru already thinks of you as a friend.
+Go on, pet Uru. Feel how soft that fur is!"
+ウルは警戒心が強いはずでは……,1,I thought Uru was wary of strangers...
 "そうだけど……
 あの日{playerName}を見つけたのもウルだったし、気が合うのかもな！",1,"True, but...
-Ur was the one who found {playerName} that day. Maybe they just get along!"
-ありがとう、ウル。,1,"Thank you, Ur."
+Uru was the one who found {playerName} that day. Maybe they just get along!"
+ありがとう、ウル。,1,"Thank you, Uru."
 "なんだなんだ！
 こっちに来るな～っ！",1,"Hey! What's going on?
 Stay back!"
@@ -66974,7 +66974,7 @@ That's where we found {playerName}. If they fell together, the others might be n
 "うんうん、たしかにそのとーりなのだ。
 落ちたあとはキミたちを追うのに必死で、探しに戻る時間はなかったし……",1,"Yeah, you've got a point.
 After the fall, I was so busy keeping up with you lot, I never had time to go back and look..."
-あっ、ウル！こら、待て！,1,"Hey, Ur! Wait up!"
+あっ、ウル！こら、待て！,1,"Hey, Uru! Wait up!"
 せいりんしゃ……,1,Starborn...
 "ルミィさま。星臨者さまは空から降臨する者と仰っていましたよね。
 それはつまり……この方は『<ruby=雲海の国>ソガタール</ruby>』から来たということでしょうか？",1,"Lumi-sama, you said a Starborn is someone who descends from the sky.
@@ -67200,7 +67200,7 @@ There may be something we're still missing."
 "……そろそろ森の奥へ向かいましょうか。
 もしかしたら手がかりが見つかるかもしれません。",1,"...Shall we go deeper into the forest?
 We might find a clue there."
-んん？ウル、どうした？,1,"Hmm? Ur, what's wrong?"
+んん？ウル、どうした？,1,"Hmm? Uru, what's wrong?"
 "おい、アイツら森の奥にいるキボじゃ？
 なんでこんなところに！？",1,"Hey, aren't those the Kibo that live deep in the forest?
 What are they doing out here?!"
@@ -67240,7 +67240,7 @@ How are you supposed to fight while protecting Luruka?"
 う……まあ、それはその……,1,"Urk... Well, I mean, that's..."
 そうと決まれば、いそいで帰るのだ！,1,Then let's hurry back!
 "ウル、村まで全速力だ！
-いや、待てよ。それじゃルルカが耐えられないかも……！",1,"Ur, full speed to the village!
+いや、待てよ。それじゃルルカが耐えられないかも……！",1,"Uru, full speed to the village!
 Wait. Luruka might not be able to take that...!"
 "慌てなくていい。
 きっと大丈夫だから。",1,"There's no need to rush.
@@ -67249,7 +67249,7 @@ She'll be all right."
 "ふらりとくずれるルルカの体を慌てて抱きとめる。
 呼吸は弱々しく、いまにも消えいりそうだった。",1,"I rushed to catch Luruka as she collapsed.
 She was barely breathing, and even that seemed about to stop."
-ルルカを慎重にウルの背中に乗せた。,1,I carefully lifted Luruka onto Ur's back.
+ルルカを慎重にウルの背中に乗せた。,1,I carefully lifted Luruka onto Uru's back.
 じっちゃん、ルルカはどう！？,1,"Grandpa, how's Luruka?!"
 "なに、大したことはない。ただのカルマの使いすぎじゃ。
 じきに目覚める。完全に回復するには、すこし時間がかかるじゃろうが。",1,"Oh, she'll be fine. She just used too much Karma.
@@ -67466,7 +67466,7 @@ Anyway, don't take what I said too seriously, okay?"
 Luruka and I aren't sisters by blood."
 "ルルカも昔、アンタと同じように、大狼さまの像の近くで倒れてた。
 それをアタシとウルで村に連れて帰ったんだ。",1,"I found Luruka passed out by the Great Wolf's statue, just like I found you.
-Ur and I brought her back to the village."
+Uru and I brought her back to the village."
 "ルルカって名前も、じっちゃんが付けた。
 あの子にはシャーマンの素質があるって言ってさ。",1,"Grandpa's the one who named her Luruka, too.
 He said she had the makings of a shaman."
@@ -67769,7 +67769,7 @@ We could search like this until dark and find absolutely nothing."
 手分けしたほうがいいと思わないか？,1,Don't you think we should split up?
 "ああ！ちょうど同じことを思ってた！
 アタシとウル、アンタと星臨者で二手に分かれよう。",1,"Yeah! I was thinking the same thing!
-Ur and I will go one way. You and the Starborn go the other."
+Uru and I will go one way. You and the Starborn go the other."
 "このあたりを手分けして探すんだ。
 ひと通り調べられたらまたここに集合！",1,"We'll split up and search around here.
 Meet back here once we've covered the area!"
@@ -67786,7 +67786,7 @@ You're seriously lucky!"
 羽根か……？,1,A feather...?
 綺麗な色と形をしてる……アビィが好きそうなのだ！,1,What a lovely shape and color... Abby would love this!
 うーん、でも……このあたりに結局、手がかりは――,1,"Hmm, but... I guess there aren't any clues around here—"
-ウル、避けろ！！,1,"Ur, dodge!!"
+ウル、避けろ！！,1,"Uru, dodge!!"
 テララの声だぞ！行ってみよう！,1,That's Terara's voice! Let's go!
 ふぅ……すごい力だった。疲労困憊なのだ～,1,Phew... That took a lot out of me. I'm beat!
 "星臨者の隣で羽根をバタバタさせてただけじゃなかったか？
@@ -67827,7 +67827,7 @@ It tastes way better than it looks!"
 "しかも、ルルカは栄養が偏らないように気を使うからさ。
 野菜と肉がちょうどよく入ってるんだ！ありがたいことだよな？へへっ。",1,"Luruka makes sure her meals are balanced, too.
 Just the right amount of veggies and meat! Aren't we lucky? Heh heh."
-野菜をウルの皿に避けるヤツが言っても、説得力がなぁ～,1,Says the one who puts her vegetables on Ur's plate.
+野菜をウルの皿に避けるヤツが言っても、説得力がなぁ～,1,Says the one who puts her vegetables on Uru's plate.
 テララの野営地で食事の時間を楽しんだ。,1,I enjoyed the meal at Terara's camp.
 "はあっはあっ……
 きゃあああああ――",1,"Huff... huff...
@@ -68179,8 +68179,8 @@ It's the finest tail around. I take good care of it!"
 空を飛べるのは、それだけで素晴らしいことなのだ！",1,"Well said! The Starborn loved the view from Abby's back.
 Being able to fly is wonderful all by itself!"
 "ちぇー！星臨者はウルにだって乗ったことあるし！
-今度ウルのふわふわでサラサラなしっぽを触らせてやる。そうすればよさがわかるはずだ！",1,"Oh, come on! The Starborn's ridden Ur, too!
-Next time, I'll let you feel Ur's soft, silky tail. Then you'll see what the fuss is about!"
+今度ウルのふわふわでサラサラなしっぽを触らせてやる。そうすればよさがわかるはずだ！",1,"Oh, come on! The Starborn's ridden Uru, too!
+Next time, I'll let you feel Uru's soft, silky tail. Then you'll see what the fuss is about!"
 "えー！それじゃ意味が……って、
 なんかこの言い争い自体に意味ない気がしてきたな。",1,"Hey! That defeats the whole... Wait.
 I'm starting to think this whole argument is pointless."
@@ -68985,7 +68985,7 @@ Only a fish that had fought its way up a waterfall could have that kind of stren
 自然のうまみが口のなかに広がってる！）",1,"(Just grilled with barely any seasoning, and there's no fishy smell at all!
 That rich, natural flavor fills my whole mouth!)"
 心の声が長すぎるのだ！,1,That was way too much inner monologue!
-おい、この魚、うますぎるぞ！ウルも食べてみな！,1,"Hey, this fish is amazing! Try some, Ur!"
+おい、この魚、うますぎるぞ！ウルも食べてみな！,1,"Hey, this fish is amazing! Try some, Uru!"
 どーだ！うまいだろ！,1,"Well? Pretty good, huh!"
 足りなければ、私の分も差し上げます。あまり肉は食べませんので。,1,"If you want more, you can have my share. I don't eat much meat."
 シンフォーリア、あの……気になってたんだけど……,1,"Symphoria, um... Something's been bothering me..."
@@ -69049,7 +69049,7 @@ When the Wingfolk's prey fled into Charlulu Village's territory, the only way to
 "うん、そうだな。
 まあ、無事に星臨者の仲間を見つけたし、アタシも大手を振って村に帰れる！",1,"Yeah, good idea.
 We found your friends safe and sound, Starborn. Now I can go home with my head held high!"
-さあ、ウル！家に帰るぞ！,1,"Come on, Ur! We're going home!"
+さあ、ウル！家に帰るぞ！,1,"Come on, Uru! We're going home!"
 こら、起きろ！！,1,"Hey, wake up!!"
 はっ！？だ、だれだ！敵襲かぁ！？,1,Huh?! W-who's there?! Are we under attack?!
 なんだぁ、テララと星臨者か……,1,"Oh, it's you, Terara. And the Starborn..."
@@ -69682,7 +69682,7 @@ As the village shaman, I can't stand by and do nothing!"
 We know it's dangerous. If anything happens, we'll make a run for it!"
 "うん、あたしはここでテララを待つから。
 『<ruby=陽>ウル</ruby>』が沈むまで戻らなかったら……",1,"Right. I'll wait for Terara here.
-If you're not back by the time ""Ur"" sets..."
+If you're not back by the time ""Uru"" sets..."
 村のみんな、総動員して探しに行くよ！,1,I'll round up the whole village to come find you!
 やれやれ、ただの『怖い話』だと思ったら……村全体の危機に発展しちゃったのだ！,1,"Ugh, I thought it was just a ""scary story""... Now the whole village is in danger!"
 心配しないで、無事に帰ってくるから。,1,Don't worry. We'll be back safe and sound.
@@ -69923,10 +69923,10 @@ Everything we do is for the glory of evolution...!"
 私を援護しろ、このキボどもに進化の力を注ぎこんでやる！",1,"That lesser race can't even wield magic!
 Cover me. I'll infuse these Kibo with the power of evolution!"
 ルルカ！逃げて！,1,Luruka! Run!
-ウル！？,1,Ur!?
+ウル！？,1,Uru!?
 この凶獣、邪魔すんな！,1,"Get out of my way, you fiendbeast!"
 ルルカ！大丈夫か！？,1,Luruka! Are you okay?!
-お姉ちゃん……ウルが！ウルがわたしを守って……,1,Sis... Ur! She protected me and...
+お姉ちゃん……ウルが！ウルがわたしを守って……,1,Sis... Uru! She protected me and...
 傷が深い……急いで治療しないと……！,1,His wounds are deep... I have to treat him quickly...!
 凶獣はまだ倒れてない！ルルカを守ろう！|凶獣はまだ倒れてない！ルルカを守らなきゃ！,1,The fiendbeast's still standing! We have to protect Luruka!|The fiendbeast's still standing! We have to protect Luruka!
 "くっ、なぜ妖精が蛮族とともに！？
@@ -69935,12 +69935,12 @@ I'll deal with you all at once!"
 いたぞ！星臨者だ！,1,There! It's the Starborn!
 援軍か……！ちっ、『あの御方』に報告するぞ。撤退だ！,1,"Reinforcements...! Tch. I'll report this to ""the one we serve."" Fall back!"
 待て！ごほごほ……,1,"Wait! Cough, cough..."
-追いかけるのはムリなのだ！それより、ウルは大丈夫なのか？,1,We can't go after them now! How's Ur?
+追いかけるのはムリなのだ！それより、ウルは大丈夫なのか？,1,We can't go after them now! How's Uru?
 <ruby=くそっ>クカッマンチャチャ</ruby>！,1,<ruby=damn>Kukammanchacha</ruby>!
-ルルカ、ウルはどう？,1,"Luruka, how's Ur doing?"
+ルルカ、ウルはどう？,1,"Luruka, how's Uru doing?"
 "止血はしました……
 ですが、傷が深くて……すぐに村に戻って治療しないと……",1,"I've stopped the bleeding...
-But the wound is deep. We need to get Ur back to the village for treatment right away..."
+But the wound is deep. We need to get Uru back to the village for treatment right away..."
 諸君、無事か！？,1,"Everyone, are you unharmed!?"
 ザンク……さっきはありがとう。,1,Zank... Thanks for earlier.
 つっ、翼もちの……えっと……星臨者さんの、知り合い？,1,A w-winged... um... someone the Starborn knows?
@@ -69954,11 +69954,11 @@ Did you sense that this great fairy was in danger?"
 そこに狼の遠吠えが聞こえてな……獲物を探しに来て、諸君と出くわした。",1,"No, we just happened to be hunting nearby.
 Then we heard a wolf howl... We came looking for game and ran into you lot."
 すごい偶然なのだ……,1,It's a huge coincidence...
-細かいことはあとにしよう。いまはウルを村に連れ帰らないと。,1,We can talk later. Right now we've got to get Ur back to the village.
+細かいことはあとにしよう。いまはウルを村に連れ帰らないと。,1,We can talk later. Right now we've got to get Uru back to the village.
 "ええ、ですが……ウルは血が止まったばかりで
-ゆっくり移動しないと傷口が広がってしまいます……",1,"Yes, but... Ur's only just stopped bleeding.
+ゆっくり移動しないと傷口が広がってしまいます……",1,"Yes, but... Uru's only just stopped bleeding.
 If we move too fast, the wound could tear open..."
-わ……わたしが、ウルを背負う！力持ち、だから――,1,I-I can carry Ur! I'm strong enough to—
+わ……わたしが、ウルを背負う！力持ち、だから――,1,I-I can carry Uru! I'm strong enough to—
 カタル！？大丈夫ですか？どこかおケガが？,1,Katalua?! Are you all right? Are you hurt anywhere?
 "この牛ツノ娘、昨日から見張りで休んでないのに、ずっと戦ってたのだ……
 そんな状態でよくここまで頑張ったな。",1,"This horned girl hasn't had a break since she went on watch yesterday, and she's been fighting this whole time...
@@ -69966,9 +69966,9 @@ I'm amazed she's kept going this long."
 カタル……本当にありがとうございます。,1,Katalua... Thank you so much.
 だ、大丈夫……まだ、動けるから！ううっ……,1,I-I'm fine... I can still move! Ngh...
 それなら、アタシに任せとけ！,1,"In that case, leave it to me!"
-テララはウルを背負おうとしたが、担ぎ上げるには力が足りなかった。,1,"I saw Terara try to get Ur onto her back, but she wasn't strong enough to lift Ur."
-テララがぐらりと揺れると、ウルが苦しげに呻いた……,1,I heard Ur groan in pain as Terara lost her balance...
-うわっ！ウル、ご、ごめんな！,1,"Whoa! Ur, I-I'm sorry!"
+テララはウルを背負おうとしたが、担ぎ上げるには力が足りなかった。,1,"I saw Terara try to get Uru onto her back, but she wasn't strong enough to lift Uru."
+テララがぐらりと揺れると、ウルが苦しげに呻いた……,1,I heard Uru groan in pain as Terara lost her balance...
+うわっ！ウル、ご、ごめんな！,1,"Whoa! Uru, I-I'm sorry!"
 翼人の助けを求める。|翼人の助けを求める。,1,Get help from  the Wingfolk.|Get help from  the Wingfolk.
 僕がやってみようか。|私がやってみようか。,1,Want me to try?|Want me to try?
 やめたほうが……その細い腕じゃ、狼しっぽ娘にも負けるのだ。,1,Better not... Those skinny arms aren't even as strong as the wolf-tail girl's.
@@ -69986,7 +69986,7 @@ I'll explain everything to the villagers myself!"
 お手伝いします！,1,We'll help!
 "そうだな、そこのフィンヴォルフは俺とキリで運べそうだが……
 空中で安定させるのは難しいかもしれない。",1,"Kiri and I could probably carry that Luporime...
-Might be hard to keep Ur steady in the air, though."
+Might be hard to keep Uru steady in the air, though."
 カタルの盾を使おう。,1,"Katalua's      shield, then."
 木で担架を作ろう。,1,Let's make a stretcher out of wood.
 いい考えなのだ！さっすが、星臨者！,1,Good thinking! That's our Starborn!
@@ -70001,7 +70001,7 @@ She looks too worn out to hold it anyway. Two birds with one stone!"
 たしかにこの盾は使えそうだな。隊長、試してみよう。,1,"This shield might actually be useful. Captain, let's give it a try."
 ハハハ！いいぞ！力仕事は得意だ！,1,Ha ha ha! Sounds good! I can do the heavy lifting!
 私も支えるのを手伝います！,1,I'll help hold it steady!
-翼人たちはウルを盾に乗せ、危うげなく飛び立った。,1,I watched the Wingfolk settle Ur onto the shield and lift off without a wobble.
+翼人たちはウルを盾に乗せ、危うげなく飛び立った。,1,I watched the Wingfolk settle Uru onto the shield and lift off without a wobble.
 よかった！うまくいきましたね！,1,Thank goodness! It worked!
 よし、出発しよう！アタシが先導する！,1,"Alright, let's move out! I'll lead the way!"
 あっ！星臨者とシャーマンさまが戻ってきた！,1,Oh! The Starborn and the shaman are back!
@@ -70011,7 +70011,7 @@ She looks too worn out to hold it anyway. Two birds with one stone!"
 えぇ？シャーマンさま？これは……いったいどういうことですか？,1,Huh? Shaman? What's going on here?
 ルルカが森での出来事を民兵隊のみんなに説明した。,1,I listened as Luruka told the militia what had happened in the forest.
 まさか、そんなことが……,1,I can't believe it...
-翼人がウルを助けてくれるなんて。,1,I never thought the Wingfolk would save Ur...
+翼人がウルを助けてくれるなんて。,1,I never thought the Wingfolk would save Uru...
 その……仲間を助けてくれてありがとう。,1,Um... thanks for saving our friends.
 ふふっ、気にしないでください。,1,"Hehe, don't mention it."
 無事送り届けられたな。ザンク隊長、戻ろう。,1,"We got them back safely. Let's go, Captain Zank."
@@ -70049,19 +70049,19 @@ I imagine the hunting hasn't been easy for Charlulu Village either."
 わからないわ……これまで直接話したことがなかったし。,1,I don't know... I'd never spoken to any of them before.
 あの翼人のお姉さん、おもしろかったね！友達になれそう！,1,That Wingfolk woman was funny! I bet we could be friends!
 むうう……噂ほど……怖くなかった、かな？,1,Hmm... I guess they weren't as scary as the rumors made them sound...?
-おい！ぼーっとすんな！はやくウルを村まで運ぼう！,1,Hey! Quit staring! We need to get Ur to the village!
+おい！ぼーっとすんな！はやくウルを村まで運ぼう！,1,Hey! Quit staring! We need to get Uru to the village!
 "手当ては終わりました。これで大丈夫なはず……
-ありがとうございました。",1,"I've finished treating Ur. That should do it...
+ありがとうございました。",1,"I've finished treating Uru. That should do it...
 Thank you, everyone."
-ルルカ……ウルは大丈夫そうか？,1,Luruka... Is Ur going to be all right?
+ルルカ……ウルは大丈夫そうか？,1,Luruka... Is Uru going to be all right?
 "大丈夫……治してみせる。
-ウルはわたしを守ってくれたんだもの！",1,"Ur will be all right... I'll make sure of it.
-Ur protected me, after all!"
+ウルはわたしを守ってくれたんだもの！",1,"Uru will be all right... I'll make sure of it.
+Uru protected me, after all!"
 "はあ……実はさ、アタシとウルは村長の頼みで、
-最近谷に現れた怪しいヤツらを調べてたんだ……",1,"Well... actually, the Village Chief asked Ur and me to investigate
+最近谷に現れた怪しいヤツらを調べてたんだ……",1,"Well... actually, the Village Chief asked Uru and me to investigate
 some shady people who'd been turning up in the valley lately..."
 "そこに遠吠えが聞こえて、ウルが急に飛び出していってさ。
-アタシは追いつけなくて……",1,"Then we heard a howl, and Ur bolted.
+アタシは追いつけなくて……",1,"Then we heard a howl, and Uru bolted.
 I couldn't keep up..."
 くうっ！もっと急いでいれば……,1,Damn it! If I'd just been faster...
 自分を責めないで。テララのせいじゃない。,1,"Not your       fault, Terara."
@@ -70102,7 +70102,7 @@ To a place where we can live in peace."
 I swore I'd protect everyone here so we wouldn't lose anyone else."
 だから、あなたも生き延びて。,1,"So please, you have to live too."
 一緒にこの谷で、新しい暮らしをはじめるのです……,1,We'll start a new life together in this valley...
-ウル……あれっ？,1,Ur...huh?
+ウル……あれっ？,1,Uru...huh?
 ルルカ！ふぅ……やっと目を覚ましたな！,1,Luruka! Phew... You're finally back with us!
 お姉ちゃん……わたし……？,1,Sis... Did I...?
 "いきなりぼんやりして動かなくなっちゃってさ。
@@ -70115,8 +70115,8 @@ It's important. He needs to know right away..."
 でも、ルルカだって……,1,"But Luruka, what about you...?"
 "狼しっぽ娘、ここは妹の言う通りにするのだ。
 ウルが治らないと、安心して休めないんだろう。",1,"Hey, wolf tail, listen to your sister.
-You're not going to rest easy till Ur's better, are you?"
-うん、ウルのことはルルカに任せよう。,1,"Yeah, let's leave Ur with Luruka."
+You're not going to rest easy till Uru's better, are you?"
+うん、ウルのことはルルカに任せよう。,1,"Yeah, let's leave Uru with Luruka."
 夢って？,1,What kind of dream?
 白い狼がいたの……とても懐かしくて、温かくて。,1,There was a white wolf... It felt so familiar and warm.
 "でも、どうしてかな……
@@ -70124,13 +70124,13 @@ You're not going to rest easy till Ur's better, are you?"
 It must have been something really important... I just can't remember it clearly..."
 ルルカ！なんで泣いてるんだ！どっか痛いのか！？,1,Luruka! Why are you crying? Does something hurt?!
 え……？わたし……どうして、涙なんて……,1,Huh...? I... Why am I crying...?
-ごめんね。ウルの看病をしなきゃいけないのに、逆に心配をかけちゃった……,1,"I'm sorry. I'm supposed to be looking after Ur, and instead I've worried you..."
+ごめんね。ウルの看病をしなきゃいけないのに、逆に心配をかけちゃった……,1,"I'm sorry. I'm supposed to be looking after Uru, and instead I've worried you..."
 ルルカ、無理はしなくていいんだ。アタシたちも一緒にいるんだからさ！,1,"Luruka, you don't have to push yourself. We're all here with you!"
 きっと疲れがたまってるんだ。しっかり休んだほうがいいぞ！,1,You must be worn out. Get some proper rest!
-わたしは大丈夫……ここでウルを見守っていたいの。,1,I'm all right... I want to stay here and watch over Ur.
+わたしは大丈夫……ここでウルを見守っていたいの。,1,I'm all right... I want to stay here and watch over Uru.
 じっちゃん、ただいま……,1,"Grandpa, I'm home..."
 おぉ？どうしたんじゃ、テララよ。浮かない顔だのう……,1,"Oh? What's the matter, Terara? That's a long face..."
-森で進化教団と遭遇したこと、ウルがケガをしたことを村長に説明した。,1,I told the Village Chief how we'd run into the Evolutionary Order in the forest and how Ur had been hurt.
+森で進化教団と遭遇したこと、ウルがケガをしたことを村長に説明した。,1,I told the Village Chief how we'd run into the Evolutionary Order in the forest and how Uru had been hurt.
 "そうか……進化教団……
 この谷にそんな悪しき者どもが潜んでおったとはのう。",1,"I see... the Evolutionary Order...
 To think we had such wicked folk lurking here in the valley."
@@ -70380,10 +70380,10 @@ Could you be a gift from Sozanka-sama?!"
 材料ならまだあるから、もっと作るよ。,1,"We still have ingredients, so I'll make more."
 よかった。明日、翼人の皆さんにもこれをお届けしましょう！,1,I'm glad. Let's bring some to the Wingfolk tomorrow!
 『星臨者の野菜肉団子』の食材、すぐに育てるね、ボス！,1,"I'll get right to growing the ingredients for the ""Starborn's vegetable meatballs,"" Boss!"
-ウルにも食べさせてやりたいな。きっと元気になるぞ！,1,I'd like Ur to try some too. That'll perk Ur right up!
-それなら、一緒にウルのようすを見に行こう、お姉ちゃん。,1,"Then let's go check on Ur together, sis."
-ウル！,1,Ur!
-しー！お姉ちゃん、ウルは眠ってるから。,1,"Shh, sis! Ur's asleep."
+ウルにも食べさせてやりたいな。きっと元気になるぞ！,1,I'd like Uru to try some too. That'll perk Uru right up!
+それなら、一緒にウルのようすを見に行こう、お姉ちゃん。,1,"Then let's go check on Uru together, sis."
+ウル！,1,Uru!
+しー！お姉ちゃん、ウルは眠ってるから。,1,"Shh, sis! Uru's asleep."
 "あっ、そっか！でも、せっかくおいしいものを持ってきたし……
 星臨者特製の野菜肉団子だぞ！",1,"Oh, right! But I brought something delicious...
 The Starborn's own vegetable meatballs!"
@@ -70412,10 +70412,10 @@ Just looking at this feast has made me hungry again."
 （やっぱり普通の料理なら、ルルカは上手なんだ）|（やっぱり普通の料理なら、ルルカは上手みたい）,1,(Luruka really is good at making regular food.)|(Luruka really is good at making regular food.)
 ふふ、よかったです。,1,"Hehe, I'm glad you like it."
 "ウル、こちらはさきほど特別に作った薬膳料理です。
-回復効果があるはずですから、食べてみてください。",1,"Ur, I made this medicinal dish especially for you.
+回復効果があるはずですから、食べてみてください。",1,"Uru, I made this medicinal dish especially for you.
 It should help you recover. Please try some."
-待て、ウル……！,1,"Wait, Ur...!"
-んん？ウルはめちゃくちゃ気に入ってるみたいだぞ！？,1,Hmm? Ur seems to absolutely love it!?
+待て、ウル……！,1,"Wait, Uru...!"
+んん？ウルはめちゃくちゃ気に入ってるみたいだぞ！？,1,Hmm? Uru seems to absolutely love it!?
 みなさんの反応を見て、味を調整しましたから。,1,I adjusted the flavor based on everyone's reactions.
 やっぱり……アタシたちで、試してたんだな？,1,"I knew it... You were testing it on us, weren't you?"
 "ほっとするような居心地のよさのなか、喜び、くつろぎ……
@@ -70941,7 +70941,7 @@ I've been flying nonstop for days..."
 ああっ！また来たのだ……,1,"Oh, no! Here we go again..."
 ルルカ！星臨者を連れてきたぞ！,1,Luruka! I brought the Starborn!
 "星臨者さま……！ウルの状態が悪化して……
-傷口からひどい感染が広がってしまっているのです！",1,"Starborn...! Ur's gotten worse...
+傷口からひどい感染が広がってしまっているのです！",1,"Starborn...! Uru's gotten worse...
 A terrible infection is spreading from the wound!"
 これは……スーニヤの侵蝕……,1,This is... Sunya erosion...
 "スーニヤの侵蝕なんて……
@@ -70957,14 +70957,14 @@ But out here in the middle of nowhere... Oh! Wait—"
 A Gardener ought to know how to cleanse Sunya erosion!"
 わたしも、連れて行ってください！,1,"Please, take me with you too!"
 アタシも行くぞ！,1,I'm coming too!
-お姉ちゃん、でも……だれかがウルのことを見てなくちゃ。,1,"But, sis... someone has to watch over Ur."
+お姉ちゃん、でも……だれかがウルのことを見てなくちゃ。,1,"But, sis... someone has to watch over Uru."
 "わたしがそのガーデナーさまにウルのことを説明するから。
-お姉ちゃんはウルのそばにいてあげて！",1,"I'll tell the Gardener what's happened to Ur.
-Sis, please stay by Ur's side!"
+お姉ちゃんはウルのそばにいてあげて！",1,"I'll tell the Gardener what's happened to Uru.
+Sis, please stay by Uru's side!"
 "ああ……わかった！
 気を付けて行くんだぞ。待ってるからな！",1,"Ah... all right!
 Be careful, okay? I'll be here waiting for you!"
-ウル、わたしたちが帰るまで、頑張って……！,1,"Ur, hang on until we get back...!"
+ウル、わたしたちが帰るまで、頑張って……！,1,"Uru, hang on until we get back...!"
 この粉は……まずいぞ！口と鼻を……うっ……,1,This powder... it's dangerous! Cover your mouth and nose... Ngh...
 この声……なんだか温かい……,1,This voice... it feels so warm somehow...
 わたし、眠ってしまっていたのでしょうか……,1,Did I drift off to sleep...?
@@ -71026,10 +71026,10 @@ By the way... if you've got a sacred tree, it must bear fruit. May I have a litt
 わたしはルルカ。シャルル村のシャーマンです。,1,"I'm Luruka, the shaman of Charlulu Village."
 ルルカ……そうね。はじめまして。,1,Luruka... I see. It's a pleasure to meet you.
 メーツァさま。お願いがあるのです！,1,"Metsa-sama, I have a favor to ask!"
-わたしの仲間……フィンヴォルフのウルのことで……,1,"It's about my companion... Ur, a Luporime..."
+わたしの仲間……フィンヴォルフのウルのことで……,1,"It's about my companion... Uru, a Luporime..."
 "ウルは凶獣からわたしを庇って傷を負い、スーニヤに侵蝕されて、とても危険な状態なのです！
-メーツァさま、どうかウルをお助けください！",1,"Ur was hurt protecting me from a fiendbeast. The Sunya erosion has put Ur in grave danger!
-Metsa-sama, please help Ur!"
+メーツァさま、どうかウルをお助けください！",1,"Uru was hurt protecting me from a fiendbeast. The Sunya erosion has put Uru in grave danger!
+Metsa-sama, please help Uru!"
 ルルカ、焦らないで。状況はわかったわ。,1,"Easy, Luruka. I understand what happened."
 "イグドラシルの葉とスーニヤの侵蝕への治療薬を準備しましょう。
 傷口に塗ればすぐに治るはずよ。",1,"I'll get some Yggdrasil leaves and medicine for the Sunya erosion.
@@ -71154,7 +71154,7 @@ Yggdrasil's Wood element is very good for healing..."
 また会いましょう、メーツァ姉さん。,1,"See you again, Metsa-nee."
 ありがとうございます、メーツァさま。,1,"Thank you, Metsa-sama."
 ルルカ、待って。あの、フィンヴォルフのことだけれど……,1,"Luruka, wait. About your Luporime..."
-はい、ウルのこと、ご存じなのですか……？,1,Yes? Do you know something about Ur...?
+はい、ウルのこと、ご存じなのですか……？,1,Yes? Do you know something about Uru...?
 ……いいえ。大事にしてあげてね。きっとよくなるわ。,1,...No. Please take good care of him. He'll surely get better.
 はい、かならず！,1,"I will, I promise!"
 いってらっしゃい。イグドラシルの風があなたたちを導きますように。,1,Safe travels. May the winds of Yggdrasil guide you.
@@ -71367,7 +71367,7 @@ We're here to help you, Mitty."
 So she really doesn't trust me after all..."
 狼しっぽ娘はこんな遠くまで、なにしに来たのだ？,1,"What brought you all the way out here, wolf tail?"
 "あー……ほら、ウルがケガしただろ？
-ここに特別な薬草があるってルルカに聞いてさ。採りに来たんだ。",1,"Oh... Well, you know how Ur got hurt?
+ここに特別な薬草があるってルルカに聞いてさ。採りに来たんだ。",1,"Oh... Well, you know how Uru got hurt?
 Luruka said there was a special herb out here, so I came to get some."
 "そうですか……困りましたね。
 翼人たちも凶獣に襲われて、薬が足りていないのです……",1,"I see... That puts us in a bind.
@@ -72244,7 +72244,7 @@ Won't you stay the night?"
 はぁ～それにしても、今日はずっと災難続きだったのだ……,1,"Whew~ Still, today has been one disaster after another..."
 "だな。だいぶ留守にしたし、ルルカもきっと心配してる。
 ウルのようすも見に行かないとな。",1,"Yeah. We've been away a while. Luruka must be worried.
-We should see how Ur's doing, too."
+We should see how Uru's doing, too."
 わかった。ならば、引き止めるのはよそう。,1,"I understand. I won't keep you any longer, then."
 イェクウ、今回のことで、我々の君への疑念は消えた。,1,"Yekuu, after this, our doubts about you are gone."
 このさきなにがあろうと、全力で君を助けると誓おう。,1,"Whatever comes next, I swear we'll do everything in our power to help you."
@@ -72656,8 +72656,8 @@ My head is still spinning after Lumi's ""kindness""..."
 その鱗のせいで、ずっと眠ったままになったかもしれないんだぞ！",1,"Hmph! That's for making me worry!
 That scale could've kept you asleep forever!"
 お姉ちゃん！戻ったよ！,1,Sis! I'm back!
-どうだ！？ウルを助ける方法は見つかったか？,1,Well?! Did you find a way to save Ur?
-うん、もう大丈夫。ウルの具合はどう？,1,"Yes, it'll be all right now. How's Ur doing?"
+どうだ！？ウルを助ける方法は見つかったか？,1,Well?! Did you find a way to save Uru?
+うん、もう大丈夫。ウルの具合はどう？,1,"Yes, it'll be all right now. How's Uru doing?"
 "スーニヤの侵蝕がどんどん広がってるんだ。
 でも、どうしたらいいのかわからなくて……",1,"The Sunya erosion keeps spreading.
 I don't know what to do..."
@@ -72670,13 +72670,13 @@ You should thank me!"
 "イグドラシルはスーニヤがカルマに転化する過程で生まれた霊液を養分としているんです。
 その葉は停滞したスーニヤを浄化してくれます！",1,"Yggdrasil feeds on the spiritual fluid produced when Sunya turns into Karma.
 Its leaves can purify stagnant Sunya!"
-ウル……これできっと、すぐによくなるはず……,1,Ur... This should help you feel better soon...
-ルルカがウルの傷口に薬を塗った葉を当てると、スーニヤの侵蝕が目に見えて弱まった。,1,I saw the Sunya erosion visibly recede as Luruka laid the medicated leaf against Ur's wound.
+ウル……これできっと、すぐによくなるはず……,1,Uru... This should help you feel better soon...
+ルルカがウルの傷口に薬を塗った葉を当てると、スーニヤの侵蝕が目に見えて弱まった。,1,I saw the Sunya erosion visibly recede as Luruka laid the medicated leaf against Uru's wound.
 すごい！ほんとに効いてるぞ！,1,Amazing! It's really working!
 ふぅ……よかった……,1,Phew... thank goodness...
 ウォン。,1,Woof.
 すこし楽になったみたいだね。,1,Looks like you're feeling a little better.
-このまま体を休めれば、回復するはずです。,1,"With some rest, Ur should recover."
+このまま体を休めれば、回復するはずです。,1,"With some rest, Uru should recover."
 村長、戻ったよ。,1,"I'm back, Chief."
 よく帰ったのう。翼人との交渉は順調に進んだと聞いておる。,1,Welcome back. I hear the negotiations with the Wingfolk went well.
 ずっとここにいるのに、情報通なのだ！,1,You stay in here all day and still hear everything!
@@ -73208,7 +73208,7 @@ I added a little fermented fruit concentrate to balance the flavor..."
 ルミィさまは小さいので、量が多すぎたのかも……,1,Maybe that was too much for someone as small as Lumi-sama...
 このまま眠らせておこう。,1,Let's let her sleep.
 星臨者さま、その……,1,"Starborn, um..."
-ウルを助けてくれて、ありがとうございます……,1,Thank you for helping Ur...
+ウルを助けてくれて、ありがとうございます……,1,Thank you for helping Uru...
 "それに……シャルル村のことも……
 わたしがシャーマンとしてやるべきことを先回りして助けていただきました。",1,"And... thank you for everything you've done for Charlulu Village, too...
 You've been helping me with my duties as shaman before I could even ask."
@@ -74337,11 +74337,11 @@ keeping it intact is a matter of life and death for her."
 まったく、このちっちゃな谷が大妖精に本気を出させるなんてな！",1,"We've come this far. Might as well give it all we've got!
 Imagine a little valley like this making a great fairy get serious!"
 うん。みんな行こう！,1,Yeah. Let's all go!
-おっ！？ウルもいっしょに来たいのか？,1,"Oh?! You want to come with us too, Ur?"
+おっ！？ウルもいっしょに来たいのか？,1,"Oh?! You want to come with us too, Uru?"
 "傷はまだ癒えていないのでしょう？
 ここで休んでいてください。",1,"Your wound hasn't healed yet, has it?
 Please stay here and rest."
-ウル……いいか？オマエには重大な任務があるんだ！,1,Ur... listen up. You've got a crucial mission!
+ウル……いいか？オマエには重大な任務があるんだ！,1,Uru... listen up. You've got a crucial mission!
 アタシがいないあいだ、ルルカのことは頼んだぞ！,1,"Look after Luruka while I'm gone, okay?"
 （ルルカは僕の命を救ってくれた。今度は僕が返す番だ）|（ルルカは私の命を救ってくれた。今度は私が返す番……）,1,(Luruka saved my life. Now it's my turn to repay her.)|(Luruka saved my life. Now it's my turn to repay her...)
 （負けるな、ルルカ……僕たちを信じて！）|（負けないで、ルルカ……私たちを信じて！）,1,"(Hang in there, Luruka... Trust us!)|(Hang in there, Luruka... Trust us!)"
@@ -76061,7 +76061,7 @@ Now the bet enters its final round..."
 "足掻いてみなさい。
 キミたちにはすべてを賭けて、すべてを失ってもらわなきゃ……",1,"Go on, struggle all you like.
 I need you to stake everything and lose it all..."
-ウル！ルルカ！どうしてここに？,1,Ur! Luruka! What are you doing here?
+ウル！ルルカ！どうしてここに？,1,Uru! Luruka! What are you doing here?
 ルルカ、村にいたはずじゃ……,1,"Luruka, weren't you back in the village...?"
 すみません、遅くなりました。,1,I'm sorry I'm late.
 ルルカ！家で眠ってたはずだろ。どうなってんだ！,1,Luruka! You were still asleep at home! What happened?!
@@ -76186,7 +76186,7 @@ O mighty lord of the wilds, will of the wolf pack, Great Wolf Mineiva!"
 進化もできぬ下等な凡生種ごときが！",1,"O mighty lord of the wilds, will of the wolf pack, Great Wolf Mineiva!
 You lowly mortals aren't even capable of evolution!"
 シャルル村のシャーマンとして！百朔前の誓いを果たします！,1,"As shaman of Charlulu Village, I will fulfill the vow I made a hundred cycles ago!"
-ウル！！,1,Ur!!
+ウル！！,1,Uru!!
 ウォーーン！！！,1,Awoooo!!!
 獣人の子よ……そなたの戦う意志は狼たちに伝わった。,1,Child of the Furrians... The wolves have heard your resolve to fight.
 いまこそ、この力をそなたに貸そう。,1,Now I shall lend you this power.
@@ -76273,9 +76273,9 @@ A Dragonkin, if I remember right... Wait, Seaclid was real?"
 わたしたちの帰りを待っているはず……",1,"I'm sure everyone...
 is waiting for us to come home..."
 ああ！帰ろう！,1,Yeah! Let's go home!
-ウル？どこに行くのだ？,1,Ur? Where are you going?
+ウル？どこに行くのだ？,1,Uru? Where are you going?
 しーっ、いい子いい子。動いちゃだーめ。,1,"Shh, good girl. Don't you move."
-ウルになにをしたんだ！|ウルになにをしたの！,1,What did you do to Ur?!|What did you do to Ur?!
+ウルになにをしたんだ！|ウルになにをしたの！,1,What did you do to Uru?!|What did you do to Uru?!
 あら。そんな怖い顔しないで？,1,"Oh, don't look at me like that."
 ただ、その子が持つべきではない力を回収させてもらっただけよ。,1,I just took back a power that little one was never meant to have.
 あれは……黒いステラカード！？,1,Is that... a black Stella Card?!
@@ -76301,16 +76301,16 @@ Sorry for spoiling all your fun."
 それじゃ、またね。星臨者ちゃん？,1,"Well, see you around, dear Starborn."
 つぎに会うときを楽しみにしているわ。,1,I look forward to our next meeting.
 くうぅ、またあの悪いヤツを逃がしたのだ！,1,"Ngh, that villain got away again!"
-メーツァ、ウルは大丈夫ですか？,1,"Metsa, is Ur all right?"
+メーツァ、ウルは大丈夫ですか？,1,"Metsa, is Uru all right?"
 "ええ。体内のカルマに異常はないわ。
-すこし休めば回復するはずよ。",1,"Yes. There's nothing wrong with the Karma in Ur's body.
+すこし休めば回復するはずよ。",1,"Yes. There's nothing wrong with the Karma in Uru's body.
 A little rest should be enough."
 "でも……
 ウルに宿っていた<color=#fed196>大狼さまの力</color>がもう感じられない……",1,"But...
-I can't feel the <color=#fed196>power of the Great Wolf</color> in Ur anymore..."
+I can't feel the <color=#fed196>power of the Great Wolf</color> in Uru anymore..."
 大狼さまの力？,1,The Great Wolf's power?
 "ええ。戦いの最中、大狼さまがウルに力を授けてくださって。
-おかげで、ルダリスに打ち勝つことができたんです！",1,"Yes. The Great Wolf lent Ur that power during the battle.
+おかげで、ルダリスに打ち勝つことができたんです！",1,"Yes. The Great Wolf lent Uru that power during the battle.
 That's how we managed to defeat Rudalis!"
 "だけど……
 あの黒いステラカードに力を奪われてしまったみたい……",1,"But...
@@ -76353,7 +76353,7 @@ Did the line hold? Everyone's still alive, right?"
 みんな死んでたら、いま見てるのはなんだ？幽霊か？",1,"Hey, hey. Calm down!
 If everyone were dead, who would you be looking at right now? Ghosts?"
 "ほっほ、禁域も再び『ウル』の光に照らされたか。
-これでルダリスもこの地の歴史のひとつになったのう。",1,"Ho ho, the light of ""Ur"" shines on the forbidden zone again.
+これでルダリスもこの地の歴史のひとつになったのう。",1,"Ho ho, the light of ""Uru"" shines on the forbidden zone again.
 It seems Rudalis has passed into this land's history."
 "ええ、わたしたちは……
 ついに成し遂げました、村長さん。",1,"Yes, we...
@@ -76407,14 +76407,14 @@ Leave this big job to me!"
 すこし誇張もあるが、とても生き生きとした話しぶりだった。",1,"I listened as Terara excitedly told us everything that had happened in the fight.
 She embellished a little, but her story was full of life."
 "大狼さまの力を受け取ったウルが、ルダリスにガッと噛みついてさ！
-そこに星臨者が渾身の突き！それでようやくとどめを刺せたんだ！",1,"Ur took on the Great Wolf's power and sank her teeth into Rudalis!
+そこに星臨者が渾身の突き！それでようやくとどめを刺せたんだ！",1,"Uru took on the Great Wolf's power and sank her teeth into Rudalis!
 Then the Starborn put everything into one thrust! That's what finally finished it!"
 ほっほ、それほど多くのことがあったとはのう。,1,"Ho ho, you certainly went through a lot out there."
 "そーなんだ！けどさ、最後の最後で、あの進化教団の悪い女が現れて……
 黒いステラカードで大狼さまの力を奪っていったんだ。
 あれがなければ、ウルはもっとカッコいい姿で帰って来れたのに！",1,"Yeah! But just at the very end, that awful woman from the Evolutionary Order showed up...
 She stole the Great Wolf's power with a black Stella Card.
-If she hadn't, Ur could've come home looking even cooler!"
+If she hadn't, Uru could've come home looking even cooler!"
 "そうじゃったか……
 黒いステラカードで大狼さまの力を奪ったと……",1,"I see...
 She used a black Stella Card to take the Great Wolf's power..."
@@ -77637,10 +77637,10 @@ I'd guess this one shows a match in an arena."
 "ここにいるヤツら、みんな同じ姿をしてないか。服も武器も顔も……
 ひょっとして、同じヤツがなんども敵に挑んだ物語なのかも。",1,"Don't all these people look the same? Same clothes, same weapons, same faces...
 Maybe it's a story about one fighter taking on the enemy over and over."
-上のほうで光ってるのは……『<ruby=太陽>ウル</ruby>』か？,1,"That glow up above... Is it ""<ruby=sun>Ur</ruby>""?"
+上のほうで光ってるのは……『<ruby=太陽>ウル</ruby>』か？,1,"That glow up above... Is it ""<ruby=sun>Uru</ruby>""?"
 たしかに似てるけど、まわりにある4つの光は……,1,"It does look like it, but those four lights around it..."
 "空の『<ruby=太陽>ウル</ruby>』にも
-フィンヴォルフみたいに子孫がいるのかもしれないぞ！",1,"Maybe ""<ruby=sun>Ur</ruby>"" up in the sky
+フィンヴォルフみたいに子孫がいるのかもしれないぞ！",1,"Maybe ""<ruby=sun>Uru</ruby>"" up in the sky
 has descendants just like the Luporimes!"
 「<ruby=戦を望むなら臆するな。余の剣は臆病者を恥辱と見なす。>Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」,1,"""<ruby=If you seek battle, do not falter. My blade scorns cowards.>Nad Nivahran, Zueu Zakhria Nikhran Duekan.</ruby>"""
 「<ruby=カルマを注ぎ、影を呼び覚ませ、戦士よ。>Tiklo Awaka Vith Karma，Kendoro.</ruby>」,1,"""<ruby=Channel Karma and awaken the shadow, warrior.>Tiklo Awaka Vith Karma, Kendoro.</ruby>"""
@@ -77845,7 +77845,7 @@ I can't wait to see how you play it."
 おぉ！これが芽吹の谷の外の世界か……,1,Whoa! So this is the world beyond Sprout Valley...
 うむ！ここはもう<color=#fed196>フリス</color>なのだ。,1,Yep! We're already in <color=#fed196>Fleece</color>!
 "すごいぞ！ウル！
-外の世界ってこんなに広いんだな！",1,"Would you look at that, Ur!
+外の世界ってこんなに広いんだな！",1,"Would you look at that, Uru!
 The world out here is huge!"
 ふふ、テララ、とても楽しそうですね。,1,"Hehe. You look like you're having a wonderful time, Terara."
 はやく冒険をはじめたいな。,1,Let's get      adventuring!
@@ -77982,7 +77982,7 @@ Ask me anything you like!"
 私たちも追いかけましょう。",1,"Lumi, Terara and Abby have gone ahead.
 We should catch up with them."
 アビィ……食べもの、探す。,1,Abby... find food.
-ウル！どっちがさきにフリスの街に着くか競争だ！,1,Ur! Race you to Fleece!
+ウル！どっちがさきにフリスの街に着くか競争だ！,1,Uru! Race you to Fleece!
 "こらぁ～！せっかく説明してあげたのに！
 待つのだ～！",1,"Heeey! After all the trouble I went to explaining that!
 Wait for meee!"
@@ -78031,7 +78031,7 @@ Peddlers use them to haul goods."
 And there's no sign of their peddler, either."
 あっ！食料とルルカの薬を入れたカバンがなくなってる！,1,Ah! My bag's gone! It had our food and Luruka's medicine in it!
 もしかして、トランゴが持っていってしまったのでしょうか？,1,Do you think the Trango took it?
-そうかもな！ウル！追いかけよう！,1,"Maybe! Come on, Ur! Let's go after them!"
+そうかもな！ウル！追いかけよう！,1,"Maybe! Come on, Uru! Let's go after them!"
 助けてくれ――,1,Help me—
 待ってください。どこかから声が……,1,Wait. I can hear someone...
 だれかぁ――！,1,Somebody—!
@@ -78150,7 +78150,7 @@ What should I call you?"
 こっちの頼れるウッドエルフはシンフォーリア。
 それに狼しっぽ娘のテララとフィンヴォルフのウルなのだ！",1,"I'm the great fairy Lumi-sama!
 This is Symphoria, our trusty Forest Elf.
-And that's Terara the wolf-tail girl and Ur the Luporime!"
+And that's Terara the wolf-tail girl and Uru the Luporime!"
 "そして！ここにいるのは、
 なんとこの世界に降臨した8番目の星臨者、{playerName}なのだ！",1,"And now, for the one you've all been waiting for...
 {playerName}, the Eighth Starborn to descend upon this world!"
@@ -78304,7 +78304,7 @@ They smell like the stuff that peddler took out of his cargo."
 きっとトランゴの積荷からこぼれたんだ！",1,"It's the spice the peddler had!
 It must've spilled from the packs the Trango were carrying."
 うん、このスパイスの跡を追ってみよう。,1,"Yeah, let's follow the spice trail."
-ウル！行くぞ！,1,Ur! Let's go!
+ウル！行くぞ！,1,Uru! Let's go!
 ハイディ！お願い！,1,Heidi! Please!
 同じことを考えてたみたいだな！,1,Looks like we had the same idea!
 助けたいって心は、言葉の壁を越えるんだね。,1,Kindness needs no words.
@@ -78325,7 +78325,7 @@ N-no, I couldn't! I've never done one before..."
 This is no time for a Kibo Duel!"
 "いいか、ウル。スパイスの匂いを覚えるんだ……
 あのトランゴはルルカの薬を持ってるかもしれないから、
-その匂いも追ってみてくれ。",1,"Listen, Ur. Get a good whiff of that spice...
+その匂いも追ってみてくれ。",1,"Listen, Uru. Get a good whiff of that spice...
 One of the Trango might have Luruka's medicine,
 so see if you can pick up that scent, too."
 "ハイディ、空からトランゴの行きそうな場所を
@@ -78362,10 +78362,10 @@ Do you have a Star Link with these little ones?"
 "おお、ソザンカのローブよ……
 {playerName}、谷の外で会えた最初の獣人だぞ……",1,"By Sozanka's robe...
 {playerName}, this is the first Furrian I've met outside the valley..."
-ウル？なんで拗ねてるんだ？,1,Ur? What are you sulking about?
+ウル？なんで拗ねてるんだ？,1,Uru? What are you sulking about?
 "この子、きっと自分を責めているんだわ。
-大きくて立派だから、トランゴたちを怖がらせてしまったって。",1,"I think Ur's blaming themself.
-Being so big and imposing, Ur thinks they scared the Trango."
+大きくて立派だから、トランゴたちを怖がらせてしまったって。",1,"I think Uru's blaming themself.
+Being so big and imposing, Uru thinks they scared the Trango."
 でも、この白いグリファのおかげで、トランゴも落ち着いたみたいよ。,1,But this white Griffa seems to have calmed them down.
 あー……えっと？,1,Ah... umm?
 もしかして……共通語はわからないかしら？,1,Oh... Do you speak the Common tongue?
@@ -78429,7 +78429,7 @@ how'd you say you got it down?"
 『ペペアメ』,1,"""Pepe Candy"""
 <ruby=チシキドゥル！>Fraubarg doro!</ruby>,1,<ruby=Brainy Dur!>Fraubarg doro!</ruby>
 「フリスへようこそ」,1,"""Welcome to Fleece"""
-<ruby=ウルの不思議な冒険！>Heaulagr sekkardryg i Ur!</ruby>,1,<ruby=Ur's Bizarre Adventure!>Heaulagr sekkardryg i Ur!</ruby>
+<ruby=ウルの不思議な冒険！>Heaulagr sekkardryg i Ur!</ruby>,1,<ruby=Uru's Bizarre Adventure!>Heaulagr sekkardryg i Uru!</ruby>
 ぜんぜんダメみたいね。,1,Looks like it didn't work at all.
 なんでだよ！！,1,But why?!
 "どうして効かないんだ！？
@@ -78564,11 +78564,11 @@ I'll give it one more try!"
 "うっ……むにゃ……
 ケーキ……フリスの特大ケーキ……",1,"Nnnh... mm...
 Cake... a huge Fleece cake..."
-ルミィ、それにウルも……,1,"Lumi and Ur, too..."
+ルミィ、それにウルも……,1,"Lumi and Uru, too..."
 "皆さん、お疲れですね。
 アビィの傷がまだ完治していなくて、テララとウルを乗せられずに
 2日間ずっと歩いて移動してきましたから……",1,"No wonder they're tired.
-Abby's wounds haven't healed enough to carry Terara and Ur,
+Abby's wounds haven't healed enough to carry Terara and Uru,
 so we've been traveling on foot for two days..."
 アビィはさきに街に走って行っちゃったけど……,1,"Abby ran ahead to the city, though..."
 "ふふっ、アビィはめずらしいものが好きですから。
@@ -78945,7 +78945,7 @@ Don't you feel a little boxed in?"
 照明が暗いからかも？,1,Maybe it's the dim lights?
 "わかんないな……広すぎて寂しいだけかも。
 ウルもここに来てから元気ないしさ。",1,"Dunno... Maybe it's so big it feels lonely.
-Ur's been quiet ever since we got here, too."
+Uru's been quiet ever since we got here, too."
 "アタシらは小屋とか野営地で過ごすのに慣れてるからな。
 デカすぎる家は落ち着かないんだ。",1,"We're used to little huts and campsites.
 A house this big just puts me on edge."
@@ -79222,10 +79222,10 @@ Guess all we can do now is wait."
 お嬢さまに無礼を働くことは許しません！,1,I will not tolerate any discourtesy to the young lady!
 "大丈夫、大丈夫！
 ウルはこの子に興味あるだけだからさ！",1,"Easy, easy!
-Ur's just curious about her!"
+Uru's just curious about her!"
 "どうか怖がらないでください。
 この子はウル。あなたに敵意はありません。",1,"Please, there's nothing to fear.
-This is Ur. You won't come to any harm."
+This is Uru. You won't come to any harm."
 そ……そうなの？,1,R... really?
 ウォーン。,1,Awooo.
 わあ、ふわふわ！おひさまの匂いがする！,1,"Oh, so fluffy! You smell like sunshine!"
@@ -79357,7 +79357,7 @@ The sanatorium's been so busy, I could use an extra pair of hands."
 I could use that smile of yours around here."
 "それなら簡単だ！
 ウルと一緒にシャルル村のハンターの技を見せてやる！",1,"That I can do!
-Ur and I can show them what a Charlulu Village hunter can do!"
+Uru and I can show them what a Charlulu Village hunter can do!"
 それで、ほんとーに元気をわけられるのか……？,1,Is that really going to cheer anyone up...?
 "いや、でも待てよ！
 まだ共通語を話せないんだった！",1,"Oh, but wait!
@@ -83457,7 +83457,7 @@ Smells like a rotten Kibo egg!"
 "危険な引火性の物質だよ。
 きっとこれのせいで爆発が起きたんだね……",1,"It's dangerous stuff that catches fire easily.
 It probably caused the explosion..."
-ウル！この匂いをたどって獲物を探すんだ！,1,Ur! Follow this scent and find our quarry!
+ウル！この匂いをたどって獲物を探すんだ！,1,Uru! Follow this scent and find our quarry!
 "においはこっちに続いてるぞ！
 この家だ！",1,"The scent goes this way!
 This house, right here!"
@@ -84779,7 +84779,7 @@ Make sure she does not rush off into the depths of the forest."
 はいはいわかったって！さ、いこいこ！,1,"Yeah, yeah, I get it! Come on, let's go!"
 {playerName}、ちゃーんとアタシのあとについてこいよな！さあ、出発だ！,1,"{playerName}, stay right behind me! Come on, we're off!"
 ペニーの痕跡はなさそうだね。,1,No sign of Penny here.
-ウル、どうだ？,1,"Ur, find anything?"
+ウル、どうだ？,1,"Uru, find anything?"
 この先が怪しいか……ただ、もし進むんなら、森に入ることになるな……,1,"Something up ahead? But if we keep going, we'll be entering the forest..."
 見たことあるぞ。これ、ペニーのぬいぐるみだ！,1,I've seen this before. It's Penny's stuffed toy!
 ワゥ……ウォン！,1,Woof... woof!
@@ -84789,7 +84789,7 @@ She really did go into the Mist-Veiled Forest..."
 ペニーが危ない！,1,Penny is in danger!
 村に戻って報告しよう。,1,Go back and    report.
 森にひとりでなんて……長居するほど、危険だ。,1,"All alone in the forest... The longer she stays there, the more danger she is in."
-ウル、行くぞ！,1,"Ur, let's go!"
+ウル、行くぞ！,1,"Uru, let's go!"
 テララ、待って！,1,"Terara, wait!"
 ペニーだ！,1,It's Penny!
 ハルシヨンがこんなに……ペニーをダンスに誘ってるのかな？,1,So many Lepidelic... Are they inviting Penny to dance?
@@ -87313,7 +87313,7 @@ Looks like the hoe went toward the village."
 とにかく、まずは村に行ってみるのだ。,1,"Let's try the village first, then."
 "おっ！星臨者、今日はどんな料理を作るんだ？
 アタシとウルが無料で味見してやるぞ？",1,"Hey, Starborn! What are you cooking today?
-Ur and I will taste it for you, free of charge!"
+Uru and I will taste it for you, free of charge!"
 つまみ食いのくせに、堂々としすぎなのだ。,1,You're awfully shameless about helping yourself to snacks.
 "いやそもそも、テララにかまってる暇はないのだ。
 星臨者はこれから、超絶に重要で緊急の――『夢遊病のクワを追いかける』という任務があるのだ！",1,"Actually, we don't have time for you, Terara.
@@ -87389,7 +87389,7 @@ Plants won't grow from two Pammies underground..."
 やっぱり、みんなに迷惑をかけちゃってたんだね！本当にごめんなさい……,1,So I really have been causing everyone trouble! I'm so sorry...
 "なんだ、穴を掘りたいならはやくアタシに言ってくれよ！
 うちのウルは専門家だからな、一日10個くらい、楽勝だぞ！",1,"You should've told me you wanted holes dug!
-Ur's an expert. Ten holes a day would be a breeze!"
+Uru's an expert. Ten holes a day would be a breeze!"
 余計なことを言うな、なのだ。,1,Don't encourage her.
 "ところで、カタルはどうしてリリカに畑のことを聞かなかったのだ？
 あいつはこの分野の専門家なのだぞ。",1,"Why didn't you ask Lilica about farming, Katalua?
@@ -87442,10 +87442,10 @@ Maybe the powder fell off while you were digging."
 蜜の粉が花蜜から作られているなら、必ず香りが残っているはずだしね。",1,"It's fine, it's not that big a problem.
 If the nectar powder is made from flower nectar, the scent must still linger.|It's fine, it's not that big a problem.
 If the nectar powder is made from flower nectar, the scent must still linger."
-……つまり、ウルならきっと簡単に追える。そうだよね、テララ？,1,"...So Ur should have no trouble following the scent. Right, Terara?"
+……つまり、ウルならきっと簡単に追える。そうだよね、テララ？,1,"...So Uru should have no trouble following the scent. Right, Terara?"
 "へへ、アタシも同じことを考えてたところだ。
 よし、ウル！蜜の粉の匂いを追うぞ！",1,"Hehe, I was thinking the same thing.
-All right, Ur! Let's follow that nectar powder scent!"
+All right, Uru! Let's follow that nectar powder scent!"
 ボス、それにみんな、おかえり！それで、オイラのクワは見つかった？,1,"Welcome back, Boss! Everyone! Did you find my hoe?"
 "リリカさん、本当にごめんね……！
 あなたのクワを持っていったの、わたしなの……全部わたしが勝手な行動をしたせいだったの！",1,"Lilica-san, I'm so sorry...!
@@ -87484,13 +87484,13 @@ Lilica-sensei, what kind of hoe is best for a beginner like me?"
 本物の畑仕事の達人は、道具なんて気にしないんだよ。",1,"Your love of farming matters more than your hoe.
 A true master doesn't worry about tools."
 "ちょっと空気を壊すようで悪いんだけど、ウルとアタシは失礼するよ。
-どっちかっていうと、野菜より肉のほうが好きだからさ……",1,"Sorry to spoil the mood, but Ur and I will be off.
+どっちかっていうと、野菜より肉のほうが好きだからさ……",1,"Sorry to spoil the mood, but Uru and I will be off.
 We're more into meat than vegetables..."
 "コホン……なにを隠そう『恩恵石』の究極の秘密は――
 肉に負けない味と食感の作物を育てられることなんだよ！",1,"Ahem... The ultimate secret of the ""Blessing Stone"" is—
 you can grow crops whose flavor and texture rival meat!"
 新鮮な肉！？……リリカ先生、なにかアタシにできることはないか！？,1,"Fresh meat!? ...Lilica-sensei, anything I can do to help!?"
-ウル、穴掘りの準備はできてるよな？,1,"Ur, you're ready for digging, right?"
+ウル、穴掘りの準備はできてるよな？,1,"Uru, you're ready for digging, right?"
 "ところで、その『恩恵石』というのは結局なんなのだ？
 そろそろ教えてくれてもいいのだ。",1,"So what exactly is this ""Blessing Stone""?
 You can tell us now, you know."
@@ -87522,13 +87522,13 @@ I usually gather them near the Wolf Trail. Could you bring back about twenty?"
 キボが活動している場所のほうが見つけやすくて……あ、そうだ！",1,"They're very smooth, and as beautiful as amber.
 Look where Kibo are active... Oh, that reminds me!"
 "ねえテララ、ウルに『恩恵石』の保存瓶の匂いを嗅がせてもいい？
-そうすれば、石を探しやすくなるだろうから。",1,"Terara, can Ur sniff the jar I keep ""Blessing Stones"" in?
+そうすれば、石を探しやすくなるだろうから。",1,"Terara, can Uru sniff the jar I keep ""Blessing Stones"" in?
 That should make finding them easier."
-問題ないぞ。行ってこい、ウル。,1,"No problem. Go on, Ur."
+問題ないぞ。行ってこい、ウル。,1,"No problem. Go on, Uru."
 ……この石を集めてくれば、畑仕事の勉強をまたできるんだよね？,1,"...Once we've gathered these stones, we can carry on learning to farm, right?"
 うん。一緒に頑張ろうね、カタル。,1,"Yeah. Let's do our best together, Katalua."
 うん！わたし、頑張るよ、星臨者さん！,1,"Yes! I'll do my best, Starborn!"
-リリカが言っていた場所は、ここだな。よし、ウル！出番だぞ！,1,"This is the place Lilica mentioned. All right, Ur! You're up!"
+リリカが言っていた場所は、ここだな。よし、ウル！出番だぞ！,1,"This is the place Lilica mentioned. All right, Uru! You're up!"
 ……ウウゥ……,1,...Whine...
 "ん、どうした？……そういや、出発したときから元気がないな……
 もしかしてお腹がすいたのか？ったく、アタシたちは、ごちそうのために頑張ってるってのにさ！",1,"What's wrong? ...You've been out of sorts since we set off...
@@ -87537,23 +87537,23 @@ Are you hungry? Come on, we're doing all this for a feast!"
 畑仕事を覚えれば、肉みたいにおいしい食べものがどんどん育つからさ！",1,"Just hang on a little longer.
 Once we learn to farm, we'll have all the food we want, as tasty as meat!"
 そうそう、その調子だ！元気を出して、『恩恵石』を探すぞ！,1,"That's the spirit! Cheer up, and let's find those ""Blessing Stones""!"
-ウル……本当にいい子だね。,1,Ur... You're so good.
-へへ、当然だろ。ウルは、アタシには欠かせない優秀な戦力だからな！,1,"Hehe, of course! I couldn't ask for a better partner in a fight than Ur!"
+ウル……本当にいい子だね。,1,Uru... You're so good.
+へへ、当然だろ。ウルは、アタシには欠かせない優秀な戦力だからな！,1,"Hehe, of course! I couldn't ask for a better partner in a fight than Uru!"
 その優秀な戦力がいま、とんでもないものの匂いを嗅いでいるのだ。,1,Your excellent partner is sniffing something rather alarming right now.
 "ん、とんでもないもの？それって……
 ウル！？そんなもの嗅いじゃだめだ、離れろ！",1,"Alarming? What do you...
-Ur!? Don't sniff that! Get away from it!"
+Uru!? Don't sniff that! Get away from it!"
 キボの排泄物なのだ。,1,Kibo droppings.
 キボのフンだね……,1,Kibo poop...
 キボも排泄をするんだね……！,1,Kibo poop too...!?
 "……むしろ、なぜキボはしないと思っていたのだ？
 キボだって食べるんだから……って、ちょっと待つのだ……！",1,"...Why would you think they didn't?
 Kibo eat too, you know... Wait a minute...!"
-おい、狼しっぽ娘！さっきリリカがウルに嗅がせたのって、それじゃないのか！？,1,"Hey, wolf-tail! Isn't that what Lilica had Ur sniff earlier!?"
+おい、狼しっぽ娘！さっきリリカがウルに嗅がせたのって、それじゃないのか！？,1,"Hey, wolf-tail! Isn't that what Lilica had Uru sniff earlier!?"
 はあ！？じょ、冗談やめろよ！,1,What!? D-don't joke about that!
-……ねえ、見て。ウルが離れていったよ。,1,"...Hey, look. Ur's moving away from it."
-4つの視線が、地面の匂いを嗅ぎながらまえへ進むウルに注がれた。,1,"All four of us watched Ur move on, sniffing at the ground."
-……な、なんだよ、ウル！びっくりさせるなよ。,1,"...Y-you scared me, Ur!"
+……ねえ、見て。ウルが離れていったよ。,1,"...Hey, look. Uru's moving away from it."
+4つの視線が、地面の匂いを嗅ぎながらまえへ進むウルに注がれた。,1,"All four of us watched Uru move on, sniffing at the ground."
+……な、なんだよ、ウル！びっくりさせるなよ。,1,"...Y-you scared me, Uru!"
 むむ、危なかったのだ……あれを拾って帰ることになるのかと思ったのだ……,1,Phew... That was close. I thought we'd have to pick that up and take it home...
 この石……きれいだな！,1,This stone... it's beautiful!
 「とてもなめらかで、琥珀みたいにきれいな石」……リリカの説明のとおりだね。,1,"""Very smooth, as beautiful as amber""... Just like Lilica said."
@@ -87581,7 +87581,7 @@ Precious crystals born from enduring the trials of heaven and earth."
 この1粒だけでも、この畑一帯の作物が元気に育つよう守ってくれるんだよ。",1,"A gift of nature that sustains life...
 Just one of these will help every crop in this field grow strong and healthy."
 ……すごいんだね。,1,...That's amazing.
-聞いたか、ウル？食べきれないくらいの肉が、アタシたちに微笑んでるぞ！,1,"Hear that, Ur? More meat than we could ever eat, just waiting for us!"
+聞いたか、ウル？食べきれないくらいの肉が、アタシたちに微笑んでるぞ！,1,"Hear that, Uru? More meat than we could ever eat, just waiting for us!"
 "まあ、なんだか説得力はあるのだ。
 でも、そんなにいいものなら、もっときれいな場所にあってほしかったのだ。",1,"Well, that does sound convincing.
 But if they're so wonderful, why couldn't we find them somewhere cleaner?"
@@ -87700,7 +87700,7 @@ Maybe I can accept them a little... Just a little."
 All right, I'll crush the ""Blessing Stones"".|Lilica's right. It's all to feed everyone...
 All right, I'll crush the ""Blessing Stones""."
 ……星臨者さん……わ、わたしも手伝うよ！,1,...Starborn... I-I'll help too!
-ウル、鉢を持ってこい。アタシたちだって星臨者に負けてらんないぞ！,1,"Ur, bring a bowl. We can't let the Starborn outdo us!"
+ウル、鉢を持ってこい。アタシたちだって星臨者に負けてらんないぞ！,1,"Uru, bring a bowl. We can't let the Starborn outdo us!"
 "星臨者……キミはほんとーにいつも真っ先に飛び込むな。
 それならあたしは……みんなの代わりに種をまいてやるのだ。",1,"Starborn... You're always the first to jump in.
 Then I'll... sow the seeds for everyone."
@@ -88045,7 +88045,7 @@ Just as you chose to protect the Wingfolk and the valley in your Rite of Flight.
 ……アタシのそばに残る……それがフラミーの答えなのね？",1,"You came back!?
 ...Staying with me... That's your answer, Flammy?"
 うぅ……ありがとう、フラミー！,1,"Ohhh... Thank you, Flammy!"
-ははっ、この子はやっぱりミィティとそっくりだな。ウルとアタシのようにさ！,1,"Haha, Flammy really is just like Mitty. Just like Ur and me!"
+ははっ、この子はやっぱりミィティとそっくりだな。ウルとアタシのようにさ！,1,"Haha, Flammy really is just like Mitty. Just like Uru and me!"
 いまのミィティを見ていたら……私ももっと頑張らないといけませんね。,1,"Seeing how far you've come, Mitty... I must work harder too."
 "星臨者さま、あとで一緒に訓練をしましょう！
 ルミィを起こして、戦う力と持久力を鍛えないと！",1,"Starborn, let's train together later!
@@ -89605,7 +89605,7 @@ Perhaps the forest's way of thanking us."
 はやっ！？さすがだな！キボもみんなアンタにすごくなついてるし！,1,"Already!? That's our Starborn! All the Kibo really like you, too!"
 天賦の才ってやつ！,1,Natural        talent!
 愛嬌があるからね！,1,It's that      winning charm!
-こら、ウル！星臨者の周りを嗅ぎまわるんじゃない！,1,Ur! Quit sniffing around the Starborn!
+こら、ウル！星臨者の周りを嗅ぎまわるんじゃない！,1,Uru! Quit sniffing around the Starborn!
 コホン！まあいいか！,1,"Ahem! Well, never mind!"
 こんなにたくさん相棒ができたんだし、そろそろ<color=#fed196>キボファイト</color>をはじめるか！,1,You've got plenty of partners now. Time for a <color=#fed196>Kibo Duel</color>!
 キボファイト？,1,Kibo Duel?
@@ -89613,7 +89613,7 @@ Perhaps the forest's way of thanking us."
 キボと絆を深めるにはもってこいだぞ！",1,"Yeah! It's a contest between Kibo.
 A great way to grow closer to your partners!"
 ケガをするようなもんじゃないから、安心しろって。,1,Don't worry. Nobody gets hurt.
-ほら、ウルも待ちきれないみたいだしな！,1,See? Ur can hardly wait either!
+ほら、ウルも待ちきれないみたいだしな！,1,See? Uru can hardly wait either!
 僕のキボたちもわくわくしてるみたい！それじゃあ、はじめよう！|私のキボたちもわくわくしてるみたい！それじゃあ、はじめよう！,1,My Kibo look excited too! Let's get started!|My Kibo look excited too! Let's get started!
 <size=40>キボファイト！はじめるぞ！</size>,1,<size=40>Let's have a Kibo Duel!</size>
 "え、クロディーメの数が……
@@ -96903,7 +96903,7 @@ in Kibo Duel lately!"
 最強のキボファイターを目指して努力してるんだろ？",1,"Nice work! You're keeping your promise,
 working to become the strongest Kibo fighter, huh?"
 "だけど、今回の相手はアタシとウルだ！
-そう簡単には勝てないぞ！",1,"But this time you're up against me and Ur!
+そう簡単には勝てないぞ！",1,"But this time you're up against me and Uru!
 You're not gonna win that easy!"
 前に一度、勝った覚えがあるけど。,1,Didn't I beat  you before?
 今回も勝つよ。,1,"I'll win this  one, too."
@@ -97541,7 +97541,7 @@ Just like distributing wealth. Only when everyone is satisfied can relationships
 "だが、ティータイムでは無事、モーレンのお手製のショートケーキを堪能することができた。
 彼女によれば、これも『富の強制分配』というものらしい。",1,"But at tea, I did get to enjoy Morwyn's homemade shortcake.
 Apparently, this too was what Morwyn called ""forced redistribution of wealth."""
-ふふん、獲物がやって来たな。さぁ、狩りの時間だ。ウル、準備はいいか？,1,"Hah, the prey's here. Time to hunt! Ready, Ur?"
+ふふん、獲物がやって来たな。さぁ、狩りの時間だ。ウル、準備はいいか？,1,"Hah, the prey's here. Time to hunt! Ready, Uru?"
 ボアラーガ、震えてる……,1,The Boaraga is trembling...
 テララ、かっこいいね！,1,"Terara, you're so cool!"
 星臨者もこっちに来い！はやく！,1,"Over here, Starborn! Hurry!"
@@ -99256,13 +99256,13 @@ we might have to help Chilul with the woodcarving again."
 細かい作業は苦手なんだ。二度とやりたくない……",1,"Ugh! Please, anything but that...
 I'm hopeless at fiddly work. Once was enough..."
 ルルカ、星臨者、はやく行こう！,1,"Come on, Luruka, Starborn! Let's get going!"
-えっ？ウル、アイツを乗せたいのか？,1,"Huh? Ur, you want to give them a ride?"
+えっ？ウル、アイツを乗せたいのか？,1,"Huh? Uru, you want to give them a ride?"
 僕……？|私……？,1,Me...?|Me...?
 "うん、ウルがさ、さっきすごく楽しかったから、
-アンタを特別に、背中に乗せてやるって。",1,"Yeah. Ur had so much fun back there
-that you get a special ride on Ur's back!"
+アンタを特別に、背中に乗せてやるって。",1,"Yeah. Uru had so much fun back there
+that you get a special ride on Uru's back!"
 "意識がある状態で、ウルに乗ったことないだろ？
-風に乗ってるみたいで気持ちいいんだ！",1,"You've never ridden Ur while you were awake, have you?
+風に乗ってるみたいで気持ちいいんだ！",1,"You've never ridden Uru while you were awake, have you?
 It's like riding the wind. It feels great!"
 "そんな心配そうな顔すんなって。
 乗り方はちゃんと教えてやるからさ！",1,"Quit looking so worried.
@@ -99391,13 +99391,13 @@ would anything have changed?"
 「わたしは――」,1,"""I—"""
 「――わたしは、ずっとひとりではなかった」,1,"""—I was never alone."""
 うわあ！！,1,Whoa!!
-ウル、あなたはやはりタナの子孫だったのですね……,1,"Ur, you really are Tana's descendant..."
+ウル、あなたはやはりタナの子孫だったのですね……,1,"Uru, you really are Tana's descendant..."
 ルルカ……よかった！やっと目が覚めた……！,1,Luruka... Thank goodness! You're finally awake...!
 みなさん、心配かけてごめんなさい。,1,I'm sorry I worried you all.
 そ、そそそんなこと……ほかのみんなはもう出発してるの……,1,D-d-don't worry about that... Everyone else has already left...
 ええ、まだ間に合うはずです！,1,Right! We can still make it in time!
 村の掟を気にしている場合ではありませんね。,1,This is no time to worry about the village rules.
-ウル、全力で走って！,1,"Ur, run as fast as you can!"
+ウル、全力で走って！,1,"Uru, run as fast as you can!"
 気を付けて……！,1,Be careful...!
 いま、いきます……,1,I'm on my way...
 二度と、同じ過ちは繰り返しません！,1,I will never repeat the same mistake again!
@@ -99608,7 +99608,7 @@ You can make one with ""Quick Craft."""
 Go on, show me what you can do!"
 "ルルカさん、すこし安心できたみたいですね。
 ウルはきっとすぐによくなります。",1,"Luruka-san, you seem a little more at ease.
-I'm sure Ur will get better soon."
+I'm sure Uru will get better soon."
 "はい、メーツァさまのおかげです。
 優しい言葉をかけていただいて、なんだか懐かしく感じて……
 ほっとしてしまいました。",1,"Yes, thanks to Metsa-sama.
@@ -99654,7 +99654,7 @@ I'll flick them both on the forehead right now!"
 お座り。,1,Sit.
 お手。,1,Shake.
 うん……今回は本当に降参したんじゃないかな。,1,Yeah... I think they've really surrendered this time.
-なんか、ちっちゃいころのウルの躾けを思い出したな。,1,This takes me back to training Ur as a pup.
+なんか、ちっちゃいころのウルの躾けを思い出したな。,1,This takes me back to training Uru as a pup.
 はあ……わかったのだ。進化教団を懲らしめてくれた礼に、今回は許してやる！,1,Sigh... All right. I'll let you off this time for giving the Evolutionary Order a beating!
 フンフーン！,1,Hm-hmmm!
 "よーく聞け？許すのはこれっきりなのだ！
@@ -99753,10 +99753,10 @@ Then all you have to do is wait for them to sprout."
 これからはボスの好きなように畑を耕して、作物を育てられるからね！",1,"And that's all there is to farming.
 Now you can till your fields and grow whatever you like, Boss!"
 作業台ではいろんな種類の『鞍』が作れるぞ。,1,"At the Workbench, you can make all kinds of saddles."
-今回は『ウルの鞍』を選んでくれ。,1,"Pick ""Ur's Saddle"" this time."
+今回は『ウルの鞍』を選んでくれ。,1,"Pick ""Uru's Saddle"" this time."
 よし、製作開始！,1,"All right, start crafting!"
 "これで、アンタもウルに乗れるようになったぞ。
-これから仲間を探しに行くときは、時間と手間がぐっと省けるはずだ。",1,"Now you can ride Ur, too.
+これから仲間を探しに行くときは、時間と手間がぐっと省けるはずだ。",1,"Now you can ride Uru, too.
 That'll save you a lot of time and trouble when you go looking for companions."
 Lv.MAX未満,1,Below Max Lv.
 潜水,1,Diving
@@ -100681,22 +100681,22 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 長い山越えを経て、一行はようやく風隠れ岩の足元にたどり着いた。あとすこしで一息つける。もうひと頑張りだ！,1,"After a long trek over the mountains, the party finally reached the foot of Windbreak Weir. Just a little farther and you can stop for a breather!"
 道中のキボはひどく苛立っており、空気中に漂うスーニヤの気配はますます濃くなっている。民兵たちの報告によれば、あの怪しい野営地はこのすぐ先にあるはずだ。道に沿って引き続き探していこう……,1,"The Kibo along the way were badly agitated, and the Sunya in the air was growing stronger. According to the militia, the suspicious camp should be just ahead. Keep searching along the path..."
 怪しい野営地はすぐそこだ。中では不気味な密猟者が巡回しているらしい。星臨者たちは警戒心を保ちつつ、まずは遠くから観察することにした……,1,"The suspicious camp is just ahead, with shady-looking poachers on patrol inside. The Starborn and friends decided to stay alert and watch from a distance..."
-進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで飛び出したウルが、ルルカをかばって攻撃を受けた。戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"In a rage, an Evolutionary Order follower injected an innocent Melomey with Sunya! Luruka rushed out to protect the Melomey and was surrounded by fiendbeasts. Ur sprang in at the last moment and took a blow meant for Luruka. The fight isn't over yet. Protect Ur and Luruka from the fiendbeasts!"
-薬と包帯による手当てはひととおり済んだ。あとはウルがゆっくりと回復するのを待つしかない。ルルカは残ってウルの看病を続け、星臨者とテララは村長の家へ向かい、進化教団の状況を報告する。,1,The medicine and bandages have been applied. Now all anyone can do is wait for Ur to recover. Luruka is staying behind to look after Ur. Head to the Village Chief's House with Terara to report on the Evolutionary Order.
+進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで飛び出したウルが、ルルカをかばって攻撃を受けた。戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"In a rage, an Evolutionary Order follower injected an innocent Melomey with Sunya! Luruka rushed out to protect the Melomey and was surrounded by fiendbeasts. Uru sprang in at the last moment and took a blow meant for Luruka. The fight isn't over yet. Protect Uru and Luruka from the fiendbeasts!"
+薬と包帯による手当てはひととおり済んだ。あとはウルがゆっくりと回復するのを待つしかない。ルルカは残ってウルの看病を続け、星臨者とテララは村長の家へ向かい、進化教団の状況を報告する。,1,The medicine and bandages have been applied. Now all anyone can do is wait for Uru to recover. Luruka is staying behind to look after Uru. Head to the Village Chief's House with Terara to report on the Evolutionary Order.
 星臨者が進化教団の存在を村長に伝えると、村長は翼人族と手を結べば強敵を撃退できる望みがあると考えた。そして同盟の鍵は、星臨者が畑仕事の収穫で作った料理にあるのかもしれない……,1,"When the Starborn told the Village Chief about the Evolutionary Order, he saw a chance of driving off the enemy by joining forces with the Wingfolk. The key to an alliance might be a dish the Starborn makes with crops from the Farm..."
 畑仕事で育てた作物を使ってさまざまな料理を作り、テララたちに味わってもらおう。,1,Make a variety of dishes with crops from the Farm and let Terara and the others taste them.
 肉の味と食感を兼ね備えた料理を作るには、特別な調味料を使う必要がある。ティティとノノの荷物には、さまざまな珍しい宝物が詰め込まれているらしい。彼女たちのところへ行って試しに聞いてみよう。,1,A dish with the flavor and texture of meat will need a special seasoning. Tiffy and Nono are said to carry all sorts of unusual treasures. Go ask them if they have anything that might help.
-調味料を手に入れ、立ち去ろうとしたところ、広場で見覚えのある姿――ルルカを偶然見かけた。ルルカと話し、彼女の考えとウルの状況を尋ねよう。,1,"Just as the Starborn was about to leave with the seasonings, a familiar face appeared in the plaza. Talk to Luruka to hear what she thinks and see how Ur is doing."
+調味料を手に入れ、立ち去ろうとしたところ、広場で見覚えのある姿――ルルカを偶然見かけた。ルルカと話し、彼女の考えとウルの状況を尋ねよう。,1,"Just as the Starborn was about to leave with the seasonings, a familiar face appeared in the plaza. Talk to Luruka to hear what she thinks and see how Uru is doing."
 星臨者たちの計画を知り、ルルカはやる気満々だった。「薬草と食べものを組み合わせる」という彼女の言葉には不安を覚えるものの、料理に関してはやはり信頼できる。星臨者は彼女とともに農園へ戻り、新たな料理の開発に取りかかることにした。,1,"Luruka was eager to help when she heard the plan. Her idea to ""mix medicinal herbs with food"" sounded a little worrying, but she knows her way around a kitchen. The Starborn returned to the Farm with her to work on a new dish."
-みんなの協力によって、星臨者は見事『星臨者の野菜肉団子』を完成させ、翼人を説得する計画もまた一歩前進した。それと同時に、テララはこのおいしい料理をウルにも味わってもらい、元気を取り戻してほしいと提案するのだった。,1,"With everyone's help, the Starborn perfected the ""Starborn's Vegetable Meatballs,"" bringing the plan to win over the Wingfolk a step closer. Terara suggested letting Ur taste the dish as well, hoping it would help Ur get some strength back."
+みんなの協力によって、星臨者は見事『星臨者の野菜肉団子』を完成させ、翼人を説得する計画もまた一歩前進した。それと同時に、テララはこのおいしい料理をウルにも味わってもらい、元気を取り戻してほしいと提案するのだった。,1,"With everyone's help, the Starborn perfected the ""Starborn's Vegetable Meatballs,"" bringing the plan to win over the Wingfolk a step closer. Terara suggested letting Uru taste the dish as well, hoping it would help Uru get some strength back."
 報酬の準備が整った。シンフォーリアを探し、彼女と一緒に風隠れ岩へ向かおう。,1,The payment is ready. Find Symphoria and head to Windbreak Weir with her.
 野菜肉団子の味には十分な自信があるものの、食べものだけで本当に翼人を説得できるのか、星臨者の心にはまだすこし不安が残っていた。風隠れ岩へ向かう前に、もう一度村長に知らせておこう。彼からなにか話が聞けるかもしれない……,1,"The Starborn was confident in the vegetable meatballs, though it was hard to say whether good food alone could sway the Wingfolk. Check in with the Village Chief again before leaving for Windbreak Weir. He might have something useful to say..."
 風隠れ岩へ向かい、翼人に報酬を渡して、シャルル村と協力するよう説得しよう。,1,"Head to Windbreak Weir, give the Wingfolk their payment, and persuade them to work with Charlulu Village."
 ザンクのところへ行くまえに、ミィティには行きたい場所があるようだ。まずは彼女に付き合って行ってみよう。,1,"Before heading to Zank, Mitty seems to have somewhere she wants to go. Go along with her first."
 翼人はプライドが高いうえに頑固なので、食べものだけでは獣人との確執を完全に消し去ることはできないだろう。同盟締結を推し進めるには、翼人たちが一番気にしていることを、交渉の切り口として掴まなければならない。ファランタと話し、彼女の意見を聞こう。,1,"The Wingfolk are proud and stubborn. Food alone won't erase the feud with the Furrians. To move the negotiations forward, find out what matters most to the Wingfolk. Talk to Faridah and hear what she thinks."
 ファランタの心の天秤はすでに星臨者へと傾きつつあるが、目的を達成するには、まだ翼人の長老たちの同意を得る必要がある。ファランタについてメインテントへ向かい、長老たちと会談しよう。,1,"Faridah is starting to side with the Starborn, but the Wingfolk elders still need to agree. Follow Faridah to the main tent to meet with them."
-メーツァとアビィに別れを告げた一行は、先を急いでルルカの家へ戻った。その頃には、ウルの容態はすでに予断を許さないものとなっていた……,1,"After saying goodbye to Metsa and Abby, the party hurried back to Luruka's House. By then, Ur was already in critical condition..."
-ウルの状態はすでに好転しはじめている。一行は直ちに村長の家へ向かい、今回の顛末を報告することにした……,1,Ur has started to recover. The party decided to head straight to the Village Chief's House and report what happened...
+メーツァとアビィに別れを告げた一行は、先を急いでルルカの家へ戻った。その頃には、ウルの容態はすでに予断を許さないものとなっていた……,1,"After saying goodbye to Metsa and Abby, the party hurried back to Luruka's House. By then, Uru was already in critical condition..."
+ウルの状態はすでに好転しはじめている。一行は直ちに村長の家へ向かい、今回の顛末を報告することにした……,1,Uru has started to recover. The party decided to head straight to the Village Chief's House and report what happened...
 村長は村民大会を開き、シャルル村が現在直面している深刻な状況をみんなに説明することにした。星臨者もこの大会へ招待された。,1,The Village Chief decided to hold a village meeting to explain the danger facing Charlulu Village. The Starborn was invited to attend.
 村民たちは村長の家の前に集い、凶獣の来歴と、シャルル村の先祖たちが芽吹の谷を守り抜いてきた功績に耳を傾けていた。そしていま、最も重要な火祀による大狼さまの召喚に向けて、みんなは自分にできることを果たそうと心に誓った。,1,The villagers gathered outside the Village Chief's House and heard where the fiendbeasts came from and how their ancestors defended Sprout Valley. They resolved to do their part for the all-important fire ritual to summon the Great Wolf.
 エンカクは儀式用の武器と防具を作るために素材を必要としている。カタルと一緒に手伝おう。,1,Enkaku needs materials to make ceremonial weapons and armor. Help out together with Katalua.
@@ -100780,7 +100780,7 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 まさか始源の祭壇が敵の罠だったとは！すべてのカルマドレイナーを操作できる中枢を失ったいま、それらをひとつずつ撃破していくしかない。まずはひとつ目のカルマドレイナーへ向かい、コアを破壊しよう。,1,"The Altar of Origins was a trap! With the controls for the Karma Drainers gone, the group had to destroy them one by one. Go to the first Karma Drainer and destroy its core."
 カルマドレイナーが破壊されたとはいえ、ルダリスの気配はますます凶暴さを増し、封印の崩壊も加速している。幸い、ここでルルカも駆けつけた。凶獣の包囲を突破して源流の地へ向かい、ルダリスの復活を阻止しよう。,1,"One Karma Drainer was destroyed, but Rudalis's presence grew more violent and the seal crumbled faster. Fortunately, Luruka arrived. Break through the fiendbeasts and go to the Headwaters to stop Rudalis from rising again."
 覚悟と新生を胸に、みんなの意志をひとつにし、百朔前の約束を受け継ぐ。時を超える夙願の星よ――仲間の力を結集し、災隕を完全に撃破しよう！,1,"With a resolve to start anew, unite everyone's will and carry on the promise made a hundred cycles ago. O star of a wish that spans the ages, bring the group together and defeat Calamity Falls once and for all!"
-不滅の炎がルダリスの罪を焼き尽くし、その亡骸は炎に包まれ、灰となって風に消えた。かつてスーニヤの渦に覆われていた谷は、再び希望の夜明けを迎えた。この地を離れ、戦線にいるみんなと合流するときが来た。そのとき、ウルが突然、落ち着きを失って……,1,"The undying flame burned away Rudalis's sins. Its remains caught fire, turned to ash, and scattered on the wind. Dawn brought hope back to the valley once shrouded by the Sunya vortex. It was time to return to the others at the front. Just then, Ur grew restless..."
+不滅の炎がルダリスの罪を焼き尽くし、その亡骸は炎に包まれ、灰となって風に消えた。かつてスーニヤの渦に覆われていた谷は、再び希望の夜明けを迎えた。この地を離れ、戦線にいるみんなと合流するときが来た。そのとき、ウルが突然、落ち着きを失って……,1,"The undying flame burned away Rudalis's sins. Its remains caught fire, turned to ash, and scattered on the wind. Dawn brought hope back to the valley once shrouded by the Sunya vortex. It was time to return to the others at the front. Just then, Uru grew restless..."
 獣人の陣地へ戻り、凶獣の発生源がすでに消滅したことを村長に報告した。そしてこの戦いを経て、獣人と翼人の関係も元通りになった。あとは村へ戻り、盛大なタナの火祭りの準備をするだけだ。,1,The group returned to the Furrian position and told the Village Chief that the source of the fiendbeasts was gone. Fighting together had mended ties between the Furrians and the Wingfolk. All that remained was to return to the village and prepare for a grand celebration for Tana's Fire Festival.
 無垢の海で目を覚まし、待っている謎の少女と話す。,1,Wake in the Sea of Innocence and talk to the mysterious girl waiting there.
 吹雪のなかにいる大狼のもとに向かい、『輪廻の氷』の守護者であるミネイヴァと話そう。,1,"Approach the Great Wolf in the blizzard and talk to Mineiva, guardian of the ""Ice of Reincarnation""."
@@ -100792,10 +100792,10 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 宝箱を開けたあと、一行は引き続きアビィを探す。,1,"After opening the chest, the group continued looking for Abby."
 旅に出よう！,1,Set out on the journey!
 テララから騎乗スキルを学ぼう。,1,Learn to ride from Terara.
-テララのキボ『ウル』の鋭い嗅覚のおかげで、星臨者はルミィと再会できた……さらに多くの仲間を見つけ出すため、引き続き御霊さまの方向へ進もう。,1,"Thanks to Terara's Kibo ""Ur"" and that keen nose, the Starborn found Lumi again. Keep heading toward the Elder Spirit to find the rest of the group."
-契約を結んだばかりの仲間は、自分の実力を証明したくて待ちきれないようだ。テララとウルに対戦を挑み、グランドマスターへの第一歩を踏み出そう！,1,The newly bonded companion was eager to prove what it could do. Challenge Terara and Ur and take the first step toward Grandmaster!
+テララのキボ『ウル』の鋭い嗅覚のおかげで、星臨者はルミィと再会できた……さらに多くの仲間を見つけ出すため、引き続き御霊さまの方向へ進もう。,1,"Thanks to Terara's Kibo ""Uru"" and that keen nose, the Starborn found Lumi again. Keep heading toward the Elder Spirit to find the rest of the group."
+契約を結んだばかりの仲間は、自分の実力を証明したくて待ちきれないようだ。テララとウルに対戦を挑み、グランドマスターへの第一歩を踏み出そう！,1,The newly bonded companion was eager to prove what it could do. Challenge Terara and Uru and take the first step toward Grandmaster!
 星脈ノードと共鳴し、大地の脈絡が心に映し出される。,1,Resonate with the Star Vessel Node to see the currents running through the land.
-ウルと一緒に近道を通って大狼の像へ向かおう。,1,Take the shortcut with Ur to the statue of the Great Wolf.
+ウルと一緒に近道を通って大狼の像へ向かおう。,1,Take the shortcut with Uru to the statue of the Great Wolf.
 作業台へ向かい、エンカクの指導のもと、器具作りの基礎を学ぼう。,1,Go to the Workbench and learn the basics of crafting tools from Enkaku.
 テララは、あの付近にまだなにか見落とした手がかりがあるかもしれないと考え、もう一度大狼の像へ向かうことを提案した。,1,Terara thought they might have overlooked a clue nearby and suggested returning to the statue of the Great Wolf.
 スーニヤに侵蝕された区域を浄化する,1,Cleanse the area corrupted by Sunya
@@ -100831,10 +100831,10 @@ Following your plan, she lures Spithorn straight into the gorge..."
 天道の塔の門は固く閉ざされている。門を開く方法を探そう。,1,The gate to the Tower of the Heavenly Path is tightly shut. Find a way to open it.
 翼人を助けてスパイトホーンを撃破した。つぎは村に戻って野菜肉団子の件を進めるときだ。ティティとノノに、運搬作業の準備がどうなっているか聞いてみよう。,1,The party helped the Wingfolk defeat Spithorn. Now it's time to return to the village and get back to the vegetable meatballs. Ask Tiffy and Nono how the delivery preparations are going.
 テララは動揺した様子でルルカの家へ向かうよう星臨者を急かした。急いで状況を確認しに行こう。,1,An anxious Terara urged the Starborn to head to Luruka's House. Hurry over to see what's happening.
-ウルの容態が急変した。スーニヤの侵蝕を受けた傷は、通常の治療では治せない。シンフォーリアは谷にイグドラシルの苗のガーデナーがいることを思い出し、ハイガーデンの浄化療法を知っているはずの彼女に助けを求めに行くのだった。,1,"Ur's condition took a sudden turn for the worse. The wound was tainted by Sunya, so ordinary treatment wouldn't work. Symphoria remembered that the Gardener tending the Yggdrasil sapling lived in the valley. She went to ask for help, hoping the Gardener knew Highgarden's purification treatment."
+ウルの容態が急変した。スーニヤの侵蝕を受けた傷は、通常の治療では治せない。シンフォーリアは谷にイグドラシルの苗のガーデナーがいることを思い出し、ハイガーデンの浄化療法を知っているはずの彼女に助けを求めに行くのだった。,1,"Uru's condition took a sudden turn for the worse. The wound was tainted by Sunya, so ordinary treatment wouldn't work. Symphoria remembered that the Gardener tending the Yggdrasil sapling lived in the valley. She went to ask for help, hoping the Gardener knew Highgarden's purification treatment."
 星臨者と仲間たちはガーデナーを探す道中、またしてもモルフォーレの妨害を受けた。今度は親友のナイトフォールを引っ張り出し、前回の雪辱を果たそうとしているようだ。だが、いまは彼女たちの悪ふざけに付き合っている暇はない。一気に片付けよう！,1,"Phantomfly blocked the Starborn and friends again as they searched for the Gardener. This time, Phantomfly brought along Vespervamp to get even for what happened last time. There's no time for their antics. Deal with them both!"
 星臨者たちは悪戯好きなモルフォーレとナイトフォールを懲らしめた。引き続きメーツァのいる場所へ進もう。,1,The Starborn and friends taught Phantomfly and Vespervamp a lesson. Continue to Metsa's location.
-一行はシンフォーリアの案内で視界を遮る迷霧を抜け、イグドラシルの苗を育てる庭――エヴァーガーデンに足を踏み入れた。星臨者はついに謎に包まれたガーデナーのメーツァに出会う。ウルの状況をすべて彼女に伝えよう。,1,"Symphoria led the party through the dense mist to the Garden of Evergreen, where the Yggdrasil sapling grows. At last, the Starborn met Metsa, the mysterious Gardener. Tell her everything about Ur's condition."
+一行はシンフォーリアの案内で視界を遮る迷霧を抜け、イグドラシルの苗を育てる庭――エヴァーガーデンに足を踏み入れた。星臨者はついに謎に包まれたガーデナーのメーツァに出会う。ウルの状況をすべて彼女に伝えよう。,1,"Symphoria led the party through the dense mist to the Garden of Evergreen, where the Yggdrasil sapling grows. At last, the Starborn met Metsa, the mysterious Gardener. Tell her everything about Uru's condition."
 こそこそと動き回る進化教団の信者を見つけた。後を追って、奴らがどんな陰謀を企んでいるのか確かめよう。,1,An Evolutionary Order follower was seen sneaking around. Follow the trail and find out what the Order is plotting.
 進化教団の者たちが地面に倒れているとは思いもしなかった。どうやら手を下したのは、モルフォーレとその友達のナイトフォールだったらしい。挨拶しようとした矢先、二体はこちらへ突進してきた。どうやらこちらに敵意を抱いているようだ……,1,"The last thing anyone expected was to find the Evolutionary Order followers lying on the ground. It looked like the work of Phantomfly and its friend Vespervamp. Before the party could say hello, the two charged. They didn't seem to be in a friendly mood..."
 ひとつ目の聖樹の楔を設置し終えると、どうやら本当に効果があるようだ。その守りはひとまず森の原住民であるキボに任せて、まずはつぎの星脈ノードへ向かおう。,1,"The first Sacred Tree Wedge is in place, and it seems to be working. Leave the forest Kibo to guard it for now and head to the next Star Vessel node."
@@ -100851,7 +100851,7 @@ Following your plan, she lures Spithorn straight into the gorge..."
 天道の塔の調査も一段落した。そろそろ芽吹の谷へ発ち、シャルル村へ戻るときが来た。,1,The investigation of the Tower of the Heavenly Path is complete for now. It's time to set off for Sprout Valley and return to Charlulu Village.
 赤蠍団の一味が行商を襲撃した。リリィと一緒に彼らを撃退しよう。,1,Members of Red Scorpion attacked a peddler. Drive them off with Lily.
 赤蠍団を追い払った。行商の様子を見に行こう。,1,Red Scorpion has been driven off. Go check on the peddler.
-ウルの鳴き声が聞こえてきた。トランゴを見つけたのかもしれない。ウルのいる場所へ向かい、様子を見よう。,1,Ur called out. Maybe Ur found the Trango. Go and see.
+ウルの鳴き声が聞こえてきた。トランゴを見つけたのかもしれない。ウルのいる場所へ向かい、様子を見よう。,1,Uru called out. Maybe Uru found the Trango. Go and see.
 一晩の休息を終え、一行は再び出発した。仲間たちに挨拶をして、新たな旅路へ踏み出そう。,1,"After a night's rest, the party set out again. Say goodbye to your companions and head out on the next leg of the journey."
 はじめて訪れたフリス。まずは街の様子を把握してから、つぎの予定に進もう。,1,This is the first time in Fleece. Get your bearings before moving on.
 行商のラビンと話し、フリスについてさらに詳しく知ろう。,1,Talk to Rabin the peddler to learn more about Fleece.
@@ -101106,7 +101106,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 リーフォを獲得,1,Obtain Leafo
 モーモを獲得,1,Obtain Moomo
 契約を結んだばかりの相棒は、自分の実力を証明したくてたまらないようだ。,1,The newly bonded companion seemed eager to prove its strength.
-テララおよびウルと対戦し、グランドマスターへの第一歩を踏み出そう！,1,Challenge Terara and Ur and take the first step toward Grandmaster!
+テララおよびウルと対戦し、グランドマスターへの第一歩を踏み出そう！,1,Challenge Terara and Uru and take the first step toward Grandmaster!
 テララと会話して、キボファイトについて教わる。,1,Talk to Terara to learn about Kibo Duel.
 ティティとノノはやる気満々で、どうやら新しい冒険をはじめようとしているようだ。,1,Tiffy and Nono were raring to start a new adventure.
 ティティとノノの宝探し探検隊に加わり、鷹の連峰へ綺麗な星輝鉱を探しに行こう。,1,Join Tiffy and Nono's treasure expedition and look for beautiful Starglow Ore in Hawk Range.
@@ -101163,14 +101163,14 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 第二戦、勇毅の試練！空島で敵と戦おう。,1,Second round: the Trial of Valor! Fight the enemies on the floating island.
 リリカは焦っているようだ。なにがあったのか聞いてみよう。,1,Lilica seemed anxious. Ask what happened.
 リリカのクワが『夢遊病』で行方不明になったという……にわかには信じがたいが、『夢遊病』のクワなんてだれもが見てみたいはずだ。クワが残した花粉の痕跡をたどって、村の中で手がかりを探してみよう。,1,"Lilica's hoe went missing after it supposedly started ""sleepwalking."" It's hard to believe, but who wouldn't want to see a sleepwalking hoe? Follow its pollen trail through the village and look for clues."
-偶然出会ったテララとウルも『夢遊病』のクワに興味津々のようだ。ちょうど手が増えたことだし、引き続き痕跡をたどって先へ進もう。,1,"The group ran into Terara and Ur, who were just as curious about the ""sleepwalking"" hoe. With more help on hand, keep following the trail."
+偶然出会ったテララとウルも『夢遊病』のクワに興味津々のようだ。ちょうど手が増えたことだし、引き続き痕跡をたどって先へ進もう。,1,"The group ran into Terara and Uru, who were just as curious about the ""sleepwalking"" hoe. With more help on hand, keep following the trail."
 花粉の痕跡の先に、なんとだれかが座っている。何者だろうか？,1,Someone is sitting at the end of the pollen trail. Who could it be?
-農作業の技術を学びたかったカタルが鍬を借りていったのだった。経緯はわかったが、鍬がここにないなら、ウルについていって探し続けるしかない。,1,"It was Katalua who borrowed the hoe, wanting to learn farming techniques. That explains things, but since the hoe isn't here, you'll have to keep following Ur and searching."
-ウルについていくと、ツーモに囲まれたクワを見つけた。ぐずぐずしてはいられない。急いでやつらを追い払い、クワを取り戻そう。,1,"Ur led the group to the hoe, surrounded by Tsumo. Hurry and drive them away to get it back!"
+農作業の技術を学びたかったカタルが鍬を借りていったのだった。経緯はわかったが、鍬がここにないなら、ウルについていって探し続けるしかない。,1,"It was Katalua who borrowed the hoe, wanting to learn farming techniques. That explains things, but since the hoe isn't here, you'll have to keep following Uru and searching."
+ウルについていくと、ツーモに囲まれたクワを見つけた。ぐずぐずしてはいられない。急いでやつらを追い払い、クワを取り戻そう。,1,"Uru led the group to the hoe, surrounded by Tsumo. Hurry and drive them away to get it back!"
 深く満足したリリカは、農作業の奥義――『恩恵石』をみんなに伝授することに決めた！,1,"Delighted, Lilica decided to teach everyone the greatest farming secret: the ""Blessing Stone""!"
 リリカはカタルの農作業への情熱に感化され、新しい農作業の技術『恩恵石』をみんなに教えることにした。彼女が準備している間、手本として、カタルに耕作のテクニックを見せてあげよう。,1,"Inspired by Katalua's passion for farming, Lilica decided to teach everyone a new farming technique: the ""Blessing Stone."" While she gets ready, show Katalua some cultivation techniques as an example."
 耕作が完了し、リリカの準備も整った。リリカと会話して、『恩恵石』の奥義がいったいなんなのか見てみよう。,1,"The tilling was done and Lilica was ready. Talk to her to learn the secret of the ""Blessing Stone""."
-『恩恵石』を探しに行くはずだったウルは、キボの排泄物のそばで立ち止まった……,1,"Ur was supposed to look for a ""Blessing Stone,"" but stopped beside a pile of Kibo droppings..."
+『恩恵石』を探しに行くはずだったウルは、キボの排泄物のそばで立ち止まった……,1,"Uru was supposed to look for a ""Blessing Stone,"" but stopped beside a pile of Kibo droppings..."
 『恩恵石』を探す,1,"Look for a ""Blessing Stone"""
 『恩恵石』の透き通るような金色の見た目は、リリカの言った通り美しく、みんなは直ちに収集に取りかかった。,1,"The ""Blessing Stone"" gleamed a translucent gold, just as beautifully as Lilica had said. Everyone got to work collecting them."
 ルミィの何気ない不満がきっかけとなり、リリカは意図せず『恩恵石』の前身について口にしてしまうのだった……,1,"An offhand complaint from Lumi made Lilica accidentally let slip what ""Blessing Stones"" were made from..."
@@ -101429,7 +101429,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 高台へ向かい、グランドマスターと最後のファイトをしよう！,1,Head to the high ground for one last fight against the Grandmaster!
 グランドマスターに勝利し、だれもが認める最高のグランドマスターを目指そう！,1,Defeat the Grandmaster and prove you're the greatest Grandmaster of all!
 リリカはすこし困っているようだ。様子を見に行ってみよう……,1,Lilica seems to be having trouble. See how she's doing...
-テララとウルがある大会のために準備をしているようだ……,1,Terara and Ur seem to be preparing for a tournament...
+テララとウルがある大会のために準備をしているようだ……,1,Terara and Uru seem to be preparing for a tournament...
 テララは『星煌ファイトリーグ』で優勝した星臨者に話したいことがあるようだ……,1,"Terara has something to tell the Starborn after the win in the ""Starlight League""..."
 リリカの頼みに応じ、彼女のために軟らかい木を20個と片塵石を20個集めてあげよう！,1,Gather 20 Softwood and 20 Shardstone for Lilica.
 リリカの頼みに応じ、彼女のために風銅鉱を10個と軟らかい木板を10枚集めてあげよう！,1,Gather 10 Windcopper Ore and 10 Softwood Planks for Lilica.
@@ -101579,7 +101579,7 @@ Its potent blend of flavors might jolt her awake."
 凶獣を倒す（0/3）,1,Defeat the fiendbeasts (0/3)
 凶獣を倒す（1/3）,1,Defeat the fiendbeasts (1/3)
 凶獣を倒す（2/3）,1,Defeat the fiendbeasts (2/3)
-ルルカとウルを守る,1,Protect Luruka and Ur
+ルルカとウルを守る,1,Protect Luruka and Uru
 シールド防衛,1,Defend the shield
 村長に経緯を報告する,1,Report what happened to the Village Chief
 新しい料理を開発する,1,Develop a new dish
@@ -108423,11 +108423,11 @@ May there always be a road home when you look back, and a new road always stretc
 ジェイディオンの反響,1,Jadeion's Echo
 蒜絨の反響,1,Garlicfluff's Echo
 イエローダの反響,1,Yellowda's Echo
-ウルの反響,1,Ur's Echo
+ウルの反響,1,Uru's Echo
 ブルルの反響,1,Bunbun's Echo
 パモーラの反響,1,Pamora's Echo
 ロイレーの反響,1,Royle's Echo
-大狼ウルの反響,1,Great Wolf Ur's Echo
+大狼ウルの反響,1,Great Wolf Uru's Echo
 アザレイの反響,1,Azaley's Echo
 ハイディの反響,1,Heidi's Echo
 薄金鬼の反響,1,Goldleaf Oni's Echo
@@ -110708,7 +110708,7 @@ Be sure to check them regularly."
 <color={highlight}>ファイトポイントが0になった</color>陣営は、<color={highlight}>ファイト失敗</color>になるからな！,1,The side whose <color={highlight}>Fight Points reach 0</color> will <color={highlight}>lose the fight</color>!
 それから、キボファイトには時間制限もあるんだ。,1,"On top of that, Kibo Duel has a time limit too."
 カウントダウン終了時、<color={highlight}>ファイトポイントが多いほう</color>が<color={highlight}>勝ち</color>！,1,"When the countdown ends, <color={highlight}>the side with more Fight Points</color> <color={highlight}>wins</color>!"
-こっちが出すのは<color={highlight}>氷属性のウル</color>だ。ウルはすっごく強いからな！,1,"What we're sending out is <color={highlight}>Ur, the Ice-attribute Kibo</color>. Ur is super strong!"
+こっちが出すのは<color={highlight}>氷属性のウル</color>だ。ウルはすっごく強いからな！,1,"What we're sending out is <color={highlight}>Uru, the Ice-attribute Kibo</color>. Uru is super strong!"
 <color=#91fff9>キボをドラッグ</color>して配置エリアに置いて,1,<color=#91fff9>Drag a Kibo</color> and place it in the deployment area
 <color={highlight}>視点切り替え</color>を押すんだ,1,Press <color={highlight}>Switch View</color>
 ほら、<color={highlight}>つぎキボ</color>も配置してみろ！,1,"Come on, try deploying a <color={highlight}>next Kibo</color> too!"
@@ -111733,7 +111733,7 @@ Uncle Adaiya (...) went to (...) for treatment. I hope (...) gets better soon. I
 (The last paragraph is blurred by water and illegible.)
 
 (6)
-My sister asked if I wanted to ""Star-Link"" with Snowga like Terara and Ur. I said, ""No.""
+My sister asked if I wanted to ""Star-Link"" with Snowga like Terara and Uru. I said, ""No.""
 I don't care about fighting. I've got my own way of doing things.
 ""Star Link"" matters, but Snowga's my dear friend even without a bond like that."
 "今日とても奇妙な話を聞いた 
@@ -111798,15 +111798,15 @@ Ah... I suppose it might be..."
 ソザンカは植物たちに語りかけたが、返ってくるのは沈黙だけだった。そのとき、悪戯好きなクローネックが鳴き声をあげた。クローネックはソザンカに、植物たちは芽吹くことを拒んでいるのではなく、長く氷に閉じ込められていたせいで力を失ってしまっただけだと教えた。クローネックはみずからの力を深く埋もれた種に分け与え、優しく語りかけて慰めた。種はついに力を得て、震えながら土を破り、氷を押し上げて割った。
 そしてクローネックはリーフォとフラテールを連れて、長い永久凍土の道を歩き出した。彼らは目にした植物すべてに優しく語りかけてみずからの力を分け与え、再び土を破って生きる力と勇気を取り戻させた。氷はすこしずつ砕けていったが、クローネックたちは次第に弱っていった。それでもクローネックたちは最後の種が芽吹くまで励まし続けた。
 再び錦朔が訪れたとき、大地はそよ風の息吹を取り戻していた。クローネックとその群れは柔らかな草原に横たわり、口元に幸せそうな笑みを浮かべたまま永遠の眠りへと落ちていった。",1,"<lbcenterDesc><b>Those Who Lit an Undying Flame in the Dark Night</b></lbcenterDesc>The primeval Beast of Plunder, Farman Chacha, brought about the unending ""Calamity of Dark Night.""
-Farman Chacha climbed to a high mountain peak, devoured Ur, and cloaked the land in darkness. In the darkness, the Beasts of Plunder grow in power.
-Unless Farman Chacha was defeated and made to spit Ur out, light would not return to the land. But in the darkness the Furrians lost their bearings and, never learning where Farman Chacha was, suffered grave wounds from the attacks of the Beasts of Plunder. The Taurick gathered to save them, kindled a flame that would never go out, lit the dark night like broad day, and with that flame showed the way forward.
+Farman Chacha climbed to a high mountain peak, devoured Uru, and cloaked the land in darkness. In the darkness, the Beasts of Plunder grow in power.
+Unless Farman Chacha was defeated and made to spit Uru out, light would not return to the land. But in the darkness the Furrians lost their bearings and, never learning where Farman Chacha was, suffered grave wounds from the attacks of the Beasts of Plunder. The Taurick gathered to save them, kindled a flame that would never go out, lit the dark night like broad day, and with that flame showed the way forward.
 But the Beasts of Plunder used the flame as a beacon and fell upon the Taurick. One after another the Taurick fell in the darkness and were torn apart by the Beasts of Plunder. The flames atop their heads flickered, and the once-dependable Taurick herd dwindled to a few mere embers. Even so, they did not retreat. The last Taurick led its companions to the summit, defeated Farman Chacha with its own flame, and then faded away into a tiny ember. All that remained of the Taurick herd was a single young Moomo.
-Before fleeing, the defeated Farman Chacha spat out Ur. But Ur's power had already been drained completely; it had become a blackened, empty shell with no strength left. The last remaining Moomo crawled inside Ur and rekindled Ur's fire with its own faint flame. The dead Taurick, too, became Aura and rose up to Ur's side. And so the land regained its light once more.
+Before fleeing, the defeated Farman Chacha spat out Uru. But Uru's power had already been drained completely; it had become a blackened, empty shell with no strength left. The last remaining Moomo crawled inside Uru and rekindled Uru's fire with its own faint flame. The dead Taurick, too, became Aura and rose up to Uru's side. And so the land regained its light once more.
 <lbcenterDesc><b>Those Who Made Their Bodies a Levee in the Waters of the Dead</b></lbcenterDesc>The wicked Beast of Plunder Farman Chacha, even in defeat, had not given up on destroying the land.
 Farman Chacha next brought the ""Calamity of Flood"" upon the land. A colossal flood surged in with terrible force and swallowed the land.
 The water-loving Billiver were overjoyed at first, but only until they noticed the saltiness mixed in the water... it was the tears of the Furrians who had lost their families to the flood. The Billiver disliked this taste and, thinking of the Furrians' suffering, began building levees alongside them. But the flood was far fiercer than they had imagined, and no matter how desperately the Billiver gnawed wood and built levees, still greater waves came crashing in.
 Amid this, one Billiver diving beneath the water found the cause of the flood: a great hole in the depths of the earth that Farman Chacha had bitten open. Because the boundary between the world of the living above and the world of the dead below had been torn, all the water of ""Puche"" was pouring in. The water of the world of the dead swallows all the living and in time turns the surface into a land of nothingness. Mere wood and stone could not fill that hole. Mustiva led the Billiver and the Waver beneath the water, and they filled the hole with their own bodies. It was their greatest architectural masterpiece, and proof of their unity.
-Once the hole was sealed and the water of the world of the dead no longer flowed to the surface, Ur evaporated the excess water and the boundary between land and river returned. The levees the Billiver had built still stood tall upon the land, but the Billiver themselves were nowhere to be seen.
+Once the hole was sealed and the water of the world of the dead no longer flowed to the surface, Uru evaporated the excess water and the boundary between land and river returned. The levees the Billiver had built still stood tall upon the land, but the Billiver themselves were nowhere to be seen.
 <lbcenterDesc><b>Those Who Made Flowers Bloom Along the Permafrost Road</b></lbcenterDesc>Once, the land had a natural cycle of the Brocade Moon and the Bounty Moon. Plants went to sleep in the ground in the Bounty Moon, sprouted and flowered in the Brocade Moon, and by the next Brocade Moon bore fruit and filled the land. But Farman Chacha brought the ""Calamity of Frozen Earth,"" and with its breath spread thick, unmelting ice across the land. The plants above ground feared the cold, burrowed deep into the earth, and refused to sprout again. And so the Brocade Moon stopped coming.
 Sozanka asked the Elder Spirits: ""How can we shatter that ice and bring back the warm days?"" The Elder Spirits answered: ""Only the power of budding can break the ice.""
 Sozanka spoke to the plants, but only silence came back. Just then, a mischievous Kronek cried out. The Kronek told Sozanka that the plants were not refusing to sprout; they had simply lost their strength from being locked in ice for so long. The Kronek shared its own power with the deeply buried seeds and comforted them with gentle words. At last the seeds gained strength, and, trembling, they broke through the soil, pushed up the ice, and cracked it.
@@ -111863,7 +111863,7 @@ III. Recording and Managing Observations
 門の上に懸けよ。
 風が吹き抜けるとき、おのずと遠き世の音が聞こえてくるだろう。
 ……",1,"...
-Dug from the brown earth, it was cloaked in the golden gleam of Ur's light.
+Dug from the brown earth, it was cloaked in the golden gleam of Uru's light.
 A devout Shaman offered it to the bonfire, and song and drums echoed to the ends of the heavens.
 The blazing firelight rose into the night sky, and the voices of great spirits whispered with the smoke—
 From distant Sogatar to Puche, vast waters bind heaven and earth.
@@ -113890,9 +113890,9 @@ Her lightning-manipulating skills can only be called perfect. By combining power
 シュラークは刺激を求め、勝利に強くこだわる性質を持つ。速度、持久力、動きの難易度、環境の妨害など、あらゆる面で他者と競い合う。勝てば活気づき、負ければうなだれる――だがそれも、次の競争の知らせが届くまでのこと。,1,"Shurak craves stimulation and is obsessed with winning. It competes with others in every way: speed, endurance, difficulty of moves, interference from the environment. It brightens up when it wins and hangs its head when it loses, but only until word of the next competition arrives."
 "狼の群れの意志の力が降臨し、ウルは大きな成長を遂げた。
 体はひときわ大きくなり、毛色もさらに豊かで華麗なものとなった。遠吠えによって狼族の同胞の幻影を召喚し、戦闘に加えさせることができる。群れ全体の共鳴が最大に達すると、氷雪の力が天候を変えるほどになる。
-今、ウルは祖先の生きた大地を駆けている。その鼓動は狼の群れと重なり合い、時を越えた思念が、ついにこの地で形を成した。",1,"The will of the wolf pack came down upon Ur, bringing about a great transformation.
-Ur grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather.
-Now Ur runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here."
+今、ウルは祖先の生きた大地を駆けている。その鼓動は狼の群れと重なり合い、時を越えた思念が、ついにこの地で形を成した。",1,"The will of the wolf pack came down upon Uru, bringing about a great transformation.
+Uru grew much larger, with a richer, more magnificent coat. A howl can summon phantoms of fellow wolves to join the fight. When the pack's resonance peaks, their power over ice and snow is strong enough to change the weather.
+Now Uru runs across the land the ancestors once knew. One heartbeat joins the pack's, and a will carried across the ages has at last taken shape here."
 "フリスに恵みの泉をもたらしたと伝えられる神秘的なキボ。
 この都市国家が自力で風雨を乗り越えられるまでに成長したあと、アマルテイアはひっそりと姿を消した。それでも住民たちは、慈愛深いアマルテイアが今もどこかでフリスを見守っていると信じている。",1,"A mysterious Kibo said to have brought the Spring of Blessings to Fleece.
 Once the city-state had grown strong enough to weather its own storms, Amalteia quietly disappeared. The residents still believe that somewhere, kindhearted Amalteia watches over Fleece."
@@ -114907,7 +114907,7 @@ We're gonna stay together forever..."""
 the earnest seed will not give up the hope of growth."
 『未来のスター』が生み出される途中には――ときには、休息も必要だ。,1,"On the road to creating a ""Future Star,"" rest is sometimes needed too."
 "ウルの輝きが木の葉をすり抜け、収穫の果実を美味しそうに照らし出す。
-待ちきれず、ひと口かじりついた小さき者がいても、森の女神はただ優しく微笑むのだろう。",1,"Ur's radiance slips through the leaves, illuminating the harvested fruit deliciously.
+待ちきれず、ひと口かじりついた小さき者がいても、森の女神はただ優しく微笑むのだろう。",1,"Uru's radiance slips through the leaves, illuminating the harvested fruit deliciously.
 Even if a little one couldn't wait and took a bite, the Forest Goddess would surely just smile gently."
 "いつか最高の戦士になるために、彼女は絶えず己を磨き続けている。
 放たれた矢の一本一本が、その成長を物語る。",1,"To become the greatest warrior someday, she constantly hones herself.
@@ -115044,7 +115044,7 @@ Under the Starborn's watchful eye, Wingfolk and Furrian once again stood on the 
 ターゲットは明らかになった。一行は計画の実行に取りかかる。",1,"Symphoria pinpointed three locations where Sunya energy was erupting and determined that three Karma Drainers existed.
 The targets were clear. The party set about carrying out the plan."
 "駆けつけたルルカとウルが、皆を爆発から守った。短くも喜びにあふれた再会に、その場の全員が勇気づけられる。
-ルダリスは、すでに繭を破って現れていた。この先に待つのは、間違いなく困難な戦いだ。",1,"Luruka and Ur, rushing to the scene, shielded everyone from the explosion. The brief but joyful reunion gave everyone there courage.
+ルダリスは、すでに繭を破って現れていた。この先に待つのは、間違いなく困難な戦いだ。",1,"Luruka and Uru, rushing to the scene, shielded everyone from the explosion. The brief but joyful reunion gave everyone there courage.
 Rudalis had already broken free of the cocoon. What awaited ahead was undoubtedly a difficult battle."
 "星臨者と仲間たちは励まし合い、ルルカに誓いを立てた。ルルカもまた、みずからの命を星臨者に託す。
 皆は心を結ぶ儀式で信念をひとつにし、最後の決戦に備えた。",1,"The Starborn and their companions encouraged one another and made a vow to Luruka. Luruka, too, entrusted her life to the Starborn.
@@ -115094,7 +115094,7 @@ Terara decided to help Raven find Trango. Lily, wanting to confirm the Starborn'
 ナナチャは星臨者一行を出迎えると、訪問の目的を確かめ、みんなを領主邸へと招き入れた。,1,"Having welcomed the Starborn's party, Nanacha confirmed the purpose of their visit and invited everyone into the Lord's Manor."
 "一行は領主邸で待ちながら、ナナチャが準備したフリス特産のデザートを堪能した。しかし、テララは少し落ち着かない様子だった。
 豪華で立派な邸宅よりも、彼女とウルは芽吹の谷の環境のほうが好きなのかもしれない……",1,"While waiting at the Lord's Manor, the party enjoyed the Fleece specialty desserts Nanacha had prepared. Terara, however, seemed a little restless.
-Perhaps she and Ur prefer the environment of Sprout Valley to a grand, magnificent mansion..."
+Perhaps she and Uru prefer the environment of Sprout Valley to a grand, magnificent mansion..."
 "一行は食品店でアビィの食べものを購入し、商業許可証があればフリスで取引ができると知った。
 その後、保安官のシロロが慌てて駆けつけ、坑道で落盤が発生したことを知らせた。一行は自ら救助活動に加わり、コムギと保安官の手配でランプブラックへと向かうのだった。",1,"The group bought food for Abby at a grocery store and learned that with a commercial permit they could trade in Fleece.
 After that, the sheriff Shiroro came rushing over in a panic and informed them that a cave-in had occurred in the mine. The group joined the rescue efforts themselves, and with Komugi and the sheriff making the arrangements, they headed for Lampblack."
@@ -116242,7 +116242,7 @@ I've never met a ""<ruby=fairy>Shaamon</ruby>"" before."
 なんでもないぞ！さすが最強ハンター、カンペキな采配なのだ〜！,1,"It's nothing! As expected of the strongest hunter, a flawless command~!"
 こういうときだけ小さな妖精さん？,1,"You're only a little fairy when it suits you, huh?"
 ルミィに譲るよ。疲れてそうだし。,1,I'll give it to Lumi. She looks tired.
-野菜をウルの皿に避けるヤツが言っても、説得力がなぁ〜,1,"Coming from the one who sneaks her veggies onto Ur's plate, that's not very convincing~"
+野菜をウルの皿に避けるヤツが言っても、説得力がなぁ〜,1,"Coming from the one who sneaks her veggies onto Uru's plate, that's not very convincing~"
 やっぱり<color=#fed196>スーニヤ侵蝕</color>だ。まさかこんなところで起こるなんて……,1,It really is <color=#fed196>Sunya Erosion</color>. To think it would happen in a place like this...
 あーもう！噂をするとすーぐ出てくる〜！,1,"Ah, geez! Speak of the devil and they show right up~!"
 "大いなる神霊よ、恐れ多くもお尋ねします。
@@ -116336,7 +116336,7 @@ we can communicate with people far away, transcending time and space."
 「5人も戻ってきてないのかぁ。どうしようかな〜僕ひとりじゃ、5人も運べないよ……」,1,"""Five of them still haven't come back? What am I going to do? I can't carry five people by myself..."""
 "うん、あたしはここでテララを待つから。 
 「<ruby=陽>ウル</ruby>」が沈むまで戻らなかったら……",1,"Right. I'll wait for Terara here.
-If you're not back by the time ""Ur"" sets..."
+If you're not back by the time ""Uru"" sets..."
 こら〜！星臨者、どこに行くのだ！,1,"Hey~! Starborn, where are you going!"
 あっ、この〜！挑発したな？こら、逃げるな！,1,"Why, you little...! Taunting me, are you? Hey, get back here!"
 "うむ……竜人文明の遺跡は各地に遺されているけど……
@@ -116349,7 +116349,7 @@ ones of that scale aren't very common."
 こらぁ！ルミィさまにもひとくち残しておくのだ〜！",1,"Not bad! This one too...
 Hey! Leave a bite for Lumi-sama too~!"
 "ウル、こちらはさきほど特別に作った薬膳料理です。 
-回復効果があるはずですから、食べてみてください。",1,"Ur, I made this medicinal dish especially for you.
+回復効果があるはずですから、食べてみてください。",1,"Uru, I made this medicinal dish especially for you.
 It should help you recover. Please try some."
 "そういえば、『イェクウ』ってどういう意味？
 前にファランタからもそう呼ばれてたけど……",1,"Come to think of it, what does ""Yekuu"" mean?
@@ -116700,7 +116700,7 @@ Is the karma of this valley resonating with Luruka?"
 喜んでいたところに水を刺してごめんなさい？",1,"Oh my, it seems it's about time I made my exit.
 Sorry for raining on your parade?"
 "うん。戦いの最中、大狼さまがウルに力を授けてくださって。
-おかげで、ルダリスに打ち勝つことができたんです！",1,"Yes. During the battle, Lord Great Wolf lent Ur his power.
+おかげで、ルダリスに打ち勝つことができたんです！",1,"Yes. During the battle, Lord Great Wolf lent Uru his power.
 Thanks to that, we were able to defeat Rudalis!"
 "今度こそ……生きて約束を果たそうと思います。
 谷のみなさんと一緒に、未来を見届けるために！",1,"This time for sure... I intend to live and keep my promise.
@@ -116830,7 +116830,7 @@ It's essential to life around here."
 「<ruby=『じっちゃんの頭』！>Formadyor kollor!</ruby>」,1,<ruby=Gramps's head!>Formadyor kollor!</ruby>
 「<ruby=『チシキドゥル』！>Fraubarg doro!</ruby>」,1,<ruby=Brainy Dur!>Fraubarg doro!</ruby>
 『フリスへようこそ』,1,Welcome to Fleece
-「<ruby=『ウルの不思議な冒険』！>Heaulagr sekkardryg i Ur!</ruby>」,1,<ruby=Ur's Bizarre Adventure!>Heaulagr sekkardryg i Ur!</ruby>
+「<ruby=『ウルの不思議な冒険』！>Heaulagr sekkardryg i Ur!</ruby>」,1,<ruby=Uru's Bizarre Adventure!>Heaulagr sekkardryg i Uru!</ruby>
 <ruby=ええ、覚えたわ。またね、テララ。>Mukniir.Faravel Terara.</ruby>,1,"<ruby=I'll remember. See you, Terara.>Mukniir. Faravel Terara.</ruby>"
 <ruby=ふふ、そうじゃないわ。ただ……ひさしぶりにその名を聞いたものだから。>Hehe……einn hapa.Skipa margr daghr kalla neinn pik kamnae.</ruby>,1,"<ruby=Hehe, I do know that name. I just... haven't heard it in a long time.>Hehe...einn hapa. Skipa margr daghr kalla neinn pik kamnae.</ruby>"
 <ruby=この出会いをくれたソザンカさまに感謝しなければね。また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>,1,"<ruby=I should thank Sozanka-sama for bringing us together.
@@ -118219,7 +118219,7 @@ I want to grow food that helps everyone's lives, just like Lilica-san does..."
 And I wouldn't get in anyone's way."
 "なんだ、穴を掘りたいならはやくアタシに言ってくれよ！
 うちのウルは専門家だからな、1日10個くらい、楽勝だぞ！",1,"What, if you want to dig holes, you should've told me sooner!
-Our Ur is a pro, you know—ten a day is a piece of cake!"
+Our Uru is a pro, you know—ten a day is a piece of cake!"
 よかったぁ……これでもう、クワを担いで遠くまで歩かなくて済むしね。,1,Thank goodness... Now I won't have to carry the hoe and walk all the way out here anymore.
 "畑のそばで見つけたの。
 あの時、リリカさんにちょっと借りていいか聞きに行ったんだけど……すごく忙しそうで……",1,"I found it near the field.
@@ -118252,7 +118252,7 @@ Once you learn fieldwork, delicious food like meat will keep growing!"
 "……むしろ、なぜキボはしないと思っていたのだ？
 キボだって食べるのだから……って、ちょっと待つのだ……！",1,"...Rather, why did you think Kibo wouldn't do it?
 Kibo eats too, so... wait, hold on a moment...!"
-四つの視線が、地面の匂いを嗅ぎながらさらに前へ進むウルに注がれた。,1,"Four gazes fixed on Ur, who was sniffing the ground and moving further ahead."
+四つの視線が、地面の匂いを嗅ぎながらさらに前へ進むウルに注がれた。,1,"Four gazes fixed on Uru, who was sniffing the ground and moving further ahead."
 "キボの排泄物からもう少し離れたところにあればよかったのにな。
 なんだかまだ臭いが残ってる気がするのだ。",1,"I wish it had been a little farther from Kibo's droppings.
 I feel like the smell is still lingering."
@@ -118962,7 +118962,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 ミィティが星臨者をシンフォーリアのもとへ案内するより早く、翼人の狩猟隊は凶獣の襲撃を受けた。谷に生きる者たちにとって、凶獣は紛れもなく共通の敵である。翼人を快く思っていないテララでさえ、黙って見過ごすわけにはいかなかったのだ。,1,"Before Mitty could lead the Starborn to Symphoria, the Wingfolk hunting party was attacked by fiendbeasts. To everyone living in the valley, fiendbeasts are a common enemy, plain and simple. Even Terara, who has no love for the Wingfolk, couldn't just stand by and watch."
 ようやく農園の畑の掃除と手入れを終えた。休憩がてら、シンフォーリアと少しおしゃべりしよう。,1,You've finally finished cleaning and tending the fields on the Farm. Let's take a break and chat with Symphoria for a bit.
 夢のような奇妙な体験により、星臨者は致命的な危険を回避できた。胞子の毒霧を完全に取り除くため、星臨者は再び自らの工作の腕を振るうことにした。,1,"A strange, dreamlike experience helped the Starborn escape mortal danger. To clear the poisonous spore mist completely, the Starborn decided to put those crafting skills to work again."
-進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤエネルギーを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで、ウルがルルカをかばって攻撃を受けた。だが、戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"The Evolutionary Order cultist flew into a rage and, of all things, injected Sunya energy into an innocent Melomey! Luruka rushed out to protect the Melomey, but was surrounded by Fiendbeasts. At the critical moment, Ur shielded Luruka and took the blow. But the battle is not over yet. Let us protect Ur and Luruka, who are surrounded by Fiendbeasts!"
+進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤエネルギーを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで、ウルがルルカをかばって攻撃を受けた。だが、戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"The Evolutionary Order cultist flew into a rage and, of all things, injected Sunya energy into an innocent Melomey! Luruka rushed out to protect the Melomey, but was surrounded by Fiendbeasts. At the critical moment, Uru shielded Luruka and took the blow. But the battle is not over yet. Let us protect Uru and Luruka, who are surrounded by Fiendbeasts!"
 星臨者たちの計画を知り、ルルカはやる気満々だった。『薬草と食べものを組み合わせる』という彼女の言葉には不安を覚えるものの、料理に関してはやはり信頼できる。星臨者は彼女とともに農園へ戻り、新たな料理の開発に取りかかることにした。,1,"Luruka was eager to help when she heard the plan. Her idea to ""mix medicinal herbs with food"" sounded a little worrying, but she knows her way around a kitchen. The Starborn returned to the Farm with her to work on a new dish."
 『星臨者の野菜肉団子』に必要な素材はすべて揃った。次はリリカが準備してくれた食材を使って、作りはじめよう。,1,"We have gathered all the materials needed for the ""Starborn's Vegetable Meatballs"". Next, let's start cooking using the ingredients Lilica prepared for us."
 ザンクのところへ行く前に、ミィティには行きたい場所があるようだ。まずは彼女に付き合って行ってみよう。,1,"Before heading to Zank, Mitty seems to have somewhere she wants to go. Go along with her first."
@@ -119008,7 +119008,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 形勢が有利な今、一行は急いでスーニヤの渦へ突入し、カルマドレイナーを破壊することに決めた。皆の状態に問題がないことを確認したら、村長に準備完了を報告しよう。,1,"With the tide in their favor, the group decided to rush into the Sunya vortex and destroy the Karma Drainers. Make sure everyone's ready, then report to the Village Chief."
 シャドウブレイズはすでに地に伏したが、完全に仕留めることはできない。長引く戦いは無益だ。奴が回復する前に、まっすぐ目標へ向かわなければならない。ファランタとミィティは自ら残って殿を務め、星臨者のために貴重な時間を稼いでくれるつもりだ。今のうちにチームを率いて、禁域の深部へと突入しよう！,1,"Shadow Blaze was down, but the group couldn't finish it off. There was no use dragging out the fight. Faridah and Mitty volunteered to cover the rear and buy time to reach the objective before it recovered. Lead the Party deeper into the forbidden grounds!"
 まさか始源の祭壇が敵の罠だったとは！すべてのカルマドレイナーを操作できる中枢を失った今、それらをひとつずつ撃破していくことに望みを託すしかない。まずはひとつ目のカルマドレイナーへ向かい、そのコアを破壊しよう。,1,"To think the Altar of Origin was an enemy trap! Now that we've lost the core that could control all the Karma Drainers, our only hope is to defeat them one by one. First, head to the first Karma Drainer and destroy its core."
-不滅の炎がルダリスの罪を焼き尽くし、その亡骸は炎に包まれ、灰となって風に消えた。かつてスーニヤの渦に覆われていた谷は、再び希望の夜明けを迎えた。この地を離れ、戦線にいる皆と合流する時が来た。しかしそのとき、ウルが突然騒ぎだした……,1,"The undying flames burned away Rudalis's sins, and his remains, engulfed in fire, turned to ash and vanished on the wind. The valley, once covered by the Sunya Vortex, greeted a new dawn of hope. It was time to leave this place and rejoin everyone at the front line. But then, Ur suddenly started making a fuss..."
+不滅の炎がルダリスの罪を焼き尽くし、その亡骸は炎に包まれ、灰となって風に消えた。かつてスーニヤの渦に覆われていた谷は、再び希望の夜明けを迎えた。この地を離れ、戦線にいる皆と合流する時が来た。しかしそのとき、ウルが突然騒ぎだした……,1,"The undying flames burned away Rudalis's sins, and his remains, engulfed in fire, turned to ash and vanished on the wind. The valley, once covered by the Sunya Vortex, greeted a new dawn of hope. It was time to leave this place and rejoin everyone at the front line. But then, Uru suddenly started making a fuss..."
 無垢の海で目を覚まし、待っているエテルナと話す。,1,"Awaken in the Sea of Innocence and speak with Eterna, who is waiting."
 ソフィアおばあちゃんが、とても可愛らしい人形を見かけたそうだ。ただ、ある抽選イベントで目にしたらしいのだが、どうしても思い出せないらしく……,1,"Granny Sophia says she saw a very cute doll. She thinks she saw it at some prize-draw event, but she just can't remember..."
 その陶器人形がたったひとつしか存在しない、抽選の特等賞でしか手に入らない代物だと知った。だが、それはすでにソフィアおばあちゃんのもとへ渡っているという……一体どういうことだろう？,1,"You learned that the ceramic doll is one of a kind, obtainable only as a lottery grand prize. But it has already been delivered to Grandma Sophia... What on earth is going on?"
@@ -119028,9 +119028,9 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 密猟者が逃げようとしたその時、覇気に満ちた姿が彼の行く手を阻んだ！,1,"Just as the poacher tried to flee, a commanding figure blocked his path!"
 一行は翼人の里への道順が分からず、星臨者が案内役を買って出た。皆は村の入り口で集合することにした。,1,"The party had no idea how to find the way to the Wingfolk village, so the Starborn volunteered to guide them. Everyone decided to gather at the village entrance."
 リリカの鍬が『夢遊病』で行方不明になったという……にわかには信じがたいが、『夢遊病』の鍬なんてだれもが見てみたいはずだ。鍬が残した花粉の痕跡をたどって、村の中で手がかりを探してみよう。,1,"Lilica's hoe has gone missing because of ""sleepwalking""... It's hard to believe, but surely everyone would love to see a ""sleepwalking"" hoe. Follow the trail of pollen the hoe left behind and look for clues in the village."
-偶然出会ったテララとウルも『夢遊病』の鍬に興味津々のようだ。ちょうど手が増えたことだし、引き続き痕跡をたどって先へ進もう。,1,"Terara and Ur, whom we met by chance, also seem very interested in the ""sleepwalking"" hoe. Now that we have more hands, let's continue following the traces."
-農作業の技術を学びたかったカタルが鍬を借りていったのだった。経緯は分かったが、鍬がここにないなら、ウルについていって探し続けるしかない。,1,"It turns out Katalua borrowed the hoe because he wanted to learn farming techniques. Now we understand the situation, but if the hoe isn't here, we have no choice but to follow Ur and keep searching."
-ウルについていくと、ツーモに囲まれた鍬を見つけた。ぐずぐずしてはいられない。急いでやつらを追い払い、鍬を取り戻そう。,1,"Following Ur, you found the hoe surrounded by Tsumo. There's no time to waste. Hurry and drive them off, then get the hoe back."
+偶然出会ったテララとウルも『夢遊病』の鍬に興味津々のようだ。ちょうど手が増えたことだし、引き続き痕跡をたどって先へ進もう。,1,"Terara and Uru, whom we met by chance, also seem very interested in the ""sleepwalking"" hoe. Now that we have more hands, let's continue following the traces."
+農作業の技術を学びたかったカタルが鍬を借りていったのだった。経緯は分かったが、鍬がここにないなら、ウルについていって探し続けるしかない。,1,"It turns out Katalua borrowed the hoe because he wanted to learn farming techniques. Now we understand the situation, but if the hoe isn't here, we have no choice but to follow Uru and keep searching."
+ウルについていくと、ツーモに囲まれた鍬を見つけた。ぐずぐずしてはいられない。急いでやつらを追い払い、鍬を取り戻そう。,1,"Following Uru, you found the hoe surrounded by Tsumo. There's no time to waste. Hurry and drive them off, then get the hoe back."
 深く満足したリリカは、農作業の奥義――『恩恵石』を皆に伝授することに決めた！,1,"Delighted, Lilica decided to teach everyone the greatest farming secret: the ""Blessing Stone""!"
 『恩恵石』の透き通るような金色の見た目は、リリカの言った通り美しく、皆は直ちに収集に取りかかった。,1,"The ""Blessing Stone"" gleamed a translucent gold, just as beautifully as Lilica had said. Everyone got to work collecting them."
 リリカが黙々と励んでいることを知った皆は、態度を一変させて畑仕事の学習を再開した。,1,"When everyone realized how hard Lilica had been working, they changed their tune and got back to learning how to farm."
@@ -119845,7 +119845,7 @@ But when they turn around, there's supposedly no one there..."
 "本当に残念ですよね……ところで、僕たちから贈り物がありまして。
 すこしでも元気になっていただけたらと思ったんですが……",1,"It really is a shame... By the way, we have a gift for you.
 We were hoping it might cheer you up a little..."
-進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで飛び出した、ウルがルルカをかばって攻撃を受けた。戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"In a rage, an Evolutionary Order follower injected an innocent Melomey with Sunya! Luruka rushed out to protect the Melomey and was surrounded by fiendbeasts. Ur sprang in at the last moment and took a blow meant for Luruka. The fight isn't over yet. Protect Ur and Luruka from the fiendbeasts!"
+進化教団の教徒は逆上し、あろうことか罪のないメロウミーにスーニヤを注入した！メロウミーを守ろうと飛び出したルルカだったが、凶獣に囲まれてしまう。間一髪のところで飛び出した、ウルがルルカをかばって攻撃を受けた。戦闘はまだ終わっていない。凶獣に囲まれたウルとルルカを守ろう！,1,"In a rage, an Evolutionary Order follower injected an innocent Melomey with Sunya! Luruka rushed out to protect the Melomey and was surrounded by fiendbeasts. Uru sprang in at the last moment and took a blow meant for Luruka. The fight isn't over yet. Protect Uru and Luruka from the fiendbeasts!"
 シャルに潤いトマトのオムレツを食べてもらう,1,Have Shalle eat the Juicy Tomato Omelet
 24時間以内にこの機能で通報しています。,1,You have already reported using this function within the past 24 hours.
 師匠……鍛治工房がめちゃくちゃになっちゃってる……,1,Master... the smithy is a complete mess...
@@ -123968,7 +123968,7 @@ Gems, sparkly and crunchy. Yummy.
 ルルカがぜんぶ合ってるけど、最後だけ説明が足りないって。「野菜もたくさん食べること。こっそりウルにあげちゃだめ」って書き足すように、だってさ。
 この追記は、気にしないでおこう！",1,"Terara's Hunting Tips:
 1. Plant your feet and get fired up!
-Keep both feet firmly on the ground, grip your spear, and keep your eyes on your target. If Ur's there, get Ur to howl with you. ""Awooo!""
+Keep both feet firmly on the ground, grip your spear, and keep your eyes on your target. If Uru's there, get Uru to howl with you. ""Awooo!""
 2. Give it your all every time you practice!
 Practice every day. That's how you learn to hunt. Just yelling ""I'm strong!"" won't make you any better!
 3. Listen to what's around you!
@@ -123976,7 +123976,7 @@ Don't go charging ahead blindly on a hunt. Stop now and then, listen closely, an
 4. Eat your fill to keep your strength up!
 Check your spear, look after your friends, and fill your belly. If there's grilled meat, have a little more. A full belly gives you the strength to hunt!
 P.S.
-Luruka says I got everything right, but the last part needs more detail. She told me to add: ""Eat plenty of vegetables, too. Don't sneak them to Ur.""
+Luruka says I got everything right, but the last part needs more detail. She told me to add: ""Eat plenty of vegetables, too. Don't sneak them to Uru.""
 Let's just ignore this P.S.!"
 "ファウンディが一枚のウィスパーリーフをくわえてきた。メーツァからの伝言を届けてくれたのだ――
 星臨者、最近はいかがお過ごしかしら？
@@ -125462,7 +125462,7 @@ While ""Glimmer"" is active, increases own Stagger RES by 1 level."
 "ラビンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
 テララはラビンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Rabin's cargo was damaged, and the attack had sent the Trango running. The group learned that the Red Scorpion gang was loosely organized and caused trouble wherever it went.
 Terara offered to help Rabin find the Trango. Lily joined the search to verify the Starborn's identity."
-一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのキボ、グリファの『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the end of the trail, Terara and Lily both had the same idea: ask their Kibo for help. Ur and Heidi, Lily's Griffa, set off together to search."
+一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのキボ、グリファの『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the end of the trail, Terara and Lily both had the same idea: ask their Kibo for help. Uru and Heidi, Lily's Griffa, set off together to search."
 "トランゴはようやく行商ラビンのもとへと戻った。別れ際、アニスとテララは互いに名乗り合い、久しぶりにソザンカという名を耳にした。この会話を通して、テララは芽吹の谷の外の獣人について認識を新たにした。
 夜が深まるなか、ラビンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Trango finally returned to Peddler Rabin. Before parting, Anais and Terara introduced themselves, and the name Sozanka came up for the first time in a long while. The conversation gave Terara a new perspective on Furrians outside Sprout Valley.
 As it grew late, Rabin offered to take the group to a nearby estate to ask for a place to stay."
@@ -125766,7 +125766,7 @@ She's still young. Maybe we can put the old grudges aside and work with her."
 えーっと、どう説明すればいいかな……あの、例の<color=#fed196>『怖い話』</color>のこと、まだ覚えてる？,1,"Um, where do I start...? Remember that <color=#fed196>""scary story""</color> we talked about?"
 "うん、あたしはここでテララを待つから。
 <color=#fed196>『<ruby=陽>ウル</ruby>』</color>が沈むまで戻らなかったら……",1,"Right. I'll wait for Terara here.
-If you're not back by the time <color=#fed196>""<ruby=sun>Ur</ruby>""</color> sets..."
+If you're not back by the time <color=#fed196>""<ruby=sun>Uru</ruby>""</color> sets..."
 "これはね、民兵隊の<color=#fed196>装備</color>で……
 ちょっとした攻撃なら防げる、から。",1,"It's militia <color=#fed196>gear</color>...
 It'll protect you from smaller hits, so..."
@@ -126076,8 +126076,8 @@ Follow the clues about the dealer to keep Fleece safe."
 繁花の冠を開き、星満の果実でモフリーネを誘惑した。案の定、モフリーネは抗えず……,1,"The Crown of Thickets was opened, and Downybrinny was lured out with Starfilled Fruit. Sure enough, Downybrinny couldn't resist..."
 ようやくクワを取り戻した。農園へ持ち帰り、リリカに返そう。,1,The hoe was finally recovered. Take it back to the Farm and return it to Lilica.
 リリカの『恩恵石』の在庫が尽きていた。畑仕事の奥義を学ぶため、教えてもらった狼の獣道へ集めに行こう。,1,"Lilica had run out of ""Blessing Stones"". To learn the farming secret, head to the Wolf Trail as directed and gather some."
-『恩恵石』を探しに行ったウルは、キボの排泄物のそばで立ち止まった……と思ったら、すぐに離れて別の場所で止まった。なにがあるのか見てみよう。,1,"Ur went looking for ""Blessing Stones"" and stopped beside some Kibo droppings... then moved away and stopped somewhere else. See what Ur found."
-ウルが琥珀のような石のそばに座った。リリカが説明した『恩恵石』にそっくりだ。さっそく集めよう。,1,"Ur sat beside an amber-like stone. It looks just like the ""Blessing Stones"" Lilica described. Gather some now."
+『恩恵石』を探しに行ったウルは、キボの排泄物のそばで立ち止まった……と思ったら、すぐに離れて別の場所で止まった。なにがあるのか見てみよう。,1,"Uru went looking for ""Blessing Stones"" and stopped beside some Kibo droppings... then moved away and stopped somewhere else. See what Uru found."
+ウルが琥珀のような石のそばに座った。リリカが説明した『恩恵石』にそっくりだ。さっそく集めよう。,1,"Uru sat beside an amber-like stone. It looks just like the ""Blessing Stones"" Lilica described. Gather some now."
 『恩恵石』は十分に集まった。これで畑仕事の奥義を学べそうだ。農園に戻り、リリカに渡そう！,1,"There are enough ""Blessing Stones"" to learn the farming secret. Head back to the Farm and give them to Lilica!"
 リビーと協力してハイエルフの商人のセリンディを訪ね、布地を購入しようとしたところ、セリンディが焦った様子で……,1,"When Libby and the Starborn went to buy fabric from Serindy, an upscale elf merchant, Serindy was clearly in a fluster..."
 本当の価格を聞き出したことで、店主との値切り交渉にも自信がついた。,1,Knowing the real price made it easier to haggle with the shopkeeper.
