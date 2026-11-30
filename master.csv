@@ -50979,15 +50979,15 @@ If you seek a place in bloom, the peach blossoms here will open for you."
 「プロミリア漫遊記」報酬",1,"A fox's tail brushes a thousand-year dream. A smiling girl asks about an old bond.
 If you seek a place in bloom, the peach blossoms here will open for you.
 Reward from ""Promilia Travel Log"""
-「制覇！芽吹の谷」,1,"""Sprout Valley Conquered!"""
-アイコンフレーム「制覇！芽吹の谷」,1,"Icon Frame: ""Sprout Valley Conquered!"""
+「制覇！芽吹の谷」,1,"""Sprout Valley Champion!"""
+アイコンフレーム「制覇！芽吹の谷」,1,"Icon Frame: ""Sprout Valley Champion!"""
 芽吹の谷地区のキボファイトレベルMAXで解放,1,Unlocks at max Kibo Duel level in Sprout Valley
 芽吹の谷を制覇した証,1,Sprout Valley Completion Badge
 "芽吹の谷を制覇した証
 芽吹の谷エリアのキボファイトレベルが最大になると解放",1,"Sprout Valley Completion Badge
 Unlocked at max Kibo Duel level in Sprout Valley."
-「フリスのファイトアイドル」,1,"""Fleece's Fight Idol"""
-アイコンフレーム「フリスのファイトアイドル」,1,"Icon Frame: ""Fleece's Fight Idol"""
+「フリスのファイトアイドル」,1,"""Fleece's Kibo Duel Idol"""
+アイコンフレーム「フリスのファイトアイドル」,1,"Icon Frame: ""Fleece's Kibo Duel Idol"""
 都市国家フリス地区のキボファイトレベルがMAXになると解放,1,Unlocked at max Kibo Duel level in Fleece City.
 フリスで輝いた証,1,Fleece Distinction Badge
 "フリスで輝いた証
@@ -107943,7 +107943,7 @@ Don't tell me a Federation agent has been secretly tampering with it!?"
 That's it! If there were a gun that could teleport bullets――"
 次はどこに行こう？,1,Where should we go next?
 チーモ,1,Chimo
-メーガルム,1,Megalm
+メーガルム,1,Megalum
 "キボは好き。
 観察するたびに、いろんなアイデアが湧いてくる。
 おかげで新しい「機関獣」に使えそうなアイデアもたくさんあるんだ！",1,"I like Kibo.
@@ -108310,7 +108310,7 @@ Whoa... Peipei, I planted my feet firmly!"
 From ""Korokoro's Notes: Starfilled Fruit"""
 はじまりのキボの反響,1,Kibo's Echo of Beginnings
 星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの反響アイテムを獲得できる。,1,"Depending on the Moomo, Billiver, or Leafo chosen by the Starborn, you can obtain the corresponding Kibo's Echo item."
-メーフォンがメーガルムに成長するための重要アイテム。,1,A key item for evolving Maefon into Maegalm.
+メーフォンがメーガルムに成長するための重要アイテム。,1,A key item for evolving Maefon into Megalum.
 ネビュリオンが残した不思議な晶石。表面には固有の刻印が刻まれており、二人の約束の証となっている。,1,"A mysterious crystal left behind by Nebulion. A unique engraving is carved on its surface, serving as proof of the promise between the two."
 "大通りを歩く時、ちょうどできたての桃花餅に出会えますように。
 夜の雨のなかで泊まった宿でえ、旅の疲れを洗い流すような、温かいお湯が用意されていますように。
@@ -108407,7 +108407,7 @@ May there always be a road home when you look back, and a new road always stretc
 バッティの反響,1,Batty's Echo
 ライドンの反響,1,Raithump's Echo
 メーフィの反響,1,Mephi's Echo
-メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,1,"Can be used to nurture the source veins of Mephi, Maefon, and Megalm."
+メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,1,"Can be used to nurture the source veins of Mephi, Maefon, and Megalum."
 ミミックの反響,1,Mimic's Echo
 ツイーチの反響,1,Tweech's Echo
 青華の幼狐の反響,1,Bluebloom Kit's Echo
@@ -109728,28 +109728,28 @@ Dessert purchase limit +1.
 Slightly increases the chance of receiving help with training."
 "修行時のステータス獲得量+6%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。",1,"Status gain during training +6%.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-千代の懸命な修行に鼓舞され、『メーフォン』は『メーガルム』へと成長した！,1,"Inspired by Chiyo's earnest training, Maefon has grown into Megalm!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+千代の懸命な修行に鼓舞され、『メーフォン』は『メーガルム』へと成長した！,1,"Inspired by Chiyo's earnest training, Maefon has grown into Megalum!"
 "修行時のステータス獲得量+9%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。",1,"Status gain during training +9%.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-メーガルム Lv.Max,1,Megalm Lv.Max
-千代の懸命な修行に鼓舞され、『メーガルム』は『メーガルム Lv.Max』へと成長した！,1,"Inspired by Chiyo's diligent training, ""Megalm"" has grown into ""Megalm Lv.Max""!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+メーガルム Lv.Max,1,Megalum Lv.Max
+千代の懸命な修行に鼓舞され、『メーガルム』は『メーガルム Lv.Max』へと成長した！,1,"Inspired by Chiyo's diligent training, ""Megalum"" has grown into ""Megalum Lv.Max""!"
 「輝く薄金鬼」は千代がぶつかった困難を黙って見過ごしたりはしない。修行なら……薄金鬼だって手伝えるのだ！,1,"""Shiny Goldleaf Oni"" wasn't about to stand by while Chiyo struggled. Training was something even Goldleaf Oni could help with!"
 "修行時のステータス獲得量+6%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。",1,"Status gain during training +6%.
 Increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-輝くメーガルム,1,Shiny Megalm
-千代の懸命な修行に鼓舞され、『輝くメーフォン』は『輝くメーガルム』へと成長した！,1,"Inspired by Chiyo's earnest training, Shiny Maefon has grown into Shiny Megalm!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+輝くメーガルム,1,Shiny Megalum
+千代の懸命な修行に鼓舞され、『輝くメーフォン』は『輝くメーガルム』へと成長した！,1,"Inspired by Chiyo's earnest training, Shiny Maefon has grown into Shiny Megalum!"
 "修行時のステータス獲得量+9%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。",1,"Stat gain during training +9%.
 Increases the chance of helping with training.
-When Bond Level rises, you can obtain the Chance Encounter ""Maegalum's Help,"" which increases stat gain during expeditions."
-輝くメーガルム Lv.Max,1,Shiny Maegalum Lv.Max
-千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,1,"Inspired by Chiyo's diligent training, ""Shiny Megalm"" has grown into ""Shiny Megalm Lv.Max""!"
+When Bond Level rises, you can obtain the Chance Encounter ""Megalum's Help,"" which increases stat gain during expeditions."
+輝くメーガルム Lv.Max,1,Shiny Megalum Lv.Max
+千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,1,"Inspired by Chiyo's diligent training, ""Shiny Megalum"" has grown into ""Shiny Megalum Lv.Max""!"
 「縁結び」ステータスがSランクに達すると解放される。,1,"Unlocked when the ""Fate Binding"" stat reaches S rank."
 他のエンディングをクリアし、「法力」ステータスがSランクに達すると解放される。,1,"Unlocked after clearing another ending and when the ""Magic Power"" stat reaches S rank."
 心の迷いを無くしてはじめて、『朧影』の勢いを制御できる。,1,Only once the doubts in your heart are gone can you control the force of Oborokage.
@@ -110598,8 +110598,8 @@ Blessed by the ""Fairy Fox"" herself~"
 縁結びのお守り,1,Bonding Charm
 燃運のお守り,1,Blaze Charm
 エピスの協力。修行時のユニ消費量-15%。,1,Epy's Help. Uni consumption during training -15%.
-メーガルムの協力,1,Megalm's Help
-メーガルムの協力。出征時のステータス獲得量+10%。,1,Megalm's Help. Stats gained during expeditions +10%.
+メーガルムの協力,1,Megalum's Help
+メーガルムの協力。出征時のステータス獲得量+10%。,1,Megalum's Help. Stats gained during expeditions +10%.
 法力の修習,1,Mana Training
 縁結びの修習,1,Matchmaking Training
 25回訓練する,1,Train 25 times
@@ -111595,7 +111595,7 @@ and may also grant long-term ""Chance Encounter"".</size>"
 因子を8個持ったキボを1匹所持する,1,Possess 1 Kibo with 8 Factors
 紫色の因子を4個持ったキボを1匹所持する,1,Own 1 Kibo with 4 purple factors
 紫色の因子を6個持ったキボを1匹所持する,1,Possess 1 Kibo with 6 purple Factors
-フリスのボス・メーガルムを倒す,1,"Defeat Fleece's Boss, Megalm"
+フリスのボス・メーガルムを倒す,1,"Defeat Fleece's Boss, Megalum"
 メーガルムよ、勝負だ！,1,"Megalum, let's settle this!"
 ごろごろグラゴを1回クリアする,1,Clear Rolling Grago once
 キャバードに変身を1回クリアする,1,Clear Transform into a Cabbird once
@@ -113920,7 +113920,7 @@ Whenever it sees something new, it tilts its head and studies it with curiosity,
 "メーガルムは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーガルムは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
 不思議なことに、これほど凶暴なメーガルムであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。",1,"Megarm has long hair that covers its eyes and claws. Many Kibo fear the dangerous aura it gives off and refuse to approach. At night, Megarm reveals its true form: its long, silky fur bristles, exposing a vicious gaze and sharp claws. Its claw strikes are fearsome, and those marked as its prey have almost no way to survive.
 Strangely, even a creature as ferocious as Megarm never attacks the herds of Clodime living near its habitat."
-星彩のメーガルム,1,Starlit Megalm
+星彩のメーガルム,1,Starlit Megalum
 "青華の幼狐は小柄で、毛並みも柔らかい。しっぽの先にある炎のようなピンク色の毛束が一番の特徴だ。
 幼体期の青華の幼狐は、もっとも活発でいたずら好きな時期だ。遊び好きの食いしん坊で、ゆっくりと舞い落ちる桃の花びらであれ、せいろに入ったほかほかの包子であれ、すぐさま熱い視線を向けてしまう。綺華の霊狐や夢華の九尾が目を光らせていなければ、あっという間につぎからつぎへと騒動を引き起こすだろう。",1,"The Bluebloom Kit is small in stature with soft fur. Its most distinctive feature is the flame-like tuft of pink fur at the tip of its tail.
 In its Young Form, the Bluebloom Kit is at its most active and mischievous. A playful glutton, it will immediately fix a heated gaze on anything—whether slowly drifting peach petals or piping-hot buns in a steamer basket. If the Silkbloom Spiritfox and the Dreambloom Nine-Tail were not keeping watch, it would surely cause one commotion after another in no time."
@@ -114296,7 +114296,7 @@ Unlocked by obtaining ""Peipei"""
 茨の領域,1,Domain of Thorns
 フォーリーンの重撃,1,Forin's Heavy Strike
 吸魂の結界,1,Soul-Draining Barrier
-メーガルムの猛撃,1,Megalm's Fierce Strike
+メーガルムの猛撃,1,Megalum's Fierce Strike
 十字アサルト,1,Cross Assault
 ファウンディの祝福,1,Foundy's Blessing
 シャドウハーベスト,1,Shadow Harvest
