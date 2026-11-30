@@ -230,7 +230,7 @@ Stamina Potion x3"
 56E1D498,産出可能アイテムリスト,Possible Outputs
 56F27FB3,秒,s
 57FB3B0B,666:55:44,666:55:44
-581D9EE2,評判,Reputation
+581D9EE2,評判,Renown
 587C3D11,現在のマップレベル,Current Map Level
 59B23A94,lv.100 キャバード,Lv. 100 Cabbird
 59B4A94F,先発キボを選択,Select Starting Kibo
@@ -734,7 +734,7 @@ chapter..."
 0B7E8DCE,受取済み,Claimed
 0B84B7F4,今回のログイン中は再表示しない,Don't show again this session
 0B852EEB,12月26日,Dec 26
-0BA92335,評判を確認,Check Reputation
+0BA92335,評判を確認,Check Renown
 0BF60B32,数量,Quantity
 0C113899,キボを外す,Remove Kibo
 0C1FEC65,秒,s
@@ -963,7 +963,7 @@ chapter..."
 1ECAD0CA,クエストの進行状況,Quest Progress
 1ED61EBA,野生のキボの資質上限,Max Wild Kibo Aptitude
 1EE506BF,地,Earth
-1F00D799,評判レベルが不足しています。,Reputation level too low.
+1F00D799,評判レベルが不足しています。,Renown level too low.
 1F46AF1A,おすすめ家具,Recommended Furniture
 1F4A41E7,ファイトリーグ,Fight League
 1F4F38B9,Lv.35,Lv.35
@@ -1360,7 +1360,7 @@ Defeat in One Hit"
 46C903F7,ファイトスキル,Fight Skill
 46CCCC09,元素タイプ,Element
 46D8921C,探索完了,Exploration Complete
-46EA56F7,紫雲村評判クエスト交換,Ziyun Village Reputation Quest Exchange
+46EA56F7,紫雲村評判クエスト交換,Ziyun Village Renown Quest Exchange
 46FA3A36,テストテキスト,Test Text
 46FED43C,使用できる料理がありません,No food available.
 47479F57,推奨Lv.40,Recommended Lv.40
@@ -3004,7 +3004,7 @@ E352A08D,FEED,FEED
 E35E1ECF,現在、小屋にキボがいません。,No Kibo in the hut.
 E366CCF1,設定,Settings
 E3736F6D,ワープポイント,Warp Point
-E37B746A,評判レベル解放,Reputation Level Unlocked
+E37B746A,評判レベル解放,Renown Level Unlocked
 E388C759,一括回収！,Collect All!
 E3A52697,クリアタイム,Clear Time
 E3AF1E41,クリア済み,Cleared
@@ -3225,7 +3225,7 @@ F684BF05,TAB,TAB
 F6891880,砕けた記憶の間,Chamber of Shattered Memories
 F68D5C7C,一括回収！,Collect All!
 F6924652,テストテキスト,Test Text
-F6A20A36,入手 - 紫雲村の評判クエストで交換,Source: Exchange via Ziyun Village reputation quests.
+F6A20A36,入手 - 紫雲村の評判クエストで交換,Source: Exchange via Ziyun Village Renown quests.
 F6A2B0B0,キボ操作,Kibo Control
 F6A99DD8,昨日の収入,Yesterday's Income
 F6B5A813,安定レベル,Stability Level
