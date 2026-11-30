@@ -109457,7 +109457,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Mind's Eye"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Sheriff's Eye,"" which increases ""Mind's Eye"" stat gain during training."
 千代の実力はシロロに認められた。シロロはより多くの、容疑者を捕らえる実戦的な技を千代に教えてもよいと言った。,1,Shiroro recognized Chiyo's skill and offered to teach her practical techniques for catching more suspects.
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
@@ -109469,7 +109469,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Mind's Eye"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Sheriff's Eye,"" which increases ""Mind's Eye"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -111500,11 +111500,11 @@ and may also grant long-term ""Chance Encounter"".</size>"
 メインクエスト／サブクエストをクリアする,1,Clear Main Quests / Sub Quests
 フィールドに出現する幻域兽に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,1,"Challenge and defeat Phantom Realm beasts in the field for a chance to Star-Link with them. No Starlit or Shiny Kibo appear in Phantom Realms, and you can Star-Link with up to 1 Phantom Realm Kibo per week."
 珍跡キボの獲得,1,Obtaining Rare Trace Kibo
-「農園本部」-「キラキラ珍品」で、輝くコインを使用して必要な商品を購入しよう,1,"Use Shining Coins to buy what you need at ""Farm HQ"" - ""Sparkle Curios"""
-「農園本部」-「キラキラ珍品」で、輝くコインを使用してトーテムを購入・アップグレードできます。購入後はステータスを強化できます。,1,"At ""Farm HQ"" - ""Sparkle Curios,"" you can use Shining Coins to buy and upgrade Totems. Once purchased, they can boost your stats."
+「農園本部」-「キラキラ珍品」で、輝くコインを使用して必要な商品を購入しよう,1,"Use Shining Coins to buy what you need at ""Farm HQ"" - ""Sparkling Curio"""
+「農園本部」-「キラキラ珍品」で、輝くコインを使用してトーテムを購入・アップグレードできます。購入後はステータスを強化できます。,1,"At ""Farm HQ"" - ""Sparkling Curio,"" you can use Shining Coins to buy and upgrade Totems. Once purchased, they can boost your stats."
 「キボ」-「エサやり」画面でキボに因子の果実を与えて対応する因子を獲得するか、キボを出撃させて原初の潮を消費しキボの因子変異を発生させることで、キボの戦闘ステータスを強化できます。,1,"On the ""Kibo"" - ""Feeding"" screen, feed Factor Fruit to a Kibo to gain the corresponding Factor, or send a Kibo out to battle to consume Primal Tide and trigger Factor Mutation, strengthening the Kibo's combat stats."
 旅路クエスト「{0}」をクリアで解放,1,"Unlocks after completing Journey Quest ""{0}"""
-キラキラ珍品の解放後に利用可能,1,Available after Sparkle Curios is unlocked
+キラキラ珍品の解放後に利用可能,1,Available after Sparkling Curio is unlocked
 メインクエスト「{0}」をクリアすると解放,1,"Unlocks after completing Main Quest ""{0}"""
 芽吹の谷との出会い,1,Encounter with Sprout Valley
 メインストーリー依頼「{0}」をクリア,1,"Complete Main Story Request ""{0}"""
@@ -114042,10 +114042,10 @@ Obtained by unlocking Metsa's Chord Rank ""Fruit Ripened Through the Years"""
 "「アビィ、どれくらいぐーぐーしてた？ずっとアビィのそばに、いてくれたの……？」
 アビィの弦位「アビィは大食い」を解放すると獲得",1,"""How long did Abby sleep? You stayed right by Abby's side the whole time...?""
 Obtained by unlocking Abby's Chord Rank ""Abby the Glutton"""
-テララの弦位「シャルルの牙」を解放で獲得,1,"Obtained by unlocking Terara's Chord Rank ""Fang of Charlulu"""
+テララの弦位「シャルルの牙」を解放で獲得,1,"Obtained by unlocking Terara's Chord Rank ""Charlulu's Fang"""
 "「へへ、びっくりした？気づかないうちにすぐそばまで近づく……これがハンターの技ってやつだ！」
 テララの弦位「シャルルの牙」を解放すると獲得",1,"""Heh heh, surprised? Sneaking right up beside you before you notice... That's a Hunter's trick!""
-Obtained by unlocking Terara's Chord Rank ""Fang of Charlulu"""
+Obtained by unlocking Terara's Chord Rank ""Charlulu's Fang"""
 ルルカの弦位「すべてが安らぐまで」を解放で獲得,1,"Obtained by unlocking Luruka's Chord Position ""Until All Is at Peace"""
 "「あ……起こしてしましましたか？今日は御霊さまをお祭りする日なので、遅刻は駄目ですよ？そうですね……しっかり起きられたら、ご褒美を差し上げます――悪い子にはあげませんから、ふふ」
 ルルカの弦位「すべてが安らぐまで」を解放すると獲得",1,"""Oh... Did I wake you? Today is the day we honor the Elder Spirits, so you mustn't be late, all right? Let me see... If you get up properly, I'll give you a reward. I won't give one to bad children, though. Hehe.""
@@ -114058,27 +114058,27 @@ Obtained by unlocking Mitty's String Rank ""Beyond the Sky"""
 "「うぅ……わ、わたしって、クモノワタみたいにふわふわしてて頼りなさそうに見えるのかな？でもね……わたし、すっごく粘り強いんだよ！」
 カタルの弦位「きらめく瞳」を解放すると獲得",1,"""Ugh... d-do I really look all fluffy and unreliable, like Cloud Cotton? But you know... I'm actually super tenacious!""
 Obtained by unlocking Katalua's String Position ""Sparkling Eyes."""
-モーレンの弦位「幻惑」を解放で獲得,1,"Obtained by unlocking Morwyn's Chord Position ""Fascination"""
+モーレンの弦位「幻惑」を解放で獲得,1,"Obtained by unlocking Morwyn's Chord Position ""Dazzle"""
 "「一緒にいると、いつも自然と気が緩んでしまうの。これは……どうしてなのかしら？」
 モーレンの弦位「幻惑」を解放すると獲得",1,"""Whenever I'm with you, I always find myself relaxing without meaning to. Why... do you suppose that is?""
-Obtained by unlocking Morwyn's Chord Position ""Fascination"""
-シャルの弦位「栄光の名を戴く」を解放で獲得,1,"Obtained by unlocking Shalle's String Rank ""Bearing a Glorious Name"""
+Obtained by unlocking Morwyn's Chord Position ""Dazzle"""
+シャルの弦位「栄光の名を戴く」を解放で獲得,1,"Obtained by unlocking Shalle's String Rank ""Take Up a Name of Glory"""
 "「お目覚めですか？よく眠れたでしょうか？ふふ、悪夢なんて見るはずがありませんよ。私がここにいるのですから。安心してお眠りください」
 シャルの弦位「栄光の名を戴く」を解放すると獲得",1,"""Are you awake? Did you sleep well? Hehe, there's no way you'd have nightmares. I'm right here, after all. Rest easy.""
-Obtained by unlocking Shalle's String Rank ""Bearing a Glorious Name"""
-ファランタの弦位「鷹主の決意」を解放で獲得,1,"Obtained by unlocking Faridah's String Rank ""Hawk Lord's Resolve"""
+Obtained by unlocking Shalle's String Rank ""Take Up a Name of Glory"""
+ファランタの弦位「鷹主の決意」を解放で獲得,1,"Obtained by unlocking Faridah's String Rank ""Hawkguard's Resolve"""
 "「休みは却下する。暑いからといって、敵が攻撃を諦めることはないからな。だが……仕方ない。人間と翼人の身体構造の違いを考慮し、私の翼の下に入ることを許そう。すこしの間だけだからな！」
 ファランタの弦位「鷹主の決意」を解放すると獲得",1,"""Rest is denied. Just because it's hot doesn't mean the enemy will give up their attack. But... very well. Considering the difference in build between humans and Wingfolk, I will permit you beneath my wing. Only for a little while, mind you!""
-Obtained by unlocking Faridah's String Rank ""Hawk Lord's Resolve"""
+Obtained by unlocking Faridah's String Rank ""Hawkguard's Resolve"""
 キャスベルの弦位「めしあがれ」を解放で獲得,1,"Obtained by unlocking Cathbelle's String Rank ""Bon Appétit"""
 「申し訳ございません、すこし手伝っていただけますか？ これは、私にはあまりに脆すぎて……」,1,"""My apologies, but could you lend me a hand? This is much too fragile for me..."""
 "「失礼かもしれませんが、すこし手伝っていただけますか？ 私にとってはあまりにも脆すぎて……」
 キャスベルの弦位「め・し・あ・が・れ」を解放すると獲得",1,"""This may be rude of me, but could you lend me a hand for a moment? It's far too fragile for me to...""
 Obtained by unlocking Cathbelle's Chord Position ""P-l-e-a-s-e E-a-t U-p"""
-アニスの弦位「チッチのお母さん探し」を解放で獲得,1,"Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
+アニスの弦位「チッチのお母さん探し」を解放で獲得,1,"Obtained by unlocking Anais's String Rank ""Finding Chitchi's Mother"""
 "そこは、星臨者が思わず安心と不安を同時に感じてしまう場所だ。
 アニスの弦位「チッチのお母さん探し」を解放すると獲得",1,"A place that makes the Starborn feel both reassured and uneasy at once.
-Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
+Obtained by unlocking Anais's String Rank ""Finding Chitchi's Mother"""
 星臨者の弦位「薄明の星灯り」を解放で獲得,1,"Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
 "予言の通り、流星はこの大地に降臨した。彼女の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「星序の微明」を解放すると獲得",1,"As prophesied, the shooting star descended upon this land. What kind of ending awaits her on her path?
