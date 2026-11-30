@@ -2767,7 +2767,7 @@ HPシールド,8,HP Shield
 闇に潜む者,8,Lurker in the Dark
 未来のスター,8,Future Star
 はじめてのおつかい,8,First Errand
-ベラ,8,Vera
+ベラ,8,Bella
 セシリア,8,Cecilia
 イザベラ,8,Isabella
 ハンリエッタ,8,Henrietta
@@ -2945,7 +2945,7 @@ Used to enhance gear."
 精錬所,7,Refinery
 製革所,7,Tannery
 織物工房,7,Textile Workshop
-工作工房,7,Crafting Workshop
+工作工房,7,Craft Workshop
 調理場,7,Kitchen
 風銅採鉱場,7,Windcopper Mine
 閃錫採鉱場,7,Glint Tin Mine
@@ -5222,7 +5222,7 @@ HP +800."
 アビィ・羽夢の頌歌,4,Abby: Ode to Dreams of Flight
 おすすめ,4,Recommended
 乗りもの,4,Mounts
-伝書契約,4,Messenger Contract
+伝書契約,4,Courier Contract
 滑空翼,4,Glider Wings
 飛行/陸上,4,Flight / Land
 陸上/遊泳,4,Land / Swim
@@ -7691,7 +7691,7 @@ Break Efficiency +8%."
 鍛造の天性,3,Innate Smith
 ノードを解放すると、<color=#ef903d>「調理鍋」</color><color=#ef903d>「調理場」</color>で<color=#ef903d>「初級」</color>料理が調理可能,3,"Unlock this node to use the <color=#ef903d>""Cooking Pot""</color> or <color=#ef903d>""Kitchen""</color> to cook <color=#ef903d>""Beginner""</color> dishes."
 元素マスターⅡ,3,Elemental Master II
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「キボの鞍」</color>が製造可能,3,"Unlocks recipes at the <color=#ef903d>""Workbench""</color> or <color=#ef903d>""Craft Workshop""</color> for <color=#ef903d>""Kibo Saddle""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「キボの鞍」</color>が製造可能,3,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> or <color=#ef903d>""Craft Workshop""</color> for <color=#ef903d>""Kibo Saddle""</color>."
 買いものの極意,3,Shopping Secrets
 アニマレベルアップ,3,Anima Level Up
 キボレベルアップ,3,Kibo Level Up
@@ -12498,7 +12498,7 @@ Once it's set up, invite your companions to move in."
 工房増産II,2,Workshop Output II
 端材の再利用,2,Scrap Reuse
 基礎工業I,2,Basic Industry I
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「基礎」</color>の<color=#ef903d>「工業産物」</color>が製造可能,2,"Unlocks recipes at the <color=#ef903d>""Workbench""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Basic""</color> <color=#ef903d>""Industrial Products""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「基礎」</color>の<color=#ef903d>「工業産物」</color>が製造可能,2,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Basic""</color> <color=#ef903d>""Industrial Products""</color>."
 基礎工業II,2,Basic Industry II
 基礎工業III,2,Basic Industry III
 初級工業I,2,Beginner Industry I
@@ -34021,7 +34021,7 @@ Could her ""Insight"" training be paying off? Time to put it to the test!
 天縁奇縁,1,Bonds Made in Heaven
 "一日の修行を終え、フリスの街を歩いていた小玉は急に足を止めた。目を閉じると、周囲の『縁』がはっきりと感じられた。その縁が行き交う者たちの間に絡み合い、街の隅々までつないでいる。
 『縁結び』の能力が飛躍的に高まったのだろうか？小玉は相手を見つけて試してみることにした。
-<color=#bd5576>（【結縁】のステータスを上昇させることができる）</color>",1,"Walking through Fleece after a day of training, Xiaoyu stopped short. When she closed her eyes, she could clearly sense the ""Bond"" around her. Threads wove through the passersby, connecting every corner of the city.
+<color=#bd5576>（【結縁】のステータスを上昇させることができる）</color>",1,"Walking through Fleece after a day of training, Xiaoyu stopped short. When she closed her eyes, she could clearly sense the ""Fate Binding"" around her. Threads wove through the passersby, connecting every corner of the city.
 Had her ""Fate Binding"" gotten that much stronger? Xiaoyu decided to find someone to test it on.
 <color=#bd5576>(Can raise Fate Binding.)</color>"
 "メルトレイクのほとりに立つと、天地に響き渡る滝の轟音が耳を打ち、小玉の胸に、たぎるような昂りが走った。
@@ -38313,9 +38313,9 @@ HPのトーテム3,1,HP Totem 3
 採集設備<color=#ef903d>「果樹園」</color>における<color=#ef903d>「硬い木」</color>の1時間あたりの産出量が<color=#ef903d>10個</color>増加する。,1,"At the <color=#ef903d>""Orchard""</color>, <color=#ef903d>""Hardwood""</color> output per 1h increases by <color=#ef903d>10</color>."
 <color=#ef903d>「武器工房」</color>で装備を製造する際、素材の消費量が<color=#ef903d>10%</color>減少する。,1,"When crafting gear at the <color=#ef903d>""Weapon Workshop""</color>, material consumption decreases by <color=#ef903d>10%</color>."
 職種が<color=#ef903d>「手作業」</color>のキボが設備でレシピに従って製作する際、<color=#ef903d>10%</color>の確率で完成品を追加で<color=#ef903d>1個</color>獲得する。,1,"When Kibo with the <color=#ef903d>""Handiwork""</color> job craft from recipes at a facility, there is a <color=#ef903d>10%</color> chance to obtain <color=#ef903d>1</color> extra finished product."
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「基礎」</color>の<color=#ef903d>「工業設備」</color><color=#ef903d>「工芸産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Workbench""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Basic""</color> <color=#ef903d>""Industrial Facilities""</color> and <color=#ef903d>""Craft Products""</color>."
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「初級」</color>の<color=#ef903d>「工業設備」</color><color=#ef903d>「工芸産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Workbench""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Beginner""</color> <color=#ef903d>""Industrial Facilities""</color> and <color=#ef903d>""Craft Products""</color>."
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「初級」</color>の<color=#ef903d>「工業産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Workbench""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Beginner""</color> <color=#ef903d>""Industrial Products""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「基礎」</color>の<color=#ef903d>「工業設備」</color><color=#ef903d>「工芸産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Basic""</color> <color=#ef903d>""Industrial Facilities""</color> and <color=#ef903d>""Craft Products""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「初級」</color>の<color=#ef903d>「工業設備」</color><color=#ef903d>「工芸産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Beginner""</color> <color=#ef903d>""Industrial Facilities""</color> and <color=#ef903d>""Craft Products""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「初級」</color>の<color=#ef903d>「工業産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> and <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Beginner""</color> <color=#ef903d>""Industrial Products""</color>."
 ノードを解放すると、<color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「中級」</color>の<color=#ef903d>「工業設備」</color><color=#ef903d>「工芸産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Intermediate""</color> <color=#ef903d>""Industrial Facilities""</color> and <color=#ef903d>""Craft Products""</color>."
 ノードを解放すると、<color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「上級」</color>の<color=#ef903d>「工業産物」</color>が製造可能,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> for various <color=#ef903d>""Advanced""</color> <color=#ef903d>""Industrial Products""</color>."
 キボが<color=#ef903d>「溶鉱炉」</color><color=#ef903d>「精錬所」</color>でレシピに従って製作する際、製作効率が<color=#ef903d>20%</color>アップする。,1,"When Kibo craft from recipes at the <color=#ef903d>""Blast Furnace""</color> or <color=#ef903d>""Refinery""</color>, production efficiency increases by <color=#ef903d>20%</color>."
@@ -38344,8 +38344,8 @@ HPのトーテム3,1,HP Totem 3
 キボとのスターリンクに必要な<color=#ef903d>「リンク力」</color>が<color=#ef903d>12</color>増加する,1,"When forming a Star Link with Kibo, <color=#ef903d>""Link Power""</color> increases by <color=#ef903d>12</color>."
 キボとのスターリンクに必要な<color=#ef903d>「リンク力」</color>が<color=#ef903d>8</color>増加する,1,"When forming a Star Link with Kibo, <color=#ef903d>""Link Power""</color> increases by <color=#ef903d>8</color>."
 キボとスターリンクを結ぶために必要な<color=#ef903d>「リンク力」</color><color=#ef903d>+2</color>,1,"When forming a Star Link with Kibo, <color=#ef903d>""Link Power""</color> <color=#ef903d>+2</color>."
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color><color=#ef903d>「共鳴の石台」</color>で各種<color=#ef903d>「キボの鞍」</color><color=#ef903d>「ステラカード」</color><color=#ef903d>「キャラクターアニマ」</color>を製造できるようになる。,1,"Unlocks recipes at the <color=#ef903d>""Workbench""</color>, <color=#ef903d>""Craft Workshop""</color>, or <color=#ef903d>""Resonance Pedestal""</color> for <color=#ef903d>""Kibo Saddle""</color>, <color=#ef903d>""Stella Card""</color>, and <color=#ef903d>""Character Anima""</color>."
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color><color=#ef903d>「共鳴の石台」</color>で各種<color=#ef903d>「キボの鞍」</color><color=#ef903d>「ステラカード」</color>を製造できるようになる。,1,"Unlocks recipes at the <color=#ef903d>""Workbench""</color>, <color=#ef903d>""Craft Workshop""</color>, or <color=#ef903d>""Resonance Pedestal""</color> for <color=#ef903d>""Kibo Saddle""</color> and <color=#ef903d>""Stella Card""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color><color=#ef903d>「共鳴の石台」</color>で各種<color=#ef903d>「キボの鞍」</color><color=#ef903d>「ステラカード」</color><color=#ef903d>「キャラクターアニマ」</color>を製造できるようになる。,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color>, <color=#ef903d>""Craft Workshop""</color>, or <color=#ef903d>""Resonance Pedestal""</color> for <color=#ef903d>""Kibo Saddle""</color>, <color=#ef903d>""Stella Card""</color>, and <color=#ef903d>""Character Anima""</color>."
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color><color=#ef903d>「共鳴の石台」</color>で各種<color=#ef903d>「キボの鞍」</color><color=#ef903d>「ステラカード」</color>を製造できるようになる。,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color>, <color=#ef903d>""Craft Workshop""</color>, or <color=#ef903d>""Resonance Pedestal""</color> for <color=#ef903d>""Kibo Saddle""</color> and <color=#ef903d>""Stella Card""</color>."
 ノードを解放すると、<color=#ef903d>「工作工房」</color><color=#ef903d>「共鳴の石台」</color>で各種<color=#ef903d>「キボの鞍」</color><color=#ef903d>「ステラカード」</color>を製造できるようになる。,1,"Unlocks recipes at the <color=#ef903d>""Craft Workshop""</color> or <color=#ef903d>""Resonance Pedestal""</color> for <color=#ef903d>""Kibo Saddle""</color> and <color=#ef903d>""Stella Card""</color>."
 採集道具が強化され、フィールドでの素材採集効率<color=#ef903d>+20%</color>,1,Upgrades gathering tools. Field material gathering efficiency <color=#ef903d>+20%</color>.
 採集道具が強化され、フィールドでの素材採集効率<color=#ef903d>+30%</color>,1,Upgrades gathering tools. Field material gathering efficiency <color=#ef903d>+30%</color>.
@@ -42637,7 +42637,7 @@ and you can also watch various wonderful stories performed by the Pammies.
 Chiyo can purchase here any number of times.
 
 ""Colorful Parade Troupe"" goods raise Chiyo's stats,
-and may also grant short-term ""Opportunities.""</size>
+and may also grant short-term ""Chance Encounter.""</size>
 
 <size=26>◆Fleece Market◆</size>
 <size=24>The ""Fleece Market"" sells various training facilities and items,
@@ -42648,7 +42648,7 @@ if the Starborn acts as guarantor, Chiyo can pay a small deposit first,
 and pay the remainder after the next trial.
 
 Market goods raise the effectiveness of Chiyo's daily training,
-and may also grant long-term ""Opportunities.""</size>"
+and may also grant long-term ""Chance Encounter.""</size>"
 「キボファイトセンター」遊び方説明,1,Kibo Duel Center Guide
 "<size=26><b>◆参加条件◆</b></size>
 <size=24>芽吹の谷のキボファイトのエリアレベルが2に到達するとマルチ対戦タブが解放され、フレンド対戦と練習試合に参加できます。ガイドクエスト「星冠杯大会」をクリアするとランク戦が解放されます。</size>
@@ -109002,28 +109002,28 @@ Log in every day to receive gifts as modest as dewdrops."
 修行ごとに「法力」が追加で1ポイントアップ。",1,"Training effect increased by 13%
 Bond Assist activation chance increased by 20%
 Bond Assist training effect increased by 20%
-Each training grants 1 additional point of ""Mana""."
+Each training grants 1 additional point of ""Magic Power""."
 "修行効果が20%アップ
 絆アシストの発動確率が40%アップ
 絆アシストの修行効果が30%アップ
 修行ごとに「法力」が追加で2ポイントアップ。",1,"Training effect increased by 20%
 Bond Assist activation chance increased by 40%
 Bond Assist training effect increased by 30%
-Each training grants 2 additional points of ""Mana""."
+Each training grants 2 additional points of ""Magic Power""."
 "修行効果が35%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が40%アップ
 修行ごとに「法力」が追加で2ポイントアップ。",1,"Training effect increased by 35%
 Bond Assist activation chance increased by 60%
 Bond Assist training effect increased by 40%
-Each training grants 2 additional points of ""Mana""."
+Each training grants 2 additional points of ""Magic Power""."
 "修行効果が50%アップ
 絆アシストの発動確率が80%アップ
 絆アシストの修行効果が50%アップ
 修行ごとに「法力」が追加で3ポイントアップ。",1,"Training effect increased by 50%
 Bond Assist activation chance increased by 80%
 Bond Assist training effect increased by 50%
-Each training grants 3 additional points of ""Mana""."
+Each training grants 3 additional points of ""Magic Power""."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が20%アップ
@@ -109083,7 +109083,7 @@ Each training grants 3 additional points of ""Insight""."
 "修行効果が5%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。
 メイプルと一緒に修行するときの消費スタミナが10%ダウン。好感度レベルアップすると、奇縁「メイプルの寄り添い」を獲得し、メイプルと一緒に修習する際の消費スタミナが減少する。",1,"Training effect +5%
-Each training session grants 1 additional Bond of Fate point.
+Each training session grants 1 additional Fate Binding point.
 Stamina consumed when training with Maple is reduced by 10%. When Affinity level increases, you gain the fated bond ""Maple's Companionship,"" which reduces stamina consumed when training with Maple."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
@@ -109091,28 +109091,28 @@ Stamina consumed when training with Maple is reduced by 10%. When Affinity level
 修行ごとに「縁結び」が追加で1ポイントアップ。",1,"Training effect increased by 13%
 Bond Assist activation chance increased by 20%
 Bond Assist training effect increased by 20%
-Each training grants 1 additional point of ""Bond""."
+Each training grants 1 additional point of ""Fate Binding""."
 "修行効果が20%アップ
 絆アシストの発動確率が40%アップ
 絆アシストの修行効果が30%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。",1,"Training effect +20%
 Bond Assist activation chance +40%
 Bond Assist training effect +30%
-Each training grants an additional 2 points of ""Matchmaking""."
+Each training grants an additional 2 points of ""Fate Binding""."
 "修行効果が35%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が40%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。",1,"Training effect +35%
 Bond Assist activation chance +60%
 Bond Assist training effect +40%
-Each training grants an additional 2 points of ""Matchmaking""."
+Each training grants an additional 2 points of ""Fate Binding""."
 "修行効果が50%アップ
 絆アシストの発動確率が80%アップ
 絆アシストの修行効果が50%アップ
 修行ごとに「縁結び」が追加で3ポイントアップ。",1,"Training effect +50%
 Bond Assist activation chance +80%
 Bond Assist training effect +50%
-Each training grants an additional 3 points of ""Matchmaking""."
+Each training grants an additional 3 points of ""Fate Binding""."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が15%アップ。",1,"Training effect +13%
@@ -109139,14 +109139,14 @@ Bond Assist training effect +30%."
 修行ごとに「法力」が追加で1ポイントアップ。",1,"Training effect +10%
 Bond Assist activation chance +20%
 Bond Assist training effect +15%
-Each training grants an additional 1 point of ""Mana""."
+Each training grants an additional 1 point of ""Magic Power""."
 "修行効果が15%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が20%アップ
 修行ごとに「法力」が追加で2ポイントアップ。",1,"Training effect +15%
 Bond Assist activation chance +60%
 Bond Assist training effect +20%
-Each training grants an additional 2 points of ""Mana""."
+Each training grants an additional 2 points of ""Magic Power""."
 "修行効果が8%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が10%アップ",1,"Training effect +8%
@@ -109188,21 +109188,21 @@ Bond Assist training effect +15%
 Each training grants an additional 1 point of ""Courage""."
 "修行効果が4%アップ
 絆レベルが上がると、修行ごとに追加で「縁結び」ステータスがアップ。",1,"Training effect +4%
-When Bond Level increases, additional ""Matchmaking"" stats are gained per training."
+When Bond Level increases, additional ""Fate Binding"" stats are gained per training."
 "修行効果が8%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が10%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。",1,"Training effect +8%
 Bond Assist activation chance +20%
 Bond Assist training effect +10%
-Each training grants an additional 1 point of ""Matchmaking""."
+Each training grants an additional 1 point of ""Fate Binding""."
 "修行効果が12%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が15%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。",1,"Training effect +12%
 Bond Assist activation chance +60%
 Bond Assist training effect +15%
-Each training grants an additional 1 point of ""Matchmaking""."
+Each training grants an additional 1 point of ""Fate Binding""."
 "修行効果が8%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が15%アップ",1,"Training effect +8%
@@ -109231,35 +109231,35 @@ Bond Assist training effect +15%
 ""Courage"" training chance +100%"
 "修行効果が3%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。",1,"Training effect +3%
-Each training grants an additional 1 point of ""Matchmaking""."
+Each training grants an additional 1 point of ""Fate Binding""."
 "修行効果が6%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。",1,"Training effect +6%
-Each training grants an additional 2 points of ""Matchmaking""."
+Each training grants an additional 2 points of ""Fate Binding""."
 "修行効果が9%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。",1,"Training effect +9%
-Each training session grants an additional +2 ""Enmusubi"" points."
+Each training session grants an additional +2 ""Fate Binding"" points."
 "修行効果が6%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。",1,"Training effect +6%
-Each training session grants an additional +1 ""Enmusubi"" point."
+Each training session grants an additional +1 ""Fate Binding"" point."
 "修行効果が3%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。
 修行を手伝ってくれる確率が上昇する。",1,"Training effect +3%
-Each training session grants an additional +1 ""Enmusubi"" point.
+Each training session grants an additional +1 ""Fate Binding"" point.
 Increases the chance of someone helping with your training."
 "修行効果が6%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。
 修行を手伝ってくれる確率が上昇する。",1,"Training effect +6%
-Each training session grants an additional +2 ""Enmusubi"" points.
+Each training session grants an additional +2 ""Fate Binding"" points.
 Increases the chance of someone helping with your training."
 "修行効果が9%アップ
 修行ごとに「縁結び」が追加で2ポイントアップ。
 修行を手伝ってくれる確率が上昇する。",1,"Training effect +9%
-Each training session grants an additional +2 ""Enmusubi"" points.
+Each training session grants an additional +2 ""Fate Binding"" points.
 Increases the chance of someone helping with your training."
 "修行効果が6%アップ
 修行ごとに「縁結び」が追加で1ポイントアップ。
 修行を手伝ってくれる確率が上昇する。",1,"Training effect +6%
-Each training session grants an additional +1 ""Enmusubi"" point.
+Each training session grants an additional +1 ""Fate Binding"" point.
 Increases the chance of someone helping with your training."
 "修行時のステータス獲得量+10%。
 修行時の「心眼」ステータス獲得量が追加で+1。
@@ -109318,9 +109318,9 @@ Stat gain on expeditions +60%."
 絆レベルが上がると、機縁「浪人の秘技」を獲得でき、修行時の「制敵」ステータス獲得量が増加する。",1,"Stat gain during training +15%.
 Bond Assist activation chance +20%.
 Bond Assist effect +20%.
-Stat gain for ""Foe-Taming"" during training +1 additional.
+Stat gain for ""Subdue Foes"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Foe-Taming"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109329,9 +109329,9 @@ As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which
 絆レベルが上がると、機縁「浪人の秘技」を獲得でき、修行時の「制敵」ステータス獲得量が増加する。",1,"Stat gain during training +20%.
 Bond Assist activation chance +40%.
 Bond Assist effect +25%.
-Stat gain for ""Foe-Taming"" during training +2 additional.
+Stat gain for ""Subdue Foes"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Foe-Taming"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109340,8 +109340,8 @@ As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +28%.
 Bond Assist activation chance +60%.
 Bond Assist effect +30%.
-Stat gain for ""Foe-Taming"" during training +2 additional.
-Stat gain for ""Foe-Taming"" during training +20%.
+Stat gain for ""Subdue Foes"" during training +2 additional.
+Stat gain for ""Subdue Foes"" during training +20%.
 Slightly increases the chance of helping with training."
 "修行時のステータス獲得量+35%。
 絆アシストの発動確率+80%。
@@ -109351,8 +109351,8 @@ Slightly increases the chance of helping with training."
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +35%.
 Bond Assist activation chance +80%.
 Bond Assist effect +35%.
-Stat gain for ""Foe-Taming"" during training +3 additional.
-Stat gain for ""Foe-Taming"" during training +20%.
+Stat gain for ""Subdue Foes"" during training +3 additional.
+Stat gain for ""Subdue Foes"" during training +20%.
 Slightly increases the chance of helping with training."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
@@ -109362,9 +109362,9 @@ Slightly increases the chance of helping with training."
 絆レベルが上がると、機縁「赤色の魅影」を獲得でき、修行時の「居合」ステータス獲得量が増加する。",1,"Stat gain during training +15%.
 Bond Assist activation chance +20%.
 Bond Assist effect +20%.
-Stat gain for ""Iai"" during training +1 additional.
+Stat gain for ""Quick Draw"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Iai"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109373,9 +109373,9 @@ As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which in
 絆レベルが上がると、機縁「赤色の魅影」を獲得でき、修行時の「居合」ステータス獲得量が増加する。",1,"Stat gain during training +20%.
 Bond Assist activation chance +40%.
 Bond Assist effect +25%.
-Stat gain for ""Iai"" during training +2 additional.
+Stat gain for ""Quick Draw"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Iai"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109384,8 +109384,8 @@ As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which in
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +28%.
 Bond Assist activation chance +60%.
 Bond Assist effect +30%.
-Stat gain for ""Iai"" during training +2 additional.
-Stat gain for ""Iai"" during training +20%.
+Stat gain for ""Quick Draw"" during training +2 additional.
+Stat gain for ""Quick Draw"" during training +20%.
 Slightly increases the chance of helping with training."
 "修行時のステータス獲得量+35%。
 絆アシストの発動確率+80%。
@@ -109395,14 +109395,14 @@ Slightly increases the chance of helping with training."
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +35%.
 Bond Assist activation chance +80%.
 Bond Assist effect +35%.
-Stat gain for ""Iai"" during training +3 additional.
-Stat gain for ""Iai"" during training +20%.
+Stat gain for ""Quick Draw"" during training +3 additional.
+Stat gain for ""Quick Draw"" during training +20%.
 Slightly increases the chance of helping with training."
 "修行時のステータス獲得量+10%。
 修行時の「返し技」ステータス獲得量が追加で+1。
 絆レベルが上がると、機縁「騎士の約束」を獲得でき、修行時の「返し技」ステータス獲得量が増加する。",1,"Training stat gain +10%.
 Training ""Counter"" stat gain additionally +1.
-When Bond Level increases, you can obtain the Fatebond ""Knight's Promise"", increasing Training ""Counter"" stat gain."
+When Bond Level increases, you can obtain the Fatebond ""A Knight's Promise"", increasing Training ""Counter"" stat gain."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
 絆アシストの効果+20%。
@@ -109413,7 +109413,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Counter Technique"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109424,7 +109424,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Counter Technique"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
+As Bond Level rises, you can obtain the Fated Bond ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109500,7 +109500,7 @@ Slightly increases the chance of helping with training."
 絆レベルが上がると、機縁「受付係の熱意」を獲得でき、遊歴時のユニ獲得量が増加する。",1,"Stat gain during training +16%.
 Bond Assist activation chance +20%.
 Bond Assist effect +15%.
-Stat gain for ""Foe-Taming"" during training +1 additional.
+Stat gain for ""Subdue Foes"" during training +1 additional.
 Slightly increases the chance of helping with training.
 When Bond Level rises, you can obtain the Fortuitous Bond ""Receptionist's Zeal,"" which increases Uni gained during travels."
 "修行時のステータス獲得量+25%。
@@ -109511,7 +109511,7 @@ When Bond Level rises, you can obtain the Fortuitous Bond ""Receptionist's Zeal,
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +25%.
 Bond Assist activation chance +60%.
 Bond Assist effect +20%.
-Stat gain for ""Foe-Taming"" during training +2 additional.
+Stat gain for ""Subdue Foes"" during training +2 additional.
 Uni gained during travels +10%.
 Slightly increases the chance of helping with training."
 "修行時のステータス獲得量+16%。
@@ -109522,7 +109522,7 @@ Slightly increases the chance of helping with training."
 絆レベルが上がると、機縁「貴人の鞭撻」を獲得でき、修行時に追加でステータス上昇効果を得られる。",1,"Stat gain during training +16%.
 Bond Assist activation chance +20%.
 Bond Assist effect +15%.
-Stat gain for ""Iai"" during training +1 additional.
+Stat gain for ""Quick Draw"" during training +1 additional.
 Slightly increases the chance of helping with training.
 When Bond Level rises, you can obtain the Fortuitous Bond ""Noble's Encouragement,"" which grants an additional stat boost during training."
 "修行時のステータス獲得量+25%。
@@ -109533,7 +109533,7 @@ When Bond Level rises, you can obtain the Fortuitous Bond ""Noble's Encouragemen
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Training stat gain +25%.
 Bond Assist activation chance +60%.
 Bond Assist effect +20%.
-Additional +2 to ""Iai"" stat gain during training.
+Additional +2 to ""Quick Draw"" stat gain during training.
 Additionally, training stat gain +10%.
 Slightly increases the chance of receiving help with training."
 "修行時のステータス獲得量+8%。
@@ -109750,8 +109750,8 @@ Increases the chance of helping with training.
 When Bond Level rises, you can obtain the Fortuitous Bond ""Maegalum's Cooperation,"" which increases stat gain during expeditions."
 輝くメーガルム Lv.Max,1,Shiny Maegalum Lv.Max
 千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,1,"Inspired by Chiyo's diligent training, ""Shiny Megalm"" has grown into ""Shiny Megalm Lv.Max""!"
-「縁結び」ステータスがSランクに達すると解放される。,1,"Unlocked when the ""Matchmaking"" stat reaches S rank."
-他のエンディングをクリアし、「法力」ステータスがSランクに達すると解放される。,1,"Unlocked after clearing another ending and when the ""Mana"" stat reaches S rank."
+「縁結び」ステータスがSランクに達すると解放される。,1,"Unlocked when the ""Fate Binding"" stat reaches S rank."
+他のエンディングをクリアし、「法力」ステータスがSランクに達すると解放される。,1,"Unlocked after clearing another ending and when the ""Magic Power"" stat reaches S rank."
 心の迷いを無くしてはじめて、『朧影』の勢いを制御できる。,1,Only once the doubts in your heart are gone can you control the force of Oborokage.
 "試験に合格するため、小玉は修行に励まねばならない。同時に、婆さまがしつこく言っていた体重の問題も気にかけないと……
 <color=#bd5576>（【法力】試験を含みます。上手く立ち回れば、新しい仲間と出会えるかもしれません）</color>",1,"To pass the trial, Xiaoyu must devote herself to training. At the same time, she must also pay attention to the weight issue that Granny kept nagging about...
@@ -109861,7 +109861,7 @@ It seems the woman is troubled by matters of love. Xiaoyu is confident in solvin
 "牧場では、ジュリアンが作物に水やりをしていた。
 小玉の姿を見つけると、彼女は期待に胸を膨らませて駆け寄ってくる！ジュリアンは友達から小玉の能力である「縁結び」のことを耳にしていた。どうしても縁を結びたい相手がいる彼女は、小玉に助けてほしいと懇願するのだった！
 <color=#bd5576>（【縁結び】検定を含みます。ジュリアンとの絆が上昇します。）</color>",1,"At the ranch, Julian was watering the crops.
-Spotting Xiaoyu, she runs over with her heart swelling with anticipation! Julian had heard from a friend about Xiaoyu's ability, ""Matchmaking."" She has someone she desperately wants to be matched with, and she begs Xiaoyu to help her!
+Spotting Xiaoyu, she runs over with her heart swelling with anticipation! Julian had heard from a friend about Xiaoyu's ability, ""Fate Binding."" She has someone she desperately wants to be matched with, and she begs Xiaoyu to help her!
 <color=#bd5576>(Includes a 【Matchmaking】 test. Bond with Julian increases.)</color>"
 "小玉はメルトレイクのほとりで修行中だった。『回風拂柳』の型を繰り出している途中で、扇が手から離れて美しい弧を描き、そのまま湖へボチャン……音を立てて落ちてしまった。
 そこへ、濡れた頭が湖面からひょっこりと現れた――フログーレだ！その口には宝石の扇子が、左の水かきには桃の花の扇子が、右の水かきには純金の扇子が握られている。フログーレは小玉をじっと見つめ、まるでなにか重要な言葉を待っているかのようだ……
@@ -109890,7 +109890,7 @@ If it really is the Lake Goddess, then throwing something in should surely get h
 <color=#bd5576>(Includes 【Insight】 and 【Matchmaking】 checks. 【Insight】 and 【Matchmaking】 attribute values increase.)</color>"
 縁結びの試験,1,The Matchmaking Trial
 "性格の異なる者たちとの交流を通じ、相手に応じた話し方を身につけること――これもまた、『縁結び』の能力を鍛える術の一つである。
-<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>",1,"Learning how to speak to others according to their nature through interacting with people of different personalities—this too is one of the techniques for honing the ""Matchmaking"" ability.
+<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>",1,"Learning how to speak to others according to their nature through interacting with people of different personalities—this too is one of the techniques for honing the ""Fate Binding"" ability.
 <color=#bd5576>(Can raise bond with ""Maple"".)</color>"
 "888ユニを払って人を雇って先祖の墓参りを頼んだら、なんと墓を間違えられてしまった！
 遠く辰王朝の地に暮らす依頼人は激怒した。彼はみずからフリスを訪れ、冒険者ギルドへ、自身の先祖の墓を探し出してほしいという依頼を出したのだ。
@@ -109965,7 +109965,7 @@ Wait. Could this also be... a test of Xiaoyu's insight?
 "一日の修行を終え、フリスの街を歩いていた小玉は急に足を止めた。目を閉じると、周囲の『縁』がはっきりと感じられた。その縁が行き交う者たちの間に絡み合い、街の隅々までつないでいる。
 『縁結び』の能力が飛躍的に高まったのだろうか？小玉は相手を見つけて試してみることにした。
 <color=#bd5576>（【縁結び】のステータスを上昇させることができる）</color>",1,"After finishing a day of training, Xiaoyu was walking through the streets of Fleece when she suddenly stopped. Closing her eyes, she could clearly feel the ""bonds"" around her. Those bonds intertwined among the people passing by, connecting every corner of the city.
-Had her ""Matchmaking"" ability improved dramatically? Xiaoyu decided to find someone to test it on.
+Had her ""Fate Binding"" ability improved dramatically? Xiaoyu decided to find someone to test it on.
 <color=#bd5576>(Can increase 【Matchmaking】 stat)</color>"
 "悩みを抱えたジェリーは、小玉のもとを訪れた。
 朝の森で、彼はある美しい姿を目にしたのだ。朝霧のなかで舞うその人の舞いには力強い響きがあり、たなびく髪は涼やかで整っていた。ジェリーは一目で恋に落ちてしまった……
@@ -110181,7 +110181,7 @@ Pariri is Not Unlocked. Level 1 effect after unlocking: Gain 4 initial Bond poin
 Romimi not yet unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond value for ""Romimi""."
 "『ロージア』の流儀を懸命に学ぶ女性。小玉に助けられたお礼に、修行に力を貸しに来た。
 ベラは未解放。解放後のレベル1効果：『ベラ』の初期絆値を4ポイント獲得。",1,"A woman who diligently studies the ways of ""Rosia."" She came to help with training as thanks for Xiaoyu's help.
-Vera is Not Unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond with ""Vera."""
+Bella is Not Unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond with ""Bella."""
 "『クリスピーケーキ』の小さな飼い主。小玉に助けられたお礼に、修行に力を貸しに来た。
 セシリアは未解放。解放後のレベル1効果：『セシリア』の初期絆値を4ポイント獲得。",1,"The little owner of ""Crispy Cake."" She came to lend a hand with training to thank Xiaoyu for helping her.
 Cecilia not yet unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond value for ""Cecilia""."
@@ -110570,7 +110570,7 @@ Blessed by the ""Fairy Fox"" herself~"
 初期サポートキャラクター「<cspace=-0.06em><color=#5d7bb0>テララ</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」。,1,"Initial support characters ""<cspace=-0.06em><color=#5d7bb0>Terara</color></cspace>"" and ""<cspace=-0.06em><color=#5d7bb0>Starborn</color></cspace>""."
 さらに<cspace=-0.06em><b><color=#5d7bb0>3</color></b></cspace>人の初期アシストキャラクターと縁を結ぶ。,1,Additionally form bonds with <cspace=-0.06em><b><color=#5d7bb0>3</color></b></cspace> initial assist characters.
 初期サポートキャラクター「<cspace=-0.06em><color=#5d7bb0>メイプル</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」。,1,"Initial support characters ""<cspace=-0.06em><color=#5d7bb0>Maple</color></cspace>"" and ""<cspace=-0.06em><color=#5d7bb0>Starborn</color></cspace>""."
-初期「縁結び」能力値が<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイントアップ。,1,"Initial ""Matchmaking"" stat increased by <cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace> points."
+初期「縁結び」能力値が<cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace>ポイントアップ。,1,"Initial ""Fate Binding"" stat increased by <cspace=-0.06em><b><color=#5d7bb0>20</color></b></cspace> points."
 初期サポートキャラクター「<cspace=-0.06em><color=#5d7bb0>シンフォーリア</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」。,1,"Initial support characters ""<cspace=-0.06em><color=#5d7bb0>Symphoria</color></cspace>"" and ""<cspace=-0.06em><color=#5d7bb0>Starborn</color></cspace>""."
 エンディングを4つクリアすると解放,1,Unlocked after clearing 4 endings
 初期サポートキャラクター「<cspace=-0.06em><color=#5d7bb0>コムギ</color></cspace>」、「<cspace=-0.06em><color=#5d7bb0>星臨者</color></cspace>」。,1,"Initial support characters ""<cspace=-0.06em><color=#5d7bb0>Komugi</color></cspace>"" and ""<cspace=-0.06em><color=#5d7bb0>Starborn</color></cspace>""."
@@ -110970,7 +110970,7 @@ Metal prices are still climbing. Buy prices for goods made by processing </color
 職種が<color=#ef903d>「手工」</color>のキボが設備でレシピに従って製作する際、木材、石材、皮革、繊維作物が返還される確率が<color=#ef903d>10%</color>アップする。,1,"When a Kibo with the profession <color=#ef903d>""Handicraft""</color> crafts according to a recipe at a facility, the chance to return Wood, Stone, Leather, or Fiber Crop increases by <color=#ef903d>10%</color>."
 キボとスターリンクを結ぶために必要な<color=#ef903d>「リンクの力」</color><color=#ef903d>+5</color>,1,"<color=#ef903d>""Link Power""</color> required to link a Kibo with a Star Link <color=#ef903d>+5</color>"
 キボとスターリンクを結ぶために必要な<color=#ef903d>「リンクの力」</color><color=#ef903d>+2</color>,1,"<color=#ef903d>""Link Power""</color> required to link a Kibo with a Star Link <color=#ef903d>+2</color>"
-ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「キボのサドル」</color>が製造可能,1,"Unlocking the node allows various <color=#ef903d>""Kibo Saddles""</color> to be crafted at the <color=#ef903d>""Workbench""</color> and <color=#ef903d>""Crafting Workshop""</color>"
+ノードを解放すると、<color=#ef903d>「作業台」</color><color=#ef903d>「工作工房」</color>で各種<color=#ef903d>「キボのサドル」</color>が製造可能,1,"Unlocking the node allows various <color=#ef903d>""Kibo Saddles""</color> to be crafted at the <color=#ef903d>""Craft Workshop""</color> and <color=#ef903d>""Craft Workshop""</color>"
 ネロアルバのアクティブスキルを3回発動する,1,Activate Neroalba's active skill 3 times
 ネロアルバのアクティブスキルを10回発動する,1,Activate Neroalba's active skill 10 times
 ネロアルバのアクティブスキルを15回発動する,1,Activate Neroalba's active skill 15 times
@@ -111439,7 +111439,7 @@ and you can also watch various wonderful stories performed by the Pammies.
 Chiyo can purchase here any number of times.
 
 The ""Colorful Parade Troupe""'s goods boost Chiyo's stats
-and may also grant short-term ""Opportunities"".</size>
+and may also grant short-term ""Chance Encounter"".</size>
 
 <size=26>◆Fleece Market◆</size>
 <size=24>The ""Fleece Market"" sells various training facilities and items,
@@ -111450,7 +111450,7 @@ if a Starborn acts as guarantor, Chiyo can pay a small deposit first
 and pay the remainder after the next trial.
 
 The market's goods boost the effects of Chiyo's daily training
-and may also grant long-term ""Opportunities"".</size>"
+and may also grant long-term ""Chance Encounter"".</size>"
 "<size=26><b>◆機能紹介◆</b></size>
 <size=24>潜在能力訓練を行う際、訓練するキボの相手としてスパーリング用のキボを1匹選択する必要があります。</size>
 <size=24>訓練完了後、訓練したキボの潜在能力がアップします。</size>
@@ -113475,7 +113475,7 @@ This notebook is thought to belong to a certain scholar, and it records a great 
 現在の「伝書契約」の有効期限が近づいています。
 契約期間中、伝書雀は毎日あなたに温かい旅の補給品をお届けし、遠方からの小さな響きを伝えてくれます。引き続き本サービスのご利用をご希望の場合は、期限が終了する前に契約の更新をお忘れなくお願いいたします。
 旅はまだ終わりません。パミー郵便局はいつもあなたのそばにいます。",1,"Dear Starborn:
-The current ""Letter Contract"" is nearing its expiration date.
+The current ""Courier Contract"" is nearing its expiration date.
 During the contract period, the messenger sparrow delivers warm travel supplies to you every day and conveys small echoes from afar. If you wish to continue using this service, please remember to renew the contract before it expires.
 The journey is not over yet. The Pammy Post Office is always by your side."
 「伝書契約」終了のお知らせ,1,"""Courier Contract"" Expired"
@@ -119902,7 +119902,7 @@ Oh, that's still a secret. But someday... I hope I can tell you..."
 "修行効果が5%アップ
 修行ごとに「結縁」が追加で1ポイントアップ。
 メイプルと一緒に修行するときの消費スタミナが10%ダウン。好感度レベルアップすると、奇縁「メイプルの寄り添い」を獲得し、メイプルと一緒に修習する際の消費スタミナが減少する。",1,"Training effect +5%
-Each training session grants 1 additional ""Bond"" point.
+Each training session grants 1 additional ""Fate Binding"" point.
 Stamina consumed when training with Maple is reduced by 10%. When Affinity Level increases, you gain the special bond ""Maple's Companionship,"" reducing stamina consumed when training with Maple."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
@@ -119910,42 +119910,42 @@ Stamina consumed when training with Maple is reduced by 10%. When Affinity Level
 修行ごとに「結縁」が追加で1ポイントアップ。",1,"Training effect +13%
 Bond Assist trigger chance +20%
 Bond Assist training effect +20%
-Each training session grants 1 additional ""Bond"" point."
+Each training session grants 1 additional ""Fate Binding"" point."
 "修行効果が20%アップ
 絆アシストの発動確率が40%アップ
 絆アシストの修行効果が30%アップ
 修行ごとに「結縁」が追加で2ポイントアップ。",1,"Training effect +20%
 Bond Assist activation chance +40%
 Bond Assist training effect +30%
-Gain an additional 2 points of ""Bond"" per training session."
+Gain an additional 2 points of ""Fate Binding"" per training session."
 "修行効果が35%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が40%アップ
 修行ごとに「結縁」が追加で2ポイントアップ。",1,"Training effect +35%
 Bond Assist activation chance +60%
 Bond Assist training effect +40%
-Gain an additional 2 points of ""Bond"" per training session."
+Gain an additional 2 points of ""Fate Binding"" per training session."
 "修行効果が50%アップ
 絆アシストの発動確率が80%アップ
 絆アシストの修行効果が50%アップ
 修行ごとに「結縁」が追加で3ポイントアップ。",1,"Training effect +50%
 Bond Assist activation chance +80%
 Bond Assist training effect +50%
-Gain an additional 3 points of ""Bond"" per training session."
+Gain an additional 3 points of ""Fate Binding"" per training session."
 "修行効果が8%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が10%アップ
 修行ごとに「結縁」が追加で1ポイントアップ。",1,"Training effect +8%
 Bond Assist activation chance +20%
 Bond Assist training effect +10%
-Gain an additional 1 point of ""Bond"" per training session."
+Gain an additional 1 point of ""Fate Binding"" per training session."
 "修行効果が12%アップ
 絆アシストの発動確率が60%アップ
 絆アシストの修行効果が15%アップ
 修行ごとに「結縁」が追加で1ポイントアップ。",1,"Training effect +12%
 Bond Assist activation chance +60%
 Bond Assist training effect +15%
-Gain an additional 1 point of ""Bond"" per training session."
+Gain an additional 1 point of ""Fate Binding"" per training session."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
 絆アシストの効果+20%。
@@ -119976,9 +119976,9 @@ When Bond Level increases, you can obtain the Fatebond ""Master's Compassion"", 
 絆レベルが上がると、機縁「騎士の約束」を獲得でき、修行時の「返し刀」ステータス獲得量が増加する。",1,"Stat gain during training +15%.
 Bond Assist trigger chance +20%.
 Bond Assist effect +20%.
-""Counter"" stat gain during training +1 additional.
+""Counterstrike"" stat gain during training +1 additional.
 Slightly raises the chance of helping with training.
-Raising Bond Level grants the Fated Bond ""Knight's Promise,"" which increases ""Counter"" stat gain during training."
+Raising Bond Level grants the Fated Bond ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -119987,9 +119987,9 @@ Raising Bond Level grants the Fated Bond ""Knight's Promise,"" which increases "
 絆レベルが上がると、機縁「騎士の約束」を獲得でき、修行時の「返し刀」ステータス獲得量が増加する。",1,"Stat gain during training +20%.
 Bond Assist trigger chance +40%.
 Bond Assist effect +25%.
-""Counter"" stat gain during training +2 additional.
+""Counterstrike"" stat gain during training +2 additional.
 Slightly raises the chance of helping with training.
-Raising Bond Level grants the Fated Bond ""Knight's Promise,"" which increases ""Counter"" stat gain during training."
+Raising Bond Level grants the Fated Bond ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -119998,8 +119998,8 @@ Raising Bond Level grants the Fated Bond ""Knight's Promise,"" which increases "
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +28%.
 Bond Assist trigger chance +60%.
 Bond Assist effect +30%.
-""Counter"" stat gain during training +2 additional.
-""Counter"" stat gain during training +20%.
+""Counterstrike"" stat gain during training +2 additional.
+""Counterstrike"" stat gain during training +20%.
 Slightly raises the chance of helping with training."
 "修行時のステータス獲得量+35%。
 絆アシストの発動確率+80%。
@@ -120009,8 +120009,8 @@ Slightly raises the chance of helping with training."
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +35%.
 Bond Assist trigger chance +80%.
 Bond Assist effect +35%.
-""Counter"" stat gain during training +3 additional.
-""Counter"" stat gain during training +20%.
+""Counterstrike"" stat gain during training +3 additional.
+""Counterstrike"" stat gain during training +20%.
 Slightly raises the chance of helping with training."
 "修行時のステータス獲得量+16%。
 絆アシストの発動確率+20%。
@@ -120020,7 +120020,7 @@ Slightly raises the chance of helping with training."
 絆レベルが上がると、機縁「仙狐の心得」を獲得でき、絆値の獲得効率が上昇する。",1,"Stat gain during training +16%.
 Bond Assist trigger chance +20%.
 Bond Assist effect +15%.
-""Counter"" stat gain during training +1 additional.
+""Counterstrike"" stat gain during training +1 additional.
 Slightly raises the chance of helping with training.
 Raising Bond Level grants the Fated Bond ""Fairy Fox's Wisdom,"" which improves bond value gain efficiency."
 "修行時のステータス獲得量+25%。
@@ -120031,7 +120031,7 @@ Raising Bond Level grants the Fated Bond ""Fairy Fox's Wisdom,"" which improves 
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +25%.
 Bond Assist trigger chance +60%.
 Bond Assist effect +20%.
-""Counter"" stat gain during training +2 additional.
+""Counterstrike"" stat gain during training +2 additional.
 Bond value gain +40%.
 Slightly raises the chance of helping with training."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
@@ -120075,7 +120075,7 @@ If it really is a lake god, surely it'll return more than whatever she throws in
 <color=#bd5576>（【洞察】、【縁結び】判定を含みます。【洞察】、【結縁】の属性値が上昇します）</color>",1,"Carnon Sanatorium posted a request for someone to organize an event to lift the patients' spirits.
 <color=#bd5576>(Includes Insight and Fate Binding checks. Raises Insight and Fate Binding.)</color>"
 "性格の異なる者たちとの交流を通じ、相手に応じた話し方を身につけること――これもまた、『縁結び』の能力を鍛える術の一つである。
-<color=#bd5576>（『メイプル』との絆値を上げることができる）</color>",1,"Through interacting with people of differing personalities, learning to speak in a way suited to each person—this too is one way to hone the ability of ""Bonding"".
+<color=#bd5576>（『メイプル』との絆値を上げることができる）</color>",1,"Through interacting with people of differing personalities, learning to speak in a way suited to each person—this too is one way to hone the ability of ""Fate Binding"".
 <color=#bd5576>(Can raise your bond value with ""Maple"".)</color>"
 "小玉は最近、テララから多くの有用なスキルを学んだ。本に書かれていたのだが、愛しい相手には『分かち合いたい』という気持ちを持つべきなのだそうだ。小玉は、こうした面白くて意義深いことを、星臨者と一緒にやりたくてたまらない！
 <color=#bd5576>（星臨者との絆が上昇します）</color>",1,"Lately, Xiaoyu has learned many useful Skills from Terara. It was written in a book that one should hold the feeling of ""wanting to share"" with a beloved partner. Xiaoyu is dying to do these fun and meaningful things together with the Starborn!
@@ -120497,7 +120497,7 @@ Even if it's only one step, I'd like to walk toward that world you spoke of, the
 現在の『伝書契約』の有効期限が近づいています。
 契約期間中、伝書雀は毎日あなたに温かい旅の補給品をお届けし、遠方からの小さな響きを伝えてくれます。引き続き本サービスのご利用をご希望の場合は、期限が終了する前に契約の更新をお忘れなくお願いいたします。
 旅はまだ終わりません。パミー郵便局はいつもあなたのそばにいます。",1,"To the dear Starborn:
-The current ""Message Contract"" is nearing its expiration date.
+The current ""Courier Contract"" is nearing its expiration date.
 During the contract period, the messenger sparrow delivers warm travel supplies to you every day and brings you small echoes from afar. If you wish to continue using this service, please remember to renew your contract before it expires.
 The journey is not over yet. The Pammy Post Office is always by your side."
 ホーミーロウの体型に合わせて作られた吊り下げ式の鞍。体の下に安定した形で固定でき、同行者が持ち手をしっかりと握ることで、乗り手と伝書雀が軽やかな空の旅を楽しめるようになっている。,1,"A hanging saddle made to fit the Homiro's body shape. It can be secured in a stable position beneath the body, and by having a companion grip the handles firmly, both rider and messenger sparrow can enjoy a light journey through the sky."
@@ -122817,7 +122817,7 @@ Could her ""Insight"" training be paying off? Time to put it to the test!
 <color=#bd5576>(Can raise Magic Power.)</color>"
 "一日の修行を終え、フリスの街を歩いていた小玉は急に足を止めた。目を閉じると、周囲の『縁』がはっきりと感じられた。その縁が行き交う者たちの間に絡み合い、街の隅々までつないでいる。
 『縁結び』の能力が飛躍的に高まったのだろうか？小玉は相手を見つけて試してみることにした。
-<color=#bd5576>（【結縁】ステータスが上がります）</color>",1,"Walking through Fleece after a day of training, Xiaoyu stopped short. When she closed her eyes, she could clearly sense the ""Bond"" around her. Threads wove through the passersby, connecting every corner of the city.
+<color=#bd5576>（【結縁】ステータスが上がります）</color>",1,"Walking through Fleece after a day of training, Xiaoyu stopped short. When she closed her eyes, she could clearly sense the ""Fate Binding"" around her. Threads wove through the passersby, connecting every corner of the city.
 Had her ""Fate Binding"" gotten that much stronger? Xiaoyu decided to find someone to test it on.
 <color=#bd5576>(Can raise Fate Binding.)</color>"
 "メルトレイクのほとりに立つと、天地に響き渡る滝の轟音が耳を打ち、小玉の胸に、たぎるような昂りが走った。
