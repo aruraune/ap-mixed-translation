@@ -839,7 +839,7 @@ HP回復,17,HP Recovery
 120秒以内にクリア,17,Clear Within 120s
 バルロン,17,Balron
 新兵,17,New New Recruit
-桃花の御札,17,Peach Blossom Talisman
+桃花の御札,17,Peach Blossom Charm
 B,17,B
 A,17,A
 <cspace=-0.06em><b><color=#bd5576>塗山小玉：</color></b></cspace>,17,<cspace=-0.06em><b><color=#bd5576>Tushan Xiaoyu:</color></b></cspace>
@@ -42624,10 +42624,10 @@ Make good use of the ""Funds"" on hand while keeping future ""Debt"" in mind,
 to strengthen Chiyo further, earn more Expedition Points, and win a bigger prize!</size>
 
 <size=26>◆Mei Mei House◆</size>
-<size=24>Each day, Chiyo can purchase one ""Sweets"" and one ""Cooking"" dish at ""Mei Mei House.""
+<size=24>Each day, Chiyo can purchase one ""Desserts"" and one ""Cooking"" dish at ""Mei Mei House.""
 They're delicious, but be careful not to overeat~
 
-""Sweets"" and ""Cooking"" restore Chiyo's Focus,
+""Desserts"" and ""Cooking"" restore Chiyo's Focus,
 and may also grant other buffs.</size>
 
 <size=26>◆Colorful Parade Troupe◆</size>
@@ -111117,8 +111117,8 @@ To use it smoothly, please be sure to read the following basic rules.
 
 <size=26><b>◆How to Play◆</b></size>
 <size=24>Target Bond Value — Press the screen within the stage and Xiaoyu will release her fan in the specified direction. Collect various items and accumulate Bond Value.
-Collecting Peach Blossom Talismans — Some items include the special item ""Peach Blossom Talisman""; collecting them lets you read the story.
-Clear the stage by reaching the target Bond Value and collecting all the Peach Blossom Talismans.</size>
+Collecting Peach Blossom Charms — Some items include the special item ""Peach Blossom Charm""; collecting them lets you read the story.
+Clear the stage by reaching the target Bond Value and collecting all the Peach Blossom Charms.</size>
 
 <size=26><b>◆Event Content◆</b></size>
 <size=24>This event features 6 stages. For 3 days from the event's start, 2 new stages will be unlocked each day at 04:00 and become available to challenge.</size>"
@@ -111139,7 +111139,7 @@ Clear the stage by reaching the target Bond Value and collecting all the Peach B
 ※イベントで「修行クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>
 
 ",1,"<size=26><b>◆Event Info◆</b></size>
-<size=24>A Peach Blossom Talisman has arrived from Qinghua Village. The day of the foxfolk clan's training trial is drawing near. Tushan Xiaoyu had been neglecting her training, and lately she could barely even maintain her human form...
+<size=24>A Peach Blossom Charm has arrived from Qinghua Village. The day of the foxfolk clan's training trial is drawing near. Tushan Xiaoyu had been neglecting her training, and lately she could barely even maintain her human form...
 At this critical juncture, it is urgent that the Starborn train Xiaoyu and forge a bond with her, so that she can pass the trial!</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
@@ -113668,7 +113668,7 @@ I remember feeling the same way ages ago, when I'd just arrived in Jinghua Cape 
 You're always off adventuring somewhere, Wanderer. I bet you come across all sorts of rare things, don't you?
 Come to think of it... I'm really glad fate brought us together so we can explore the world side by side!"
 "つぎの天花祭のときはさ、一緒に木の下で桃花の御札を書こうよ？あのとき感じた『特別な縁』がなんだったのか……うちの答えはもう決まってるんだ。もしうち自身の手で御札に書くとしたら、そこには絶対、あんたの名前があるはずだよ。それがあんたの想像してる意味と同じかどうかは――会ったときに、直接うちの口から教えるよ。
-でね、このまえはうちが好きじゃないお話のことを教えたから、今度は大好きな読みものを持って行くよ。安心して、どれもみんなが幸せになる気持ちのいい物語なんだから！そのなかのいくつかの場面を、うちとあんたで試してみてもいいかも、なんて……とにかく！くわしい話は会ったときに教えるよ！",1,"Next time the Peach Blossom Festival comes around, let's write Peach Blossom Talismans together under the tree, okay? That ""special bond"" I felt back then... I've already decided what my answer is. If I were to write a talisman with my own hands, your name would absolutely be on it. Whether that means the same thing as what you're imagining—I'll tell you straight from my own mouth when we meet.
+でね、このまえはうちが好きじゃないお話のことを教えたから、今度は大好きな読みものを持って行くよ。安心して、どれもみんなが幸せになる気持ちのいい物語なんだから！そのなかのいくつかの場面を、うちとあんたで試してみてもいいかも、なんて……とにかく！くわしい話は会ったときに教えるよ！",1,"Next time the Peach Blossom Festival comes around, let's write Peach Blossom Charms together under the tree, okay? That ""special bond"" I felt back then... I've already decided what my answer is. If I were to write a talisman with my own hands, your name would absolutely be on it. Whether that means the same thing as what you're imagining—I'll tell you straight from my own mouth when we meet.
 And hey, last time I told you about a story I didn't like, so this time I'll bring you my favorite reads. Don't worry, they're all pleasant stories where everyone ends up happy! Maybe we could even try acting out a few scenes together, you and me... Anyway! I'll tell you the details when we meet!"
 "申し訳ありません！このまえ郵便局で連絡先を書くとき、うっかり星臨者さまの住所を記入してしまいました。
 ロースランサからの小包が届いたら、預かっておいていただけますか？お渡しいただくのは、つぎにお会いしたときで構いません。
@@ -119055,7 +119055,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 アインスの向こう見ずな行動が原因で、アインスとエリナは言い争いを続けていた。星臨者は自分が領主と少し面識があることを伝え、兄妹3人のためにとりなすことを申し出る。思い悩んだ末、エリナはその助けを受け入れることにしたのだった。,1,"Eins's reckless actions had kept him and Elina arguing. The Starborn mentioned being slightly acquainted with the Lord and offered to mediate for the three siblings. After much thought, Elina decided to accept the help."
 星臨者がナナチャに用件を説明すると、ナナチャは、領主も以前から3兄妹のことを気にかけていたと明かした。領主は金麦穂カーニバルの期間中、彼らをゲストの出演者として招き、試演会を手配したいと考えているという。そして、戻ってエリナに詳細を確認するよう星臨者に伝えた。,1,"When the Starborn explained the matter to Nanacha, Nanacha revealed that the lord had also been concerned about the three siblings for some time. The lord is thinking of inviting them as guest performers during the Golden Wheat Carnival and arranging a trial performance. She then told the Starborn to go back and confirm the details with Elina."
 エリナは領主からゲスト出演者としての招待と前金を受け取った。これでついに妹を療養院に入れることができる。ただし、まずは試演会を成功させなければならない。星臨者は彼女の代わりに、領主邸宅へ受諾の返事をするのだった。,1,"Elina received the invitation as a guest performer and an advance payment from the lord. Now she can finally put her little sister in the sanatorium. However, the trial performance must succeed first. The Starborn went to the lord's mansion in her place to give their acceptance."
-塗山小玉について望郷沢へやって来ると、桃花の御札が掛けられているのを見つけた――それはエヴィナが書いたもので、ふたりへの感謝がびっしりと綴られていた。こんなにも情熱あふれる言葉を前にして、塗山小玉も照れくさそうに――それは「私たちが一緒にやったことだから」と強調するほかないのだった。,1,"Following Tushan Xiaoyu to Homesick Marsh, you found a Peach Blossom Talisman hanging there. Evina had written it, and it was packed with thanks to the two of you. Faced with such heartfelt words, Tushan Xiaoyu could only blush and insist, ""We did it together."""
+塗山小玉について望郷沢へやって来ると、桃花の御札が掛けられているのを見つけた――それはエヴィナが書いたもので、ふたりへの感謝がびっしりと綴られていた。こんなにも情熱あふれる言葉を前にして、塗山小玉も照れくさそうに――それは「私たちが一緒にやったことだから」と強調するほかないのだった。,1,"Following Tushan Xiaoyu to Homesick Marsh, you found a Peach Blossom Charm hanging there. Evina had written it, and it was packed with thanks to the two of you. Faced with such heartfelt words, Tushan Xiaoyu could only blush and insist, ""We did it together."""
 ラル隊長を訪ね、アビィの「リハビリ訓練」を手伝う。,1,"Visit Captain Ral and help with Abby's ""Rehab Training."""
 どうやらさらに農園を広げる時が来たようだ。この日をずっと待ち望んでいたリリカと話してみよう。,1,"It seems the time has come to expand the farm further. Let's talk with Lilica, who has been looking forward to this day all along."
 マスター挑戦受付と話し、ジム挑戦の旅を始めよう。,1,Talk to the Master Challenge receptionist and begin your gym challenge journey.
@@ -120039,7 +120039,7 @@ Slightly raises the chance of helping with training."
 スイーツの購入上限+1。
 修行を手伝ってくれる確率がわずかに上昇する。",1,"Stat gain during training +16%. Bond Assist trigger chance +60%.
 Bond Assist effect +15%.
-Sweets purchase limit +1.
+Desserts purchase limit +1.
 Slightly raises the chance of helping with training."
 "道端でだれかがもどかしげにうろうろとしながら、なにかを呟いている。「これじゃない……こっちでもない……だれか助けてくれないか！」
 ――忘れっぽいクリスだ。外出のたびに鍵を忘れるため、家のまえの石の下に予備の鍵を隠しているのだが、今度はその隠し場所の石を忘れてしまったらしい。
