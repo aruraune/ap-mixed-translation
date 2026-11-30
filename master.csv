@@ -1054,7 +1054,7 @@ LB,14,LB
 阿貞,14,A-Zhen
 小桃,14,Xiaotao
 キャンセル,14,Cancel
-陸上乗りもの,14,Land Mount
+陸上乗りもの,14,Land Vehicle
 ワープ,14,Warp
 攻撃が低下する。,13,ATK decreases.
 被ダメージダウン,13,DMG Taken Down
@@ -3067,7 +3067,7 @@ Used to enhance gear."
 群星の試練を完了する,7,Complete Trial of the Stars
 リリカの大作戦,7,Lilica's Plan
 保存,7,Save
-ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。,7,"A mount modeled on a Stella Card. The giant card was originally the idea of a Kibo enthusiast convinced that a bigger card would have more room inside. The design never panned out, but others took inspiration from it, giving rise to the many varieties of Umi Car seen today."
+ステラカードの外見を参考にした乗りもの。当初、この巨大なステラカードは乗りものとして設計されたわけではなかった。ステラカードは大きければ大きいほどなかの空間も広くなると信じて疑わない、ある熱狂的なキボ愛好家から生まれたアイデアだったのだ……最終的にその設計は頓挫したが、彼のインスピレーションはほかの者たちに取り入れられ、最終的に現在のさまざまなウミィカーへと進化を遂げた。,7,"A vehicle modeled on a Stella Card. The giant card was originally the idea of a Kibo enthusiast convinced that a bigger card would have more room inside. The design never panned out, but others took inspiration from it, giving rise to the many varieties of Umi Car seen today."
 進行中,7,In Progress
 不明なエラー,7,Unknown Error
 金の宝箱,7,Golden Treasure Chest
@@ -5221,7 +5221,7 @@ HP +800."
 塗山小玉・桃色うさぎの宴,4,Xiaoyu: Pink Bunny Banquet
 アビィ・羽夢の頌歌,4,Abby: Ode to Dreams of Flight
 おすすめ,4,Recommended
-乗りもの,4,Mounts
+乗りもの,4,Vehicle
 伝書契約,4,Messenger Contract
 滑空翼,4,Glider Wings
 飛行/陸上,4,Flight / Land
@@ -7375,7 +7375,7 @@ They're a bargain, so come back anytime."
 毎日、<color={highlight}>最初の6回までステージ報酬を受け取る</color>と、<color={highlight}>追加の</color>流光の欠片を獲得できる。,3,Earn <color={highlight}>bonus Gleam Shards</color> the <color={highlight}>first six times you claim stage rewards</color> each day.
 追加報酬を獲得できる回数は、ステージごとに毎日個別で計算されてるのだ。,3,Each stage tracks its daily bonus claims separately.
 導きの道のクエストを完了することでも、追加の流光の欠片を獲得できるぞ。,3,"Complete Path of Guidance quests to earn extra Gleam Shards, too."
-<color={highlight}>乗りもの</color>を獲得しました。さっそく試してみましょう！,3,You've unlocked a <color={highlight}>mount</color>. Give it a try!
+<color={highlight}>乗りもの</color>を獲得しました。さっそく試してみましょう！,3,You've unlocked a <color={highlight}>vehicle</color>. Give it a try!
 星臨者！ここではいまいるエリアのすべてのキボファイトの<color={highlight}>ファイター</color>を見つけられるぞ。,3,Starborn! Here you can find all the <color={highlight}>Kibo Duel fighters</color> in this area.
 ここでファイターの<color={highlight}>基本情報</color>と<color={highlight}>ファイターレベル</color>が確認できるのだ。,3,Here you can check the fighter's <color={highlight}>basic information</color> and <color={highlight}>Fighter Level</color>.
 <color={highlight}>推奨属性</color>のキボを使えば、楽に勝負を進められるはずだぞ。,3,Use Kibo of the <color={highlight}>recommended element</color> to make the fight easier.
@@ -8703,7 +8703,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 縁起,3,Origins
 能力,3,Abilities
 剣技,3,Sword Skills
-外見はキボのタマゴを参考にした乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はより華やかである。性能面での飛躍的な向上はないものの、キラキラと輝くキボのタマゴの形をした乗りものを拒める者などいるだろうか？,3,"This mount was modeled on a Kibo egg, and its paintwork is fancier than the standard Floating Wonder Egg's. It runs much the same, but who could resist riding a sparkling Kibo egg?"
+外見はキボのタマゴを参考にした乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はより華やかである。性能面での飛躍的な向上はないものの、キラキラと輝くキボのタマゴの形をした乗りものを拒める者などいるだろうか？,3,"This vehicle was modeled on a Kibo egg, and its paintwork is fancier than the standard Floating Wonder Egg's. It runs much the same, but who could resist riding a sparkling Kibo egg?"
 肌の色,3,Skin Color
 マッチング,3,Matchmaking
 お試し編成,3,Trial Party
@@ -12931,7 +12931,7 @@ Please accept it!"
 星識レベルを30にする,2,Unlocks at Star Sense Lv. 30
 星識レベルを55にする,2,Unlocks at Star Sense Lv. 55
 星識レベルを65にする,2,Unlocks at Star Sense Lv. 65
-乗りもの・神輝の聖蒜鳥,2,Mount: Radiant Sacred Garlicbird
+乗りもの・神輝の聖蒜鳥,2,Vehicle: Radiant Sacred Garlicbird
 翠緑の秘苑,2,Verdant Secret Garden
 100星虹,2,100 Starbow
 400星虹,2,400 Starbow
@@ -18974,7 +18974,7 @@ Head for the tavern and look for anyone suspicious."
 修行,2,Training
 星旅の記録のアニマ受け取り,2,Claim Anima
 ピックアップ,2,Rate Up
-外見はキボのタマゴを参考にした乗りもの。奇妙な見た目だが、長い歴史を持っているらしい。塗装は違うが、形状はまったく同じ乗りものがさまざまな地域で見つかっている。,2,"A mount modeled on a Kibo egg. Strange as it looks, it seems to have a long history. Mounts of the exact same shape have turned up in several regions, each with different paintwork."
+外見はキボのタマゴを参考にした乗りもの。奇妙な見た目だが、長い歴史を持っているらしい。塗装は違うが、形状はまったく同じ乗りものがさまざまな地域で見つかっている。,2,"A vehicle modeled on a Kibo egg. Strange as it looks, it seems to have a long history. Vehicles of the exact same shape have turned up in several regions, each with different paintwork."
 耳,2,Ear
 チャンネル切り替え,2,Switch Channel
 バッグに切り替え,2,Switch to Bag
@@ -36310,7 +36310,7 @@ DAY7,1,DAY7
 旅立ちのギフト,1,Departure Gift
 <color=#ef903d>煌めく痕跡×20</color>、<color=#ef903d>秘虹晶×1000</color>、<color=#ef903d>無垢な痕跡×20</color>、<color=#ef903d>キボ「星彩・イエローダ」</color>などの報酬を獲得できます。,1,"Rewards include <color=#ef903d>Glittering Trace ×20</color>, <color=#ef903d>Rainbow Crystal ×1000</color>, <color=#ef903d>Untouched Trace ×20</color>, and the <color=#ef903d>Kibo ""Starlit Yellowda""</color>."
 7日間ログインボーナス,1,7-Day Login Bonus
-ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。,1,"Claim login bonuses to earn rewards including the <color=#ef903d>★4 character ""Nono""</color>, <color=#ef903d>Untouched Trace ×10</color>, and the <color=#ef903d>mount ""Bouncy Adventurer""</color>."
+ログインボーナスを受け取ると、<color=#ef903d>★4キャラクター「ノノ」</color>、<color=#ef903d>無垢な痕跡×10</color>、<color=#ef903d>乗りもの「ぴょこぴょこ冒険者」</color>などの報酬を獲得できます。,1,"Claim login bonuses to earn rewards including the <color=#ef903d>★4 character ""Nono""</color>, <color=#ef903d>Untouched Trace ×10</color>, and the <color=#ef903d>vehicle ""Bouncy Adventurer""</color>."
 成長クエスト,1,Growth Quests
 クエストを完了すると、<color=#ef903d>★5キャラクター「ペイペイ」</color>、<color=#ef903d>★5アニマ「修行中」</color>、<color=#ef903d>ペイペイ専用の寮「ペイペイ・聴竹の庵」</color>などの報酬を獲得できます。,1,"Complete quests to earn rewards including the <color=#ef903d>★5 character ""Peipei""</color>, the <color=#ef903d>★5 Anima ""In Training""</color>, and <color=#ef903d>Peipei's exclusive dorm, ""Peipei: Whispering Bamboo Retreat""</color>."
 星識レベルを上げると、<color=#ef903d>無垢な痕跡×50</color>、<color=#ef903d>析光の痕跡×20</color>の報酬を獲得できます。,1,Raise your Star Sense Level to earn <color=#ef903d>Untouched Trace ×50</color> and <color=#ef903d>Lightsplit Trace ×20</color>.
@@ -36334,8 +36334,8 @@ DAY7,1,DAY7
 A card made from concentrated, almost flawless Starglow Ore. Its pure, clear gleam seems to cut out all background noise until only the resonance between hearts remains."
 霜が凝結したように華やかなキボのタマゴ。その内部で未知の生命が育まれている。,1,An ornate Kibo egg that looks like frost given shape. An unknown life grows inside.
 "ユニ×4,000",1,"Uni x4,000"
-星空の不思議なタマゴ・乗りもの,1,Starry Mystery Egg: Mounts
-キボのタマゴを模した乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？,1,"A mount modeled after a Kibo egg. Its paintwork is even more elaborate than that of an ordinary floating Mystery Egg. It may not perform much better, but who could turn down a glittering egg that flies?"
+星空の不思議なタマゴ・乗りもの,1,Starry Mystery Egg: Vehicles
+キボのタマゴを模した乗りもの。普通の浮遊する不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？,1,"A vehicle modeled after a Kibo egg. Its paintwork is even more elaborate than that of an ordinary floating Mystery Egg. It may not perform much better, but who could turn down a glittering egg that flies?"
 購入制限（通算）：{0}/{1},1,Total limit: {0}/{1}
 琉璃の巻雲,1,Glazed Cirrus
 琉璃玉のような色合いの指輪。温かみのある玉石を思わせる柔らかな色をしており、内側には白い流線模様が幾筋も走っている。光にかざすと、模様がゆったりと伸び縮みしながら揺らめく。そのさまは、まるで空に浮かぶ巻雲のようだ。,1,"A ring the color of glazed jade, with a soft, warm hue and white streaks running along the inside. Held up to the light, the patterns shimmer, gently stretching and contracting like cirrus clouds adrift in the sky."
@@ -42555,7 +42555,7 @@ Beyond the events and perks listed here, you can earn more rewards by exploring,
 <size=24>Complete ""Talk to Terara"" in the quest ""First Steps in Sprout Valley"".</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>Once the event begins, Star-Link with the required number of different Kibo, as tracked in the ""Kibo Codex,"" to claim the ""Umi Car"" mount.</size>
+<size=24>Once the event begins, Star-Link with the required number of different Kibo, as tracked in the ""Kibo Codex,"" to claim the ""Umi Car"" vehicle.</size>
 "
 "<size=26><b>◆イベント情報◆</b></size>
 <size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！
@@ -47886,7 +47886,7 @@ Lv.70拡張旅券,1,Lv. 70 Expansion Passport
 冒険者ギルドの週間訓練物資,1,Adventurer Guild Weekly Training Supplies
 冒険者ギルドの月間訓練物資,1,Adventurer Guild Monthly Training Supplies
 星臨者スキン・煌めく夜の誓い,1,Starborn Skin: Vow on a Glittering Night
-乗りもの・シュガードウ号,1,Mount: Sugar Dough
+乗りもの・シュガードウ号,1,Vehicle: Sugar Dough
 初見の贈りもの,1,Welcome Gift
 期間限定商品,1,Limited-Time Items
 デイリーパック,1,Daily Pack
@@ -47919,7 +47919,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 修行の道とは、けっして一瞬のひらめきなどではなく、幾千もの試練のなかで、ひとつの心を澄み切るまで鍛え上げることなのだ。,1,The path of training is no flash of insight. It takes a thousand trials to hone the heart to perfect clarity.
 障子に月が映り、ほのかに木の香りが漂う。修行と刀の稽古を終えた後、ここは彼女が心を休め、穏やかな日常を取り戻す場所となる。,1,"The moon shines on the paper screens, and a faint scent of wood hangs in the air. After training and sword practice, she comes here to put her mind at ease and find peace in the familiar rhythms of her day."
 期間限定コレクション,1,Limited-Time Collection
-新規乗りもの,1,New Mount
+新規乗りもの,1,New Vehicle
 エレキカッター・ピクセルの奇想,1,Electrocutter: Pixel Whimsy
 プレミアム漫遊記アドバンス,1,Premium Travel Log Plus
 目標地点1,1,Objective 1
@@ -99817,7 +99817,7 @@ Lv.MAX未満,1,Below Max Lv.
 自身が装備中,1,Equipped by You
 上昇幅,1,Stat Gain
 クエスト『村民の願い』を達成すると解放されます。,1,"Unlocks after completing the quest ""The Villagers' Wish""."
-乗りものホイール,1,Mount Wheel
+乗りものホイール,1,Vehicle Wheel
 輝く異彩キボ,1,Shiny Variant Kibo
 星識レベル15に達し、クエスト「はじめての芽吹の谷」を達成すると解放されます。,1,"Unlocks after reaching Star Sense Lv. 15 and completing the quest ""First Steps in Sprout Valley""."
 ワールドチャンネル,1,World Channel
@@ -102347,15 +102347,15 @@ Try it out."
 餌やり不要 | 発光エフェクト | 標準速度,1,No Feeding | Glow Effect | Standard Speed
 3匹の仲間が、ふわりと舞いあがる。かわいいキボと一緒に空を駆けめぐり、雲と素敵な出会いを楽しもう。,1,3 friends rise gently into the air. Soar with these adorable Kibo and see what surprises await among the clouds.
 餌やり不要 | 停止時エフェクト | 標準速度,1,No Feeding | Idle Effect | Standard Speed
-滑空乗りもの,1,Gliding Mount
+滑空乗りもの,1,Gliding Vehicle
 シュガードウ号,1,Sugar Dough
 キラミィと一緒に星々の懐をさまよおう。かわいい伴星キラミィ、フリス風の柔らかいソファ。このベストセラーのマウントは、いつだって星の海にいるような気分にさせてくれる。,1,"Wander among the stars with Kirami. With this adorable companion star and a soft Fleece-style sofa, this bestselling mount always makes you feel like you're adrift in a sea of stars."
 "餌やり不要 | 停止時エフェクト | 移動時エフェクト
 高速移動",1,"No Feeding | Idle Effect | Movement Effect
 High Speed"
-飛行乗りもの,1,Flying Mount
+飛行乗りもの,1,Flying Vehicle
 ぴょこぴょこ冒険者,1,Bouncy Adventurer
-パミーからインスピレーションを得て作られた乗りもの。製作者いわく、彼がいままで出会ったなかで一番かわいかったものがモデルらしく、自分の得意な方法でその記憶を残すことにしたのだとか。だが、身長差のせいなのか、その思い出はなんだかすこし……潰れているようだ。,1,"A mount inspired by Pammy. Its maker says it was modeled on the cutest thing he'd ever seen, and he wanted to preserve the memory the best way he knew how. Maybe it was the difference in height, but the memory seems a little... squashed."
+パミーからインスピレーションを得て作られた乗りもの。製作者いわく、彼がいままで出会ったなかで一番かわいかったものがモデルらしく、自分の得意な方法でその記憶を残すことにしたのだとか。だが、身長差のせいなのか、その思い出はなんだかすこし……潰れているようだ。,1,"A vehicle inspired by Pammy. Its maker says it was modeled on the cutest thing he'd ever seen, and he wanted to preserve the memory the best way he knew how. Maybe it was the difference in height, but the memory seems a little... squashed."
 餌やり不要 | 標準速度,1,No Feeding | Standard Speed
 浮遊する不思議なタマゴ・フリス,1,Floating Wonder Egg: Fleece
 浮遊する不思議なタマゴ・芽吹の谷,1,Floating Wonder Egg: Sprout Valley
@@ -102943,7 +102943,7 @@ Check it soon!"
 ★3内容一覧,1,★3 Contents
 コンテンツの有効期間が終了しました。,1,This content is no longer available.
 石柱の修復,1,Restore the Stone Pillar
-この乗りものはまだ所持していません。,1,You don't own this mount yet.
+この乗りものはまだ所持していません。,1,You don't own this vehicle yet.
 チェック完了。ゲームを再起動します。再起動後、不足しているリソースをダウンロードします。,1,Check complete. Restarting the game. Missing resources will download after restart.
 今回の強化では、%sの経験値が上限を超えてしまいます。上限を超えた分は返却しませんが、よろしいですか？,1,This enhancement would put %s over the EXP cap. Excess EXP won't be refunded. Continue?
 形態変化,1,Form Change
@@ -103546,7 +103546,7 @@ LINKSKILL,1,LINKSKILL
 while sorting by recommendation."
 調整がまだ保存されていません。カスタム配色を終了しますか？,1,Your changes haven't been saved. Exit Custom Colors?
 急いで寒悠悠を追いかけよう！,1,Hurry and catch up to Han Youyou!
-この種類の乗りものは所持していません。,1,You don't own this type of mount.
+この種類の乗りものは所持していません。,1,You don't own this type of vehicle.
 騎乗チャレンジ・激流,1,Mount Challenge: Rapids
 ★4排出率の{0},1,★4 pull rate: {0}
 騎乗中はキャラクターを切り替えできません。,1,You can't switch characters while mounted.
@@ -104799,7 +104799,7 @@ UIDを入力してプレイヤーを検索,1,Enter a UID to search for a player.
 テキストを拡大/縮小,1,Resize Text
 エリアレベル,1,Area Level
 授与済み,1,Granted
-乗りものホイールを開く,1,Open Mount Wheel
+乗りものホイールを開く,1,Open Vehicle Wheel
 フレンドを解除しました。,1,Friend removed.
 お手伝いキボ<color=#ef903d>【{0}】</color>の潜在能力は、訓練するキボより高い必要があります。,1,The helper Kibo <color=#ef903d>[{0}]</color> must have higher potential than the Kibo being trained.
 リソースチェック,1,Resource Check
@@ -105402,7 +105402,7 @@ QUEST,1,QUEST
 輝く個体の出現確率アップ・小,1,Slightly Higher Shiny Spawn Rate
 お別れ確認,1,Confirm Release
 配置を解除,1,Remove
-乗りものを使用中,1,Mount in Use
+乗りものを使用中,1,Vehicle in Use
 疲弊状態のキャラクターには切り替えできません。,1,You can't switch to an exhausted character.
 再生,1,Play
 兵装,1,Armaments
@@ -105560,7 +105560,7 @@ Training Realm {1} requires {2} more stat points."
 このキボは派遣済みです。,1,This Kibo is already assigned.
 キボ因子の詳細を見る,1,View Kibo Factor Details
 適切な対戦相手が見つかりませんでした。しばらくしてからもう一度お試しください。,1,No suitable opponent found. Try again later.
-乗りものを外す,1,Unequip Mount
+乗りものを外す,1,Unequip Vehicle
 固定特性,1,Fixed Trait
 一括合成して付与,1,Synthesize and Apply in Bulk
 以下のアイテムを消費して合成しますか？,1,Use the items below to synthesize?
@@ -105837,7 +105837,7 @@ That lazy Cabbird is waiting, too."
 <cspace=-0.06em><b><color=#71a83f>判定成功</color></b></cspace>,1,<cspace=-0.06em><b><color=#71a83f>Check Passed</color></b></cspace>
 評価Aで任意のエンディングを達成すると解放されます。,1,Reach any ending with an A rating to unlock.
 フロントエンド,1,Front End
-左側のリストから交代する乗りものを選択,1,Select a mount to replace from the list on the left
+左側のリストから交代する乗りものを選択,1,Select a vehicle to replace from the list on the left
 誕生日,1,Birthday
 エネミーが攻撃する時、タイミングを合わせて回避し、ジャスト回避を発動する {0}/{1},1,Dodge with the right timing as an enemy attacks to trigger a Perfect Dodge. {0}/{1}
 眉の色,1,Eyebrow Color
@@ -106120,7 +106120,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 キボ管理,1,Manage Kibo
 ネットワークタイムアウト,1,Connection Timed Out
 出撃可能な編成枠が上限に達しています。,1,You've reached the limit for deployable parties.
-乗りものホイールを編集,1,Edit Mount Wheel
+乗りものホイールを編集,1,Edit Vehicle Wheel
 縁の導き,1,Guided by Fate
 対決が{0}秒経過、フィーバーモード突入！エネルギー回復速度がアップ!!,1,The duel has lasted {0}s. Fever Mode! Energy now regenerates faster!
 星響スキルを発動した後、ステルス状態でチャージ攻撃をためて放ち、エネミーに命中させる {0}/{1},1,"After a Star Echo Skill, hit an enemy with a Charged Attack while stealthed. {0}/{1}"
@@ -110618,7 +110618,7 @@ Blessed by the ""Fairy Fox"" herself~"
 限りなく完璧に近い星輝鉱を凝縮したカード。汚れのない澄み切った輝きは、まるで一切の雑音を削ぎ落とし、純粋な心の回響だけを残しているかのようだ。",1,"A proof for Star-Linking with Kibo.
 A card condensed from Starglow Ore of near-perfect purity. Its flawless, clear radiance seems to strip away all noise, leaving only the echo of a pure heart."
 霜が凝結したように華やかなキボのタマゴ。そのなかでは未知の生命が育まれている。,1,"A gorgeous Kibo Egg, as if frosted with condensation. An unknown life is being nurtured within."
-キボのタマゴを模した乗りもの。普通の飛行の不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？,1,"A mount modeled after a Kibo Egg. Compared to the ordinary Flying Wonder Egg, the Starry Sky Mysterious Egg has an even more gorgeous paint job. There's no major leap in performance, but who could resist a sparkling flying egg mount?"
+キボのタマゴを模した乗りもの。普通の飛行の不思議なタマゴに比べ、星空の不思議なタマゴの塗装はさらに華やかだ。性能面で大きな飛躍はないものの、キラキラ輝く空飛ぶタマゴの乗りものを、だれが拒めるだろうか？,1,"A vehicle modeled after a Kibo Egg. Compared to the ordinary Flying Wonder Egg, the Starry Sky Mysterious Egg has an even more gorgeous paint job. There's no major leap in performance, but who could resist a sparkling flying egg vehicle?"
 心のこだま,1,Echo of the Heart
 今日も波風なし,1,Calm Seas Again Today
 "都市国家フリスは今日も平穏無事。
@@ -111357,7 +111357,7 @@ Find the Kibo on the list and Star-Link with them, organize your reports, and re
 <size=24>Clear ""Talk to Terara"" in the quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>After the event begins, when the number of different Kibo you have Star-Linked with reaches the target (based on ""Kibo Encyclopedia"" records), you can claim the corresponding ""Umy Car"" mount as a reward.</size>
+<size=24>After the event begins, when the number of different Kibo you have Star-Linked with reaches the target (based on ""Kibo Encyclopedia"" records), you can claim the corresponding ""Umy Car"" vehicle as a reward.</size>
 "
 "<size=26><b>◆イベント情報◆</b></size>
 <size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！
