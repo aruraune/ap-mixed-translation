@@ -37570,7 +37570,7 @@ Fire DMG Amp +8%."
 DEF Penetration +4%.
 DMG Dealt +3%."
 スーパーアーティスト,1,Super Artist
-魔導と魔法の狭間で、未来への号令を詠唱する『連邦のレジェンド級武器アーティスト』。きらめく光が世界を照らす――ルビーナ！,1,"Where magic meets machinery, the ""Union's Legendary Weapons Artist"" casts a spell to usher in the future. Lighting up the world in a shower of sparks, it's Ruby!"
+魔導と魔法の狭間で、未来への号令を詠唱する『連邦のレジェンド級武器アーティスト』。きらめく光が世界を照らす――ルビーナ！,1,"Where magic meets machinery, the ""Legendary Weapon Artist of the Union"" casts a spell to usher in the future. Lighting up the world in a shower of sparks, it's Ruby!"
 って、あれれ？来てたんだ！ねぇねぇ、そこにある本を取ってくれない？そう！その10冊全部――ふふん、インスピレーションの泉を泳ぐわよ！,1,"Huh? When did you get here? Hey, could you pass me those books? Yup, all 10! Hehe, I'm diving headfirst into inspiration!"
 "ルビーナの強化通常攻撃のダメージ倍率が15%上昇する。
 この戦闘中、強化通常攻撃を行った後は毎回、自身の防御貫通が0.6%上昇する（最大50スタック）。戦闘終了まで続く。",1,"Increases Ruby's enhanced Normal Attack DMG multiplier by 15%.
@@ -47325,7 +47325,7 @@ Don't worry—Karakuri Master will challenge again without giving up!"
 ""I'll show you the magic of the moon.""
 The invitation, steeped in the sweetness of candy, closed. Beneath the pitch-black curtain of night, Fleece was still ablaze with lights. Its residents were surely asleep already, making the silence all the more striking. A crisp click of heels rang out, and a girl came to meet the Starborn. Warm orange light outlined her face and made her amber eyes shine. But the sky was overcast, and there was no moon.
 ""Right on time."" The girl sounded quite undaunted. ""I'd be in a real bind if my only spectator didn't show up."" Proud that the Starborn had come as promised, she wore the look she always got just before showing what she could do.
-""Hmph! I know what you're worried about. The Darkest King plucked the moon out of the sky with those wicked hands of his, didn't he? But a little thing like that is nothing to the 'Scarlet Flame and Thunder,' right?"" She spread her arms before the Starborn, her red coat fluttering in the wind.
+""Hmph! I know what you're worried about. The Darkest King plucked the moon out of the sky with those wicked hands of his, didn't he? But a little thing like that is nothing to the 'Crimson Fire and Thunder,' right?"" She spread her arms before the Starborn, her red coat fluttering in the wind.
 ""And besides, I've got you. 'The Night's Brightest Star.' No matter how deep anyone else sinks into darkness, you never give in. You shine with hope.""
 ""Keep your eyes on me. Lend me your power and let me breathe life into this night again.""
 The girl stood there, with the curtain of night almost upon her.
@@ -47359,19 +47359,19 @@ The girl took a grand bow.
 ",1,"""Ladies and gentlemen! Welcome to today's show. Our guest is none other than the Starmy of the Falling Light!""
 ""Anyone with a Kibo friend knows how endearing these little companions can be. That intent stare when they spot a tasty treat, the way they sway when they're sleepy, those innocent smiles when they're happy. Everything they do tugs at our hearts.""
 ""Of course, we're also the first to laugh when they make a little blunder. Sometimes we'll even play a harmless prank on a Kibo we've Star-Linked with just to see them flustered, and take their little revenge in stride.""
-""And now for our next act, the Starmy of the Falling Light falls to the Scarlet Flame and Thunder!""
-""Look. The Starmy of the Falling Light walks along with its chest held high. The orb on its breast sparkles with all the starlight it's absorbed. How graceful! How refined its step! But all this is about to be shattered by the evil Scarlet Flame and Thunder! She'll spring from the shadows and frighten the poor little thing...""
+""And now for our next act, the Starmy of the Falling Light falls to the Crimson Fire and Thunder!""
+""Look. The Starmy of the Falling Light walks along with its chest held high. The orb on its breast sparkles with all the starlight it's absorbed. How graceful! How refined its step! But all this is about to be shattered by the evil Crimson Fire and Thunder! She'll spring from the shadows and frighten the poor little thing...""
 ""Ruby? What are you muttering about?""
 ""Huh?! Th-The Night's Brightest Star?! How long have you been there?!"" Jolted out of her fantasy, the girl tried to explain but couldn't gather her thoughts.
 ""Oh, j-just... shh..."" First, the girl asked the Starborn to keep quiet.
 ""Meow!"" But feline Kibo have especially sharp senses. ""Wicked crimson shadow, how long hast thou lurked there? What plot dost thou hatch?""
 ""Looks like she was trying to scare you.""
 ""No, I... I wasn't..."" But Ruby had forgotten to lower the hands she'd curled into sharp claws.
-""Hmph! Thy plot has failed! Now it is the Scarlet Flame and Thunder who is flustered. Thus are good and evil repaid, meow."" The Starmy of the Falling Light walked to the Starborn's feet and licked a forepaw elegantly.
+""Hmph! Thy plot has failed! Now it is the Crimson Fire and Thunder who is flustered. Thus are good and evil repaid, meow."" The Starmy of the Falling Light walked to the Starborn's feet and licked a forepaw elegantly.
 ""...The Night's Brightest Star and the Starmy of the Falling Light were in on it together? When did you two team up?!""
 ""'Tis the work of justice, meow. Come."" The Starmy traced a graceful arc with the tip of its tail. The girl sat there dumbfounded, cheeks burning as she watched her two best friends walk away.
 ""Huh...?""
-""Ladies and gentlemen, wicked deeds bring their own reward. Let the Scarlet Flame and Thunder be your example. Heed the lesson well!""
+""Ladies and gentlemen, wicked deeds bring their own reward. Let the Crimson Fire and Thunder be your example. Heed the lesson well!""
 "
 "森には、思わず足音を忍ばせたくなる静けさがある。
 午後の光が枝葉の間を抜け、土と苔に細かくこぼれていた。ときおり風が吹いても、梢をそっと揺らし、小さな葉擦れの音を立てるだけ。こんな場所なら、言葉を交わさなくてもいい。ただゆっくり歩くだけで、心もすこしずつ穏やかになっていく。
@@ -49671,7 +49671,7 @@ Oh! If you ever come to Lebe, drop by. I get the feeling all kinds of new ideas 
 "今日、武器博覧会のチケットを2枚もらったの。それで思い出したんだけど、あたしの新作を今回の展示会でお披露目してほしいって、主催者から招待されてたのよね。展示ホールの中心エリアに展示するって言うから、引き受けちゃった。
 いつか自分の個展を開けたらいいな。そのときは星臨者にパートナーになってもらって……うん、決めた！今後の勉強のために、今回の展示会は一緒に行きましょ！",1,"I got 2 tickets to the weapons expo today. It reminded me that the organizers invited me to unveil my latest work there. They told me they'd give me a spot in the middle of the exhibition hall, so I said yes.
 I'd love to have a solo show someday. And you could be my partner, Starborn... Right, it's settled! Let's go to this expo together and see what we can learn!"
-紅き炎雷,1,Scarlet Flame and Thunder
+紅き炎雷,1,Crimson Fire and Thunder
 このまえあたしがおすすめした『異世界の迷宮でデッドエンドに迷い込む100の方法』、読んでくれた！？まだならはやく読んで！じゃないと一生後悔するよ！物語が超おもしろくて、あたしは『迷宮のベール』の章がいちばんいちばんいちばん好きなんだけど、門番のセリフが本当に超クールなの！「死夜の影はお前の足元で這い泣く赤子の魂。眠れ、深淵に棄てられることこそ、迷宮が空想者に与える慈悲だ」……って駄目、このあとの内容はネタバレしちゃ駄目だから、とにかくはやく読んでよ！この本についてもっと語り合いたいんだから！,1,"Did you read ""100 Ways to Hit a Dead End in an Otherworldly Maze,"" the book I recommended last time?! If you haven't, hurry up and read it or you'll regret it forever! It's SO good. My absolute, absolute, absolute favorite chapter is ""The Maze's Veil."" The gatekeeper has the coolest line! ""The shadow of death's night is the soul of a babe crawling and crying at your feet. Sleep. To be cast into the abyss is the mercy the maze grants to dreamers."" ...No, no, I can't spoil what happens next. Just hurry up and read it! I want to talk about it with you!"
 魔眼を封じし者,1,Sealer of the Evil Eye
 "新作のデザイン画がついに決定したの！本当はすべて完了してから通知しようと思ってたんだけど、どうしても待ちきれなくて――今回の作品のインスピレーションは、すべてあなたから得たものなのよ！あなたのためだけに作られたアート作品と言ってもいいわね。びっくりしたかしら？
