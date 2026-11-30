@@ -43,7 +43,7 @@ EX強度,347,EX Power
 クエストアイテム,305,Quest Item
 レインエルを召喚して前方へバブルを放つ。エネミーに命中した後、対象を空中へ打ち上げて浮かせる（効果時間：5秒）。,302,"Summons Rainel to fire a bubble forward. On hit, launches the enemy into the air and keeps it airborne for 5s."
 スターリンク攻撃,302,Star Link Attack
-星極スキル,297,Ultimate Skill
+星極スキル,297,Star Apex Skill
 ダッシュ攻撃,290,Dash Attack
 ジャンプ攻撃,289,Jump Attack
 魔法防御力,268,Magic DEF
@@ -7144,7 +7144,7 @@ Try the different camera features to take great photos!"
 <color={highlight}>タイダレスト</color>を出撃させて、<color={highlight}>天候を水属性に変える</color>ことで、水属性のキボにバフを付与できる！,3,Deploy <color={highlight}>Tidalest</color> to <color={highlight}>change the weather to Water</color> and give Water Kibo a boost!
 つぎは<color={highlight}>水属性のキボ、マスティーバ</color>を出撃させて、天候の追加バフ効果を獲得しよう。,3,"Now send out <color={highlight}>Mustiva, a Water Kibo</color>, for the extra weather buff."
 刻印は一部のスキルで<color={highlight}>消費</color>され、対応するスキルを強化することもできるのだ。,3,Some skills <color={highlight}>consume</color> Marks to become more powerful.
-まずはミィティに<color={highlight}>星響スキル</color>か<color={highlight}>星極スキル</color>を発動させて、敵に<color={highlight}>刻印</color>を付与しよう。,3,"First, activate the <color={highlight}>Stellar Sound Skill</color> or <color={highlight}>Stellar Polar Skill</color> on Mitty to grant <color={highlight}> engraving</color> to the enemy."
+まずはミィティに<color={highlight}>星響スキル</color>か<color={highlight}>星極スキル</color>を発動させて、敵に<color={highlight}>刻印</color>を付与しよう。,3,"First, activate the <color={highlight}>Star Echo Skill</color> or <color={highlight}>Star Apex Skill</color> on Mitty to grant <color={highlight}>Marks</color> to the enemy."
 ポンポンの<color={highlight}>星響スキル</color>と<color={highlight}>星極スキル</color>は、どっちも雷属性の刻印を消費して<color={highlight}>EX爆発</color>を発動することができるぞ。,3,Pengpeng's <color={highlight}>Star Echo Skill</color> and <color={highlight}>Star Apex Skill</color> can both consume Lightning Marks to trigger an <color={highlight}>EX Blast</color>.
 つぎはポンポンに<color={highlight}>星響スキル</color>か<color={highlight}>星極スキル</color>を発動させてみるのだ！,3,Now try using Pengpeng's <color={highlight}>Star Echo Skill</color> or <color={highlight}>Star Apex Skill</color>!
 戦闘でチャージを行い、<color={highlight}>星極スキル</color>を発動できます。,3,Build up charge in combat to use a <color={highlight}>Star Apex Skill</color>.
@@ -37338,7 +37338,7 @@ Mitty's Star Echo Skill damage multiplier increases by 8%."
 幼くも負けず嫌い,1,Young and Fiercely Competitive
 アタシは先代の<ruby=ホークガル>鷹主</ruby>の娘……哀れむような目で見るのはやめて！,1,I'm the former Hawkguard's daughter... Quit looking at me like you pity me!
 うぅ……ア、アタシ、泣いてなんかない……,1,Ugh... I-I'm not crying...
-ミィティが星極スキルを発動した後、次のチャージ攻撃のチャージ時間が大幅に短縮される。そのチャージ攻撃を発動した後、チーム全体のEX強度が15%上昇する（効果時間：24秒）。,1,"After Mitty activates the Star Wars skill, the charge time for the next charge attack is significantly reduced. After activating this charge attack, the team's overall EX strength increases by 15% (Effect duration: 24 seconds)."
+ミィティが星極スキルを発動した後、次のチャージ攻撃のチャージ時間が大幅に短縮される。そのチャージ攻撃を発動した後、チーム全体のEX強度が15%上昇する（効果時間：24秒）。,1,"After Mitty activates the Star Apex Skill, the charge time for the next charge attack is significantly reduced. After activating this charge attack, the team's overall EX strength increases by 15% (Effect duration: 24 seconds)."
 反転して急降下,1,Turn and Dive
 大得意,1,It's What I Do Best
 ふっふーん！さっきの技、マネできないでしょう！,1,Heh! Bet you can't copy that move!
@@ -103464,7 +103464,7 @@ notice_charge_closeは未設定です。,1,notice_charge_close is not set.
 Uid:%s,1,Uid:%s
 外観を元に戻す,1,Restore Appearance
 紫ボタンの効果音,1,Purple Button SFX
-ミィティのチャージ攻撃、星極スキルまたは星響スキルでエネミーに{3}の刻印を重ねる {1}/{2},1,"Mitty's charge attack, stacking {3} marks on enemies with Star Polar Skill or Star Symphony Skill {1}/{2}"
+ミィティのチャージ攻撃、星極スキルまたは星響スキルでエネミーに{3}の刻印を重ねる {1}/{2},1,"Mitty's charge attack, stacking {3} marks on enemies with Star Apex Skill or Star Echo Skill {1}/{2}"
 戦闘に突入中、現在はスターリンクできません。,1,You can't Star-Link while entering combat.
 {0}はこのステージをまだ解放していません。,1,{0} hasn't unlocked this stage yet.
 前提試練を先にクリアしてください。,1,Clear the prerequisite trial first.
@@ -105616,7 +105616,7 @@ Did you check today's login reward?"
 キボはマウントホイールに登録されています。派遣するとホイールから除外されます。よろしいですか？,1,Assigning this Kibo will remove it from the Mount Wheel. Continue?
 {0}のミュートを解除しました。,1,Unmuted {0}.
 現在、複数の報酬が受け取れます,1,Multiple rewards are available.
-ミィティに切り替え、チャージ攻撃、星極スキルまたは星響スキルでエネミーに刻印をさらに重ね、{3}EXを発動する {1}/{2},1,"Switch to Mitty, add more engravings to enemies with charge attacks, star pole skills, or star resonance skills, and activate {3}EX {1}/{2}."
+ミィティに切り替え、チャージ攻撃、星極スキルまたは星響スキルでエネミーに刻印をさらに重ね、{3}EXを発動する {1}/{2},1,"Switch to Mitty, add more Marks to enemies with charge attacks, Star Apex Skills, or Star Echo Skills, and activate {3}EX {1}/{2}."
 招待コードをコピーしました,1,Invitation code copied.
 ボーナスがありません。,1,No bonus.
 マッチング機能の準備ができていません。しばらくしてからお試しください。,1,Matchmaking isn't ready. Try again shortly.
