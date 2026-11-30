@@ -340,7 +340,7 @@ ON,48,ON
 "
 サメイン,47,Samein
 ダメージ増加,46,DMG Up
-基本アクション,46,Basic Action
+基本アクション,46,Basic Actions
 ブレイク効率アップ,45,Break Efficiency Up
 陸上,45,Land
 パッシブ,45,Passive
@@ -12953,7 +12953,7 @@ Please accept it!"
 後へ移動,2,Move Backward
 左へ移動,2,Move Left
 右へ移動,2,Move Right
-ダッシュ／回避,2,Dash／Dodge
+ダッシュ／回避,2,Dash / Dodge
 歩き／走りの切り替え,2,Toggle Walk/Run
 キャラ1に切り替え,2,Switch to Character 1
 キャラ2に切り替え,2,Switch to Character 2
@@ -12962,17 +12962,17 @@ Please accept it!"
 30FPS,2,30 FPS
 60FPS,2,60 FPS
 カスタム,2,Custom
-オリジナル画質,2,Original Image Quality
-レンダリング比率,2,Render Ratio
+オリジナル画質,2,Original Quality
+レンダリング比率,2,Render Scale
 シャドウ品質,2,Shadow Quality
 モデル品質,2,Model Quality
 アンチエイリアス,2,Anti-Aliasing
 TAA,2,TAA
 BGM,2,BGM
-原初の潮 最大回復時,2,Primordial Tide at Max Recovery
+原初の潮 最大回復時,2,Primordial Tide Fully Recovered
 ボイス言語,2,Voice Language
 『アズールプロミリア』利用規約,2,"""Azur Promilia"" Terms of Use"
-ミニマップの回転,2,Minimap Rotation
+ミニマップの回転,2,Rotate Minimap
 方向固定,2,Fixed Direction
 カメラの向き,2,Camera Orientation
 チェックを開始する,2,Start Check
@@ -12989,48 +12989,48 @@ BGM,2,BGM
 敵のマーク,2,Enemy Markers
 垂直同期,2,V-Sync
 戦闘カメラの自動リセット,2,Auto-Reset Combat Camera
-キャラスキル使用時のカメラ演出,2,Camera Effects When Using Character Skill
-キボスキル使用時のカメラ演出,2,Camera Effects When Using Kibo Skill
-キボ召喚時のカメラ演出,2,Camera Effects When Summoning Kibo
-ブレイク時のカメラ演出,2,Camera Effects on Break
-キャラ切り替え時のカメラ演出,2,Camera Effects on Character Switch
-キボ協力攻撃時のカメラ演出,2,Camera Effects on Kibo Co-op Attack
+キャラスキル使用時のカメラ演出,2,Character Skill Camera
+キボスキル使用時のカメラ演出,2,Kibo Skill Camera
+キボ召喚時のカメラ演出,2,Kibo Summon Camera
+ブレイク時のカメラ演出,2,Break Camera
+キャラ切り替え時のカメラ演出,2,Character Switch Camera
+キボ協力攻撃時のカメラ演出,2,Kibo Co-op Attack Camera
 『アズールプロミリア』プライバシーポリシー,2,"""Azur Promilia"" Privacy Policy"
 『アズールプロミリア』お子様向けプライバシーポリシー,2,"""Azur Promilia"" Privacy Policy for Children"
 『アズールプロミリア』第三者共有個人情報リスト,2,"""Azur Promilia"" Third-Party Data Sharing List"
 マウントを召喚,2,Summon Mount
-チーム編成変更時のキボ入れ替えを確認,2,Confirm Kibo Swap When Changing Team
+チーム編成変更時のキボ入れ替えを確認,2,Confirm Kibo Swap on Team Change
 SSAA,2,SSAA
 DLSS,2,DLSS
 FSR,2,FSR
 XeSS,2,XeSS
-SSAA精度,2,SSAA Precision
+SSAA精度,2,SSAA Quality
 クオリティ,2,Quality
 DLAA,2,DLAA
 表示モード,2,Display Mode
 ウィンドウ,2,Windowed
 フルスクリーン,2,Fullscreen
-シーン内のNPC密度,2,NPC Density in Scene
+シーン内のNPC密度,2,NPC Density
 低密度,2,Low Density
 中密度,2,Medium Density
 高密度,2,High Density
 NVIDIA DLSS,2,NVIDIA DLSS
 テクスチャ品質,2,Texture Quality
 追跡用の誘導線,2,Tracking Guide Line
-集中時のみオン,2,On only during Focus
+集中時のみオン,2,On During Focus Only
 常時オン,2,Always On
 カスタマーサポート,2,Customer Support
 キボの食堂が空です,2,Kibo Dining Hall Empty
 キャラクターのシャドウ品質,2,Character Shadow Quality
 AO品質,2,Ambient Occlusion
 反射品質,2,Reflection Quality
-スキン精度,2,Skin Precision
+スキン精度,2,Skinning Quality
 None,2,None
 Onebone,2,One Bone
 TwoBone,2,Two Bones
 FourBone,2,Four Bones
 Ultimate,2,Ultimate
-フィールドボスの登場演出,2,Field Boss Entrance Cutscene
+フィールドボスの登場演出,2,Field Boss Intro
 群衆の密度,2,Crowd Density
 VRAM使用状況,2,VRAM Usage
 キャラクタースキルの不透明度,2,Character Skill Opacity
@@ -13055,7 +13055,7 @@ CSM,2,CSM
 カメラ方向優先,2,Camera Direction Priority
 距離優先,2,Distance Priority
 連続ジャンプ,2,Continuous Jump
-長押しジャンプ,2,Long-Press Jump
+長押しジャンプ,2,Hold to Jump
 1倍で受取,2,Receive at 1x
 2倍で受取,2,Receive at 2x
 3倍で受取,2,Receive at 3x
@@ -48090,19 +48090,19 @@ SMAA,1,SMAA
 キボを召喚／呼び戻す,1,Summon / Recall Kibo
 削除する,1,Delete
 明度,1,Brightness
-ダメージ表示,1,Damage Display
+ダメージ表示,1,Damage Numbers
 アクション・エモート,1,Actions & Emotes
 グローバルイルミネーション,1,Global Illumination
 ブルーム効果,1,Bloom Effect
 キボファイトの招待,1,Kibo Duel Invitation
-同時表示人数,1,Simultaneous Display Count
+同時表示人数,1,Visible Players
 デバイス負荷,1,Device Load
 ダウンロードへ,1,Go to Download
 ダウンロード完了,1,Download Complete
-キャラダメージ表示の不透明度,1,Character Damage Display Opacity
-キボダメージ表示の不透明度,1,Kibo Damage Display Opacity
-味方ダメージ表示の不透明度,1,Ally Damage Display Opacity
-敵ダメージ表示の不透明度,1,Enemy Damage Display Opacity
+キャラダメージ表示の不透明度,1,Character Damage Number Opacity
+キボダメージ表示の不透明度,1,Kibo Damage Number Opacity
+味方ダメージ表示の不透明度,1,Ally Damage Number Opacity
+敵ダメージ表示の不透明度,1,Enemy Damage Number Opacity
 キボホイール,1,Kibo Wheel
 キーボード配列,1,Keyboard Layout
 標準キーボード,1,Standard Keyboard
@@ -48110,31 +48110,31 @@ SMAA,1,SMAA
 ドイツ語キーボード,1,German Keyboard
 スペイン語キーボード,1,Spanish Keyboard
 ロシア語キーボード,1,Russian Keyboard
-自動（システム準拠）,1,Auto (Follow System)
+自動（システム準拠）,1,Auto (System)
 他プレイヤーのキボを非表示,1,Hide Other Players' Kibo
-他のユニットのエフェクトを非表示,1,Hide Other Units' Effects
+他のユニットのエフェクトを非表示,1,Hide Others' Effects
 マルチモード時のメインエリア内の群衆密度,1,Crowd Density in Multiplayer Main Areas
 エフェクト品質,1,Effect Quality
 入力操作,1,Input Controls
 ターゲット方式,1,Targeting Mode
-夜間プッシュ通知（原初の潮プッシュ通知オン時に有効）,1,Nighttime Push Notifications (Enabled when Primordial Tide Push Notifications are on)
+夜間プッシュ通知（原初の潮プッシュ通知オン時に有効）,1,Nighttime Push Notifications (requires Primordial Tide notifications)
 飛行騎乗ショートカット操作,1,Flying Mount Shortcut Controls
 オートプレイ獲得報酬倍率,1,Auto-Play Reward Multiplier
 音声出力デバイス,1,Audio Output Device
 テレビ,1,TV
 携帯,1,Mobile
-画質自動調整,1,Auto-Adjust Graphics Quality
-星絆エイムモード照準アシスト,1,Star Link Aim Mode Aim Assist
+画質自動調整,1,Auto Graphics Quality
+星絆エイムモード照準アシスト,1,Star Link Aim Assist
 照準アシスト強度,1,Aim Assist Strength
 耕作をはじめる,1,Edit Farmland
-飛行モードで高度を上げる,1,Ascend in Flight Mode
-飛行モードで高度を下げる,1,Descend in Flight Mode
-コントローラー振動強度,1,Controller Vibration Intensity
-デッドゾーン範囲設定,1,Dead Zone Range Setting
-カメラ水平反転,1,Invert camera horizontally
-カメラ垂直反転,1,Invert camera vertically
-HUD右側のボタンガイドを非表示,1,Hide Button Guide on Right Side of HUD
-キーコンフィグ,1,Key configuration
+飛行モードで高度を上げる,1,Ascend While Flying
+飛行モードで高度を下げる,1,Descend While Flying
+コントローラー振動強度,1,Vibration Strength
+デッドゾーン範囲設定,1,Dead Zone
+カメラ水平反転,1,Invert Camera X-Axis
+カメラ垂直反転,1,Invert Camera Y-Axis
+HUD右側のボタンガイドを非表示,1,Hide HUD Button Hints (Right)
+キーコンフィグ,1,Key Bindings
 コントローラーのスピーカー音量,1,Controller Speaker Volume
 UIレイアウトの設定,1,UI Layout
 キャラ4に切り替え,1,Switch to Character 4
