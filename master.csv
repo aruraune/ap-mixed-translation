@@ -20574,7 +20574,7 @@ next？,1,"""Next?"""
 クエスト「芽吹の谷の強者対決・一」をクリアする,1,"Complete the quest ""Sprout Valley Showdown 1"""
 シャルル村のキボマスター,1,Charlulu Village's Kibo Master
 クエスト「芽吹の谷の強者対決・二」をクリアする,1,"Complete the quest ""Sprout Valley Showdown 2"""
-風隠れ岩の雛鷹,1,Windbreak Weir's Young Hawk
+風隠れ岩の雛鷹,1,Fledgling Hawk of Windbreak Weir
 クエスト「芽吹の谷の強者対決・三」をクリアする,1,"Complete the quest ""Sprout Valley Showdown 3"""
 シャルル村の不敗伝説,1,Charlulu Village's Unbeaten Legend
 クエスト「芽吹の谷の強者対決・四」をクリアする,1,"Complete the quest ""Sprout Valley Showdown 4"""
@@ -107508,9 +107508,9 @@ When you grip it, you can feel a fierce power surge through you, as if you could
 「クラフト」の職種評価が65を超えるキボを獲得する,1,Obtain a Kibo with a Craft job rating above 65.
 芽吹の谷の星律収集レベルが5に到達する,1,Reach Starlink collection level 5 in Sprout Valley.
 フリスの星律収集レベルが5に到達する,1,Reach Starlink collection level 5 in Fleece.
-資質が「天賦の才」のキボ10匹とスターリンクする,1,"Star-Link with 10 Kibo whose Aptitude is ""Natural Talent"""
-資質が「天賦の才」のキボ50匹とスターリンクする,1,"Star-Link with 50 Kibo whose Aptitude is ""Natural Talent"""
-編成に資質が「天賦の才」のキボを3匹入れる,1,"Put 3 Kibo whose Aptitude is ""Natural Talent"" in your lineup"
+資質が「天賦の才」のキボ10匹とスターリンクする,1,"Star-Link with 10 Kibo whose Aptitude is ""Prodigious"""
+資質が「天賦の才」のキボ50匹とスターリンクする,1,"Star-Link with 50 Kibo whose Aptitude is ""Prodigious"""
+編成に資質が「天賦の才」のキボを3匹入れる,1,"Put 3 Kibo whose Aptitude is ""Prodigious"" in your lineup"
 異彩キボ10匹とスターリンクする,1,Star-Link with 10 Variant Kibo.
 異彩キボ50匹とスターリンクする,1,Star-Link with 50 Variant Kibo.
 星彩キボ10匹とスターリンクする,1,Star-Link with 10 Starlit Kibo.
@@ -111589,7 +111589,7 @@ and may also grant long-term ""Chance Encounter"".</size>"
 3匹のキボの源脈を最大まで強化する,1,Max out the Wellspring of 3 Kibo
 資質が「秀才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo whose aptitude is ""Gifted"""
 資質が「逸才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo whose aptitude is ""Prodigy"""
-資質が「天賦の才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo with the aptitude ""Natural Talent"""
+資質が「天賦の才」のキボ1匹とスターリンクする,1,"Star-Link with 1 Kibo with the aptitude ""Prodigious"""
 紫色レアリティの因子の実を1回使用する,1,Use a purple-rarity Factor Fruit once
 金色レアリティの因子の実を1回使用する,1,Use a gold-rarity Factor Fruit once
 因子を8個持ったキボを1匹所持する,1,Possess 1 Kibo with 8 Factors
