@@ -749,7 +749,7 @@ VI,22,VI
 使用,21,Use
 ショップ,21,Shop
 採石場,21,Quarry
-星輝採鉱場,21,Starshine Mining Site
+星輝採鉱場,21,Starglow Mine
 縁結び試験,21,Fate Binding Check
 <color=#ef903d>{0}</color>の保管上限を<color=#ef903d>{1}</color>マス増やす,21,<color=#ef903d>{0}</color> storage slots <color=#ef903d>+{1}</color>
 モリーン,21,Moleen
@@ -1143,7 +1143,7 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 探索チャレンジ,12,Exploration Challenge
 エンディング「万物を剣とする」達成後に解放,12,"Unlocks after reaching the ""All Things Are Swords"" ending"
 星識レベル15で解放,12,Unlocks at Star Sense Lv. 15
-星輝鉱,12,Starshine Ore
+星輝鉱,12,Starglow Ore
 パイオニア,12,Pioneer
 小食の頼れる味方,12,Reliable Light Eater
 星々と共に歩み、戦闘と星脈の鍛錬を経て、さらなる高みへ。,12,Walk with the stars. Battle and train with the Star Vessel to reach new heights.
@@ -6727,7 +6727,7 @@ Accept the mutation or keep the original Factor. This Kibo <color={highlight}>ca
 "テララが星閃スキル、星響スキルを発動すると、火の刻印を獲得できます。
 通常攻撃の5段目、派生チャージ攻撃、星極スキルを発動すると、火の刻印を消費し、火属性のEXダメージを与えます。",3,"Terara gains Fire Marks by using Starflash and Star Echo Skills.
 The fifth hit of her Normal Attack, Follow-Up Charged Attacks, and Star Apex Ultimates consume Fire Marks to deal Fire EX Damage."
-テララの通常攻撃第5段、星響スキル、星極スキルまたは星閃スキルが敵に命中すると、自身が<color={highlight}>「燃焼」</color>効果を獲得します。効果中に<color={highlight}>攻撃ボタンを長押し</color>すると、派生チャージ攻撃を発動できます。,3,"When Terara's fifth Normal Attack hit, Star Echo Skill, Star Apex Ultimate, or Starflash Switch hits an enemy, Terara gains <color={highlight}>""Burning""</color>. While active, <color={highlight}>hold the attack button</color> to use a Follow-Up Charged Attack."
+テララの通常攻撃第5段、星響スキル、星極スキルまたは星閃スキルが敵に命中すると、自身が<color={highlight}>「燃焼」</color>効果を獲得します。効果中に<color={highlight}>攻撃ボタンを長押し</color>すると、派生チャージ攻撃を発動できます。,3,"When Terara's fifth Normal Attack hit, Star Echo Skill, Star Apex Ultimate, or Starflash Switch hits an enemy, Terara gains <color={highlight}>""Burn""</color>. While active, <color={highlight}>hold the attack button</color> to use a Follow-Up Charged Attack."
 通常攻撃またはダッシュ攻撃が敵に命中すると、<color={highlight}>「風語」</color>効果を1スタック獲得します。10スタックに達すると、<color={highlight}>「風の息吹」</color>効果を獲得します。,3,"Hitting an enemy with a Normal or Dash Attack grants one stack of <color={highlight}>""Wind Words""</color>. At 10 stacks, gain <color={highlight}>""Breath of Wind""</color>."
 <color={highlight}>「風の息吹」</color>効果を獲得している間、チャージ攻撃が4回命中するたび、追加で1回の<color={highlight}>木属性範囲攻撃</color>を行います。,3,"While <color={highlight}>""Breath of Wind""</color> is active, every fourth Charged Attack hit triggers an extra <color={highlight}>area attack that deals Wood damage</color>."
 <color={highlight}>星響スキル</color>を発動すると、ルミィが強力なダメージを与えます。,3,Use the <color={highlight}>Star Echo Skill</color> to have Lumi deal heavy damage.
@@ -6860,7 +6860,7 @@ Interact when the timing line <color={highlight}>overlaps</color> the unlock zon
 蘭香子が星響スキルまたは星極スキルを発動した後、<color={highlight}>棺</color>を召喚して継続的に攻撃を行うことができます。,3,"After using a Star Echo Skill or Star Apex Ultimate, Lan Xiangzi can summon a <color={highlight}>coffin</color> that attacks repeatedly."
 棺がフィールドにいる間、通常攻撃の4連撃、または星響スキル、星閃スキル、星極スキルを発動するたびに、棺は<color={highlight}>強化</color>を獲得し、最大で<color={highlight}>第3形態</color>までアップグレードします。,3,"While the coffin is on the field, each four-hit Normal Attack combo, Star Echo Skill, Starflash Switch, or Star Apex Ultimate gives it a <color={highlight}>boost</color>. The coffin can upgrade to <color={highlight}>Form III</color>."
 メイプルがチャージ攻撃を発動すると、<color={highlight}>「ニャンニャンラッシュ」</color>効果を獲得します。,3,"Using a Charged Attack grants Maple <color={highlight}>""Meow Rush""</color>."
-「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,3,"While ""Kitty Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
+「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,3,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
 星響スキル発動時、すでに「ニャンニャンラッシュ」効果を獲得している場合、<color={highlight}>星響スキル2段目の攻撃</color>を発動できます。,3,"If ""Meow Rush"" is already active when you use the Star Echo Skill, you can use the <color={highlight}>second hit of the Star Echo Skill</color>."
 敵が特定の強力な攻撃を繰り出す際、<color={highlight}>赤い光</color>のエフェクトが表示されます。,3,A <color={highlight}>red flash</color> warns you when an enemy is about to use certain powerful attacks.
 赤い光のエフェクトが出た時、<color={highlight}>タイミングよく回避する</color>と、ジャスト回避が発動し攻撃を避けることができます。,3,"When you see a red flash, <color={highlight}>time your dodge</color> to trigger a Perfect Dodge and evade the attack."
@@ -7352,7 +7352,7 @@ They're a bargain, so come back anytime."
 なんどもプレイして、小玉さんにたくさんの仲間と縁を結んでもらおう！,3,Play again to help Xiaoyu bond with more friends!
 『試練』では、達成済みエンディングのデータを使って、より強い敵に挑戦できるの！,3,"In ""Trials,"" use the data from an ending you've reached to fight stronger enemies!"
 最終的な試練のポイントはランキングに記録されるよ。最終順位も忘れずに確認してね！,3,Your final trial score goes on the leaderboard. Remember to check your rank!
-今回は、<color={highlight}>『勇をもちて敵を退く』</color>を選択するにゃ！,3,"This time, let's choose <color={highlight}>""Face the Enemy with Courage""</color>!"
+今回は、<color={highlight}>『勇をもちて敵を退く』</color>を選択するにゃ！,3,"This time, let's choose <color={highlight}>""Drive Back Foes with Courage""</color>!"
 縁を結んだ仲間も増えてるからね！,3,"You've bonded with more friends, too!"
 出発前に、忘れずに仲間を呼んで、手伝ってもらうにゃ！,3,"Before leaving, remember to call your friends for help!"
 見て。小玉さんと縁を結んだ仲間が助けに来てくれたにゃ！,3,Look! The friends Xiaoyu bonded with came to help!
@@ -7433,7 +7433,7 @@ for rewards in the shop!"
 もう<color={highlight}>出征日</color>がやって来ちゃったね！,3,It's <color={highlight}>expedition day</color> already!
 今日は千代さんが腕前を披露し、『凶獣』を狩る日！,3,Today's the day Chiyo shows what all that training can do and hunts the fiendbeast!
 修行を続けると、千代さんは<color={highlight}>新しい剣技を次々と習得</color>する。ここで詳細を確認できるにゃ。,3,"As training continues, Chiyo <color={highlight}>learns new sword techniques</color>. Check their details here."
-今回は、まずここを押して<color={highlight}>『抜刀』</color>エンディングを確認しよう。,3,"First, press here to view the <color={highlight}>""Sword Draw""</color> ending."
+今回は、まずここを押して<color={highlight}>『抜刀』</color>エンディングを確認しよう。,3,"First, press here to view the <color={highlight}>""Blade Drawn""</color> ending."
 ハンター大会への参加を通じて、千代さんはたくさんのよき友と巡り会った。,3,Chiyo made lots of close friends during the Hunter Tournament.
 <color={highlight}>『狩猟ポイント』</color>で、よき友たちに教えを請うことができるよ。,3,"Spend <color={highlight}>""Hunting Points""</color> to learn from your close friends."
 初期ステータスのアップ、よき友の初期好感度の増加、新たなサポートのよき友の解放,3,"Raise starting stats and starting Affinity with close friends, and unlock new friends who can help."
@@ -20952,7 +20952,7 @@ next？,1,"""Next?"""
 特異体のキボを3体、倒すかスターリンクする,1,Defeat or Star-Link with 3 Alpha Kibo
 メインストーリークエスト「森と霧のガーデン」をクリアする,1,"Complete the main story quest ""The Garden of Forest and Mist"""
 メインストーリークエスト「あなたに星の輝きを」をクリアする,1,"Complete the main story quest ""Starlight for You"""
-メインストーリークエスト「亡霊はここに沈む」をクリアする,1,"Complete the main story quest ""Here the Ghosts Lie"""
+メインストーリークエスト「亡霊はここに沈む」をクリアする,1,"Complete the main story quest ""Where Ghosts Lie Beneath"""
 天道の余塵「悠久の円環VII」をクリアする,1,"Clear Heavenly Dust: ""Ring of Eternity VII"""
 観測を40回行う,1,Pull 40 Times
 "「流光の欠片」を20,000個消費する",1,"Spend 20,000 Gleam Shards"
@@ -28046,7 +28046,7 @@ EXダメージの会心率が上昇する。ステータスが高いほどEXダ�
 二日目「大空の飛翔」×1、「流光のステラカード」×5
 三日目「秘虹晶」×300、「ユニ」×30000",1,"After purchasing ""Departure Trunk: Travel Light,"" log in on 3 days to claim the corresponding rewards.
 Day One: ""Companion Invitation: Star Crown"" x1, ""Bright Star Vessel Crystal"" x5
-Day Two: ""Flight Across the Sky"" x1, ""Flowing Light Stella Card"" x5
+Day Two: ""Soaring High"" x1, ""Flowing Light Stella Card"" x5
 Day Three: ""Rainbow Crystal"" x300, ""Uni"" x30000"
 以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、綺麗な星脈結晶×1,1,"Randomly grants 1 of the following: Uni x1000, Beginner Star Blessing Box x1, Bright Star Vessel Crystal x1."
 翼人の贈りもの,1,Wingfolk Gift
@@ -111152,7 +111152,7 @@ Choose different training plans for Tushan Xiaoyu, unlock various endings, and e
 
 <size=26><b>◆Event Rewards◆</b></size>
 <size=24>※Unlocking different endings in the Event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Rainbow Crystals.
-※Completing ""Training Quests"" in the Event grants item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>
+※Completing ""Training Quests"" in the Event grants item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>
 
 "
 "<size=26><b>◆開催期間◆</b></size>
@@ -111389,7 +111389,7 @@ Choose different training policies for Minamoto Chiyo, unlock various endings, a
 
 <size=26><b>◆Event Rewards◆</b></size>
 <size=24>※Unlocking different endings in the event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Rainbow Crystals.
-※Completing ""Tournament Quests"" in the event grants item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+※Completing ""Tournament Quests"" in the event grants item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 "<size=26>◆お買い物のコツ◆</size>
 <size=24>遊歴中、千代は遊歴ショップで様々な実用アイテムを購入できます。
 手元の「資金」を上手く利用し、今後の「負債」も見越して、
@@ -114079,13 +114079,13 @@ Obtained by unlocking Cathbelle's Chord Position ""P-l-e-a-s-e E-a-t U-p"""
 "そこは、星臨者が思わず安心と不安を同時に感じてしまう場所だ。
 アニスの弦位「チッチのお母さん探し」を解放すると獲得",1,"A place that makes the Starborn feel both reassured and uneasy at once.
 Obtained by unlocking Anais's String Rank ""Finding Chitchi's Mother"""
-星臨者の弦位「薄明の星灯り」を解放で獲得,1,"Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
+星臨者の弦位「薄明の星灯り」を解放で獲得,1,"Obtained by unlocking the Starborn's String Rank ""Twilight Starlight"""
 "予言の通り、流星はこの大地に降臨した。彼女の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「星序の微明」を解放すると獲得",1,"As prophesied, the shooting star descended upon this land. What kind of ending awaits her on her path?
 Obtained by unlocking the Starborn's String Rank ""Dawn of the Star Order"""
 "予言の通り、流星はこの大地に降臨した。彼の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「薄明の星灯り」を解放で獲得",1,"As prophesied, the shooting star descended upon this land. What kind of ending awaits him on his path?
-Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
+Obtained by unlocking the Starborn's String Rank ""Twilight Starlight"""
 ノノの弦位「キラキラの黄金」を解放で獲得,1,"Obtained by unlocking Nono's String Position ""Sparkling Gold"""
 "彼女はずっと、宝物の方から自分の懐に飛び込んでくると信じていた。
 ノノの弦位「黄金色」を解放すると獲得",1,"She always believed that treasure would come leaping into her arms on its own.
@@ -114352,8 +114352,8 @@ Burn: Deals {2} of ATK as <color=#d25556>Fire DMG</color> every 1 second (durati
 前方へ水流の光線を4本放ち、乱れ撃ちで攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「水属性の被ダメージ増加・大」を付与し、受ける水属性ダメージを{1}増加させる（効果時間：16秒）。,1,"Fires 4 water beam rays forward, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> with a scattered barrage. Inflicts the enemy with ""Water DMG Taken Increase - Large"", increasing Water DMG taken by {1} (Duration: 16 sec)."
 前方へ激しい水流を放ち続け、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「水属性の被ダメージ増加・大」を付与し、受ける水属性ダメージを{1}増加させる（効果時間：16秒）。,1,"Continuously fires fierce streams of water forward, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""Water DMG Taken Increase - Large"", increasing Water DMG taken by {1} (Duration: 16 sec)."
 一定時間、エネミーの近くのランダムな位置に水柱を繰り返し噴き上げ、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,1,"For a set time, repeatedly erupts water pillars at random positions near the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
-エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"Fires 3 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
-エネミーに小型バブルを6個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"Fires 6 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
+エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"Fires 3 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (S)"", reducing ATK by {1} (Duration: 16 sec)."
+エネミーに小型バブルを6個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"Fires 6 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (S)"", reducing ATK by {1} (Duration: 16 sec)."
 エネミーの近くに、空中を漂うバブルを複数呼び出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"Summons multiple bubbles that drift through the air near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
 一定時間、エネミーの近くのランダムな位置に、空中を漂うバブルを次々と出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,1,"For a set time, sends out bubbles that drift through the air one after another at random positions near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
 周囲へ水の波動を3回放ち、エネミーを撃退して攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,1,"Releases 3 waves of water around you, repelling enemies and dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
@@ -114513,7 +114513,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 翼を広げて前方へ素早く体当たりし、命中したエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。,1,"Spreads its wings and quickly rams forward, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to the enemy hit."
 硬い頭部の甲殻で前方へ強く体当たりし、前方のエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を4回与える。さらに味方全員の防御力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,1,"Charges forward with its hard head carapace, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies in front 4 times. Additionally, increases the DEF of all allies by {1}. For every 1000 of this Kibo's max HP, the increase is boosted by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
 硬い頭部の甲殻で前方へ強く体当たりし、前方のエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を4回与える。範囲内のエネミーを挑発する（効果時間：8秒）。さらに味方全員の防御力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,1,"Charges forward with its hard head carapace, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies in front 4 times. Taunts enemies within the area (Duration: 8 seconds). Additionally, increases the DEF of all allies by {1}. For every 1000 of this Kibo's max HP, the increase is boosted by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
-前方へ羽を6枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。さらに自身とパートナーに「会心率上昇・小」を付与し、自身の会心率を{1}上昇させる（効果時間：16秒）。,1,"Fires 6 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies. Additionally, grants ""CRIT Rate Up: Small"" to self and Partner, increasing own CRIT Rate by {1} (Duration: 16 seconds)."
+前方へ羽を6枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。さらに自身とパートナーに「会心率上昇・小」を付与し、自身の会心率を{1}上昇させる（効果時間：16秒）。,1,"Fires 6 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies. Additionally, grants ""CRIT Rate Up (S)"" to self and Partner, increasing own CRIT Rate by {1} (Duration: 16 seconds)."
 前方へ羽を9枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与えてフィールドに残す。短い遅延の後に力を解放し、自身とパートナーに「会心率上昇・大」を付与する。自身の会心率が{1}上昇する（効果時間：16秒）。同時にフィールド上の羽を爆発させ、1枚につきエネミーに最大で攻撃力の{2}分の<color=#d2915d>風属性ダメージ</color>を与える。,1,"Fires 9 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies and leaving them on the field. After a short delay, releases their power, granting ""CRIT Rate Up: Large"" to self and Partner. Increases own CRIT Rate by {1} (Duration: 16 seconds). Simultaneously detonates the feathers on the field, each dealing up to <color=#d2915d>Wind DMG</color> equal to {2} of ATK to enemies."
 前方へ大きなファイアボールを放ち、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,1,"Fires a large fireball forward, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies."
 自身を回転させ、周囲の敵に最大で攻撃力の{0}の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに、雷属性のパートナーのEX会心率が{1}上昇する。このキボのEX強度100につき、追加で{2}上昇し、最大{3}まで（16秒間）。,1,"Spins in place, dealing up to <color=#6f75d4>Lightning DMG</color> equal to {0} of ATK to surrounding enemies. Additionally, increases the EX Crit Rate of Lightning-type Partners by {1}. For every 100 of this Kibo's EX Strength, increases by an additional {2}, up to a maximum of {3} (16 seconds)."
@@ -114584,7 +114584,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
 ""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 ファイアボールを放ってエネミーを攻撃する。さらに自身もファイアボールに変わってエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与える。自身のHPが高い時は会心率が上昇する。,1,"Fires a Fireball at enemies, then becomes a Fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color>. Gains CRIT Rate while this Kibo's HP is high."
-ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,1,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up - Small"", increasing CRIT Rate by {2} (Duration: 16s)."
+ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,1,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up (S)"", increasing CRIT Rate by {2} (Duration: 16s)."
 ファイアボールを放った後、敵に突進し、<color=#d25556>火属性ダメージ</color>を与える。,1,"After launching a fireball, charges at enemies and deals <color=#d25556>Fire DMG</color>."
 "味方全員に付与されている継続ダメージ効果をすぐに解除し、与える木属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。",1,"Immediately removes the Damage Over Time effects applied to all allies and increases Wood Attribute DMG dealt by {0}. For every 100 EX Strength this Kibo has, an additional {1} is added to the increase, up to a maximum of {2} (Duration: 16s). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
 炎で範囲を掃射し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。炎が通った場所には残り火が残り、掃射が終わった後、爆発し、範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,1,"Sprays flames over an area, dealing up to <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Embers remain where the flames passed, and after the spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within the area."
@@ -119597,7 +119597,7 @@ Choose different training policies for Minamoto Chiyo, unlock various endings, a
 
 <size=26><b>◆Event Rewards◆</b></size>
 <size=24>※Unlocking different endings in the event earns you the version-exclusive Anima ""A Calm Day"" and Rainbow Crystals.
-※Completing ""Tournament Quests"" in the event earns you item rewards and ""Flowing Light Fragments"". ""Flowing Light Fragments"" can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+※Completing ""Tournament Quests"" in the event earns you item rewards and ""Gleam Shards"". ""Gleam Shards"" can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 天道の余塵・恒溯圜影で★12を獲得する,1,Earn ★12 in Heavenly Remnants: Everflowing Ring Shadow
 天道の余塵・恒溯圜影で★21を獲得する,1,Earn ★21 in Heavenly Remnants: Everflowing Ring Shadow
 天道の余塵・汐変圜影で★12を獲得する,1,Earn ★12 in Echoes of the Heavenly Way: Tidal Shift Illusion
@@ -120209,7 +120209,7 @@ Choose different training directions for Minamoto Chiyo, unlock various endings,
 
 <size=26><b>◆Event Rewards◆</b></size>
 <size=24>* Unlocking different endings in the Event earns you the version-exclusive Anima ""A Calm Day"" and Rainbow Crystals.
-* Completing ""Tournament Quests"" in the Event earns you item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+* Completing ""Tournament Quests"" in the Event earns you item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 "わたしたちは『実なるもの』の世界に生きています。しかし、神秘は決して遠いものではありません。たとえば、昨夜やそのまえの夜にも、この大地のどこかではタナへの祈りが捧げられたことでしょう。先祖の祈りはいまも日常的な呪術として受け継がれています……ですが、これらは真なる領域へ届くことはありません。元素こそ万物の根源であり、世界を動かすものなのです。流転するエネルギーである元素は絶えず変化し続けています。形あるものの世界では、元素が流れ、流転し、相互に作用しあうことで生命の静寂を打ち破り、世界を巡る理を形作っているのです。
 
 わたしたちは自然や魂、御霊さまとの交感を通じて、水、火、氷、地、雷、風、草の元素を感じてきました。草木は口をきかず、枝葉と根で吹き荒れる風に抗います。しかし、厳しい氷雪や野を焼く炎には抗いきれません。大地は万物を支え、遠くの山や丘は襲い来る雷や山火事をものともせず飲み込みますが、暴風や洪水には抗いがたいのです。暴風は土を巻き上げて塵にし、洪水は土を濡らして泥に変えます。烈火は氷を溶かし、溶け出した水は炎を消す……こうした現象は、自然が元素の接触、融合、分離、破壊の中で均衡を保つ知恵を持ち、その神秘を惜しみなく示している証なのです。
