@@ -8538,7 +8538,7 @@ that she wanted you to sort it out for her."
 ゲーム終了,3,Exit Game
 クイック編成,3,Quick Party
 キボ餌やり,3,Kibo Feeding
-星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocked upon reaching Star Sense Level 15 and completing the ""Star Journey Record"" Quest ""Getting Used to the Farm""."
+星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocked upon reaching Star Sense Level 15 and completing the ""Star Journey Log"" Quest ""Getting Used to the Farm""."
 怪しい者にはキツネのしっぽが生えていた。塗山小玉の変装だ！逃がすわけにはいかない、追いかけよう。,3,The suspicious person had a fox tail. It was Tushan Xiaoyu in disguise! Give chase before Xiaoyu gets away.
 目を覚ますと、すっかり朝になったようだ。みんなの様子を見に行こう。,3,It was already morning upon waking. Go see how everyone is doing.
 ライカウモからはスーニヤの気が感じられる。これ以上の被害を出さないよう、なんとかして阻止しよう。,3,Raikaumo is giving off traces of Sunya. Find a way to stop it before it does any more harm.
@@ -48160,7 +48160,7 @@ OFF|SMAA|TAA,1,OFF|SMAA|TAA
 活躍度クエスト画面を開く,1,Open Activity Quest Screen
 メールボックスを開く,1,Open Mailbox
 心得画面を開く,1,Open Insights Screen
-星旅の記録を開く,1,Open Star Journey Records
+星旅の記録を開く,1,Open Star Journey Logs
 キボを召喚/呼び戻す,1,Summon/Recall Kibo
 獲得したキボの詳細を表示,1,View Obtained Kibo Details
 OFF|DLSS|FSR|XeSS,1,OFF|DLSS|FSR|XeSS
@@ -103099,11 +103099,11 @@ UIDをコピー,1,Copy UID
 ランク上限を超えます。続けますか？,1,This will exceed the rank cap. Continue?
 クッションを2個正しく配置する,1,Place 2 cushions correctly
 生産数が上限に達しているため、これ以上生産できません。,1,Production cap reached. You can't produce any more.
-現在の修行進捗を破棄し、「刃鳴散る！狩猟の祭典」を最初からやり直しますか？,1,"Discard your training progress and restart ""Ringing Blades: Hunting Festival"" from the beginning?"
+現在の修行進捗を破棄し、「刃鳴散る！狩猟の祭典」を最初からやり直しますか？,1,"Discard your training progress and restart ""Blades of the Hunt"" from the beginning?"
 チュートリアル中のため、現在キボを配置できません。,1,You can't place Kibo during the tutorial.
 呼び戻す,1,Recall
 後で,1,Later
-キボ偵察隊の報酬を受け取れます。,1,Kibo Scout Team rewards are ready to claim.
+キボ偵察隊の報酬を受け取れます。,1,Kibo Scouts rewards are ready to claim.
 派遣可能なキボ：%s体,1,Kibo Available for Dispatch: %s
 アニマストーリー鋭意制作中、乞うご期待,1,Anima stories are in the works. Stay tuned!
 一括装備を実行しました,1,Equipped gear in bulk.
@@ -103966,7 +103966,7 @@ You'll only receive particles with room in storage."
 派遣をキャンセル,1,Cancel Dispatch
 完全体,1,Fully Grown
 レベル {0},1,Level {0}
-イベント【星海の贈りもの】で入手,1,"Obtained from the ""Gifts of the Star Sea"" Event"
+イベント【星海の贈りもの】で入手,1,"Obtained from the ""Gifts from the Stars"" Event"
 エリアチャレンジ,1,Area Challenge
 {0}を消費して、プレミアム漫遊記を1回解放しますか？,1,Spend {0} to unlock the Premium Travel Log once?
 （セット内容：{0}）,1,(Set Contents: {0})
@@ -105448,7 +105448,7 @@ QUEST,1,QUEST
 視点{0},1,Viewpoint {0}
 まずお別れしたいキボを選択してください。,1,Select the Kibo you want to release first.
 操作の間隔が短すぎるため、しばらくしてからもう一度お試しください。,1,Too many actions. Try again shortly.
-「刃鳴散る！狩猟の祭典」から退出しますか？現在の進捗は自動保存されます。,1,"Leave ""Ringing Blades: Hunting Festival""? Your progress will be saved automatically."
+「刃鳴散る！狩猟の祭典」から退出しますか？現在の進捗は自動保存されます。,1,"Leave ""Blades of the Hunt""? Your progress will be saved automatically."
 ノーマルモード解放,1,Normal Mode Unlocked
 昇臨済み,1,Ascended
 比較表示,1,Compare
@@ -108988,7 +108988,7 @@ gatesessionが消失しました。,1,gatesession has been lost.
 この地に留まる狼の群れは、再び歩み出すその時を待っている。",1,"A fresh breeze sweeps through the valleys, and a story takes root with the seeds of hope.
 Hopes carried across generations still flow through this land.
 The wolf pack that stayed behind waits for the day it can set out again."
-「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「星魂の凝晶」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Record"" period, clearing the designated journey log entries earns you important rewards such as ""Vow of Woven Time"" and ""Star Soul Crystals."" These entries also accumulate ""Star Revelation EXP,"" an important bridge to understanding the world."
+「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「星魂の凝晶」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Log"" period, clearing the designated journey log entries earns you important rewards such as ""Timeweaver's Vow"" and ""Star Soul Crystals."" These entries also accumulate ""Star Revelation EXP,"" an important bridge to understanding the world."
 メインストーリー「嵐の暗雲の下で」をクリア,1,"Clear the Main Story ""Beneath the Storm's Dark Clouds"""
 野原を漂う午後の美しい夢のように、いろいろなキボとスターリンクして、さまざまな乗り物『ウミィカー』を手に入れよう！,1,"Like a beautiful afternoon dream drifting across the fields, Star-Link with various Kibo and obtain various rides, the ""Umi Car""!"
 "朝の光が木の葉の隙間から差し込み、葉の上にはきらめく朝露が結ばれます。
@@ -110791,8 +110791,8 @@ so you can find what you need quickly."
 ここには各エリアから集められたオーダーがあるんです。オーダーされた商品を用意できれば通常より高い報酬をもらえますよ。,1,"Orders collected from each area are posted here. If you can prepare the requested goods, you'll get higher rewards than usual."
 今回はただで荷物をあげちゃいます。エリアオーダーを1件達成してみましょう！,1,This time I'll give you the Luggage for free. Try completing one Area Order!
 次は<color={highlight}>出荷箱</color>を見てみましょう！,1,"Next, let's check the <color={highlight}>Shipping Box</color>!"
-星旅の記録クエストをクリアすると、この世界についてもっと深く知ることができる！,1,Clear Star Journey Record quests to learn more about this world!
-どの星旅の記録クエストをクリアしても、<color={highlight}>星旅ポイント</color>は獲得できる！,1,Clearing any Star Journey Record Quest earns you <color={highlight}>Star Journey Points</color>!
+星旅の記録クエストをクリアすると、この世界についてもっと深く知ることができる！,1,Clear Star Journey Log quests to learn more about this world!
+どの星旅の記録クエストをクリアしても、<color={highlight}>星旅ポイント</color>は獲得できる！,1,Clearing any Star Journey Log Quest earns you <color={highlight}>Star Journey Points</color>!
 星旅ポイントが一定以上になると、豪華な報酬をもらえるぞ！,1,"Once your Star Journey Points reach a certain amount, you'll receive lavish rewards!"
 つぎは、必須クエストをひとつクリアしてみよう！,1,"Next, let's try clearing one of the required quests!"
 編成完了後、<color={highlight}>キボを押す</color>と、そのまま謎解きを手伝ってもらえるのだ。,1,"After forming your team, <color={highlight}>press Kibo</color> and they'll help you solve the puzzle right away."
@@ -111078,7 +111078,7 @@ Metal prices are still climbing. Buy prices for goods made by processing </color
 <size=26><b>◆Participation Conditions◆</b></size>
 <size=24>Clear the Main Story ""The Treasure-Keeping Girl and the Thief""</size>
 <size=26><b>◆Quest Rules◆</b></size>
-<size=24>Clear Xiaoyu's Character Quest ""Peach Bond Woven by a Thousand Threads"" to obtain the quest rewards.</size>"
+<size=24>Clear Xiaoyu's Character Quest ""Peach Blossom Bonds"" to obtain the quest rewards.</size>"
 「キボ因子の実」システム説明,1,Factor Fruit Guide
 "【システム概要】
 キボ因子の実システムへようこそ！因子の実アイテムを消費することで、キボのより強力な因子の解放、または入れ替えができます。
@@ -111218,13 +111218,13 @@ The wolves who remain here await the moment they set out once more.
 <size=24>Long-term</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>Clear the specified quests in ""Raising a Little Wanderer"" to obtain key rewards such as the 5-star character ""Peipei"", the 5-star Anima ""Peipei - In Training"", and ""Peipei - Bamboo-Listening Hermitage"".</size>
+<size=24>Clear the specified quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei"", the 5-star Anima ""Peipei - In Training"", and ""Peipei - Bamboo-Listening Hermitage"".</size>
 
 <size=26><b>◆Requirements◆</b></size>
 <size=24>Complete ""Move Forward"" in the quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>Once ""Raising a Little Wanderer"" begins, 1 set of quests unlocks each day, up to a maximum of 7 sets. When the number of quests the Starborn has completed meets the requirements, you can claim ★5 character ""Peipei"" x1 and 5-star Anima ""Peipei - In Training"" x1.
+<size=24>Once ""Wanderer in Training"" begins, 1 set of quests unlocks each day, up to a maximum of 7 sets. When the number of quests the Starborn has completed meets the requirements, you can claim ★5 character ""Peipei"" x1 and 5-star Anima ""Peipei - In Training"" x1.
 Complete the Day 7 quests to obtain ""Peipei - Bamboo-Listening Hermitage"", which includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
 "<size=26><b>◆開催期間◆</b></size>
 <size=24>長期開催</size>
@@ -111244,17 +111244,17 @@ Complete the Day 7 quests to obtain ""Peipei - Bamboo-Listening Hermitage"", whi
 <size=24>Long-term Event</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>During the ""Star Journey Record: Departure"" period, clearing the specified journey record content earns you important rewards such as ""Oath Weaving Time"" and ""Star Soul Condensate"". These journey record contents also serve as an important bridge to accumulate ""Star Revelation EXP"" on your journey and learn about the world.</size>
+<size=24>During the ""Star Journey Log"" period, clearing the specified journey record content earns you important rewards such as ""Timeweaver's Vow"" and ""Star Soul Condensate"". These journey record contents also serve as an important bridge to accumulate ""Star Revelation EXP"" on your journey and learn about the world.</size>
 
 <size=26><b>◆Participation Conditions◆</b></size>
-<size=24>Unlock ""Star Journey Record""</size>
+<size=24>Unlock ""Star Journey Log""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event period, Starborn can complete each Quest in the Star Journey Record to earn Star Journey Record Points. When your Star Journey Record Points reach the required amount, you can receive the corresponding tier rewards.
-When Star Journey Record Points reach 300, you can obtain ""Oath Weaving Time"" ×1.</size>
+<size=24>During the event period, Starborn can complete each Quest in the Star Journey Log to earn Star Journey Log Points. When your Star Journey Log Points reach the required amount, you can receive the corresponding tier rewards.
+When Star Journey Log Points reach 300, you can obtain ""Timeweaver's Vow"" ×1.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>※""Oath Weaving Time"": You can choose one from ""Metsa: Rebirth"", ""Luruka: Call of the Spirits"", ""Morwyn: Kitchen Secrets"", ""Shalle: Wings of Yearning in the Night"", ""Faridah: Beneath the Azure Sky"", ""Abby: Energy Recharge"", ""Ruby: Moonlit Secret Rite"", ""Lan Xiangzi: Dream of a Thousand Moons"", ""Cathbelle: Thorough Cleaning!"", and ""Peipei: In Training"".</size>"
+<size=24>※""Timeweaver's Vow"": You can choose one from ""Metsa: Rebirth"", ""Luruka: Call of the Spirits"", ""Morwyn: Kitchen Secrets"", ""Shalle: Wings of Yearning in the Night"", ""Faridah: Beneath the Azure Sky"", ""Abby: Energy Recharge"", ""Ruby: Moonlit Secret Rite"", ""Lan Xiangzi: Dream of a Thousand Moons"", ""Cathbelle: Thorough Cleaning!"", and ""Peipei: In Training"".</size>"
 "<size=26><b>◆参加条件◆</b></size>
 <size=24>クエスト「芽吹の谷との出会い」の「先へ進む」段階をクリア</size>
 
@@ -111338,7 +111338,7 @@ When the current Promilia Travelogue ends, any unclaimed Travelogue level reward
 <size=24>Clear ""Proceed"" in the Quest ""Encounter with Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event period of ""Kibo Scout Team"", Starborns can earn points by Star-Linking with designated Kibo. When your daily target points reach a certain amount, you can receive the corresponding rewards.
+<size=24>During the event period of ""Kibo Scouts"", Starborns can earn points by Star-Linking with designated Kibo. When your daily target points reach a certain amount, you can receive the corresponding rewards.
 The event content will be released and updated sequentially over 7 days. Kibo that a Starborn has already Star-Linked with before the event content is released will also count toward points.
 
 Find the Kibo on the list and Star-Link with them, organize your reports, and receive your rewards!</size>"
@@ -119506,7 +119506,7 @@ But... that girl just kept basking in the sun and wouldn't fight at all. I had n
 And as we spent time together all warm and cozy, before I knew it, we had become bonded companions...
 Mumu...? So you can form bonds without fighting, huh."
 クールタイム中に同じ機能を使用し通報したため、却下されました。,1,Rejected because the same function was used and reported during the cooldown.
-「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「はじまりのキボの反響」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Record"" period, clearing the designated journey log entries earns you key rewards such as ""Vow of Woven Time"" and ""Echo of the First Kibo."" These entries also accumulate ""Star Revelation EXP,"" an important bridge to understanding the world."
+「星旅の記録・旅立ち」期間中、指定された旅録の内容をクリアすると、「時を紡ぐ誓い」、「はじまりのキボの反響」などの重要な報酬を獲得できます。同時に、これらの旅録は「星啓経験値」を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Log"" period, clearing the designated journey log entries earns you key rewards such as ""Timeweaver's Vow"" and ""Kibo's Echo of Beginnings."" These entries also accumulate ""Star Revelation EXP,"" an important bridge to understanding the world."
 "グレナードがグレイニーたちにおいしい麦粒を配っている。
 なんと、痩せたカラベッコが列のなかに紛れ込んでしまった！大変だ……グレナードがカラベッコに対して攻撃の構えを見せている！
 <color=#bd5576>（【縁結び】試験を含みます。準備を整えてから挑戦してください）</color>",1,"Grenard is handing out delicious wheat grains to Grainy and the others.
@@ -119556,17 +119556,17 @@ To everyone's shock, a scrawny Pepperling has slipped into the line! Oh no... Gr
 <size=24>Long-term</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>During ""Star Journey Record - Departure,"" clear the specified journey record entries to earn key rewards such as ""Time-Weaving Vow"" and ""Echo of the First Kibo."" These journey record entries also accumulate ""Star Revelation EXP"" along your journey and serve as an important bridge to understanding the world.</size>
+<size=24>During ""Star Journey Log,"" clear the specified journey record entries to earn key rewards such as ""Timeweaver's Vow"" and ""Kibo's Echo of Beginnings."" These journey record entries also accumulate ""Star Revelation EXP"" along your journey and serve as an important bridge to understanding the world.</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
-<size=24>Unlock ""Star Journey Record""</size>
+<size=24>Unlock ""Star Journey Log""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event, the Starborn can earn Star Journey Record Points by completing each Star Journey Record quest. When your Star Journey Record Points meet the requirements, you can claim the corresponding stage rewards.
-When your Star Journey Record Points reach 300, you can obtain ""Time-Weaving Vow"" x1.</size>
+<size=24>During the event, the Starborn can earn Star Journey Log Points by completing each Star Journey Log quest. When your Star Journey Log Points meet the requirements, you can claim the corresponding stage rewards.
+When your Star Journey Log Points reach 300, you can obtain ""Timeweaver's Vow"" x1.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>※""Time-Weaving Vow"": Choose 1 from ""Metsa - Rebirth,"" ""Luruka - Call of the Spirits,"" ""Morwyn - Kitchen Secret,"" ""Shalle - Feelings Taking Wing at Night,"" ""Faridah - Beneath the Azure Sky,"" ""Abby - Energy Recharge,"" ""Ruby - Moonlit Rite,"" ""Lan Xiangzi - Dream of a Thousand Moons,"" ""Cathbelle - Thorough Cleaning!"" and ""Peipei - In Training.""</size>"
+<size=24>※""Timeweaver's Vow"": Choose 1 from ""Metsa - Rebirth,"" ""Luruka - Call of the Spirits,"" ""Morwyn - Kitchen Secret,"" ""Shalle - Feelings Taking Wing at Night,"" ""Faridah - Beneath the Azure Sky,"" ""Abby - Energy Recharge,"" ""Ruby - Moonlit Rite,"" ""Lan Xiangzi - Dream of a Thousand Moons,"" ""Cathbelle - Thorough Cleaning!"" and ""Peipei - In Training.""</size>"
 "<size=26><b>◆イベント情報◆</b></size>
 <size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！
 多額の債務を抱える源千代には、この賞金がどうしても必要です。しかし、最近「朧影」を抜くことに成功したばかりの彼女は、まだその力をうまく扱えません……
@@ -119898,7 +119898,7 @@ Oh, that's still a secret. But someday... I hope I can tell you..."
 ショップで『幻彩のスターリンクカード』と交換できます。,1,"Can be exchanged for ""Phantom Star Link Card"" in the Shop."
 壁を乗り越えて遺跡で遊ぼうとしただけなのに、うっかりトカゲの巣に足を踏み入れてしまった！トリマンダにずっと追いかけられるし、上空からはスカイホークに見張られてるし！いま、遺跡のなかは混乱状態だ。事態が大きくなる前に、だれか助けてくれ！！！,1,"All I wanted was to climb the wall and play in the ruins, but I stumbled into a lizards' nest! A Trimanda won't stop chasing me, and a Skyhawk is watching from above! The whole place is in chaos. Somebody help before it gets any worse!!!"
 レイジャークは力強く、鋭利なヒレと強靭な後肢を持ち、泳ぐスピードは極めて速く、威風堂々としている。水中を猛スピードで泳ぎ回る感覚が大好きで、時に夢中になるあまり水上の船にぶつかって、その鉄のような頭で船に穴を開けてしまうこともある。幼いころのようにおもしろがってわざと体当たりしているわけではないのだが、それでも水上を行き交う者たちに甚大な損害をもたらしている。,1,"Rageshark are powerful, with sharp fins and sturdy hind limbs, swimming at extreme speed with a majestic bearing. They love the feeling of racing through the water, and sometimes get so carried away that they crash into ships on the surface, punching holes in them with their iron-hard heads. They no longer ram ships on purpose for fun as they did when young, but they still cause enormous damage to those traveling the waters."
-『星旅の記録・旅立ち』期間中、指定された旅録の内容をクリアすると、『時を紡ぐ誓い』、『はじまりのキボの反響』などの重要な報酬を獲得できます。同時に、これらの旅録は『星啓経験値』を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Record: Departure"" period, clearing the specified Journey Record content earns you important rewards such as ""Oath That Weaves Time"" and ""Echo of the First Kibo."" At the same time, these Journey Records accumulate ""Star Revelation EXP"" and serve as an important bridge to knowing the world."
+『星旅の記録・旅立ち』期間中、指定された旅録の内容をクリアすると、『時を紡ぐ誓い』、『はじまりのキボの反響』などの重要な報酬を獲得できます。同時に、これらの旅録は『星啓経験値』を蓄積し、世界を知るための重要な架け橋となります。,1,"During the ""Star Journey Log"" period, clearing the specified Journey Record content earns you important rewards such as ""Timeweaver's Vow"" and ""Kibo's Echo of Beginnings."" At the same time, these Journey Records accumulate ""Star Revelation EXP"" and serve as an important bridge to knowing the world."
 "修行効果が5%アップ
 修行ごとに「結縁」が追加で1ポイントアップ。
 メイプルと一緒に修行するときの消費スタミナが10%ダウン。好感度レベルアップすると、奇縁「メイプルの寄り添い」を獲得し、メイプルと一緒に修習する際の消費スタミナが減少する。",1,"Training effect +5%
@@ -120171,13 +120171,13 @@ By delivering the collected Star Rhythm to the nearest Star Vessel Node, you can
 <size=24>Long-term</size>
 
 <size=26><b>◆Event Info◆</b></size>
-<size=24>Clear designated quests in ""Raising a Little Wanderer"" to obtain key rewards such as the 5-star character ""Peipei,"" the 5-star Anima ""Peipei - In Training,"" and ""Peipei - Bamboo-Listening Hermitage.""</size>
+<size=24>Clear designated quests in ""Wanderer in Training"" to obtain key rewards such as the 5-star character ""Peipei,"" the 5-star Anima ""Peipei - In Training,"" and ""Peipei - Bamboo-Listening Hermitage.""</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
 <size=24>Clear ""Move Onward"" in the quest ""First Time in Sprout Valley""</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>Once ""Raising a Little Wanderer"" begins, one set of quests unlocks each day, up to 7 sets. When the number of quests a Starborn has completed meets the requirements, you can receive the ★5 character ""Peipei"" x1 and the 5-star Anima ""Peipei - In Training"" x1.
+<size=24>Once ""Wanderer in Training"" begins, one set of quests unlocks each day, up to 7 sets. When the number of quests a Starborn has completed meets the requirements, you can receive the ★5 character ""Peipei"" x1 and the 5-star Anima ""Peipei - In Training"" x1.
 Complete the Day 7 quests to obtain ""Peipei - Bamboo-Listening Hermitage."" It includes Peipei's pajamas and Peipei's exclusive dorm scenery.</size>"
 "<size=26><b>◆イベント情報◆</b></size>
 <size=24>冒険者ギルドでは、初代領主を記念するための「凶獣ハンター大会」が開催されています。優勝者には100万ユニの豪華賞金が贈られます！
