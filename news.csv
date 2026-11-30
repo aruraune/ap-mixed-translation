@@ -183,3 +183,18 @@ Yostar ID連携特典,Yostar ID Link Bonus
 ・一部の画面で、機能や表示が正常に動作しない問題,・Fixed an issue where features or displays did not work properly on some screens
 【クライアント】,[Client]
 ・一部の一時ファイルが蓄積し、ディスク使用量が増え続ける問題,・Fixed an issue where some temporary files piled up and disk usage kept growing
+11月30日 17:30に、データ更新を実施いたしました。,"On November 30 at 17:30, we released a data update."
+本更新中も、引き続きゲームをお楽しみいただけます。,You can keep playing while this update is applied.
+・一部のチュートリアルが正常に進まず、クエストの進行が中断される問題,"・Fixed an issue where some tutorials did not progress properly, interrupting quest progress"
+・塗山小玉のキャラクエスト「千糸で繋ぐ桃縁」で、星臨者のボイスが誤って設定されている問題,"・Fixed an issue where the wrong Starborn voice was set in Tushan Xiaoyu's Character Quest ""Peach Blossom Bonds"""
+【チャレンジ・イベント】,[Challenges & Events]
+・一部の「マウントの試練」で、クリア後に宝箱が出現しない問題,"・Fixed an issue where no treasure chest appeared after clearing some ""Mount Trial"" challenges"
+・「花逢ひの縁契りて」で、一部のエンディングの解放時刻に誤りがある問題,"・Fixed an issue where some endings in ""Bonds in Bloom"" unlocked at the wrong time"
+【キャラクター】,[Characters]
+・特定の条件で、メーツァの移動時の挙動が不自然になる問題,"・Fixed an issue where, under certain conditions, Metsa moved unnaturally"
+【画面表示・操作】,[Display & Controls]
+・特定の条件で、キーの割り当てを変更すると、変更したキーが反応しなくなる問題,"・Fixed an issue where, under certain conditions, a key stopped responding after you changed its binding"
+・一部のストーリーシーンで、キャラクターの影が正しく表示されない問題,・Fixed an issue where character shadows were not displayed correctly in some story scenes
+・一部の画面で、テキストが正しく表示されない問題,・Fixed an issue where text was not displayed correctly on some screens
+② 機能の改善,② Improvements
+・ストーリー再生画面の一部ボタンのデザインと、スキップ時の挙動を改善しました。,・Improved the design of some buttons on the Replay Story screen and how skipping works.
