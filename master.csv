@@ -904,7 +904,7 @@ A,17,A
 スカイホーク,15,Skyhawk
 オータミット,15,Autamit
 リンディ,15,Lindy
-メーフィ,15,Mephi
+メーフィ,15,Shwoof
 リリカの購買店で購入,15,Purchased at Lilica's Supply Shop
 小さな種にも果樹になるという夢がある。その夢が叶う瞬間をどうか見届けてほしい。,15,Even a little seed dreams of becoming a fruit tree. Will you stay to see that dream come true?
 アニマ,15,Anima
@@ -11280,8 +11280,8 @@ Nothing matters more to Udda than that sapling's growth. It carefully dusts the 
 まだ幼いためか、恐れることなくあちこちを冒険し、自分より遥かに大きいキボと出会っても、すこしも怯むことはない。",2,"Raithump's forehead features a pair of sharp ox horns, and its four hooves are covered in thick fur, always full of vitality. The name comes from the sturdy hooves stepping on the rocks and making a cheerful, lively sound when running through mountainous rocky terrain.
 Perhaps because she was still young, she ventured around fearlessly, and even when she met a far bigger Kibo than herself, she wouldn't be a little afraid."
 "メーフィの背中と頭は長くて柔らかい毛で覆われている。身を屈めて四つん這いになると見た目がクロディーメにそっくりになることから、クロディーメもメーフィを自分の仲間だと思い込んでいる。
-メーフィはよくクロディーメの群れのなかに隠れ、昼間はクロディーメたちと一緒に青草を食べ、泉の水を飲むが、夜になると鋭い牙と爪をあらわにする。しかし、メーフィの力はあまりにも弱いため、群れを離れて狩猟に出ようとしても、見張りのクロディーメによく頭で押し戻されてしまう……",2,"Soft, long wool covers a Mephi's head and back. When it crouches down on all fours, it looks so much like a Clodime that even Clodime take it for one of their own.
-Mephi often hide among Clodime herds, grazing and drinking from springs beside them in the daytime. At night, they bare their sharp fangs and claws. But Mephi are so weak that when they try to leave the herd to hunt, the Clodime on watch often butt them right back in..."
+メーフィはよくクロディーメの群れのなかに隠れ、昼間はクロディーメたちと一緒に青草を食べ、泉の水を飲むが、夜になると鋭い牙と爪をあらわにする。しかし、メーフィの力はあまりにも弱いため、群れを離れて狩猟に出ようとしても、見張りのクロディーメによく頭で押し戻されてしまう……",2,"Soft, long wool covers a Shwoof's head and back. When it crouches down on all fours, it looks so much like a Clodime that even Clodime take it for one of their own.
+Shwoof often hide among Clodime herds, grazing and drinking from springs beside them in the daytime. At night, they bare their sharp fangs and claws. But Shwoof are so weak that when they try to leave the herd to hunt, the Clodime on watch often butt them right back in..."
 "メーウルフは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーウルフは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪を露にする。その爪撃は凄まじく、獲物と定められた者はなかなか逃れられない。
 不思議なことに、これほど凶暴なメーウルフであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。",2,"A Maewolf's fur is long enough to cover its eyes and claws. The danger it exudes keeps most Kibo from coming near. At night, it reveals its true form, its long, silky fur standing on end to expose its vicious eyes and sharp claws. Its swipes are so fierce that few creatures escape once it chooses them as prey.
 Oddly enough, even the fiercest Maewolf never attack the Clodime herds near their habitat."
@@ -18798,10 +18798,10 @@ Head for the tavern and look for anyone suspicious."
 リリカの悩みを解決する,2,Help Lilica with her problem
 牧場へ向かう,2,Go to the Ranch
 農場を調査する,2,Investigate the farm
-メーフィの痕跡を探す,2,Look for signs of Mephi
+メーフィの痕跡を探す,2,Look for signs of Shwoof
 ワオッキーを追い払う,2,Drive off the Waokey
 周囲を調べる,2,Search the area
-メーフィを見つける,2,Find Mephi
+メーフィを見つける,2,Find Shwoof
 みんなが何を話しているか聞く,2,Listen to what everyone is saying
 川から荷物を拾う,2,Retrieve the cargo from the river
 ボマークを倒す,2,Defeat Puffershark
@@ -29893,8 +29893,8 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 バッティ、ニィバット、シェディーバ、ナイトフォールの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Batty, Niybat, Shadiva, or Vespervamp."
 ライドンの共鳴,1,Raithump's Resonance
 ライドン、ライカウモの源脈の育成に使用できる。,1,Used to develop the Wellspring of Raithump or Raikaumo.
-メーフィの共鳴,1,Mephi Resonance
-メーフィ、メーフォン、メーウルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Mephi, Maefon, or Maewolf."
+メーフィの共鳴,1,Shwoof Resonance
+メーフィ、メーフォン、メーウルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Shwoof, Maefon, or Maewolf."
 ミミックの共鳴,1,Mimic's Resonance
 ミミックの源脈の育成に使用できる。,1,Used to develop the Wellspring of Mimic.
 ツイーチの共鳴,1,Tweech Resonance
@@ -41712,24 +41712,24 @@ HPのトーテム3,1,HP Totem 3
 ニートミットの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Nightmit's Talents to Rank B
 ニートミットの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Nightmit's Talents to Rank A
 ニートミットの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Nightmit's Talents to Rank S
-メーフィのアクティブスキルを3回発動する,1,Use Mephi's Active Skill 3 times
-メーフィのアクティブスキルを10回発動する,1,Use Mephi's Active Skill 10 times
-メーフィのアクティブスキルを15回発動する,1,Use Mephi's Active Skill 15 times
-メーフィのアクティブスキルを25回発動する,1,Use Mephi's Active Skill 25 times
-メーフィのアクティブスキルを50回発動する,1,Use Mephi's Active Skill 50 times
-メーフィのレベルを30にする,1,Raise Mephi to Lv. 30
-メーフィのレベルを50にする,1,Raise Mephi to Lv. 50
-メーフィのレベルを60にする,1,Raise Mephi to Lv. 60
-メーフィのレベルを70にする,1,Raise Mephi to Lv. 70
-メーフィのレベルを80にする,1,Raise Mephi to Lv. 80
-メーフィのレベルを90にする,1,Raise Mephi to Lv. 90
-メーフィのレベルを100にする,1,Raise Mephi to Lv. 100
-メーフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Mephi's Talents to Rank E
-メーフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Mephi's Talents to Rank D
-メーフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Mephi's Talents to Rank C
-メーフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Mephi's Talents to Rank B
-メーフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Mephi's Talents to Rank A
-メーフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Mephi's Talents to Rank S
+メーフィのアクティブスキルを3回発動する,1,Use Shwoof's Active Skill 3 times
+メーフィのアクティブスキルを10回発動する,1,Use Shwoof's Active Skill 10 times
+メーフィのアクティブスキルを15回発動する,1,Use Shwoof's Active Skill 15 times
+メーフィのアクティブスキルを25回発動する,1,Use Shwoof's Active Skill 25 times
+メーフィのアクティブスキルを50回発動する,1,Use Shwoof's Active Skill 50 times
+メーフィのレベルを30にする,1,Raise Shwoof to Lv. 30
+メーフィのレベルを50にする,1,Raise Shwoof to Lv. 50
+メーフィのレベルを60にする,1,Raise Shwoof to Lv. 60
+メーフィのレベルを70にする,1,Raise Shwoof to Lv. 70
+メーフィのレベルを80にする,1,Raise Shwoof to Lv. 80
+メーフィのレベルを90にする,1,Raise Shwoof to Lv. 90
+メーフィのレベルを100にする,1,Raise Shwoof to Lv. 100
+メーフィの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Shwoof's Talents to Rank E
+メーフィの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Shwoof's Talents to Rank D
+メーフィの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Shwoof's Talents to Rank C
+メーフィの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Shwoof's Talents to Rank B
+メーフィの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Shwoof's Talents to Rank A
+メーフィの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Shwoof's Talents to Rank S
 サピッツのアクティブスキルを3回発動する,1,Use Sapitz's Active Skill 3 times
 サピッツのアクティブスキルを10回発動する,1,Use Sapitz's Active Skill 10 times
 サピッツのアクティブスキルを15回発動する,1,Use Sapitz's Active Skill 15 times
@@ -50314,7 +50314,7 @@ However, in front of close relatives, he sometimes shows a somewhat arrogant and
 異彩のシェディーバ,1,Variant Shadiva
 星彩のシェディーバ,1,Starlit Shadiva
 星彩のライドン,1,Starlit Raithump
-星彩のメーフィ,1,Starlit Mephi
+星彩のメーフィ,1,Starlit Shwoof
 メーフォンは昼間、クロディーメの群れの近くで活動する。夢中で草を食べる姿を見て、多くの小型キボは警戒心を解いてメーフォンのそばにやってきては一緒に戯れることもしばしば。しかし夜になると、メーフォンの凶暴な本性があらわになる。メーフォンに対して無防備でいれば、またたく間に獲物になってしまうだろう。ただ、経験の浅いメーフォンのなかには、昼間に草を食べすぎたせいで牙が鈍くなってしまった者もいるらしい……,1,"By day, Maefon stay close to Clodime herds. When small Kibo see one grazing contentedly, they often drop their guard and come over to play. At night, the Maefon's savage nature comes out. Anyone who lets their guard down around one can become prey in the blink of an eye. Some inexperienced Maefon, however, have apparently dulled their fangs by eating too much grass during the day..."
 星彩のメーフォン,1,Starlit Maefon
 "メーウルフは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーウルフは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
@@ -52919,7 +52919,7 @@ Can trigger while off-field.[6]"
 ニィバットの飛びかかり,1,Niybat's Pounce
 シェディーバの飛びかかり,1,Shadiva's jump start
 ライドンの頭突き,1,Raithump's Headbutt
-メーフィの猛撃,1,Mephi's Fierce Strike
+メーフィの猛撃,1,Shwoof's Fierce Strike
 メーフォンの猛撃,1,Maefon's fierce attack
 メーウルフの猛撃,1,Maewolf's Fierce Strike
 ミミックの突襲,1,Mimic's Ambush
@@ -64667,10 +64667,10 @@ dropped it while flying over the farm."
 どうかしら。なにかわかった？,1,Well? Did you find anything?
 "もしかしたらなんだけど……
 この牧場にメーフィが紛れ込んでいるのかもしれないね。",1,"It's only a hunch, but...
-A Mephi might have slipped into the ranch."
-メーフィ？あの凶暴で、クロディーメを襲って食べてしまうキボのこと！？,1,A Mephi?! You mean that vicious Kibo that hunts and eats Clodime?
+A Shwoof might have slipped into the ranch."
+メーフィ？あの凶暴で、クロディーメを襲って食べてしまうキボのこと！？,1,A Shwoof?! You mean that vicious Kibo that hunts and eats Clodime?
 "でもちょっと待って。もし本当にメーフィがいるのなら、
-どうしてうちのクロディーメたちは無事なのかしら……？",1,"But hold on. If there really is a Mephi here,
+どうしてうちのクロディーメたちは無事なのかしら……？",1,"But hold on. If there really is a Shwoof here,
 why haven't any of our Clodime been hurt...?"
 "あ、そろそろフィミーが戻ってくるわ。
 もう一度クロディーメの数を数えましょう。",1,"Oh, Phimmy should be back any minute.
@@ -64679,16 +64679,16 @@ We'd better count the Clodime again."
 このキボ用の餌は……サンディアの農場にあったものと同じだ。|このキボ用の餌は……サンディアの農場にあったものと同じね。,1,This Kibo feed... It's the same kind I saw at Sandia's farm.|This Kibo feed... It's the same kind I saw at Sandia's farm.
 これもワオッキーが落としたものみたい……,1,Looks like the Waokey dropped this too...
 "つまり、メーフィは餌なんて盗み食いしてないし、
-むしろワオッキーからクロディーメたちを守っていた……？",1,"So the Mephi wasn't stealing the feed at all.
+むしろワオッキーからクロディーメたちを守っていた……？",1,"So the Shwoof wasn't stealing the feed at all.
 Was it actually protecting the Clodime from the Waokey...?"
 とにかく、サンディアのところへ戻ろう。,1,"Either way, let's go back to Sandia."
 これでいいのかしら？,1,Is this really okay?
 "うん。もしもクロディーメのなかにメーフィが潜んでいるなら、
-獣肉につられて出てくるはずだよ。",1,"Yeah. If there is a Mephi hiding among the Clodime,
+獣肉につられて出てくるはずだよ。",1,"Yeah. If there is a Shwoof hiding among the Clodime,
 the smell of meat should lure it out."
 そばで出てくるのを待とう。,1,Let's stay close and see if it comes out.
 残された足跡を見る限り、あまり遠くへは行っていないみたいだ……|残された足跡を見る限り、あまり遠くへは行っていないみたいね……,1,"Going by the tracks, it hasn't gone far...|Going by the tracks, it hasn't gone far..."
-まさか、メーフィは本当に……,1,Could the Mephi really have been...?
+まさか、メーフィは本当に……,1,Could the Shwoof really have been...?
 "先へ進むほど、周囲のエネルギーが
 活発になっている気がするのだ……",1,"The farther we go,
 the stronger the energy feels around us..."
@@ -89658,48 +89658,48 @@ But if it hasn't..."
 could you investigate the strange traces around the farm?"
 31、32……33匹！,1,"31, 32... 33!"
 ママ、またクロディーメが1匹増えてるよ！,1,"Mommy, the number of Clodime has increased by 1 again!"
-……ねえ星臨者さん、このなかにメーフィはいるのかしら？,1,"...Starborn, is there a Mephi among them?"
+……ねえ星臨者さん、このなかにメーフィはいるのかしら？,1,"...Starborn, is there a Shwoof among them?"
 "あたしには、どこがおかしいのかさっぱりわからないの……
 クロディーメのことならよく知っているつもりなんだけどね……",1,"I can't see anything wrong with them at all...
 And I thought I knew Clodime so well..."
-この状態のメーフィはクロディーメとそっくりだから、目で見分けるのは難しいね。,1,Mephi looks just like a Clodime in this form. It's hard to tell them apart by sight.
+この状態のメーフィはクロディーメとそっくりだから、目で見分けるのは難しいね。,1,Shwoof looks just like a Clodime in this form. It's hard to tell them apart by sight.
 "でも、食べものの好き嫌いは全然違うから、
 それを利用すれば見分けることができるかもしれない。",1,"But they like completely different foods.
 We might be able to use that to tell them apart."
-そっか！えっと、メーフィは、お肉が好きだって本に書いてあったよ！,1,"Oh! Um, I read in a book that Mephi likes meat!"
+そっか！えっと、メーフィは、お肉が好きだって本に書いてあったよ！,1,"Oh! Um, I read in a book that Shwoof likes meat!"
 "なるほど……それじゃ、獣肉でメーフィをおびき出しましょう――
-本当にそれがメーフィなら、だけど。",1,"I see... Then let's use some meat to draw Mephi out—
-if it really is a Mephi."
-本当にメーフィだったのね！,1,So it really was Mephi!
+本当にそれがメーフィなら、だけど。",1,"I see... Then let's use some meat to draw Shwoof out—
+if it really is a Shwoof."
+本当にメーフィだったのね！,1,So it really was Shwoof!
 星臨者さん、はやくあの子を連れ出しましょ！,1,"Starborn, let's get that little one out of there!"
 ……ど、どっかに行っちゃった！,1,...I-it ran off!
 どうしよう！,1,What do we do!?
 "メーフィはずる賢いって聞いたことがあるわ。
-もし牧場の近くに潜み続けて、狼の群れなんかを呼び寄せたら大変よ。",1,"I've heard Mephi are cunning.
+もし牧場の近くに潜み続けて、狼の群れなんかを呼び寄せたら大変よ。",1,"I've heard Shwoof are cunning.
 If it stays near the Ranch and attracts a pack of wolves, we'll be in trouble."
 "うーん……それじゃ星臨者さん、
 メーフィが牧場の近くに隠れていないか、見てもらえないかしら？",1,"Hmm... Starborn,
-could you check whether Mephi is hiding near the Ranch?"
+could you check whether Shwoof is hiding near the Ranch?"
 メーン！！,1,Baa!!
 これは……どういう状況！？,1,What... is happening here!?
-なんか変だね。この2匹のワオッキー、メーフィにどいてほしそうにしてる……,1,That's strange. Those two Waokey seem to want Mephi out of the way...
+なんか変だね。この2匹のワオッキー、メーフィにどいてほしそうにしてる……,1,That's strange. Those two Waokey seem to want Shwoof out of the way...
 まさか、ワオッキーは農場に入り込もうとしているの？,1,Are the Waokey trying to get into the farm?
 とにかく、まずは追い払わないと……,1,"Anyway, we have to drive them off first..."
 あれ、ワオッキーがなにか落としたみたいだ。|あれ、ワオッキーがなにか落としたみたいね。,1,"Oh, the Waokey dropped something.|Oh, the Waokey dropped something."
-あの……そっちからなにか騒ぎ声が聞こえたけど……メーフィと戦ったの？,1,Um... I heard a commotion over there... Were you fighting Mephi?
+あの……そっちからなにか騒ぎ声が聞こえたけど……メーフィと戦ったの？,1,Um... I heard a commotion over there... Were you fighting Shwoof?
 サンディアに、起きたことを説明した……,1,I explained to Sandia what had happened...
 そう言われてみれば、ときどき変な鳴き声が聞こえることはあったわ。,1,"Now that you mention it, I have heard strange cries from time to time."
 それもすべてあのワオッキーたちの仕業だったのね……,1,So those Waokey were behind it all...
-ありがとう、メーフィ。あなたのことを誤解していたわ。,1,"Thank you, Mephi. I was wrong about you."
+ありがとう、メーフィ。あなたのことを誤解していたわ。,1,"Thank you, Shwoof. I was wrong about you."
 うちのクロディーメたちを傷つけるどころか、守ってくれていたのね。,1,You weren't hurting our Clodime. You were protecting them.
 ねえ、もしあなたがよければ、ここにいてもいいのよ。,1,"You know, you're welcome to stay if you'd like."
 メェェェ～,1,Baaa~
-わあ、クロディーメたちがみんなメーフィのところにきたよ！,1,"Wow, all the Clodime have come over to Mephi!"
-メーフィが戻ってきて、みんな喜んでるんだね！,1,They're all so happy Mephi is back!
+わあ、クロディーメたちがみんなメーフィのところにきたよ！,1,"Wow, all the Clodime have come over to Shwoof!"
+メーフィが戻ってきて、みんな喜んでるんだね！,1,They're all so happy Shwoof is back!
 メェェェ～ン。,1,Baaaa~.
 "思ってもみなかったわ……
 クロディーメがメーフィと仲良くできるだなんて……",1,"I never imagined...
-that Clodime and Mephi could get along..."
+that Clodime and Shwoof could get along..."
 "もしかしたら、本に書かれていることだって、
 すこしは見直したほうがいいのかもしれないわね。",1,"Perhaps we ought to reconsider
 some of what the books say, too."
@@ -100983,11 +100983,11 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 ここの奇妙な痕跡をひと通り調べてみると、おかしな爪痕と正体不明の毛があるようだ。,1,A search of the area turned up unusual claw marks and some unidentified fur.
 サンディアと一緒に数え直したところ、なんと本当にクロディーメが1匹増えていた！,1,"After counting again with Sandia, sure enough, there was 1 extra Clodime!"
 サンディアと一緒にエサ入れに獣肉を入れ、物陰に隠れてこっそりクロディーメの群れを観察する……,1,"Put game meat in the feeder with Sandia, then hide and watch the Clodime..."
-メーフィの痕跡をたどり、その行方を探そう……,1,Follow Mephi's tracks and see where they lead...
-メーフィと一緒にワオッキーを追い払おう。,1,Drive off the Waokey with Mephi.
-真相が明らかになった。なんと、メーフィはクロディーメたちを逆に守っていたのだ！,1,The truth came out. Mephi had been protecting the Clodime all along!
-メーフィがクロディーメを守っていたという真相を知り、サンディアは丁重にメーフィへ礼を言った。,1,"When Sandia realized Mephi had been protecting the Clodime, Sandia thanked Mephi sincerely."
-農園の外れで、逃げ出したメーフィを見つけた……,1,The runaway Mephi was found at the edge of the Farm...
+メーフィの痕跡をたどり、その行方を探そう……,1,Follow Shwoof's tracks and see where they lead...
+メーフィと一緒にワオッキーを追い払おう。,1,Drive off the Waokey with Shwoof.
+真相が明らかになった。なんと、メーフィはクロディーメたちを逆に守っていたのだ！,1,The truth came out. Shwoof had been protecting the Clodime all along!
+メーフィがクロディーメを守っていたという真相を知り、サンディアは丁重にメーフィへ礼を言った。,1,"When Sandia realized Shwoof had been protecting the Clodime, Sandia thanked Shwoof sincerely."
+農園の外れで、逃げ出したメーフィを見つけた……,1,The runaway Shwoof was found at the edge of the Farm...
 レニーとラニーはとても心配しているようだ。話を聞いてみよう。,1,Lenny and Lanny look worried. Ask what's wrong.
 ウォルフは他の者たちにメルトレイクの雷鳴について語っている。もしかすると、何かを見たのかもしれない。,1,Wolf is telling the others about the thunder at Melt Lake. Maybe Wolf saw something.
 メルトレイクへ向かい、ウォルフが見たものがいったいなんなのか調査しよう。,1,Head to Melt Lake and find out what Wolf saw.
@@ -108406,8 +108406,8 @@ May there always be a road home when you look back, and a new road always stretc
 小黒小白の反響,1,Inky & Chalky's Echo
 バッティの反響,1,Batty's Echo
 ライドンの反響,1,Raithump's Echo
-メーフィの反響,1,Mephi's Echo
-メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,1,"Can be used to nurture the source veins of Mephi, Maefon, and Megalum."
+メーフィの反響,1,Shwoof's Echo
+メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,1,"Can be used to nurture the source veins of Shwoof, Maefon, and Megalum."
 ミミックの反響,1,Mimic's Echo
 ツイーチの反響,1,Tweech's Echo
 青華の幼狐の反響,1,Jadefox's Echo
@@ -115548,7 +115548,7 @@ Everyone in Fleece will miss you too when Amalteia is gone!"
 "（不純物の多い鉱石だったみたいだ）|
 （不純物の多い鉱石だったみたい）",1,(Looks like that ore was full of impurities.)|(Looks like that ore was full of impurities.)
 "つまり、メーフィは餌なんて盗み食いなんてしてないし、
-むしろワオッキーからクロディーメたちを守っていた……？",1,"So Mephi never stole any food at all,
+むしろワオッキーからクロディーメたちを守っていた……？",1,"So Shwoof never stole any food at all,
 and was actually protecting the Clodime from Waokey...?"
 それでもすごいよ。今まで、見たことがないもの！,1,It's still amazing. I've never seen anything like it before!
 "「前例のない」ソザンカの梯子を築いた者が現れたら、
