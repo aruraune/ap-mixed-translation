@@ -55,13 +55,13 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 蘭香子,104,Ranko,0.8,,0,0.0,Lan Xiangzi,theirs 1.6.2 + wiki/official art (user)
 グルル,104,Gururu,0.68,,1,0.0,Gururu,make ours consistent
 キャスベル,103,Casbell,0.89,,0,0.0,Cathbelle,official site (playpark SEA)
-モーモ,100,Momo,0.67,Momo's Aple,5,0.6,Moomo,torikushiii reviewed (user pick 2026-11-27; Moomo 1.7.3)
+モーモ,100,Momo,0.67,Momo's Aple,5,0.6,Flamoo,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 ロージア帝国,100,Empire,0.93,,0,0.0,Rosia Empire,keep (ours consistent)
 メルトレイク,99,Meltlake,0.48,,0,0.0,Melt Lake,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 キャベッコ,98,Cabecco,0.66,Cabbird,4,0.75,Birdling,torikushiii 1.6.6 (reviewed name)
 シロロ,98,Shiroro,0.95,,1,0.0,Shiroro,keep (ours consistent)
 辰王朝,97,Chen Dynasty,0.82,Dynasty,3,1.0,Chen Dynasty,make ours consistent
-リーフォ,97,Leefo,0.74,,1,0.0,Leafo,torikushiii reviewed (user pick 2026-11-27; Moomo 1.7.3)
+リーフォ,97,Leefo,0.74,,1,0.0,Leafox,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 モルフォーレ,95,Morphore,0.78,Morphore,6,0.83,Phantomfly,official (KiboTL glossary source; user pick 2026-11-27)
 フログーレ,95,Flogure,0.74,,0,0.0,Frogure,Lani + torikushiii agree
 ゲージ,91,Stance Gauge,0.92,,0,0.0,Gauge,keep (ours consistent)
@@ -70,7 +70,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ボアラーガ,88,Boaraga,0.48,Boaraga,8,0.75,Boaraga,theirs (reviewed/official)
 スターミィ,85,Starmy,0.4,,0,0.0,Starmy,make ours consistent
 パモーラ,84,Pamola,0.71,Pamora,13,0.92,Pamora,theirs (reviewed/official)
-ボマーク,83,Bomark,0.46,,0,0.0,Bomark,make ours consistent
+ボマーク,83,Bomark,0.46,,0,0.0,Puffershark,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 キングラーガ,82,Kingraaga,0.74,King,34,1.0,King Raga,hand-corrected
 オータミット,80,Oatmit,0.66,,0,0.0,Autamit,torikushiii 1.6.6 (reviewed name)
 モフリーネ,80,Mofrine,0.66,,0,0.0,Downybrinny,official (Lani patch official list = SEA site)
@@ -78,7 +78,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ビリバー,77,Biriba,0.69,,0,0.0,Beaver,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 ライカウモ,76,Raikaumo,0.68,,0,0.0,Raikaumo,make ours consistent
 ラル,75,Ral,0.92,Ral,8,0.75,Ral,theirs (reviewed/official)
-モーキュン,74,Mokyun,0.68,,0,0.0,Mokyun,make ours consistent
+モーキュン,74,Mokyun,0.68,,0,0.0,Mokoon,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 フィンヴォルフ,74,Finnwolf,0.61,Finwolves,14,0.57,Luporime,official (KiboTL: official EN comic X post; user rule official > tori)
 ティティ,74,Titi,0.89,Titi's Special,5,0.8,Tiffy,official (KiboTL glossary source; user pick 2026-11-27)
 ルビッツ,73,Rubitz,0.59,,0,0.0,Rubitz,torikushiii 1.6.6 (reviewed name)
@@ -113,7 +113,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 クローネック,55,Kroneck's,0.33,Kronek,3,1.0,Kronek,theirs (reviewed lines)
 ティナナ,55,Tinana,0.84,Tinana,12,1.0,Tinana,theirs (reviewed/official)
 アルマロ,54,Almaro's,0.5,Almaro,3,1.0,Almaro,make ours consistent
-セレーシャ,54,Selesha,0.59,,0,0.0,Seresha,Lani + torikushiii agree
+セレーシャ,54,Selesha,0.59,,0,0.0,Krisha,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 星脈ノード,54,Starvein Node,0.87,,0,0.0,Star Vessel Node,keep (ours consistent)
 ユースベリー,54,Youth,0.63,Youth,7,1.0,Youth Berry,hand-corrected
 カラベッコ,53,Karabekko,0.58,,0,0.0,Pepperling,torikushiii 1.6.6 (reviewed name)
@@ -227,7 +227,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 採集設備,31,Gathering,0.81,,0,0.0,,make ours consistent
 ラディーバ,31,Radiba's,0.32,,0,0.0,Radiva,torikushiii reviewed (user 2026-11-29; CPDD/KiboTL names were not official)
 シャドウブレイズ,31,Shadow Blaze,0.9,,1,0.0,Shadow Blaze,keep (ours consistent)
-ピョンルー,31,Pyonru's,0.45,,0,0.0,Pyonru,make ours consistent
+ピョンルー,31,Pyonru's,0.45,,0,0.0,Airay,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 ウェイバー,31,,0.0,,0,0.0,,needs a decision
 フレイモ,30,Freimo's,0.67,,0,0.0,Flaimo,torikushiii 1.6.6 (reviewed name)
 フォローグ,30,Forog's,0.57,,0,0.0,Folrog,torikushiii reviewed (user 2026-11-29; CPDD/KiboTL names were not official)
@@ -570,7 +570,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 轟雷の王冠,,,,,,,Thunder King Crown,CPDD (user approved list)
 農業ポイント,,,,,,,Farm Points,CPDD (user approved list)
 雷鳴の活木,,,,,,,Thunder-Clap Living Wood,CPDD (user approved list)
-糖啾,,,,,,,Sugarcheep,torikushiii 1.6.6 (reviewed name)
+糖啾,,,,,,,Tangtang,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 風障りの山砦,,,,,,,Windwall Fort,torikushiii 1.6.6 (reviewed name)
 風浴び小道,,,,,,,Windbath Trail,torikushiii 1.6.6 (reviewed name)
 イオーク大風車,,,,,,,Iok Great Windmill,torikushiii 1.6.6 (reviewed name)
