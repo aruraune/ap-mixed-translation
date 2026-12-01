@@ -75,7 +75,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 オータミット,80,Oatmit,0.66,,0,0.0,Autamit,torikushiii 1.6.6 (reviewed name)
 モフリーネ,80,Mofrine,0.66,,0,0.0,Downybrinny,official (Lani patch official list = SEA site)
 チルル,78,Chiruru,0.9,Chilul,15,0.73,Chilul,theirs (reviewed/official)
-ビリバー,77,Biriba,0.69,,0,0.0,Billiver,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
+ビリバー,77,Biriba,0.69,,0,0.0,Beaver,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 ライカウモ,76,Raikaumo,0.68,,0,0.0,Raikaumo,make ours consistent
 ラル,75,Ral,0.92,Ral,8,0.75,Ral,theirs (reviewed/official)
 モーキュン,74,Mokyun,0.68,,0,0.0,Mokyun,make ours consistent
@@ -88,7 +88,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 シンゲツイモ,71,Shingetsu,0.93,,1,0.0,New Moon Potato,torikushiii reviewed (user 2026-11-29: prefer tori)
 グランザロス,70,Granzaros,0.64,,0,0.0,Granzalos,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 パン,69,Pan,0.45,,0,0.0,,short loanword (no pin)
-モフンガ,69,Mofunga,0.62,Mohunga's,4,0.5,Mohunga,theirs (reviewed lines)
+モフンガ,69,Mofunga,0.62,Mohunga's,4,0.5,Snowpup,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 ワオッキー,69,Wowky,0.68,,0,0.0,Waokey,torikushiii 1.6.6 (reviewed name)
 ナナチャ,67,Nanacha,0.88,,0,0.0,Nanacha,keep (ours consistent)
 コロコロ,67,Korokoro,0.88,,0,0.0,Korokoro,keep (ours consistent)
@@ -192,7 +192,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 スタンシア,34,Stancia,0.82,Stancia,6,1.0,Stancia,theirs (reviewed/official)
 フェデリカ,34,Federica,0.94,,0,0.0,Federica,keep (ours consistent)
 ロミミ,34,Romimi,0.76,,0,0.0,Romimi,make ours consistent
-ピアッド,34,Piad's,0.62,,0,0.0,Piad,make ours consistent
+ピアッド,34,Piad's,0.62,,0,0.0,Notepole,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 フラムール,34,Flamour,0.74,Flamur,6,1.0,Flamur,theirs (reviewed/official)
 ララッポ,34,Larrapo's,0.41,,0,0.0,Larappo,Lani + torikushiii agree
 ニャバット,33,Nyabat's,0.55,,0,0.0,Titterbat,official (Manjuu promo card)
@@ -324,7 +324,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 テンペスト,23,Tempest's,0.52,,0,0.0,Tempest,make ours consistent
 グリフォン,23,Gryphon's,0.39,,0,0.0,Griffon,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 月光麻,22,Moonlight,0.91,,0,0.0,Moonlight Hemp,keep (ours consistent)
-シュラーク,22,Shuraak's,0.5,,0,0.0,Shurak,torikushiii reviewed (user 2026-11-29; CPDD/KiboTL names were not official)
+シュラーク,22,Shuraak's,0.5,,0,0.0,Gusthawk,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 リッチモモ,22,Rich,1.0,,1,0.0,Rich Momo,Lani + torikushiii agree
 クモノワタ,22,Cotton,0.77,,1,0.0,Cloud Cotton,torikushiii reviewed (user 2026-11-29: prefer tori)
 クックル,22,Cookle's,0.73,,0,0.0,Kukul,torikushiii 1.6.6 (reviewed name)
@@ -524,7 +524,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 追憶の糸緒,,,,,,,Thread of Memories,Lani + torikushiii agree
 闇元素の微粒子,,,,,,,Dark Element Particle,Lani + torikushiii agree
 鷹の断崖,,,,,,,Hawk Cliffs,Lani + torikushiii agree
-青華の幼狐,,,,,,,Bluebloom Kit,torikushiii 1.6.6 (reviewed name)
+青華の幼狐,,,,,,,Jadefox,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 綺華の霊狐,,,,,,,Silkbloom Spiritfox,torikushiii 1.6.6 (reviewed name)
 夢華の九尾,,,,,,,Dreambloom Nine-Tail,torikushiii 1.6.6 (reviewed name)
 蒜絨,,,,,,,Garlicfluff,torikushiii 1.6.6 (reviewed name)
