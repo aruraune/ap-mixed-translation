@@ -527,7 +527,7 @@ EX会心率,30,EX CRIT Rate
 回復効果アップ,26,Healing Bonus Up
 モフンガ,26,Snowpup
 調律,26,Tuning
-星識レベル20で解放,26,Unlocked at Star Sense Lv. 20
+星識レベル20で解放,26,Unlocks at Star Sense Lv. 20
 カイエ,26,Kaie
 ノーマ,26,Norma
 協力攻撃スキル,26,Co-op Attack Skill
@@ -5533,7 +5533,7 @@ I can't leave this cauldron. Would you gather it for me?"
 未装備,4,Unequipped
 すべての小屋,4,All Huts
 装備変更,4,Change Gear
-行商人,4,Peddler
+行商人,4,Traveling Merchant
 プレゼントショップ,4,Gift Shop
 着替え,4,Change Outfit
 芽吹の谷のエリアレベルが2になり、クエスト「『星冠杯』大会」を受注してクリアすると解放,4,"Unlocks after reaching Area Lv. 2 in Sprout Valley and accepting and completing the quest ""Star Crown Cup""."
@@ -52415,9 +52415,9 @@ Eスキル追撃,1,E Skill Follow-Up
 ヘビースマッシュ（追撃）,1,Heavy Smash (Follow-Up)
 ヘビースマッシュ（追撃小）,1,Heavy Smash (Small Follow-Up)
 ヘビースマッシュ（通常テンプレート）,1,Heavy Smash (Standard Template)
-パーティースキル第1期-バブル,1,Party Skill Phase 1 - Bubble
+パーティースキル第1期-バブル,1,Party Skill Season 1 - Bubble
 パーティースキル第1期-墨吐き,1,Party Skill Season 1 - Ink Spit
-パーティースキル第1期-ステルス,1,Party Skill Phase 1 - Stealth
+パーティースキル第1期-ステルス,1,Party Skill Season 1 - Stealth
 パーティースキル第1期-突撃,1,Party Skill Season 1 - Charge
 パーティースキル第1期-防御シールド,1,Party Skill Season 1 - Defensive Shield
 パーティースキル第1期-加速,1,Party Skill Season 1 - Accelerate
@@ -52650,8 +52650,8 @@ Can trigger while off-field.[6]"
 棺桶 死亡,1,Coffin Death
 棺桶 調律2出生2 Rスキル,1,Coffin Tuning 2 Spawn 2 R Skill
 アニス_小スキル爆発,1,Anais - Skill Explosion
-ローグライク_砲塔ランク0攻撃,1,Roguelike_Turret Rank 0 Attack
-ローグライク_砲塔ランク1攻撃,1,Roguelike_Turret Rank 1 Attack
+ローグライク_砲塔ランク0攻撃,1,Roguelike - Turret Rank 0 Attack
+ローグライク_砲塔ランク1攻撃,1,Roguelike - Turret Rank 1 Attack
 ローグライク_砲塔Eスキル攻撃,1,Roguelike - Turret E Skill Attack
 ローグライク_砲塔Qスキル攻撃,1,Roguelike - Turret Q Skill Attack
 ローグライク_砲塔2_ランク0攻撃,1,Roguelike - Turret 2 Rank 0 Attack
@@ -69054,7 +69054,7 @@ We found your friends safe and sound, Starborn. Now I can go home with my head h
 はっ！？だ、だれだ！敵襲かぁ！？,1,Huh?! W-who's there?! Are we under attack?!
 なんだぁ、テララと星臨者か……,1,"Oh, it's you, Terara. And the Starborn..."
 あとはシャアモンと……んん？おっきいシャアモンもいるのか？,1,"And the Shaamon... Huh? Is that a big Shaamon with you, too?"
-妖精とエルフは違うのだ！,1,Fairies and elves are not the same!
+妖精とエルフは違うのだ！,1,Fairies and elves aren't the same!
 はじめまして、私はシンフォーリア。星臨者さまのお伴をしています。,1,"Nice to meet you. I'm Symphoria, traveling with the Starborn."
 おおぉ……高貴なエルフがシャルル村に……？,1,Ohhh... A noble elf in Charlulu Village...?
 星臨者、仲間が見つかってよかったなぁ……じゃ、オレ寝るわ。,1,"Glad you found your friends, Starborn... Anyway, I'm going back to sleep."
@@ -99844,8 +99844,8 @@ Lv.MAX未満,1,Below Max Lv.
 星識レベル20になり、メインストーリー【第一章V】クリア後に異脈の星巣を解放,1,"Variant Star Nest unlocks after reaching Star Sense Lv. 20 and completing Main Story Chapter 1, Part V."
 共通キャラクター編成,1,Shared Character Setup
 共通キボ編成,1,Shared Kibo Setup
-レベル5で解放,1,Unlocked at Level 5
-レベル10で解放,1,Unlocked at Level 10
+レベル5で解放,1,Unlocks at Level 5
+レベル10で解放,1,Unlocks at Level 10
 メインチャット,1,Main Chat
 パーティチャット,1,Party Chat
 キボ装飾,1,Kibo Decorations
@@ -99855,7 +99855,7 @@ Lv.MAX未満,1,Below Max Lv.
 願いの家具ショップ,1,Wish Furniture Shop
 満腹度施設,1,Fullness Facility
 冒険手帳,1,Adventure Notebook
-レベル23で危機討伐解放,1,Crisis Hunt unlocked at Level 23
+レベル23で危機討伐解放,1,Crisis Hunt unlocks at Level 23
 星脈の巣穴,1,Star Vessel Burrow
 鉱場を出た後、寒悠悠と塗山小玉の姿は見当たらなかった。ランプブラックへ行って、目撃情報がないか聞いてみよう。,1,"After leaving the mine, Han Youyou and Tushan Xiaoyu were nowhere to be seen. Go to Lampblack and ask if anyone saw them."
 エルフのアーチャー、シンフォーリアと妖精のルミィは、森の奥深くへと駆けていった……,1,"Symphoria, the elven archer, and Lumi, the fairy, ran deep into the forest..."
@@ -104970,7 +104970,7 @@ Lv.100 名前テキスト,1,Lv. 100 Name Text
 金属質の竜王時代の彫像。雷が落ちたらどうなるか……？,1,A metal statue from the Dragon King's era. What would happen if lightning struck it...?
 戦闘終了を待っています。,1,Waiting for the battle to end.
 フレンド申請はありません。,1,No friend requests.
-推奨：<color={0}CC>レベル{1}</color>,1,Recommended: <color={0}CC>Level {1}</color>
+推奨：<color={0}CC>レベル{1}</color>,1,Recommended: <color={0}CC>Lv. {1}</color>
 読み込み中です。しばらくお待ちください。,1,Loading. Please wait.
 石陣ギミックを完了して石柱を修復する,1,Solve the stone array puzzle to restore the stone pillar.
 メンバーが出発準備完了後、ダンジョンに入れます。,1,Enter the dungeon once all members are ready.
