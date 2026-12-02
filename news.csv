@@ -82,13 +82,13 @@ Yostar ID連携特典,Yostar ID Link Bonus
 ・「始源の観測」は10回観測のみ利用でき、1回につき「無垢な痕跡」8個を消費します。,"- ""Primordial Observation"" only allows 10× Observations, each consuming 8 ""Pristine Trace""."
 ・累計30回の観測を行うと、「始源の観測」は終了します。,"- ""Primordial Observation"" ends after 30 Observations in total."
 イベント「星降る旅行記」,"Event ""Travelogue of Falling Stars"""
-メインストーリー 第一章「はじめての芽吹の谷」を「先へ進む」までクリア,"Clear Main Story Chapter 1 ""First Time in Sprout Valley"" up to ""Proceed"""
+メインストーリー 第一章「はじめての芽吹の谷」を「先へ進む」までクリア,"Clear Main Story Chapter 1 ""First Steps in Sprout Valley"" up to ""Keep moving forward"""
 イベント期間中、ゲームにログインすると、当日の報酬を受け取れます。,Log in during the event to receive that day's reward.
 ログイン報酬は毎日5:00（UTC+9）に更新されます。,Login rewards reset daily at 5:00 (UTC+9).
 【イベント報酬】,[Event Rewards]
 累計7日間ログインすると、「煌めく痕跡」×10を獲得できます。,"Log in for 7 days in total to receive ""Glimmering Trace"" ×10."
 イベント「星旅の記録・旅立ち」,"Event ""Star Journey Record: Departure"""
-メインストーリー 第一章「はじめての芽吹の谷」を「スターリンクしたあと」までクリア。,"Clear Main Story Chapter 1 ""First Time in Sprout Valley"" up to ""After forming a Starlink""."
+メインストーリー 第一章「はじめての芽吹の谷」を「スターリンクしたあと」までクリア。,"Clear Main Story Chapter 1 ""First Steps in Sprout Valley"" up to ""After forming a Starlink""."
 ・期間中、「星旅の記録」の任務をクリアすると、「記録ポイント」を獲得できます。累計ポイントに応じて、各段階の報酬を受け取れます。,"- During the period, clear ""Star Journey Record"" missions to earn ""Record Points"". Rewards for each tier are given based on your total points."
 ・イベントでは、合計で「無垢な痕跡」40個、「時を紡ぐ誓い」1個を獲得できます。,"- In total, the event gives 40 ""Pristine Trace"" and 1 ""Vow That Weaves Time""."
 ※「時を紡ぐ誓い」を使うと、下記の★5アニマから1つを選んで獲得できます：,"* Use ""Vow That Weaves Time"" to choose one of the following ★5 Anima:"
@@ -233,3 +233,7 @@ Yostar ID連携特典,Yostar ID Link Bonus
 ・特定の条件で、データのダウンロードを促すメッセージが誤って表示される問題,"・Fixed an issue where, under certain conditions, a message asking you to download data appeared by mistake"
 ・特定の条件において、「都市国家フリス」エリアのフレームレートに異常が発生する問題を改善しました。,"・Improved an issue where, under certain conditions, the frame rate dropped abnormally in the ""Fleece City"" area."
 ・ショップ「初見の贈りもの」の画面全体の表示を改善しました。,"・Improved the overall display of the ""Welcome Gift"" shop screen."
+イベント「キボ偵察隊」,"Event ""Kibo Scouts"""
+2026年12月3日 5:00（UTC+9） ～ 2026年12月17日 4:59（UTC+9）,"December 3, 2026 5:00 (UTC+9) – December 17, 2026 4:59 (UTC+9)"
+・期間中、毎日の調査任務をクリアすると、イベント報酬を獲得できます。,"・During the event, complete daily research tasks to earn event rewards."
+「曙光のタマゴ」、「大粒の源脈の実」、「完熟の星満の果実」など,"""Daybreak Egg"", ""Large Wellspring Fruit"", ""Ripe Starfilled Fruit"" and more"
