@@ -5163,7 +5163,7 @@ HPが800増加する。",4,"ATK +50.
 DEF +60.
 HP +800."
 薄明の星灯り,4,Twilight Starlight
-おいしい！,4,Delicious!
+おいしい！,4,It's delicious!
 大芸術家,4,Great Artist
 平らな空き地。様々な建物を設置できます。,4,"A flat, open lot with room for a variety of buildings."
 <color=#ef903d>地元素の微粒子</color>の1日あたりの産出量<color=#ef903d>+90</color>,4,Daily <color=#ef903d>Earth Elemental Particles</color> output <color=#ef903d>+90</color>
@@ -6019,7 +6019,7 @@ I've got a feeling something strange is bound to happen if we stick together."
 蒜鳥,3,Garlicbird
 騎士としての伝説の旅が、いまはじまるんだ！,3,My legendary journey as a knight starts now!
 おいしいの、あげる。だから、いっしょに遊んで？,3,Abby has something yummy for you. Will you play with Abby?
-うん、いい感じ！,3,"Yeah, nice!"
+うん、いい感じ！,3,"Yep, that's going nicely!"
 チャット背景,3,Chat Background
 チャット吹き出し,3,Chat Bubble
 ありがとう,3,Thanks!
@@ -8293,9 +8293,9 @@ and raise your area level!"
 うん、星臨者さんが一緒に戦ってくれる。そう思うと、わたし……,3,"Right. The Starborn will fight with me. When I think of it like that, I..."
 大丈夫。もう、怖くないよ！,3,I'm okay. I'm not scared anymore!
 ほら、よそってやる。,3,"Here, let me get you a bowl."
-ルタの持ってきた肉のスープを飲んだ。,3,I drank the meat soup Ruta brought over.
+ルタの持ってきた肉のスープを飲んだ。,3,I drank the meat soup Ruta brought.
 ははっ！まだあるぞ！これも食え！焼きたての串焼きだ！,3,Haha! Plenty more where that came from! Try these fresh-off-the-grill skewers!
-ルタの持ってきた肉の串焼きを食べた。,3,I ate the meat skewers Ruta brought over.
+ルタの持ってきた肉の串焼きを食べた。,3,I ate the meat skewers Ruta brought.
 さいこー！,3,That's amazing!
 蒸したばっかの肉もあるぞ！,3,And some freshly steamed meat!
 ル、ルタの持ってきた肉の蒸し料理を食べた……,3,I tried s-some of the steamed meat Ruta brought...
@@ -8359,7 +8359,7 @@ Won't answer when like this."
 安心してください！最優先事項はもちろん、シャルル村の皆さんを手伝って、進化教団を打ち倒すことです。,3,Don't worry! Our first priority is helping Charlulu Village defeat the Evolutionary Order.
 ド、ドラゴン！？そんな生きもの、本当に存在してるんですか？,3,D-dragons?! They really exist?
 このまえ、夢で見たんだ。,3,I saw one in a dream the other day.
-なーんだ、夢だったんですね。,3,"Oh, so it was just a dream."
+なーんだ、夢だったんですね。,3,"Aw, so it was just a dream."
 でも、本当にドラゴンがいるとしたら、きっと山のような財宝を守ってるんでしょうね！,3,"But if dragons really do exist, they must be guarding mountains of treasure!"
 こういう遺跡を見かけるたびに、なかを調べたくなってしまいます！,3,"Whenever I find ruins like these, I just have to see what's inside!"
 ここからすこし歩くともう禁域だよ。あそこのスーニヤは危険なんだ。あまりうろつかないようにね。,3,The forbidden area is just a short walk from here. The Sunya there is dangerous. Try not to wander too far.
@@ -14478,7 +14478,7 @@ would you like to come with me?"
 "ああ、奇襲を受けて、凶獣の一群に防衛線を突破されてしまってな……
 すべて私の責任だ。",2,"Yes. They took us by surprise and a pack of fiendbeasts broke through our defenses...
 I take full responsibility."
-負傷した方もいるのですね……,2,So there are injured people as well...
+負傷した方もいるのですね……,2,"So some people were hurt, too..."
 たった一夜でこんなことになるとは……,2,All this in just one night...
 ソール！こんなところで横になってどうしたんだ？,2,Sol! What are you doing lying down out here?
 "ううぅ……テララか。
@@ -14577,7 +14577,7 @@ They're fighting the Evolutionary Order!"
 急いで加勢するぞ！,2,"Come on, let's give them a hand!"
 ファランタ、ミィティ！,2,Faridah! Mitty!
 イェクウ、助力に感謝する。,2,"Thank you for coming to our aid, Yekuu."
-残るはここだけね。,2,"This is the only place left, huh."
+残るはここだけね。,2,This is the only place left.
 うん！木材を運ぶのは、わたしに任せて！,2,Okay! I'll haul the lumber!
 よーし！やってやるのだ！,2,All right! Let's do this!
 ハハハ！鍛冶なら任せとけ！,2,Ha ha ha! Leave the smithing to me!
@@ -17256,7 +17256,7 @@ We'll move this Kibo somewhere safe."
 "うぅ……このままじゃ点検に間に合わないよ！
 どこ、どこにあるの……？",2,"Oh no... I'll miss the inspection at this rate!
 Where did I put them...?"
-ずいぶん焦ってるみたいだね。なにかあったの？,2,You seem pretty flustered. Did something happen?
+ずいぶん焦ってるみたいだね。なにかあったの？,2,You look pretty flustered. Has something happened?
 "今朝フリスに戻ってきた飛空船を点検しなきゃいけないんだけど、
 整備に使うスパナとペンチが見当たらないんだ……",2,"I have to inspect the airship that returned to Fleece this morning,
 but I can't find my wrench or pliers..."
@@ -17346,7 +17346,7 @@ I'm sure Reed will love it!"
 "「こんにちは、僕のクッキー食べてみる？」……だめだ、堅苦しすぎる……
 「クッキーいる？これ、僕が焼いたんだ」……これじゃあ馴れ馴れしすぎる……",2,"""Hello, would you like to try my cookies?""... No, too formal...
 ""Want a cookie? I baked these myself.""... No, too familiar..."
-きみ、空気としゃべってるの？,2,Are you talking to thin air?
+きみ、空気としゃべってるの？,2,Are you talking to the air?
 "うわあっ！？び、びっくりした……！
 ち、ちがうよ、空気となんか話してない！",2,"Whoa!? Y-you startled me...!
 N-no! I wasn't talking to the air!"
@@ -17531,7 +17531,7 @@ Bringing it all together so neatly is harder than it looks."
 貴重なご指導に感謝いたします。この教訓を活かして戦略を練っておきますので。,2,Thank you for your instruction. I shall put what I learned to use in my next strategy.
 うぅ……真剣に指揮してたのに。星臨者さんって、本当に強いんだね。,2,"Ugh... I was trying so hard to lead them. You're really strong, Starborn."
 でも、負けないよ！私だって、みんなのまえに立てるように、もっと強くなるんだから！,2,But I'm not giving up! I'll get stronger so I can lead everyone too!
-このファイト、絶対忘れないよ……つぎは絶対に勝ってみせる！,2,"I'll never forget this fight... Next time, I'll definitely win!"
+このファイト、絶対忘れないよ……つぎは絶対に勝ってみせる！,2,I'll never forget this fight... I'll definitely win the next one!
 おお～！想像以上の作戦だったケロ！,2,"Wow! I never imagined a strategy like that, ribbit!"
 素晴らしい連携を見れて幸せケロ！『キボ観察ノート』を更新しないと！ありがとう、星臨者！,2,"What wonderful teamwork, ribbit! I must update my ""Kibo Observation Notes""! Thank you, Starborn!"
 こんにちは、ギルドの依頼で来ました。,2,Hello. I'm here about the guild request.
@@ -17554,7 +17554,7 @@ You'll need to fix it before you can climb to the top."
 ほかの方法を考えよう！",2,"I can't jump that high...
 Let's find another way up!"
 進化教団信者,2,Evolutionary Order Follower
-我々の計画を邪魔するな！！,2,Don't interfere with our plan!!
+我々の計画を邪魔するな！！,2,Stay out of our plans!!
 別の道を探すしかないのだ！,2,We'll have to find another way!
 "高いな……でも、この大妖精さまは
 これくらい怖くないのだ！",2,"That's quite a drop... but a great fairy like me
@@ -17621,7 +17621,7 @@ It'll be more fun with all of us!"
 おい、星臨者！ちょっと待ってくれ！いい知らせがあるんだ！,2,"Hey, Starborn! Hang on! I've got good news!"
 ふふん、いいか。『狩猟マスター』、『最強ハンター』、『村の模範』になるために必要な――,2,"Heh, listen up! If you want to be a ""Hunting Master,"" the ""Greatest Hunter,"" or a ""Model Villager,"" you'll need this..."
 『クエスト掲示板』がついに完成したぞ！,2,"The ""Quest Bulletin Board"" is finally ready!"
-『クエスト掲示板』？,2,"The ""Quest Bulletin Board""?"
+『クエスト掲示板』？,2,"""Quest Bulletin Board""?"
 生活の悩みに、周辺の困りごと、キボファイトの誘いまで、ぜんぶな！,2,"Everyday problems, trouble nearby, invitations to a Kibo Duel. It's all there!"
 そんなにたくさん貼れるんだね。,2,All that fits on there?
 "細かいことは気にすんなって！
@@ -17763,7 +17763,7 @@ Something weird's going on up ahead!"
 "あの……ボス……
 実はもうひとつお願いがあるんだ……",2,"Um... Boss...
 Could I ask one more favor...?"
-その……農園の設備をすこし充実させたいんだけど……,2,Well... I'd like to improve the Farm's facilities a little...
+その……農園の設備をすこし充実させたいんだけど……,2,Well... I'd like to improve the farm's facilities a little...
 "ずっと働いてる子たちに食事をあげないと、
 なんだか可哀想な気がして……",2,"I'd feel bad if we didn't feed the Kibo
 after they've been working so hard..."
@@ -55547,7 +55547,7 @@ pick up the supplies we'll need outside the village!"
 お薬は十分にありますから、もしものときはお任せください。",1,"It gets cold at this hour, so bundle up.
 I've plenty of medicine. If anything happens, leave it to me."
 き、気をつけるね……,1,I-I'll be careful...
-こら、うろうろしてないで、村長の家に行くぞ！,1,"Hey, quit wandering around! We're going to the Village Chief's house!"
+こら、うろうろしてないで、村長の家に行くぞ！,1,"Hey, quit wandering around! Let's get to the Village Chief's house!"
 いまなら朝ごはんにも間に合うかもしれない！,1,"If we go now, we might even make it in time for breakfast!"
 "いったん家に戻って、お薬を用意してきます。
 ふたりは<color=#fed196>広場で荷物の準備</color>をしてください……村の門のまえで集合しましょう。",1,"I'll head home and get some medicine ready.
@@ -55649,7 +55649,7 @@ Starborn, let's look around. There might be more treasure—"
 "ああ。じーじの代からあるはずだ。
 若いころは、狩りで遅くなったら、ここで夜を明かしてたって言ってたからな。",1,"Yeah. It's been here since my granddad's time.
 He said when a hunt ran late, he used to spend the night here."
-ウヴァ！ウヴァ！ウヴァッ――,1,Uva! Uva! Uvaa—
+ウヴァ！ウヴァ！ウヴァッ――,1,Ruff! Ruff! Ruuuff—
 "獣人のウォークライか？そういう
 風習は残ってないと思ってた。",1,"Is that a Furrian war cry? I thought
 customs like that had died out."
@@ -55803,7 +55803,7 @@ Asleep on watch again?!"
 give him a talking-to!"
 あそこ、だれか倒れてる……？,1,Is someone collapsed over there...?
 （あれは……ルルカ？）,1,(Is that... Luruka?)
-さっそくはじめましょうか！,1,Shall we get started right away?
+さっそくはじめましょうか！,1,Shall we get started?
 "わくわくするなあ！
 ウッドエルフの草刈りを見られるなんて！",1,"Oh, this'll be good!
 I get to see a Forest Elf clear weeds!"
@@ -55980,7 +55980,7 @@ Fine! Come along."
 これが私の尊厳であり、誇りだ。",1,"Whatever happens, I won't let my people be sacrificed...
 That's a matter of honor and pride for me."
 つまり、はじめから条件を受け入れるつもりだったと？,1,So you meant to accept the terms all along?
-それは、最後の手段だった。,1,That was the last resort.
+それは、最後の手段だった。,1,It was a last resort.
 だが、君たちの提示した条件には、説得力がある。,1,But you've made a convincing offer.
 これで、翼人の誇りを守ることができる……,1,This way we can preserve the Wingfolk's pride...
 星臨者！こっちだ、はやく！,1,"Starborn! Over here, quick!"
@@ -56012,8 +56012,8 @@ Does the Gardener really live in a place like this?"
 ミィティは気配に敏感ですから。",1,"Let's be careful.
 Mitty is quick to sense when someone's near."
 "ん……気のせいかな？
-だれかに見られてるような……",1,"Hm... is it just my imagination?
-It feels like someone's watching us..."
+だれかに見られてるような……",1,"Huh... Am I imagining it?
+I get the feeling someone's watching me..."
 "ん、いまの音は！？
 うーん……キボだったのかな？",1,"Hm? What was that sound?!
 Hmm... Maybe it was a Kibo?"
@@ -56232,7 +56232,7 @@ Cards came flying at me, one after another! Damn it, she was toying with me!"
 うん。その黒衣の女のせいで、ルルカは目を覚まさないんだ……,1,Yeah. Luruka hasn't woken up since that woman attacked her...
 目的……つまり、最初から狙いはルルカだったのか？とにかくあの女を見つけ出さなきゃ。|目的……つまり、最初から狙いはルルカだったってこと？とにかくあの女を見つけ出さなきゃ。,1,"What they came to do... Was Luruka their target all along? Either way, I've got to find that woman.|What they came to do... Was Luruka their target all along? Either way, I've got to find that woman."
 うん。ひと眠りしたら、だいぶ体が軽くなった。,1,Yeah. I feel a lot better after a nap.
-シンフォーリアたちと合流しよう。,1,Let's regroup with Symphoria and the others.
+シンフォーリアたちと合流しよう。,1,Let's meet up with Symphoria and the others.
 凶獣だぞ！,1,Fiendbeasts!
 ガヤックなのだ！加勢に来てくれたのか～！,1,It's Gayak! Did you come to help us?!
 ガヤックだけじゃない、イグニープにメルッポもいる！,1,"It's not just Gayak! There's Igneep and Melppo, too!"
@@ -56249,7 +56249,7 @@ Why are we being put through this again...?"
 ここはやはり、わたしの帰るべき場所ではなかったのかも……",1,"Maybe I should tell everyone to leave the valley...
 Maybe this was never the home I was meant to return to..."
 違うの、御霊さまの導きを疑っているわけじゃない！ただ、わたしにみんなの未来を担うことができるのか、自信がないだけ……,1,"No, I trust the Elder Spirit's guidance! I just don't know if I can take responsibility for everyone's future..."
-そう、だよね……,1,"Yeah, that's right..."
+そう、だよね……,1,Yeah... You're right...
 "わたしたちは、長い……長い道のりを歩いてきた。
 みんな、もう疲れ切ってる……",1,"We came such a long... long way.
 Everyone's exhausted..."
@@ -56257,7 +56257,7 @@ Everyone's exhausted..."
 わたしがこの地を守ってみせる！",1,"I can't give up. For your sake, and for everyone in the village.
 I'll protect this land!"
 これ以上、だれも死なせたりしない……タナ、ありがとう……,1,"I won't let anyone else die... Thank you, Tana..."
-心配はいりません……村のみなさんはわたしが守ります！,1,Don't worry... I will protect everyone in the village!
+心配はいりません……村のみなさんはわたしが守ります！,1,Don't worry... I'll keep everyone in the village safe!
 わたしがここにいるかぎり、だれひとり犠牲にはさせません！,1,"As long as I'm here, I won't let anyone be sacrificed!"
 あなたが結界を作るあいだ、わたしとダンハレイが野営地を守って、略奪の獣を足止めします！,1,"While you put up the barrier, Danharei and I will defend the camp and hold the marauding beast back."
 村のみなさんが不安に押しつぶされそうで、進むべき道を示してほしいと願っているのもわかっています……,1,I know the villagers are nearly sick with worry and want me to show them the way forward...
@@ -56268,7 +56268,7 @@ If we can hold out until then, our ancestors and the Elder Spirit will surely pr
 "大地の結晶カルマーナよ。我が名はシャルル……
 ソザンカの加護を受けし者、どうかこの願いを聞き届け……",1,"Kalamana, crystal of the earth. I am Charlulu...
 I bear Sozanka's blessing. Please hear my plea..."
-力をお貸しください――,1,Please lend me your power—
+力をお貸しください――,1,Please lend me your strength—
 この声を風に乗せ、空高く運んでください。この大地から昇る祈りをどこまでも、どこまでも高く！,1,"Carry my voice on the wind, high into the sky. Take this prayer from the earth higher and higher!"
 ソザンカの子の願いを聞き届けたまえ。どうか……この声よ、彼方に連なる雪山を越えてゆけ。,1,Hear the plea of a child of Sozanka. Please... carry my voice beyond the distant snow-covered mountains.
 わたしの声が聞こえるなら、どうか祈りに応えて……,1,"If you can hear my voice, please answer my prayer..."
@@ -56386,7 +56386,7 @@ Nobody but us can get close!"
 "いまはひとまず村に戻りましょう！
 ここでのことを村長さまに伝えなければ！",1,"Let's get back to the village for now!
 We have to tell the Village Chief what happened here."
-まずは一番シンプルなところからだ。|まずは一番シンプルなところから。,1,Let's start with the simplest part.|Let's start with the simplest part.
+まずは一番シンプルなところからだ。|まずは一番シンプルなところから。,1,Let's start with the easiest part.|Let's start with the easiest part.
 "凶獣と進化教団が攻めてきそうな道に<color=#fed196>防衛柵</color>を設置する。
 それで陣地の礎を作るんだ。|凶獣と進化教団が攻めてきそうな道に<color=#fed196>防衛柵</color>を設置する。
 それで陣地の礎を作るの。",1,"We'll put up <color=#fed196>barricades</color> on the routes the fiendbeasts and the Evolutionary Order are likely to take.
@@ -56406,7 +56406,7 @@ We're in trouble if they get behind us!"
 "カタルさん、もうすこし下がって。
 突っ込みすぎると敵に包囲されてしまいます！",1,"Katalua-san, please fall back a little.
 If you charge in too far, the enemy will surround you!"
-ご、ごめんね……つい勢いで……,1,S-Sorry... I got carried away...
+ご、ごめんね……つい勢いで……,1,S-sorry... I got carried away...
 "（みんなのようすはひと通り確認できたし……
 村長のところに戻って、これからのことを話し合おう）",1,"(I've checked on everyone now...
 I'd better head back to the Village Chief and talk about what to do next.)"
@@ -56422,8 +56422,8 @@ Was it always this big...?"
 タナ！,1,Tana!
 タナ！待って！どこに行くの！,1,Tana! Wait! Where are you going?!
 芽吹の谷が……燃えている……,1,Sprout Valley... is burning...
-タナ！応えて！どこにいるの！タナ！,1,Tana! Answer me! Where are you? Tana!
-そんな……キボたちが……,1,No... Kibo and the others...
+タナ！応えて！どこにいるの！タナ！,1,Tana! Answer me! Where are you?! Tana!
+そんな……キボたちが……,1,"Oh, no... The Kibo..."
 "略奪の獣……おやめなさい！
 もうこの子たちを傷つけないで！",1,"Marauding beast... Stop!
 Leave the Kibo alone!"
@@ -56461,7 +56461,7 @@ Eat some fruit to keep your strength up! It's only over if we give up!"
 Who made that rule? Come on, I'll show you what I can do!"
 やってやる！村とボクらのシャーマンのために！,1,We can do this! For our village and our shaman!
 肉屋のルタおじさん、雑貨屋のカークさん……,1,"Uncle Ruta the butcher, and Kirk-san from the general store..."
-来い！ここは通さないぞ！,1,Come on! You're not getting past here!
+来い！ここは通さないぞ！,1,Come on! You're not getting past me!
 "壊そうたってそうはいかねぇからな！
 この谷の景色には、まだ飽きてねぇ！",1,"You won't tear this place down that easy!
 I ain't tired of looking at this valley yet!"
@@ -75136,7 +75136,7 @@ Now I feel a little silly for worrying so much."
 "こんなの、アタシらしくない！
 気合いを入れなきゃな！",1,"This isn't like me at all!
 Time to fire myself up!"
-ウヴァ――！,1,Uva—!
+ウヴァ――！,1,Ruuuff—!
 へへっ、ありがとな、{playerName}。,1,"Hehe, thanks, {playerName}."
 "やっぱり話すと楽になるな！
 もやもやしてた悩みごとが、ぜんぶどっかに飛んでった！",1,"Talking really does help!
@@ -99135,7 +99135,7 @@ Beans! What about beans!? Could I make them the ultimate crop?"
 I thought we'd have a little celebration, but I got carried away cooking."
 "森の防火は、みんなの責任です。
 日ごろからご理解とご協力をいただき、感謝いたします！",1,"Forest fire prevention is everyone's responsibility.
-Thank you for your understanding and cooperation as always!"
+Thank you for your continued understanding and cooperation!"
 （このハンマーの柄にパイパーの名前が……まさか自分がもう一本持ってること忘れてたのか？）,1,(Piper's name is on this hammer... Did Piper forget about having a spare?)
 "実は、いままで人に贈ったものって、自分ではあまり試したことがなかったんですよね。
 今度は、私の分も一緒に買って味わってみたいです……",1,"I haven't actually tried many of the things I've given people.
@@ -99281,7 +99281,7 @@ But very few are anywhere near that big."
 "この遺跡付近の渓谷には、スーニヤが大量に集まってるのだ……
 あまり近づかないほうがよさそうだぞ。",1,"There's a lot of Sunya collecting in the ravine by those ruins...
 We'd better keep our distance."
-このスーニヤ……あっちの渦のほうから流れてきているね。,1,These Sunya... they're flowing in from that vortex over there.
+このスーニヤ……あっちの渦のほうから流れてきているね。,1,This Sunya... It's flowing in from that vortex over there.
 "あれは、シャルル村の『禁域』か。
 いったい……あの場所でなにがあったのだ？",1,"Is that the ""Forbidden Zone"" in Charlulu Village?
 What in the world happened there?"
@@ -99346,7 +99346,7 @@ if you wish on a shooting star, your wish will come true."
 "あなたとの約束を果たせなかった……
 あなたの犠牲を無意味なものにしてしまった……",1,"I couldn't keep my promise to you...
 I've made your sacrifice count for nothing..."
-わたしは、あのときと同じ……結局なにも変わらない……,1,"I'm the same as back then... In the end, nothing changes..."
+わたしは、あのときと同じ……結局なにも変わらない……,1,"I'm the same as back then... In the end, nothing has changed..."
 故郷を追われたのは……これで何度目でしょう？,1,How many times have I been driven from my home...?
 「あの丘さえ越えれば……」,1,"""If we can just get over that hill..."""
 「あの丘さえ越えれば、新しい故郷がそこに」,1,"""If we can just get over that hill, we'll find a new home."""
@@ -99360,7 +99360,7 @@ I've made your sacrifice count for nothing..."
 豊朔には、雪はいつも遅れてやってきます。,1,Snow always arrives late in the Harvest Cycle.
 そして万物をその腕に抱き、本来の姿に象っていく。,1,Then it gathers everything into its arms and gives it back its true shape.
 ですが、わたしは雪が嫌いでした……,1,But I used to hate the snow...
-わたしの記憶にある雪は……,1,The snow in my memory...
+わたしの記憶にある雪は……,1,The snow I remember...
 たくさんの同胞を連れ去り……,1,It took so many of my people away...
 心臓を突き刺す冷たい痛みを残して行くだけだった。,1,All it left was an icy pain piercing my heart.
 はじめてこの谷に踏み入ったあの日……,1,"That day, when I first set foot in this valley..."
@@ -99421,7 +99421,7 @@ That means we really can direct where the energy goes—"
 "あの石はきっとほかとは違う秘密があるはずよ！
 {playerName}、岸にまだ同じような石がないか、一緒に探して！",1,"There must be something special about that stone!
 {playerName}, help me look for others like it along the shore!"
-ん？これは……,1,Hm? This is...
+ん？これは……,1,Hm? What's this...?
 これ、アヴィーナちゃんの本だよね？,1,"This is Avina-chan's book, isn't it?"
 "どれどれ……
 うん、今回のこととか、たくさん書いてるね……",1,"Let's see...
@@ -99575,7 +99575,7 @@ Please don't overdo it. You've only just woken up yourself."
 "よし、俺もこのあたりで帰らせてもらう。
 モモの仕事も見てやらないといけないからな。",1,"All right, I'd better be off.
 I need to check on Momo's work, too."
-エンカク、今日はありがとう。,1,"Enkaku, thanks for today."
+エンカク、今日はありがとう。,1,"Enkaku, thanks for your help today."
 "ハハハ！礼はいい。
 困ったらいつでも呼ぶんだぞ。",1,"Ha ha! No need to thank me.
 Give me a shout if you need a hand."
@@ -99666,7 +99666,7 @@ Cause any more trouble and I won't go easy on you!"
 伝説とは正反対の、恐ろしい光景――,1,"Something terrifying, nothing like the legend—"
 邪悪な気が空を覆い、タナの輝きは失われ……,1,A dark presence blanketed the sky. Tana's light went out...
 白い狼もシャルルさまから去り……,1,"The White Wolf left Charlulu-sama, too..."
-ただシャーマンだけが、悲嘆に震えている。,1,"Only the shaman remains, trembling in grief."
+ただシャーマンだけが、悲嘆に震えている。,1,Only the shaman trembled with grief.
 わたしには、シャルルさまの苦しみが自分のことのようにわかるのです……,1,I feel Charlulu-sama's pain as if it were my own...
 "大いなる災厄にさらされたとき、
 感情は色褪せ、おのれの無力に絶望していました。",1,"Faced with that great calamity,
