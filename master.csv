@@ -6220,7 +6220,7 @@ HP +60"
 伐採,3,Logging
 採鉱,3,Mining
 心得,3,Mastery
-好感度,3,Affinity
+好感度,3,Bond
 パス経験値,3,Pass EXP
 対応するエリアの市場で取引を完了すると、その市場の評判ポイントを獲得できる。,3,Complete trades in a region's market to earn Renown Points for that market.
 各エリアの市場での注文と誠実な取引を通して、すこしずつ積み重ねられていく評価。誠意をもって接すれば、必ず信用が返ってくるものだ。,3,A reputation built little by little through market orders and honest dealings across the regions. Treat people sincerely and they'll return your trust.
@@ -7348,7 +7348,7 @@ They're a bargain, so come back anytime."
 今回は、<color={highlight}>『敵の退治』</color>エンディングを見てみよう！,3,"This time, let's watch the <color={highlight}>""Taking Down the Enemy""</color> ending!"
 修行中にたくさんの新しい仲間と出会えたね！,3,You met so many new friends while training!
 ここを押して、小玉さんがみんなと結んだ縁を確認しよう！,3,Tap here to see the bonds Xiaoyu formed with everyone!
-<color={highlight}>縁の結び</color>を使うと、小玉さんと仲間たちの<color={highlight}>初期好感度</color>を上げられるの。,3,Use <color={highlight}>Fate Knots</color> to raise Xiaoyu's <color={highlight}>starting Affinity</color> with her friends.
+<color={highlight}>縁の結び</color>を使うと、小玉さんと仲間たちの<color={highlight}>初期好感度</color>を上げられるの。,3,Use <color={highlight}>Fate Knots</color> to raise Xiaoyu's <color={highlight}>starting Bond</color> with her friends.
 なんどもプレイして、小玉さんにたくさんの仲間と縁を結んでもらおう！,3,Play again to help Xiaoyu bond with more friends!
 『試練』では、達成済みエンディングのデータを使って、より強い敵に挑戦できるの！,3,"In ""Trials,"" use the data from an ending you've reached to fight stronger enemies!"
 最終的な試練のポイントはランキングに記録されるよ。最終順位も忘れずに確認してね！,3,Your final trial score goes on the leaderboard. Remember to check your rank!
@@ -7356,7 +7356,7 @@ They're a bargain, so come back anytime."
 縁を結んだ仲間も増えてるからね！,3,"You've bonded with more friends, too!"
 出発前に、忘れずに仲間を呼んで、手伝ってもらうにゃ！,3,"Before leaving, remember to call your friends for help!"
 見て。小玉さんと縁を結んだ仲間が助けに来てくれたにゃ！,3,Look! The friends Xiaoyu bonded with came to help!
-サポート仲間の<color={highlight}>好感度レベルが1以上</color>の時、確率でその仲間の<color={highlight}>修行サポート</color>が発生するの！,3,Companions at <color={highlight}>Affinity Lv. 1 or higher</color> have a chance to provide <color={highlight}>Training Support</color>!
+サポート仲間の<color={highlight}>好感度レベルが1以上</color>の時、確率でその仲間の<color={highlight}>修行サポート</color>が発生するの！,3,Companions at <color={highlight}>Bond Level 1 or higher</color> have a chance to provide <color={highlight}>Training Support</color>!
 修行サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅に上昇</color>させてくれるよ！,3,Training Support can boost <color={highlight}>this session's training results</color> <color={highlight}>by a lot</color>!
 仲間のサポートで、小玉さんがどんな修行成果を得られるか見てみよう！,3,Let's see what Xiaoyu can achieve with help from her friends!
 星臨者！『天道の余塵』が解放されたのだ！さっそく見てみよう！,3,"Starborn! ""Heavenly Dust"" is unlocked! Let's take a look!"
@@ -7436,7 +7436,7 @@ for rewards in the shop!"
 今回は、まずここを押して<color={highlight}>『抜刀』</color>エンディングを確認しよう。,3,"First, press here to view the <color={highlight}>""Blade Drawn""</color> ending."
 ハンター大会への参加を通じて、千代さんはたくさんのよき友と巡り会った。,3,Chiyo made lots of close friends during the Hunter Tournament.
 <color={highlight}>『狩猟ポイント』</color>で、よき友たちに教えを請うことができるよ。,3,"Spend <color={highlight}>""Hunting Points""</color> to learn from your close friends."
-初期ステータスのアップ、よき友の初期好感度の増加、新たなサポートのよき友の解放,3,"Raise starting stats and starting Affinity with close friends, and unlock new friends who can help."
+初期ステータスのアップ、よき友の初期好感度の増加、新たなサポートのよき友の解放,3,"Raise starting stats and starting Bond with close friends, and unlock new friends who can help."
 なんどもプレイして、もっとたくさんの『狩猟ポイント』を獲得しよう！,3,"Play again to earn more ""Hunting Points""!"
 『試練』では、達成済みエンディングのステータスを使って、より強い獲物を狩れるんだにゃ！,3,"In ""Trials,"" you can use the stats from an ending you've reached to hunt tougher prey!"
 最終的な出征ポイントは冒険者ギルドのランキングに記録されるよ。試練の最終順位も忘れずに確認してね！,3,Your final expedition score goes on the Adventurers' Guild leaderboard. Remember to check your final trial rank!
@@ -7444,8 +7444,8 @@ for rewards in the shop!"
 千代さんが巡り会ったよき友が増えたよ。,3,Chiyo's made more close friends!
 出発前に、忘れずによき友を冒険へ誘うにゃ！,3,"Before setting out, remember to invite your close friends along!"
 見て。千代さんと知り合ったよき友が助けに来てくれたにゃ！,3,Look! One of Chiyo's close friends has come to help!
-よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します,3,A close friend at <color={highlight}>Affinity Level 1 or higher</color> has a chance to provide <color={highlight}>Affinity Support</color>.
-好感度サポートは、今回の修習の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させます,3,Affinity Support gives this session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
+よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します,3,A close friend at <color={highlight}>Bond Level 1 or higher</color> has a chance to provide <color={highlight}>Bond Support</color>.
+好感度サポートは、今回の修習の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させます,3,Bond Support gives this session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
 よき友の助けで千代さんがどんな修行の成果を得られるか、見に行こう！,3,Let's see what Chiyo's training achieves with help from close friends!
 迷跡の森の奥深くには封印された秘宝が隠されていて、強力なキボたちに守られてるの。,3,"A sealed treasure lies deep in the Forest of Lost Trails, guarded by powerful Kibo."
 そんなキボを狩猟することが、ギルドから出された新しいクエストだよ。,3,The guild's new quest is to hunt those Kibo.
@@ -10829,14 +10829,14 @@ This way is right."
 原初の雫,2,Primordial Droplet
 星脈エネルギー分布のバランスを保つための原則。,2,A principle that keeps the distribution of Star Vessel energy in balance.
 秩序はときの流れのなかで損なわれ、星の律動は世界に散らばった。星の律動によって秩序を修復すれば、エネルギーの流れがスムーズになり、星臨者の能力を高めることができる。万物は均衡へと向かうものであり、星脈もまた同様である。,2,"Order broke down with time, and the Star Rhythms scattered across the world. Restoring order with a Star Rhythm lets energy flow freely again and strengthens the Starborn. All things seek balance, and the Star Vessel are no exception."
-キャベッコをモデルにしたふわふわのぬいぐるみ。仲間に贈ると好感度がアップする。,2,A fluffy plush modeled on a Birdling. Give it to a companion to raise Affinity.
-果物がぎっしり詰まったかご。仲間に贈ると好感度がアップする。,2,A basket filled to the brim with fruit. Give it to a companion to raise Affinity.
-摘んだばかりの花で作ったブーケ。仲間に贈ると好感度がアップする。,2,A bouquet of freshly picked flowers. Give it to a companion to raise Affinity.
-ルビッツの刺繍があしらわれたハンカチ。仲間に贈ると好感度がアップする。,2,Handkerchiefs with Rubitz embroidery. Gifting to friends increases favorability.
-特盛炙り肉丼と交換できる引換券。仲間に贈ると好感度がアップする。,2,A voucher redeemable for a Hearty Seared Meat Bowl. Give it to a companion to raise Affinity.
-心地よい香りのハーブで作った特製ハーブティー。仲間に贈ると好感度がアップする。,2,A special tea brewed with fragrant herbs. Give it to a companion to raise Affinity.
-美しく精巧な水晶のアクセサリーがきらめいている。仲間に贈ると好感度がアップする。,2,"Beautiful, intricately worked crystal ornaments that catch the light. Give them to a companion to raise Affinity."
-プロミリアで大流行の卓上ゲーム。仲間に贈ると好感度がアップする。,2,A tabletop game that's all the rage in Promilia. Give it to a companion to raise Affinity.
+キャベッコをモデルにしたふわふわのぬいぐるみ。仲間に贈ると好感度がアップする。,2,A fluffy plush modeled on a Birdling. Give it to a companion to raise Bond.
+果物がぎっしり詰まったかご。仲間に贈ると好感度がアップする。,2,A basket filled to the brim with fruit. Give it to a companion to raise Bond.
+摘んだばかりの花で作ったブーケ。仲間に贈ると好感度がアップする。,2,A bouquet of freshly picked flowers. Give it to a companion to raise Bond.
+ルビッツの刺繍があしらわれたハンカチ。仲間に贈ると好感度がアップする。,2,Handkerchiefs with Rubitz embroidery. Gifting to friends increases Bond.
+特盛炙り肉丼と交換できる引換券。仲間に贈ると好感度がアップする。,2,A voucher redeemable for a Hearty Seared Meat Bowl. Give it to a companion to raise Bond.
+心地よい香りのハーブで作った特製ハーブティー。仲間に贈ると好感度がアップする。,2,A special tea brewed with fragrant herbs. Give it to a companion to raise Bond.
+美しく精巧な水晶のアクセサリーがきらめいている。仲間に贈ると好感度がアップする。,2,"Beautiful, intricately worked crystal ornaments that catch the light. Give them to a companion to raise Bond."
+プロミリアで大流行の卓上ゲーム。仲間に贈ると好感度がアップする。,2,A tabletop game that's all the rage in Promilia. Give it to a companion to raise Bond.
 メーツァがとりわけ気に入っている家具。この地で過ごすなかで生まれた心の動きを編み込んだ、大切な暮らしの一部。,2,"One of Metsa's favorite pieces of furniture. It holds the feelings woven into all the time she has spent here, now a cherished part of her everyday life."
 メーツァが愛用する家具で、彼女の日常にささやかな彩りを添えてくれる。,2,A piece of furniture Metsa loves to use. It brings a little color to her everyday life.
 幽花の籠,2,Everlasting Flower Basket
@@ -18362,7 +18362,7 @@ You little rascals, no more running off on your own."
 農園製作,2,Farm Crafting
 活躍度クエスト,2,Activity Quest
 レーダーマップ,2,Radar Map
-キャラクター好感度,2,Character Affinity
+キャラクター好感度,2,Character Bond
 キャラクタープレゼント,2,Character Gift
 願いの家具,2,Wish Furniture
 キャラの寮,2,Character Dorm
@@ -28060,11 +28060,11 @@ Day Three: ""Rainbow Crystal"" x300, ""Uni"" x30000"
 独特の風味の果物や殻が硬くてなかなか割れない果物もあるけれど、こういった贈りものを喜ぶ者はいるはずだ。,1,"Some of the fruit tastes unusual, and some shells are almost impossible to crack. Still, someone is bound to appreciate a gift like this."
 フリスの花屋の老店主いわく、「美しい花束は、美しい者にこそ相応しい」。,1,"In the words of an old Fleece florist, ""Beautiful flowers belong in beautiful hands."""
 刺繍されているルビッツはいまにも動き出しそうだ――「食べちゃだめだよ！ハンカチもルビッツも！」,1,"The embroidered Rubitz seems to be about to start moving—""Don't eat it! Handkerchiefs and Rubitz!"""
-革張りの手帳。仲間に贈ると好感度がアップする。,1,A leatherbound notebook. Give it to a companion to raise Affinity.
+革張りの手帳。仲間に贈ると好感度がアップする。,1,A leatherbound notebook. Give it to a companion to raise Bond.
 忘れたくないことは、すぐに書き留めておくべきだ。,1,"If there's something you don't want to forget, write it down right away."
 「この引換券を星臨者の農園のリリカのところに持っていけば、特盛炙り肉丼と交換できる。1回につき1枚のみ使用可能で、使用期限なし」,1,"""Take this voucher to Lilica at the Starborn's Farm to redeem it for a Hearty Seared Meat Bowl. Only 1 voucher can be used at a time. It never expires."""
 花草の優しい香りが広がる。お茶好きの仲間が喜ぶだろう。,1,A gentle scent of flowers and herbs fills the air. A companion who enjoys tea would love it.
-心身を落ち着かせてくれる冷香キャンドル。仲間に贈ると好感度がアップする。,1,A cool-scented candle that soothes the body and mind. Give it to a companion to raise Affinity.
+心身を落ち着かせてくれる冷香キャンドル。仲間に贈ると好感度がアップする。,1,A cool-scented candle that soothes the body and mind. Give it to a companion to raise Bond.
 儀式でもよく用いられる焚香の一種。独特の香りが心を穏やかにしてくれる。ただし、寝るまえには必ず火を消すこと。,1,A kind of incense often burned in rituals. Its distinctive scent brings peace of mind. Always put it out before going to sleep.
 派手さはないが、上質な素材と繊細な仕上げがひと目でわかる。,1,"Understated at first glance, with fine materials and unmistakably delicate craftsmanship."
 普段は選ばない選択を試したり、別世界を冒険したり……ゲームって、やっぱり最高だ。,1,"Make choices you'd never normally make, go adventuring in another world... Games really are the best."
@@ -30508,7 +30508,7 @@ The rich soil nourishes the seeds and brings them to life."
 デイリー依頼-銀の輝きⅥ,1,Daily Request - Silver Gleam VI
 星臨者の活動を維持する基礎。尽きかけると、星臨者の一部の活動が一時的に制限される。時間経過とともに元通りに回復する。,1,"The resource that sustains the Starborn's activities. When it runs low, some activities become temporarily unavailable. It replenishes over time."
 はじまりは海であり、すべての生命はここで育まれた。,1,"In the beginning there was the sea, and all life was nurtured there."
-キャラクターの好感度を貯めることで、対応するキャラクターの好感度レベルを上げることができる。,1,Accumulate Affinity with a character to raise that character's Affinity level.
+キャラクターの好感度を貯めることで、対応するキャラクターの好感度レベルを上げることができる。,1,Accumulate Bond with a character to raise that character's Bond Level.
 キボ好感度を蓄積すると、対応するキボの絆レベルを上げることができる。,1,Build a Kibo's Affinity to raise its Bond level.
 星啓経験値,1,Star Revelation EXP
 プロミリア大陸での活動で蓄積する星の知識。貯めることで、星識レベルを上げることができる。,1,Knowledge of the stars gained through activities in Promilia. Accumulate it to raise your Star Sense level.
@@ -31107,7 +31107,7 @@ HPは最大です。,1,HP is full.
 回復に使う共通アイテムのIDが送信されていません。,1,The ID of the common item to use for recovery was not sent.
 HPの回復量が0です。,1,HP recovery amount is 0.
 セレクトパックの送信パラメータに誤りがあります。,1,Invalid Choice Pack request parameters.
-キャラクターの好感度が未解放です。,1,This character's Affinity is locked.
+キャラクターの好感度が未解放です。,1,This character's Bond is locked.
 ショートカットアイテム機能では、このタイプのアイテムは使用できません。,1,This item type can't be used from the quickbar.
 アイテムショートカット欄の制限を超えました。,1,The quickbar limit has been exceeded.
 ショートカットアイテムスロットが重複して使用されています。,1,The quickbar slot is already in use.
@@ -31324,7 +31324,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 この家具は使用できません。,1,This furniture can't be used.
 寮のシーン設定が存在しません。,1,Dorm scene configuration is missing.
 家具プレゼントのパラメータに誤りがあります。,1,Invalid furniture gift parameter.
-好感度アイテムのプレゼントに誤りがあります。,1,Invalid Affinity gift item.
+好感度アイテムのプレゼントに誤りがあります。,1,Invalid Bond gift item.
 家具の設定が存在しません。,1,Furniture configuration is missing.
 この家具を所持しています。,1,You already own this furniture.
 この寮は使用できません。,1,This Dorm is unavailable.
@@ -31430,8 +31430,8 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 キャラクターのレベルが受け取り条件に達していません。,1,The character hasn't reached the required level to claim this reward.
 キャラクターの星祝の段階報酬を受け取り済みです。,1,This character's Star Blessing milestone reward has already been claimed.
 キャラクターの星祝の段階報酬の設定が存在しません。,1,Star Blessing milestone reward configuration is missing.
-キャラクターの好感度設定が見つかりません。,1,Character Affinity configuration not found.
-キャラクターの好感度報酬が空です。,1,No character Affinity reward is set.
+キャラクターの好感度設定が見つかりません。,1,Character Bond configuration not found.
+キャラクターの好感度報酬が空です。,1,No character Bond reward is set.
 キャラクターが存在しません。,1,Character not found.
 キャラクターのスキルレベルアップに失敗しました。,1,Couldn't level up the character's skill.
 キャラクターのレベルが上限に達しています。,1,The character has reached the level cap.
@@ -36490,8 +36490,8 @@ Once you've set out, what matters is everything you have yet to do. Your past is
 未熟な星満の果実10個,1,Unripe Starfilled Fruit x10
 ライドンがライカウモに成長するための重要なアイテム。,1,An essential item for evolving Raithump into Raikaumo.
 シェディーバがナイトフォールに成長するための重要なアイテム。,1,An important item for Shadiva to grow into a Vespervamp.
-革表紙の携帯用手帳。仲間に贈ると、彼女の好感度を上げることができる。,1,A pocket notebook with a leather cover. Give it to a companion to raise her Affinity.
-心身を落ち着かせてくれるキャンドル。仲間に贈ると好感度がアップする。,1,A candle that soothes the body and mind. Give it to a companion to raise Affinity.
+革表紙の携帯用手帳。仲間に贈ると、彼女の好感度を上げることができる。,1,A pocket notebook with a leather cover. Give it to a companion to raise her Bond.
+心身を落ち着かせてくれるキャンドル。仲間に贈ると好感度がアップする。,1,A candle that soothes the body and mind. Give it to a companion to raise Bond.
 3人の仲間が、ふわりと舞い上がる。かわいいキボと一緒に大空を飛び回り、雲とのふんわり素敵な出会いを楽しもう。,1,3 companions float up into the air. Fly through the open sky with cute Kibo and drift through the clouds together.
 "トーテム。農園内の適切なエリアに設置可能。チーム全体に『火属性ダメージ増加』を付与する。
 神秘的なエネルギーを秘めたトーテム。伝説によると、心を込めて祈りを捧げれば、知られざる力を呼び覚ますことができるという……",1,"A totem that can be placed in a suitable area of the Farm. Grants ""Fire DMG Up"" to the entire party.
@@ -102846,7 +102846,7 @@ Check it soon!"
 このキボはキャラクター編成中かつレンタル中です。解除して選択しますか？,1,This Kibo is rented and assigned to a character. Remove it from that slot and select it?
 アイオリアンの風チャージの弱体化に成功,1,Successfully weakened Aiolian's Wind Charge
 [%s]日後の[%s]時～[%s]時の間に達成可能,1,"Available in [%s]d, from [%s]:00 to [%s]:00"
-{0}との好感度+,1,Affinity with {0} +
+{0}との好感度+,1,Bond with {0} +
 カスタマーサポートと連絡済みです。ファイルをアップロードしてください。,1,You're connected to Support. Upload your files.
 *お使いのデバイスではこのオプションを有効にできません。,1,* This option isn't available on your device.
 もう一度キャラクターを切り替え、星閃スキル・登場を発動する {0}/{1},1,Switch characters again and use a Starflash Entry Skill. {0}/{1}
@@ -103493,7 +103493,7 @@ Uid:%s,1,Uid:%s
 物語の回想を終了,1,Exit Story Replay
 報酬内容,1,Rewards
 レベルアップに必要な経験値：{0},1,EXP Required to Level Up: {0}
-%sの好感度+%s,1,%s Affinity +%s
+%sの好感度+%s,1,%s Bond +%s
 {0}{1},1,{0}{1}
 この設備は建設上限に達しています。,1,You've built the maximum number of this facility.
 スキルの残り使用回数がありません。,1,No skill uses left.
@@ -103986,7 +103986,7 @@ WRONG,1,WRONG
 装備スロットに切り替える,1,Switch to Gear Slots
 チームを離脱しました。{}後にダンジョンを退出します。,1,You left the team. Leaving the dungeon in {}.
 新しいメッセージを受信しました。,1,New message received.
-<color=#76777D>（好感度が</color><color=#FF7E6D>{0}</color><color=#76777D>に到達）</color>,1,<color=#76777D>(Reach Affinity </color><color=#FF7E6D>{0}</color><color=#76777D>)</color>
+<color=#76777D>（好感度が</color><color=#FF7E6D>{0}</color><color=#76777D>に到達）</color>,1,<color=#76777D>(Reach Bond </color><color=#FF7E6D>{0}</color><color=#76777D>)</color>
 悪さをする地のアウラを阻止,1,Stop the Mischievous Earth Aura
 同名のアニマを使用すると、ランクアップできます。,1,Use a duplicate Anima to rank it up.
 プレイヤーIDを入力してフレンドを追加してください。,1,Enter a Player ID to add a friend.
@@ -104698,7 +104698,7 @@ WEAK,1,WEAK
 成長期,1,Growing
 源脈変異,1,Wellspring Mutation
 キボのタマゴの最大所持数を超えているため、獲得できません。,1,You can't obtain this Kibo Egg because your inventory is full.
-仮メッセージ：好感度遷移でキャラクターデータを取得できませんでした。,1,Placeholder message: couldn't load character data during the affinity transition.
+仮メッセージ：好感度遷移でキャラクターデータを取得できませんでした。,1,Placeholder message: couldn't load character data during the bond transition.
 {0}でより多くのファイターに挑戦し、エリアレベルを上げてください。,1,Challenge more fighters in {0} to raise the area level.
 激流のコースに平らな道はない。突然曲がる水流、気まぐれな波、そして選手以上に熱狂する観客。キボと息を合わせ、波に乗ってドリフトしながら、水しぶきや光の玉、歓声を残さず集めよう！,1,"The rapids course is anything but smooth. Currents turn without warning, waves have a mind of their own, and the spectators are wilder than the racers. Work with your Kibo, drift the waves, and collect every splash, light orb, and cheer!"
 先に使用できないキボを入れ替えてください。,1,Replace any unavailable Kibo first.
@@ -105994,7 +105994,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 {0}秒以内にチャレンジを達成しよう！,1,Clear the challenge within {0}s!
 メインストーリーを進めて、クエストを解放しましょう。,1,Progress through the main story to unlock this quest.
 今シーズンの{0}は解放済みのため使用できません。次回の漫遊記が開始した後に使用可能になります。,1,{0} is already unlocked this season. You can use this when the next Travel Log starts.
-<color=#4F525D>（好感度が</color><color=#27AE89>{0}</color><color=#4F525D>に到達）</color>,1,<color=#4F525D>(Affinity reaches </color><color=#27AE89>{0}</color><color=#4F525D>)</color>
+<color=#4F525D>（好感度が</color><color=#27AE89>{0}</color><color=#4F525D>に到達）</color>,1,<color=#4F525D>(Bond reaches </color><color=#27AE89>{0}</color><color=#4F525D>)</color>
 攻撃ボタンを長押しして防御姿勢を取り、3秒経過するか攻撃を受けた後にボタンを離して反撃する {0}/{1},1,"Hold Attack to guard, then release after 3s or a hit to counterattack. {0}/{1}"
 対戦相手が公平モード無効化を拒否しました（廃棄）,1,Your opponent declined to disable Fair Mode. (Unused)
 {0} 畑小屋,1,{0} Farm Hut
@@ -109084,7 +109084,7 @@ Each training grants 3 additional points of ""Insight""."
 修行ごとに「縁結び」が追加で1ポイントアップ。
 メイプルと一緒に修行するときの消費スタミナが10%ダウン。好感度レベルアップすると、奇縁「メイプルの寄り添い」を獲得し、メイプルと一緒に修習する際の消費スタミナが減少する。",1,"Training effect +5%
 Each training session grants 1 additional Fate Binding point.
-Stamina consumed when training with Maple is reduced by 10%. When Affinity level increases, you gain the fated bond ""Maple's Companionship,"" which reduces stamina consumed when training with Maple."
+Stamina consumed when training with Maple is reduced by 10%. When Bond Level increases, you gain the fated bond ""Maple's Companionship,"" which reduces stamina consumed when training with Maple."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が20%アップ
@@ -110849,7 +110849,7 @@ Take a look!"
 今回は、小玉さんの<color={highlight}>『敵の退治」</color>エンディングを確認しよう！,1,"This time, let's check Xiaoyu's <color={highlight}>""Taking Down the Enemy""</color> ending!"
 <color={highlight}>エンディングを見る</color>を押してください。,1,Please press <color={highlight}>View Ending</color>.
 ここを押して、小玉様がみんなと結んだ縁を確認しましょう！,1,Press here to check the bonds that Lady Xiaoyu has formed with everyone!
-<color={highlight}>締縁結</color>を使用すると、小玉さんと他の仲間の<color={highlight}>初期好感度</color>を上げられます,1,Using <color={highlight}>Bonding Knots</color> raises the <color={highlight}>initial Affinity</color> of Xiaoyu and other companions.
+<color={highlight}>締縁結</color>を使用すると、小玉さんと他の仲間の<color={highlight}>初期好感度</color>を上げられます,1,Using <color={highlight}>Bonding Knots</color> raises the <color={highlight}>initial Bond</color> of Xiaoyu and other companions.
 なんどもプレイして、小玉さんにもっとたくさんの仲間と縁を結んでもらおう！,1,"Play again and again, and let Xiaoyu form bonds with even more companions!"
 栄光を象徴する<color={highlight}>「試練」</color>も解放されました。,1,"The <color={highlight}>""Trial""</color> symbolizing glory has also been unlocked."
 <color={highlight}>試練</color>を押してください。,1,Please press <color={highlight}>Trial</color>.
@@ -110859,7 +110859,7 @@ Take a look!"
 今回は、<color={highlight}>「勇をもって敵を退ける」</color>を選択しましょう！,1,"This time, let's choose <color={highlight}>""Repel the Enemy with Valor""</color>!"
 小玉さんと縁を結んだ仲間が増えたよ！,1,Xiaoyu has more companions bonded to her now!
 出発前に、忘れずに仲間を招待して手伝ってもらうにゃ！,1,"Before departing, don't forget to invite companions to help out, meow!"
-サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>修習サポート</color>が発生します,1,"When a support character's <color={highlight}>Affinity Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Training Support</color> will trigger."
+サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>修習サポート</color>が発生します,1,"When a support character's <color={highlight}>Bond Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Training Support</color> will trigger."
 修行サポートは、今回の<color={highlight}>修習効果</color>を<color={highlight}>大幅に上昇</color>させます。,1,Training support will <color={highlight}>greatly increase</color> the <color={highlight}>training effects</color> of this session.
 仲間の協力で、小玉さんがどんな修行成果を得たか見てみよう！,1,Let's see what training results Xiaoyu achieved with the help of companions!
 星臨者！『天道の余塵』が開放されたのだ！さっそく見てみよう！,1,"Starborn! ""Heavenly Dust"" has been unlocked! Let's take a look!"
@@ -110897,7 +110897,7 @@ to claim <color={highlight}>level rewards</color>."
 <actionkey>UI/Submit</actionkey> で<color={highlight}>良き友</color>ボタンを選択,1,Select the <color={highlight}>Good Friend</color> button with <actionkey>UI/Submit</actionkey>
 初期ステータスのアップ、良き友の初期好感度の増加、新たなサポートの良き友の解放,1,"Increases initial stats, raises Good Friends' starting affection, and unlocks new Support Good Friends"
 <actionkey>UI/Submit</actionkey> で<color={highlight}>エンディングを使用</color>を選択,1,Select <color={highlight}>Use Ending</color> with <actionkey>UI/Submit</actionkey>
-良き友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します,1,"When a good friend's <color={highlight}>Affinity Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Affinity Support</color> will trigger."
+良き友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します,1,"When a good friend's <color={highlight}>Bond Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Bond Support</color> will trigger."
 冒険ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！,1,The Adventurers' Guild has issued a new hunting Quest. Let's go check it out!
 "願いを羽に折り、朝露を飾れば、きっとこんな姿になるのだろう。
 「これ、お祭りの服なの……？　じゃあ、お菓子がいっぱいいっぱいあるんだね」",1,"If you could fold a wish into feathers and adorn it with morning dew, it would surely look like this.
@@ -119536,7 +119536,7 @@ To everyone's shock, a scrawny Pepperling has slipped into the line! Oh no... Gr
 <color={highlight}>「休憩」</color>ボタンを押して、小玉さんを休ませてスタミナを回復しよう！,1,"Tap <color={highlight}>""Rest""</color> to let Xiaoyu rest and recover Stamina!"
 栄光の証！<color={highlight}>「試練」</color>も解放されたよ。,1,"You've unlocked <color={highlight}>""Trials""</color>, a chance to prove yourself!"
 「試練」では、達成済みエンディングのデータを使って、より強い敵に挑戦できるの！,1,"In ""Trials,"" use the data from an ending you've reached to fight stronger enemies!"
-サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>修行サポート</color>が発生するの！,1,"When a support Character's <color={highlight}>Affinity level is 1 or higher</color>, there's a chance that <color={highlight}>training support</color> from that Character will occur!"
+サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>修行サポート</color>が発生するの！,1,"When a support Character's <color={highlight}>Bond Level is 1 or higher</color>, there's a chance that <color={highlight}>training support</color> from that Character will occur!"
 <color={highlight}>マウント</color>を獲得しました。さっそく試してみましょう！,1,You obtained a <color={highlight}>Mount</color>. Let's try it out right away!
 "<size=26><b>◆開催期間◆</b></size>
 <size=24>長期開催</size>
@@ -119903,7 +119903,7 @@ Oh, that's still a secret. But someday... I hope I can tell you..."
 修行ごとに「結縁」が追加で1ポイントアップ。
 メイプルと一緒に修行するときの消費スタミナが10%ダウン。好感度レベルアップすると、奇縁「メイプルの寄り添い」を獲得し、メイプルと一緒に修習する際の消費スタミナが減少する。",1,"Training effect +5%
 Each training session grants 1 additional ""Fate Binding"" point.
-Stamina consumed when training with Maple is reduced by 10%. When Affinity Level increases, you gain the special bond ""Maple's Companionship,"" reducing stamina consumed when training with Maple."
+Stamina consumed when training with Maple is reduced by 10%. When Bond Level increases, you gain the special bond ""Maple's Companionship,"" reducing stamina consumed when training with Maple."
 "修行効果が13%アップ
 絆アシストの発動確率が20%アップ
 絆アシストの修行効果が20%アップ
@@ -126196,8 +126196,8 @@ Complete 1 order on the Order Board."
 陽月の防衛,3,Sunmoon Defense
 急熾の障壁,3,Flashfire Barrier
 行くよ。,3,Here we go.
-よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,3,A close friend at <color={highlight}>Affinity Level 1 or higher</color> has a chance to provide <color={highlight}>Affinity Support</color>!
-好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,3,Affinity Support gives that session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
+よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,3,A close friend at <color={highlight}>Bond Level 1 or higher</color> has a chance to provide <color={highlight}>Bond Support</color>!
+好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,3,Bond Support gives that session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
 『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,3,"The ""Colorful Parade Troupe"" sells <color={highlight}>paints</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
 一緒に参りましょう。,2,Let us go together.
 ラッキー。,2,Lucky.

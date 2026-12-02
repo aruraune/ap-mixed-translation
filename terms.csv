@@ -729,6 +729,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 制敵,65,Subdue Foes,,Subdue Foes,,1.0,Subdue Foes,theirs (reviewed lines; user 2026-12-02)
 狩猟パス,19,Hunting Pass,,Hunting Pass,,1.0,Hunting Pass,theirs (reviewed lines; user 2026-12-02)
 神秘の絵具,4,Mystic Paint,,Mystic Paint,,1.0,Mystic Paint,theirs (reviewed lines; user 2026-12-02)
-好感度サポート,5,Affinity Support,,Affinity Support,,1.0,Affinity Support,theirs (reviewed lines; user 2026-12-02)
+好感度サポート,5,Bond Support,,Bond Support,,1.0,Bond Support,user 2026-12-02 (好感度 = Bond)
 危機討伐,58,Crisis Hunt,,Crisis Hunt,,1.0,Crisis Hunt,theirs (reviewed lines; user 2026-12-02)
 修行施設,8,Training Facility,,Training Facility,,1.0,Training Facility,theirs (reviewed lines; user 2026-12-02)
+好感度,69,Bond,,Bond Level,,0.5,Bond,"user 2026-12-02: characters + training event (cul bondLevel); Kibo 好感度 stays Affinity (feeds Kibo 絆レベル Bond Level)"

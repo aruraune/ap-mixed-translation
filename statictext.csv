@@ -1599,7 +1599,7 @@ Deliver as often as you like each day."
 5EC5B42F,烈火の翼,Wings of Blazing Fire
 5ED4CA07,電撃ヒヨッコ,Shock Chick
 5EE4E911,テストテキスト,Test Text
-5EF1913B,革張りの手帳。仲間に贈ると好感度がアップする。革張りの手帳。,A leather-bound notebook. Give it to a companion to raise Affinity. A leather-bound notebook.
+5EF1913B,革張りの手帳。仲間に贈ると好感度がアップする。革張りの手帳。,A leather-bound notebook. Give it to a companion to raise Bond. A leather-bound notebook.
 5F0C0BF3,維持,Maintain
 5F0F7BEF,（上限に達しています）,(Cap reached)
 5F411223,戻る,Back
@@ -2676,7 +2676,7 @@ C2086809,共通意志,Shared Will
 C224B5A5,マウントから降りる,Dismount
 C233A5FC,アニマ未装備,No Anima Equipped
 C247ADC7,未読メール,Unread Mail
-C25021DA,好感度▼,Affinity ▼
+C25021DA,好感度▼,Bond ▼
 C27F0E6E,<size=50>Lv.</size><size=100>10</size>,<size=50>Lv.</size><size=100>10</size>
 C28CACC0,\xB7先天因子は入れ替え不可,- Innate factors can't be replaced
 C29E4097,合成,Synthesize
