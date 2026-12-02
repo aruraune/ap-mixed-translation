@@ -366,7 +366,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ルル,14,Lulu,0.93,,1,0.0,,short loanword (no pin)
 ミッシュルーム,14,Mishrooms,0.71,,0,0.0,Mistshroom,torikushiii 1.7.4 reviewed
 ポカポカポトフ,14,Pot-au-Feu,1.0,,0,0.0,Cozy Pot-au-Feu,torikushiii 1.6.7 (reviewed name)
-イザベル,14,Isabel,0.86,,0,0.0,Isabel,keep (ours consistent)
+イザベル,14,Isabel,0.86,,0,0.0,Isabelle,torikushiii reviewed lines (2026-12-02)
 レイナ,14,Reina,1.0,,0,0.0,Reina,keep (ours consistent)
 ロスク,13,Rosk,1.0,,1,0.0,Rosk,keep (ours consistent)
 アエルータ,13,Aeruta,0.69,,0,0.0,Aeruta,make ours consistent
@@ -429,7 +429,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 エンリコ,7,Enrico,1.0,,0,0.0,Enrico,keep (ours consistent)
 エミリー,7,Emily,0.71,,0,0.0,Emily,make ours consistent
 キャバードキング,7,King,1.0,,0,0.0,Cabbird King,keep (ours consistent)
-グリッド,7,puzzle grid,0.71,,0,0.0,puzzle grid,make ours consistent
+グリッド,7,puzzle grid,0.71,,0,0.0,Grid,torikushiii reviewed lines (2026-12-02)
 チィル,7,Chiiro,0.43,,0,0.0,Chil,torikushiii 1.6.8 (reviewed name)
 フィミー,7,Fimi,1.0,,0,0.0,Phimmy,torikushiii 1.7.4 reviewed
 フランシスコ,7,Francisco,0.71,,0,0.0,Francisco,make ours consistent
@@ -445,7 +445,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ゾーラ,7,Zora,0.71,,0,0.0,Zola,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 ディレッタ,7,Diletta,1.0,,0,0.0,Diletta,keep (ours consistent)
 ドンドン,6,it with,0.33,,0,0.0,,make ours consistent
-ダルク,6,Dulks,0.33,,0,0.0,Dalc,Lani + torikushiii agree
+ダルク,6,Dulks,0.33,,0,0.0,DARC,torikushiii reviewed lines (2026-12-02)
 エーファ,6,Efa,0.83,,0,0.0,Efa,make ours consistent
 セリンディ,6,Serindi,1.0,,1,0.0,Serindy,torikushiii reviewed (user 2026-11-29: prefer tori)
 閃錫鉱,6,Flash Tin Ore,0.67,,0,0.0,Glint Tin Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
@@ -515,7 +515,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 怨念の息吹,,,,,,,Breath of Resentment,Lani + torikushiii agree
 星の律動,,,,,,,Star Rhythm,Lani + torikushiii agree
 普通のペペ,,,,,,,Plain Pepe,tori (all lines; user 2026-11-30)
-村長の家,,,,,,,Chief's House,Lani + torikushiii agree
+村長の家,,,,,,,Village Chief's House,torikushiii reviewed lines (2026-12-02)
 波動の果実,,,,,,,Pulse Fruit,tori (all lines; user 2026-11-30)
 源流の地,,,,,,,Headwaters,Lani + torikushiii agree
 皮革の手帳,,,,,,,Leather Notebook,Lani + torikushiii agree
@@ -732,7 +732,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 好感度サポート,5,Bond Support,,Bond Support,,1.0,Bond Support,user 2026-12-02 (好感度 = Bond)
 危機討伐,58,Crisis Hunt,,Crisis Hunt,,1.0,Crisis Hunt,theirs (reviewed lines; user 2026-12-02)
 修行施設,8,Training Facility,,Training Facility,,1.0,Training Facility,theirs (reviewed lines; user 2026-12-02)
-好感度,69,Bond,,Bond Level,,0.5,Bond,"user 2026-12-02: characters + training event (cul bondLevel); Kibo 好感度 stays Affinity (feeds Kibo 絆レベル Bond Level)"
+好感度,69,Bond,,Bond Level,,0.5,Bond,user 2026-12-02: characters + training event (cul bondLevel); Kibo 好感度 stays Affinity (feeds Kibo 絆レベル Bond Level)
 フォーレ,6,Fore,,Fore,6,1.0,Fore,theirs (reviewed lines; user 2026-12-02)
 アンボソン,6,Amboson,,Amboson,6,1.0,Amboson,theirs (reviewed lines; user 2026-12-02)
 オオカミ族,,,,,,,lupines,official (https://x.com/AzurPromilia_EN/status/2124880660456407257 Luruka profile)

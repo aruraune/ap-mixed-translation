@@ -112,7 +112,7 @@ EX強度,347,EX Power
 "【実装対象外／弗利斯随机任务OBS011-OBS020.xlsx】
 ",151,"【Not Implemented / Fliris Random Quest OBS011-OBS020.xlsx】
 "
-メインストーリークエストを進めてください。,147,Please progress the main story quests.
+メインストーリークエストを進めてください。,147,Progress through the main story quests.
 旅路クエスト『{0}』をクリアで解放,147,"Unlocks after completing Journey Quest ""{0}"""
 ポリー,146,Polly
 会心率,145,CRIT Rate
@@ -212,7 +212,7 @@ EX強度,347,EX Power
 "
 ソール,79,Sol
 難易度：簡単,78,Difficulty: Easy
-エルネスト,78,Ernest
+エルネスト,78,Ernesto
 夢築く農園,77,Dream Farm
 EX強度上昇,75,EX Power Up
 フランシスコ,75,Francisco
@@ -245,7 +245,7 @@ HP%,64,HP%
 210秒以内にクリア,64,Clear Within 210s
 レジェラ,64,Regera
 ヤアル,63,Yaal
-バーナビー,63,Barnaby
+バーナビー,63,Burnaby
 シークリッド,62,Seaclid
 ウォン！,62,Woof!
 "【実装対象外／【P3】新芽山谷_中支线_十万个为什么.xlsx】
@@ -338,7 +338,7 @@ ON,48,ON
 "【実装対象外／【P3】新芽山谷_中支线_秘密约定.xlsx】
 ",47,"【Not for implementation / 【P3】Sprout Valley_Sub-quest_Secret Promise.xlsx】
 "
-サメイン,47,Samein
+サメイン,47,Samain
 ダメージ増加,46,DMG Up
 基本アクション,46,Basic Actions
 ブレイク効率アップ,45,Break Efficiency Up
@@ -357,8 +357,8 @@ ON,48,ON
 ディレッタ,43,Diletta
 パモーラ,42,Pamora
 大教官,42,Grand Instructor
-グーラ,42,Gula
-イザベル,42,Isabel
+グーラ,42,Gura
+イザベル,42,Isabelle
 九尾の仙狐,42,Nine-Tailed Fairy Fox
 アヴィーナ,42,Avina
 観光客,42,Tourist
@@ -384,7 +384,7 @@ ON,48,ON
 "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。
 星脈に誕生した清らかな命は親のキボの力を受け継ぎ、互いに認め合うパートナーとスターリンクするときを待っている。",39,"A common Kibo Egg. It hatches into the same kind of Kibo as its parent.
 Born from the Star Vessel, this pure life inherits its parent's power and waits to Star-Link with a partner who accepts it as readily as it accepts them."
-リアン,39,Lian
+リアン,39,Rian
 "【実装対象外／【P3】弗利斯_中支线_派派的故事.xlsx】
 ",39,"【Not for implementation／【P3】Frees_Medium Side Story_Paipai's Story.xlsx】
 "
@@ -448,7 +448,7 @@ UI操作,37,UI Controls
 モーモ,32,Flamoo
 ミドゥ,32,Midu
 パリリ,32,Pariri
-カスパー,32,Casper
+カスパー,32,Kaspar
 衛兵,32,Guard
 進化教団司教,32,Evolutionary Order Bishop
 攻撃力上昇,31,ATK Up
@@ -456,7 +456,7 @@ UI操作,37,UI Controls
 キボの謎解き,31,Kibo Puzzle
 ゾーラ,31,Zola
 確認,31,Confirm
-ジョリット,31,Jorit
+ジョリット,31,Jolit
 オリヴァー,31,Oliver
 "【実装対象外／弗利斯随机任务OBS041-OBS050.xlsx】
 ",31,"【Not Implemented / Flis Random Quests OBS041-OBS050.xlsx】
@@ -474,10 +474,10 @@ EX会心率,30,EX CRIT Rate
 農園-製粉所,30,Farm - Flour Mill
 その他,30,Other
 餌やり場,30,Feeding Area
-ラクシャ,30,Raksha
+ラクシャ,30,Rakusha
 採鉱場,30,Mine
 元素祭壇,30,Elemental Altar
-パーヴィス,30,Parvis
+パーヴィス,30,Purvis
 確認する,30,View
 前方へ体当たりし、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらにエネミーの体勢ゲージに大きなダメージを与える。,30,"Rams enemies ahead, dealing {0} of ATK as <color=#d25556>Fire DMG</color> and heavy damage to their Posture Gauges."
 デイブ,30,Dave
@@ -489,8 +489,8 @@ EX会心率,30,EX CRIT Rate
 フログーレ,29,Froglee
 モール,29,Mol
 ブロック,29,Block
-ミクル,29,Mikul
-メッティ,29,Metty
+ミクル,29,Mikuru
+メッティ,29,Metti
 エーファ,29,Efa
 ネール,29,Neel
 ヴィエルナ,29,Vierna
@@ -509,7 +509,7 @@ EX会心率,30,EX CRIT Rate
 防御力が低下する。,27,DEF decreases.
 戦闘,27,Combat
 建設可能数：1,27,Can build: 1
-達人,27,Expert
+達人,27,Master
 アカウント設定,27,Account Settings
 カウンター,27,Counter
 ウォーン……,27,Awooo...
@@ -528,7 +528,7 @@ EX会心率,30,EX CRIT Rate
 モフンガ,26,Snowpup
 調律,26,Tuning
 星識レベル20で解放,26,Unlocks at Star Sense Lv. 20
-カイエ,26,Kaie
+カイエ,26,Kaye
 ノーマ,26,Norma
 協力攻撃スキル,26,Co-op Attack Skill
 （追記待ち）,26,(Details Pending)
@@ -680,7 +680,7 @@ Switching the active character does not interrupt this skill.
 ほっ！,23,Hup!
 アルマロ,23,Almaro
 アマルテイア,23,Amalteia
-パック,23,Puck
+パック,23,Pack
 同じ音色が星脈のなかで再び確認されたとき、その共振は調律に用いる弦の響きへと凝結し、運命を調律するために必要な証となる。,23,"When the same note is heard again in a Star Vessel, its resonance condenses into the sound of a string. It becomes a token needed to tune a destiny."
 工芸品,23,Craft
 エツィオ,23,Ezio
@@ -728,7 +728,7 @@ VI,22,VI
 エネミーを攻撃して<color=#d25556>火属性ダメージ</color>を与える。,22,Attacks enemies for <color=#d25556>Fire DMG</color>.
 チャージ攻撃ダメージ増加,22,Charged Attack DMG Up
 うん、約束する。,22,"Yeah, I promise."
-アルマンド,22,Armand
+アルマンド,22,Armando
 "【実装対象外／【P3】新芽山谷_中支线_警惕嘟噜.xlsx】
 ",22,"【Not for implementation／【P3】Newbud Valley_Mid Side Quest_Wary Dulu.xlsx】
 "
@@ -745,14 +745,14 @@ VI,22,VI
 ガヤック,21,Gayak
 ティーガ,21,Teaga
 ガルティガー,21,Galtigar
-滅びゆく光のスターミィ,21,Starmy of the Perishing Light
+滅びゆく光のスターミィ,21,Starmy of the Falling Light
 使用,21,Use
 ショップ,21,Shop
 採石場,21,Quarry
 星輝採鉱場,21,Starglow Mine
 縁結び試験,21,Fate Binding Check
 <color=#ef903d>{0}</color>の保管上限を<color=#ef903d>{1}</color>マス増やす,21,<color=#ef903d>{0}</color> storage slots <color=#ef903d>+{1}</color>
-モリーン,21,Moleen
+モリーン,21,Moreen
 ウェイン,21,Wayne
 スーザン,21,Susan
 不明,21,Unknown
@@ -777,10 +777,10 @@ VI,22,VI
 ",20,"【Not for implementation / Sprout Valley random quests CBS061-CBS070.xlsx】
 "
 ジェフ,20,Jeff
-バード,20,Bird
+バード,20,Byrd
 ベシー,20,Bessie
-グレイディア,20,Gladia
-ロフィ,20,Rofi
+グレイディア,20,Gradia
+ロフィ,20,Lofi
 ギズモ,20,Gizmo
 キラヤ,20,Kiraya
 星脈,20,Star Vessel
@@ -794,7 +794,7 @@ VI,22,VI
 採集小屋,19,Gathering Hut
 エリート挑戦,19,Elite Challenge
 建設可能数：6,19,Can build: 6
-シア,19,Sia
+シア,19,Shea
 戦闘操作,19,Combat Controls
 セットスキルポイント,19,Set Skill Points
 ラリン,19,Larin
@@ -837,7 +837,7 @@ HP回復,17,HP Recovery
 星の律動,17,Star Rhythm
 装備,17,Equipment
 120秒以内にクリア,17,Clear Within 120s
-バルロン,17,Balron
+バルロン,17,Barron
 新兵,17,New New Recruit
 桃花の御札,17,Peach Blossom Charm
 B,17,B
@@ -846,7 +846,7 @@ A,17,A
 フリス・暖陽の間,17,Fleece - Sunlit Room
 ティモ,17,Timo
 ルドルフ,17,Rudolf
-プロファイター,17,Profighter
+プロファイター,17,Pro Fighter
 基本グラフィック,17,Basic Graphics
 0.05,17,0.05
 るつぼ,17,Crucible
@@ -1002,7 +1002,7 @@ Also inflicts ""Water RES Down (S)"" on enemies."
 "【実装対象外／【P3】弗利斯_中支线_离家的人们.xlsx】
 ",15,"【Not Implemented／【P3】Fulis_Mid Side Quest_People Who Left Home.xlsx】
 "
-イーベ,15,Ibe
+イーベ,15,Ebe
 アーチ,15,Arch
 パン,15,Pan
 女の子の声,15,Girl's Voice
@@ -1102,7 +1102,7 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 ",13,"【Not implemented／【P3】Sprout Valley_Long Side Quest_The Secret of Forging.xlsx】
 "
 メイメイ,13,Mei Mei
-ドミニク,13,Dominic
+ドミニク,13,Dominick
 ゴルド,13,Gordo
 ゾーエ,13,Zoe
 【実装対象外／新芽山谷随机任务CBS001-CBS010.xlsx】,13,【Not implemented／Sprout Valley Random Quests CBS001-CBS010.xlsx】
@@ -1123,7 +1123,7 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 依頼-急熾の守りⅣ,12,Request - Flashfire Ward IV
 依頼-丘陵の辺境Ⅴ,12,Request - Hillside Frontier V
 依頼-丘陵の辺境Ⅳ,12,Request - Hillside Frontier IV
-熱血ファイター,12,Hot-Blooded Fighter
+熱血ファイター,12,Passionate Fighter
 都市国家フリス,12,Fleece City
 それっ！,12,Catch!
 タイダレスト,12,Tidalest
@@ -2222,7 +2222,7 @@ After using a Star Apex Ultimate, increases party EX Power by 24% for 15s."
 弱雷球,12,Weak Lightning Orb
 "【星極スキル】長槍を投げ、エネミーに合計攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を2つまたは<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を2つ消費して、その属性のEXダメージを1回与えられる。エネミーの体勢ゲージにも大きなダメージを与え、自身のブレイク効率を{1}上昇させる（効果時間：15秒）。刻印を1つ消費するごとにエネミーへ「追い打ち」を1スタック付与する。ブレイク中の対象が受けるEXダメージ以外のダメージが1スタックにつき10%増加する（最大6スタック）。対象の体勢ゲージが回復するまで続く。",12,"[Star Apex Ultimate] Throws a long spear, dealing total {0} of ATK as <color=#d2915d>Wind DMG</color> to enemies. Can consume 2 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link>s or 2 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link>s to deal EX DMG of that element 1 time. Also deals heavy damage to enemy Posture Gauge and increases own Break Efficiency by {1} for 15s. Each 1 Mark consumed applies 1 stack of ""Press the Advantage"". Each 1 stack increases non-EX DMG Taken by Broken targets by 10% (max 6 stacks). Lasts until the target recovers its Posture Gauge."
 ノーマルガチャ,12,Standard Pulls
-アダイヤ,12,Adia
+アダイヤ,12,Adaiya
 それは……,12,That is...
 パット,12,Pat
 "【実装対象外／【P3】弗利斯_长支线_麦田下的古城 拆分迭代.xlsx】
@@ -2635,7 +2635,7 @@ TINY HERO,10,TINY HERO
 農園-元素祭壇,9,Farm - Elemental Altar
 フィールド探索で入手,9,Explore the World
 農園-元素石炉,9,Farm-Elemental Stone Furnace
-クオウ,9,Kuou
+クオウ,9,Kuoh
 20,9,20
 ミステルフ,9,Mistelf
 進化教団護教家,9,Evolutionary Order Defender
@@ -2700,7 +2700,7 @@ EX強度が{0}上昇する。,9,Increases EX Power by {0}.
 謎の少女,9,Mysterious Girl
 井戸の底の声,9,Voice from the Well
 幼い領主の幻影,9,Phantom of the Young Lady
-アラマニヤ,9,Aramaniya
+アラマニヤ,9,Alamaniya
 赤蠍団の小隊長,9,Red Scorpion Squad Leader
 真面目な父,9,Earnest Father
 取り乱した女性,9,Distraught Woman
@@ -2827,8 +2827,8 @@ HPシールド,8,HP Shield
 どうかしたのか？|どうかしたの？,8,What's wrong?|Is something the matter?
 アリウ,8,Ariu
 キニー,8,Kinny
-ニド,8,Nid
-ビッキィ,8,Bikki
+ニド,8,Nido
+ビッキィ,8,Vicky
 ありがとう。,8,Thanks.
 「おめでとう！コロコロのサプライズチラシを発見したね！」,8,"""Congratulations! You found Cocco's surprise flyer!"""
 こんにちは！今日はどんなご用件ですか？,8,Hello! What can I do for you today?
@@ -2914,7 +2914,7 @@ HPシールド,8,HP Shield
 飛行訓練,7,Flight Training
 狩りの心得,7,Hunter's Code
 星夜の追憶,7,Memories of a Starry Night
-風が語る願い,7,A Wish Told by the Wind
+風が語る願い,7,The Wind Speaks of Wishes
 寄り添う思い出,7,Memories Close at Hand
 スイーツタイム,7,Sweet Time
 帰還,7,Homecoming
@@ -2939,7 +2939,7 @@ Used to enhance gear."
 凪いだ一日,7,A Quiet Day
 パリィ,7,Parry
 孵化ポスト,7,Hatching Station
-寮,7,Dormitory
+寮,7,Dorm
 武器工房,7,Weapon Workshop
 元素石炉,7,Elemental Stone Furnace
 精錬所,7,Refinery
@@ -3046,12 +3046,12 @@ Used to enhance gear."
 住民【A】,7,Resident A
 バナナ,7,Banana
 リィン,7,Lynn
-ラヴィエル,7,Laviel
+ラヴィエル,7,Raviel
 ダンハレイ,7,Danharei
 キシャア！,7,Kshaa!
 植物が好きな少女,7,Plant-Loving Girl
 ハルシィたち,7,Halcy Group
-森の御霊,7,Elder Spirits of the Forest
+森の御霊,7,Elder Spirit of the Forest
 白い狼,7,White Wolf
 ピィチィ……,7,Tweet-tweet...
 キャバード2号,7,Cabbird No. 2
@@ -3150,7 +3150,7 @@ A staple across Promilia, often served with other dishes."
 灼熱の領域,6,Scorching Realm
 双翼の舞,6,Dance of Twin Wings
 葉野菜によく似たトサカを持つ。驚くとトサカが取れてしまうこともあるが、すぐに成長して元通り。トサカはただの飾りではなく緊急時の大事な逃走手段でもあり、高速で回転することで空を飛ぶこともできる。,6,"This Kibo has a crest that looks like leafy greens. It can fall off if the Kibo is startled, but it grows back quickly. The crest is also a vital means of escape: by spinning it at high speed, the Kibo can take flight."
-ダルク,6,Dalcs
+ダルク,6,DARC
 ギガンシャウラはその威圧的な見た目どおり、非常に強力な攻撃力と防御力を兼ね備え、本能的に戦いを好む。彼らにとって戦うことは争いを解決する手段であると同時に、コミュニケーションや遊びでもある。,6,"Giganshaula are every bit as formidable as they look, with tremendous offensive and defensive strength and an instinctive love of battle. For them, fighting is a way to settle disputes, communicate, and play."
 葉野菜そっくりなキボ。土中で過ごすことを好み、穏やかな性格をしている。怒るとぶつかってくることもあるが、殺傷力は皆無だ。キャベッコの野菜の部分は本体から切り離すことができない。無理に引き剥がすと、二度と目覚めなくなってしまうという。,6,"A Kibo that looks just like a leafy vegetable. Mild-mannered, it prefers to spend its time underground. It may ram you if angered, but it can't do any serious harm. The leafy part of a Birdling can't be separated from its body. They say that if you forcibly pull it off, the Birdling will never wake again."
 フィアラーガ,6,Fireraga
@@ -3204,7 +3204,7 @@ Used to enhance gear."
 トーテム,6,Totem
 満腹度,6,Fullness
 ウミィを見つけることができれば、<color={highlight}>ウミィの贈りもの</color>がもらえます。,6,Find Umi to receive <color={highlight}>Umi's Gift</color>.
-星絆（スターリンク）,6,Star Bond (Star Link)
+星絆（スターリンク）,6,Star Link
 ゲーム内時間設定,6,Set Game Time
 星砂の刻印,6,Star Sand Mark
 ソザンカのはしご,6,Sozanka's Ladder
@@ -3265,7 +3265,7 @@ HP +600."
 フリス・Ⅴ,6,Fleece V
 フリス・Ⅰ,6,Fleece I
 シャドゥ,6,Shadu
-シェリーン,6,Sherine
+シェリーン,6,Shereen
 秦時,6,Qin Shi
 ――パミー郵便局,6,— Pammy Post
 星臨者スキン,6,Starborn Skin
@@ -3336,7 +3336,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 ピチィー。,6,Tweet.
 はぁ……はぁ……,6,Huff... huff...
 どうも。,6,Hello.
-アナン,6,Anan
+アナン,6,Annan
 ヘディ,6,Hedy
 フォルカ,6,Folka
 ココ,6,Coco
@@ -3344,7 +3344,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 なにも見つからなかった。,6,I didn't find anything.
 とにかく、今回は助けてもらったし、約束通り報酬はちゃんと渡すからね。ありがと。,6,"Well, you did help me, so here's your reward as promised. Thanks."
 遠い声,6,Distant Voice
-リッチ,6,Lich
+リッチ,6,Rich
 テララ！,6,Terara!
 大狼の声,6,Great Wolf's Voice
 キャバード3号,6,Cabbird No. 3
@@ -3360,7 +3360,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 ルミィと話す,6,Talk to Lumi
 村長の家へ向かう,6,Go to the Village Chief's House
 霧隠れの森へ向かう,6,Go to the Mist-Veiled Forest
-守衛を倒す,6,Defeat the Guard
+守衛を倒す,6,Defeat the guards
 痕跡を調査する,6,Investigate the traces
 トランゴの位置を確認する,6,Pinpoint Trango's location
 リリィを探す,6,Find Lily
@@ -4944,7 +4944,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 青華の幼狐,4,Jadefox
 ドラグブレイズ,4,Drablaze
 イエローダ,4,Yellowda
-お気に入り,4,Favorite
+お気に入り,4,Favorites
 『朝露の贈りもの』イベントで獲得,4,Gifts of Morning Dew event reward
 武器,4,Weapon
 桃色うさぎの宴,4,Pink Bunny Banquet
@@ -5030,7 +5030,7 @@ HPが継続的に減少する。,4,Drains HP over time.
 <color=#615a7e>星彩</color>,4,<color=#615a7e>Starlit</color>
 木,4,Wood
 個体としては弱いが、とにかく数が多い凶獣。群れで行動し、知性はなく、まるで敵の体力を削ぐことが存在意義であるかのように動く。なぜこれほど弱い敵が数え切れないほど駆逐されながらも絶滅しないのか、真剣に考えたことのある者はほとんどいないようだ。,4,"Weak on their own, these fiendbeasts make up for it in numbers. They roam in packs, showing no signs of intelligence and acting as if they exist solely to wear their enemies down. Few people seem to have given much thought to why such weak foes have never died out, despite being wiped out in countless numbers."
-ディーガルム,4,Deegarm
+ディーガルム,4,DeeGarm
 侵蝕されるまえは群れのリーダーだった個体。凶獣化してからもミステルフを率いて、狂気の狩りを続けている。ディーガルムはよく、一体のミステルフを尖兵として偵察と敵を誘き寄せるエサに使い、物陰に隠れて奇襲のタイミングを窺う。,4,"Once the leader of a pack, DeeGarm still leads Mistelf on frenzied hunts after becoming a fiendbeast. It often sends a lone Mistelf ahead to scout and lure the enemy in, then hides out of sight and waits for the right moment to ambush."
 スカーレックは燃える炎のような美しい羽根を持ち、尾羽には不思議な模様がある。敵に遭遇すると翼を広げ、巨大な姿で敵を威圧する。頑丈な翼で羽ばたけば、気流を利用して炎の渦を生み出すこともできる。,4,"Scarleck have beautiful feathers like dancing flames and mysterious patterns on their tails. They spread their wings when they encounter an enemy, making themselves look enormous to intimidate it. With a powerful beat of their wings, they can use air currents to whip up a vortex of flame."
 メイズゲイザー,4,Maze Gazer
@@ -5100,8 +5100,8 @@ Improve the straw targets used for practice cuts during Quick Draw training."
 返し刀修行に使うフルーツスリングを改良する。",4,"Counterstrike training: +1 to all stat gains. Focus cost +1, Uni cost +200.
 Upgrade the Fruit Sling used for Counterstrike training."
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+1、ユニ消費量+200。
-制敵修行に使うダミーを改良する。",4,"All stat gains from Subdue Foes training additionally +1. Focus cost +1, Uni cost +200.
-Improves the dummy used in Subdue Foes training."
+制敵修行に使うダミーを改良する。",4,"Subdue Foes training: +1 to all stat gains. Focus cost +1, Uni cost +200.
+Upgrade the dummies used for Subdue Foes training."
 資金<cspace=-0.06em><color=#5d7bb0>10000</color></cspace>ユニ。,4,Starting funds: <cspace=-0.06em><color=#5d7bb0>10000</color></cspace> Uni.
 最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>20000</color></cspace>ユニの返済が必要。,4,"After the first Expedition, repay the base debt of <cspace=-0.06em><color=#5d7bb0>20000</color></cspace> Uni."
 二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>40000</color></cspace>ユニの返済が必要。,4,"After the second Expedition, repay the base debt of <cspace=-0.06em><color=#5d7bb0>40000</color></cspace> Uni."
@@ -5140,7 +5140,7 @@ Q,4,Q
 朽ちた橋の修復,4,Repairing Broken Bridges
 キボを救出,4,Rescue Kibo
 宝箱,4,Treasure Chest
-ライドラン,4,Ridedran
+ライドラン,4,Ride Run
 器に隠れる・ウミィ,4,Umi in Hiding: Vessel
 クロディーメを数える,4,Count the Clodime
 騎乗,4,Mount
@@ -5223,7 +5223,7 @@ HP +800."
 おすすめ,4,Recommended
 乗りもの,4,Vehicle
 伝書契約,4,Courier Contract
-滑空翼,4,Glider Wings
+滑空翼,4,Gliding Wings
 飛行/陸上,4,Flight / Land
 陸上/遊泳,4,Land / Swim
 キボスキル,4,Kibo Skills
@@ -5306,7 +5306,7 @@ Born from the Star Vessel, this pure life bears the blessing of Lightning and wa
 踏波,4,Wave Step
 チャージ攻撃 未チャージ,4,Charged Attack (Uncharged)
 予備スキル3,4,Reserve Skill 3
-タウリックの突撃,4,Taurick's Assault
+タウリックの突撃,4,Taurick's Charge
 0.13,4,0.13
 0.21,4,0.21
 0.22,4,0.22
@@ -5637,7 +5637,7 @@ I can't leave this cauldron. Would you gather it for me?"
 突破,4,Breakthrough
 オーダーボード,4,Order Board
 シングル挑戦,4,Solo Challenge
-追憶,4,Reminiscence
+追憶,4,Memories
 エリア2,4,Area 2
 エリア3,4,Area 3
 エリア4,4,Area 4
@@ -5669,7 +5669,7 @@ MAX,4,MAX
 上級,4,Advanced
 読む,4,Read
 繁花の冠,4,Bloom Crown
-村長の家,4,Chief's House
+村長の家,4,Village Chief's House
 ランプブラック採鉱場-上層,4,Lampblack Mine: Upper
 「森のさらに奥」,4,"""Deeper in the Forest"""
 フィールドの伐木場。建設すると、農園の果樹園にバフ効果をもたらす。,4,A Logging Camp in the field. Build it to grant a buff to the Farm's Orchard.
@@ -5946,7 +5946,7 @@ I'm going to choose my own fate."
 危険だ、避けろ！,3,Danger! Dodge!
 フルーツ、デザート、キャンディ。お好きなものは？,3,"Fruit, dessert, or candy. Which would you prefer?"
 おいで……大切にお世話するわ。,3,Come here... I'll take good care of you.
-続けて！,3,Keep it up!
+続けて！,3,Keep going!
 まさか、こんな……,3,"No, this can't be..."
 いったいなにが足りないっていうの……,3,What could we possibly be missing...?
 "旅をしていると、いろんなところでこの子たちを見かけるね。
@@ -6074,10 +6074,10 @@ This item disappears after a set time."
 ウィンディール,3,Windiel
 スウィフティー,3,Swifty
 ありふれた繊維素材。さまざまな用途がある。,3,A common fiber with many uses.
-デイリー依頼-結晶抽出Ⅲ,3,Daily Commission - Crystal Extraction III
-デイリー依頼-結晶抽出Ⅳ,3,Daily Commission - Crystal Extraction IV
-デイリー依頼-結晶抽出Ⅴ,3,Daily Commission - Crystal Extraction V
-デイリー依頼-結晶抽出Ⅵ,3,Daily Commission - Crystal Extraction VI
+デイリー依頼-結晶抽出Ⅲ,3,Daily Request - Crystal Extraction III
+デイリー依頼-結晶抽出Ⅳ,3,Daily Request - Crystal Extraction IV
+デイリー依頼-結晶抽出Ⅴ,3,Daily Request - Crystal Extraction V
+デイリー依頼-結晶抽出Ⅵ,3,Daily Request - Crystal Extraction VI
 純粋な星脈結晶,3,Pure Star Vessel Crystal
 爽やかな星満の果実,3,Refreshing Starfilled Fruit
 抽選券,3,Draw Ticket
@@ -6216,7 +6216,7 @@ HP +60"
 復活,3,Revival
 合成,3,Synthesize
 珍品アイテム,3,Rare Items
-キボ育成,3,Kibo Growth
+キボ育成,3,Kibo Training
 伐採,3,Logging
 採鉱,3,Mining
 心得,3,Mastery
@@ -6237,7 +6237,7 @@ HP +60"
 守護対象のHPが90%を超えている,3,Protected HP Above 90%
 タミ,3,Tami
 リド,3,Lido
-レイヴァ,3,Reiva
+レイヴァ,3,Rayva
 難易度1,3,Difficulty 1
 緊急依頼,3,Urgent Requests
 火,3,Fire
@@ -6949,7 +6949,7 @@ Once built, they <color={highlight}>boost</color> gathering facilities on your f
 "<color={highlight}>週にスターリンクできる「幻域獣」は1体のみ</color>です。幻域チャレンジでは星彩や輝く「幻域獣」は出現しません。
 幻域チャレンジに勝利した後、再挑戦には<color={highlight}>1分間待つ</color>必要があります。",3,"<color={highlight}>You can Star-Link with only one Phantom Realm Beast per week</color>. No Starlit or Shiny Phantom Realm Beasts appear in these challenges.
 After winning a Phantom Realm Challenge, <color={highlight}>wait 1 minute</color> before trying again."
-マウントおやつ袋,3,Mount Snack Bag
+マウントおやつ袋,3,Mount Treat Bag
 マウントおやつ袋に食物を補充しておけば、マウントの満腹度が足りなくなったとき、自動で食べてくれます。,3,Fill the Mount Treat Bag with food. Your mount will eat automatically when its Fullness runs low.
 果樹園や採鉱場は採集設備です。資源を獲得するには、対応するキボを派遣して作業させる必要があります。,3,Orchards and mines are gathering facilities. Dispatch suitable Kibo to work there and gather resources.
 源千代がチャージ攻撃/星響スキル/星閃スキル/星極スキルを発動すると、『業火』を獲得する（最大6スタック）。,3,"Chiyo gains ""Hellfire"" when using a charged attack, Star Echo Skill, Starflash Switch, or Star Apex Ultimate, up to 6 stacks."
@@ -7478,7 +7478,7 @@ Break Efficiency +8%."
 星の旅路,3,Star Journey
 <color=#ef903d>軟木</color>の1日あたりの産出量<color=#ef903d>+360</color>,3,Daily <color=#ef903d>Softwood</color> output <color=#ef903d>+360</color>
 <color=#ef903d>繊維</color>の1日あたりの産出量<color=#ef903d>+120</color>,3,Daily <color=#ef903d>Fiber</color> output <color=#ef903d>+120</color>
-武器製作台,3,Weapon Crafting Bench
+武器製作台,3,Weapon Workbench
 防具工房,3,Armor Workshop
 シャルル風の寮,3,Charlulu-Style Dorm
 フリス風の寮,3,Fleece-Style Dorm
@@ -7509,7 +7509,7 @@ Break Efficiency +8%."
 軟らかい木板の供給,3,Softwood Plank Supply
 片塵石ブロックの供給,3,Shardstone Block Supply
 風銅インゴットの供給,3,Windcopper Ingot Supply
-木炭の供給,3,Supplying Charcoal
+木炭の供給,3,Charcoal Supply
 キャベッコの木彫りの依頼,3,Birdling Woodcarving Request
 浮音の風鈴の依頼,3,Floating Melody Wind Chime Request
 風銅の買取,3,Windcopper Purchase
@@ -7668,10 +7668,10 @@ Break Efficiency +8%."
 狩猟の直感,3,Hunting Intuition
 闇元素の達人,3,Dark Element Master
 地元素の達人,3,Earth Element Master
-水元素の達人,3,Water Element Expert
-火元素の達人,3,Fire Element Expert
-風元素の達人,3,Wind Element Expert
-氷元素の達人,3,Ice Element Expert
+水元素の達人,3,Water Element Master
+火元素の達人,3,Fire Element Master
+風元素の達人,3,Wind Element Master
+氷元素の達人,3,Ice Element Master
 雷元素の達人,3,Lightning Element Master
 木元素の達人,3,Wood Element Master
 光元素の達人,3,Light Element Master
@@ -8212,7 +8212,7 @@ what my next specialty turns out to be!"
 おい！,3,Hey!
 （ぐうぅ……）,3,(Growl...)
 ケイ,3,Kei
-コリナ,3,Kolina
+コリナ,3,Corinna
 ホーク,3,Hawk
 やっぱりタタの激辛焼き魚だよね。,3,Tata's Spicy   Grilled Fish
 ペルナ,3,Perna
@@ -8387,10 +8387,10 @@ We'd better turn back."
 It's everyone's duty to protect the soil and roots here!
 Remove any you find at once."""
 【古いテキストの残り】,3,【Remnants of an Old Text】
-タナの幻影,3,Tana's Phantom
+タナの幻影,3,Phantom of Tana
 どうして、みんな……自分を犠牲にするの……,3,Why does everyone... have to sacrifice themselves...?
 古代の獣人,3,Ancient Furrian
-テラナ,3,Terana
+テラナ,3,Terrana
 なんで……どうしてこんなことに……,3,Why... Why did it have to end like this...?
 "『畑仕事』ができるようになれば、
 自分でいろんな作物や食材を育てられるようになるよ！",3,"Once you learn how to farm,
@@ -8802,7 +8802,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 町の老人,3,Town Elder
 町の青年,3,Young Townsman
 町の子ども,3,Town Child
-ボネイ,3,Bonei
+ボネイ,3,Boney
 ドンドン,3,Dondon
 転送用の石門,3,Teleport Stone Gate
 シュッ……,3,Swish...
@@ -8957,7 +8957,7 @@ HP<color=#B07373>%s</color>アップ,2,HP Up: <color=#B07373>%s</color>
 チーム全体のダメージ増幅上昇,2,Party DMG Amp Up
 カウントバフ（最大5スタック）,2,Stacking Buff (Max 5)
 霊木の星屑,2,Spiritwood Stardust
-ロックロール,2,Lock Roll
+ロックロール,2,Rock Roll
 岩錐の散弾,2,Stone Spike Volley
 怒雷の閃撃,2,Raging Thunder Strike
 雷球の散弾,2,Lightning Orb Volley
@@ -9045,7 +9045,7 @@ EX会心率が15%上昇する。,2,EX CRIT Rate increases by 15%.
 厚い毛皮,2,Thick Fur
 苗,2,Seedling
 高速飛行,2,High-Speed Flight
-機敏,2,Agility
+機敏,2,Agile
 光の感応,2,Light Attunement
 闇の感応,2,Dark Attunement
 ダメージ転移,2,DMG Transfer
@@ -10543,7 +10543,7 @@ That last one was just practice!"
 これ……わたしじゃ無理みたい……,2,I don't think... I can do this one...
 幾千万の星の海に、キミの光だけが咲き誇る！,2,"In a sea of countless stars, your light alone blazes!"
 どうか敵ではなく、貴方の仲間に……,2,"Please... Let me stand with you, as an ally..."
-戦闘の準備を！,2,Prepare for combat!
+戦闘の準備を！,2,Prepare for battle!
 準備はできています！,2,I'm ready!
 危険な状態です……,2,You're in danger...
 もっとはやく。,2,Faster.
@@ -10629,7 +10629,7 @@ Do we still need something?"
 華麗に登場♪,2,A grand entrance♪
 ステキなアートね！テンション上がっちゃう！,2,What gorgeous art! I'm all fired up now!
 なーんてステキなハッピーエンド！,2,What a lovely happy ending!
-欲しいものは見つかった？,2,Did you find what you were looking for?
+欲しいものは見つかった？,2,Did you find what you wanted?
 行きましょう。,2,Let's go.
 えいっ。,2,Hup.
 とうっ。,2,Hup.
@@ -10875,8 +10875,8 @@ Each cycle, a new ring appears on a Scale Family Kibo's scales. Look closely at 
 塩,2,Salt
 藍晶,2,Azure Crystal
 普通の星脈結晶,2,Plain Star Vessel Crystal
-デイリー依頼-結晶抽出Ⅰ,2,Daily Commission - Crystal Extraction I
-デイリー依頼-結晶抽出Ⅱ,2,Daily Commission - Crystal Extraction II
+デイリー依頼-結晶抽出Ⅰ,2,Daily Request - Crystal Extraction I
+デイリー依頼-結晶抽出Ⅱ,2,Daily Request - Crystal Extraction II
 綺麗な星脈結晶,2,Bright Star Vessel Crystal
 普通の金麦,2,Plain Golden Wheat
 普通のシンゲツイモ,2,Plain New Moon Potato
@@ -10941,8 +10941,8 @@ Each cycle, a new ring appears on a Scale Family Kibo's scales. Look closely at 
 ボス挑戦-森に舞う幻夢IV,2,Boss Challenge - Dreams Dancing in the Forest IV
 ボス挑戦-貪食の深淵III,2,Boss Challenge - Abyss of Gluttony III
 ボス挑戦-貪食の深淵IV,2,Boss Challenge - Abyss of Gluttony IV
-ボス挑戦-灼熱の領域III,2,Boss Challenge - Scorching Domain III
-ボス挑戦-灼熱の領域IV,2,Boss Challenge - Scorching Domain IV
+ボス挑戦-灼熱の領域III,2,Boss Challenge - Scorching Realm III
+ボス挑戦-灼熱の領域IV,2,Boss Challenge - Scorching Realm IV
 竜の王者は神威で世を覆い、生きとし生けるものを庇護した。だがいまとなっては、それもはるか昔の物語だ。,2,The Dragon King sheltered all living things under a mantle of divine power. Now that is only a tale from long ago.
 ボス挑戦-恐れなき戦場V,2,Boss Challenge - Fearless Battlefield V
 ボス挑戦-恐れなき戦場VI,2,Boss Challenge - Fearless Battlefield VI
@@ -10956,8 +10956,8 @@ Each cycle, a new ring appears on a Scale Family Kibo's scales. Look closely at 
 ボス挑戦-森に舞う幻夢VI,2,Boss Challenge - Dreams Dancing in the Forest VI
 ボス挑戦-貪食の深淵V,2,Boss Challenge - Abyss of Gluttony V
 ボス挑戦-貪食の深淵VI,2,Boss Challenge - Abyss of Gluttony VI
-ボス挑戦-灼熱の領域V,2,Boss Challenge - Scorching Domain V
-ボス挑戦-灼熱の領域VI,2,Boss Challenge - Scorching Domain VI
+ボス挑戦-灼熱の領域V,2,Boss Challenge - Scorching Realm V
+ボス挑戦-灼熱の領域VI,2,Boss Challenge - Scorching Realm VI
 デイリー依頼-千錘百錬Ⅰ,2,Daily Request - Hammer and Temper I
 デイリー依頼-千錘百錬Ⅱ,2,Daily Request - Hammer and Temper II
 デイリー依頼-千錘百錬Ⅲ,2,Daily Request - Hammer and Temper III
@@ -10984,7 +10984,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 農園-錬金台,2,Farm - Alchemy Table
 御霊の雨,2,Elder Spirit's Rain
 複数の素材から霊液を抽出して作られた大容量のシャーマンの霊薬。行動不能状態の仲間全員を完全に回復させる。,2,A large dose of a shaman's elixir made from essences extracted from several ingredients. Revives all downed allies with full HP.
-モフンガの共鳴,2,Snowpup's Resonance
+モフンガの共鳴,2,Snowpup Resonance
 キャベッコの共鳴,2,Birdling Resonance
 モーモの共鳴,2,Flamoo Resonance
 リーフォの共鳴,2,Leafox Resonance
@@ -11027,7 +11027,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 イグドラシルの枝,2,Yggdrasil Branch
 イグドラシルの枝。,2,A branch from Yggdrasil.
 星脈に育まれて成長した。生命の最終的な答えは、もしかするとこの小さな枝にあるのかもしれない。,2,Nurtured by the Star Vessel. Perhaps this little branch holds the final answer to what life is.
-純粋な水晶,2,Pure crystal
+純粋な水晶,2,Pure Crystal
 星脈エネルギーに満ちたクリスタル。,2,A crystal filled with Star Vessel energy.
 知らぬまに形を成していた美しい水晶。その無垢な形に想いと記憶が宿るとされ、獣人はこれを魂の象徴と見なしている。,2,"A beautiful crystal that took shape unnoticed. Feelings and memories are said to dwell within its pure form, which the Furrians regard as a symbol of the soul."
 イベントで獲得,2,Event Rewards
@@ -11116,7 +11116,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 狩猟ポイント,2,Hunting Points
 幻域獣のスターリンク回数を追加で1回獲得できる。,2,Grants 1 additional Phantom Realm Beast Star Link attempt.
 ハンマーが！！！,2,My Hammer!!!
-リナ,2,Lina
+リナ,2,Rina
 シャーマンの手記,2,A Shaman's Notes
 大狼伝説,2,Great Wolf Legend
 確率,2,Chance
@@ -11820,16 +11820,16 @@ Upgrade the Fruit Sling used for Counterstrike training."
 Upgrade the Fruit Sling used for Counterstrike training."
 フルーツスリング・上級,2,Fruit Sling (Advanced)
 フルーツスリング・最上級,2,Fruit Sling (Expert)
-ダミー・初級,2,Dummy · Beginner
+ダミー・初級,2,Dummy (Basic)
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+2、ユニ消費量+100。
-制敵修行に使うダミーを改良する。",2,"All stat gains during Subdue Foes training get an additional +1. Focus consumption +2, Uni cost +100.
-Improve the dummy used for Subdue Foes training."
-ダミー・中級,2,Intermediate Dummy
+制敵修行に使うダミーを改良する。",2,"Subdue Foes training: +1 to all stat gains. Focus cost +2, Uni cost +100.
+Upgrade the dummies used for Subdue Foes training."
+ダミー・中級,2,Dummy (Intermediate)
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+1、ユニ消費量+100。
-制敵修行に使うダミーを改良する。",2,"All stat gains during Subdue Foes training get an additional +1. Focus consumption +1, Uni cost +100.
-Improve the dummy used for Subdue Foes training."
-ダミー・上級,2,Advanced Dummy
-ダミー・最上級,2,Top-Grade Dummy
+制敵修行に使うダミーを改良する。",2,"Subdue Foes training: +1 to all stat gains. Focus cost +1, Uni cost +100.
+Upgrade the dummies used for Subdue Foes training."
+ダミー・上級,2,Dummy (Advanced)
+ダミー・最上級,2,Dummy (Expert)
 "遊歴時のステータス獲得量が追加で（修行回数×2）%上昇する。
 効果は購入後から計算される。
 身につけていると幸運を呼ぶと言われている。",2,"Stat gain during travels increases by (training sessions × 2)%.
@@ -12040,7 +12040,7 @@ The Pammies tell a story about a Furrian hunt."
 より困難な挑戦は、より多くの収穫をもたらす。修行時のステータス獲得量+{0}%。,2,Harder challenges bring bigger rewards. Training stat gain +{0}%.
 試験の日,2,Trial Day
 星煌ファイトリーグ,2,Starlight League
-公式Xアカウントをフォロー,2,Follow our official X account
+公式Xアカウントをフォロー,2,Follow the official X account
 星識レベル22で解放,2,Unlocks at Star Sense Lv. 22
 最終評価がSSのエンディングをいずれか1つ達成する,2,Reach 1 ending with a final SS rating
 "「試練」モードで、最高スコアが20,000を超える",2,"Score over 20,000 in ""Trial"" mode"
@@ -12156,7 +12156,7 @@ A successful <color={highlight}>Parry</color> <color={highlight}>greatly reduces
 スーニヤの浄化,2,Sunya Purification
 種倉庫,2,Seed Storage
 体勢ゲージ,2,Posture Gauge
-クエスト追跡,2,Quest Tracking
+クエスト追跡,2,Track Quest
 特異体,2,Alpha Kibo
 フィールド採集,2,Field Gathering
 ファイトタグ,2,Fight Tag
@@ -12313,7 +12313,7 @@ Take a look!"
 <color={highlight}>バーチャルスティック</color>を使って、<color={highlight}>画面を移動</color>できるのだ。,2,Use the <color={highlight}>virtual stick</color> to <color={highlight}>move the camera</color>.
 <color={highlight}>左右の矢印</color>を押すと、<color={highlight}>視点の切り替え</color>ができるぞ。,2,Press the <color={highlight}>left and right arrows</color> to <color={highlight}>switch viewpoints</color>.
 <color={highlight}>ウミィを見つけた</color>ら、<color={highlight}>撮影ボタン</color>を押して撮影できる！,2,"Once you <color={highlight}>find Umi</color>, press the <color={highlight}>shutter button</color> to take a photo!"
-<color={highlight}>ステラカード</color>のレシピを押してください。,2,Press the recipe for the <color={highlight}>Stella Card</color>.
+<color={highlight}>ステラカード</color>のレシピを押してください。,2,Press the <color={highlight}>Stella Card</color> recipe.
 <color=#91fff9>ステラカード</color>の製作完了までお待ちください。,2,Wait for the <color=#91fff9>Stella Card</color> to finish crafting.
 <actionkey>MainInput/MainJump</actionkey> で<color={highlight}>二段ジャンプ</color>,2,Use <actionkey>MainInput/MainJump</actionkey> to <color={highlight}>double jump</color>.
 もう一度<actionkey>MainInput/MainJump</actionkey> を押すと、キャベッコで<color={highlight}>飛行</color>できます。,2,Press <actionkey>MainInput/MainJump</actionkey> again to <color={highlight}>fly</color> on your Birdling.
@@ -12440,7 +12440,7 @@ Healing Bonus +12%."
 『傾いた』灯柱,2,"""Leaning"" Lamppost"
 『曲がった』灯柱,2,"""Crooked"" Lamppost"
 キノコの切り株,2,Mushroom Stump
-キボの祠,2,Kibo's Shrine
+キボの祠,2,Kibo Shrine
 フィールド採集派遣,2,Field Gathering Dispatch
 "仲間のために建設した住居。農園内の適したエリアに設置可能。
 設置後、仲間を誘って入居してもらおう。",2,"A home built for your companions. Can be placed in suitable areas on the Farm.
@@ -12479,7 +12479,7 @@ Once it's set up, invite your companions to move in."
 星絆の石台,2,Star Link Pedestal
 元素,2,Element
 キボ食堂,2,Kibo Dining Hall
-鉱石溶鉱炉,2,Ore Smelting Furnace
+鉱石溶鉱炉,2,Ore Blast Furnace
 伐採道具の改良I,2,Logging Tool Upgrade I
 採鉱道具の改良I,2,Mining Tool Upgrade I
 <color=#ef903d>「風銅採鉱場」「閃錫採鉱場」「鏡鉄採鉱場」「空鉄採鉱場」</color>などの採集設備の産出効率が<color=#ef903d>5%</color>上昇する,2,"Production efficiency of gathering facilities such as <color=#ef903d>""Windcopper Mine"", ""Glint Tin Mine"", ""Mirror Iron Mine"", and ""Skyiron Mine""</color> increases by <color=#ef903d>5%</color>."
@@ -12531,7 +12531,7 @@ Once it's set up, invite your companions to move in."
 意外な収穫I,2,Unexpected Harvest I
 軽やかな竃火,2,Gentle Hearthfire
 養殖の熟練者,2,Ranching Expertise
-料理の達人,2,Cooking Expert
+料理の達人,2,Cooking Master
 意外な収穫II,2,Unexpected Harvest II
 飼料の改良I,2,Feed Upgrade I
 採集設備<color=#ef903d>「餌やり場」</color>の産出効率<color=#ef903d>+5%</color>,2,"<color=#ef903d>""Feeding Area""</color> output efficiency <color=#ef903d>+5%</color>."
@@ -13078,7 +13078,7 @@ CSM,2,CSM
 ウィンドウ|ボーダーレス|フルスクリーン,2,Windowed|Borderless|Fullscreen
 低密度|中密度|高密度,2,Low Density|Medium Density|High Density
 非表示|小|中|大,2,Hidden|Small|Medium|Large
-OFF|集中時のみオン|常時オン,2,OFF|On Only When Focusing|Always On
+OFF|集中時のみオン|常時オン,2,OFF|On While Focused|Always On
 None|Onebone|TwoBone|FourBone|Ultimate,2,None|Onebone|TwoBone|FourBone|Ultimate
 ASM|CSM,2,ASM|CSM
 ツインフェザー,2,Twin Feathers
@@ -13528,7 +13528,7 @@ Skill2 -【チャージ攻撃】start,2,Skill 2 - [Charged Attack] Start
 招雷の矢,2,Lightningcaller Arrow
 チャージ攻撃（小チャージ）,2,Charged Attack (Low Charge)
 烈風旋,2,Gale Spin
-永世の槍,2,Spear of Eternity
+永世の槍,2,Eternal Spear
 追猟の翼,2,Wings of the Hunt
 明耀たる光,2,Brilliant Light
 遥かなる星の導き,2,Guidance of Distant Stars
@@ -13636,7 +13636,7 @@ EX強度+110,2,EX Power +110
 繁茂する蔓,2,Overgrowing Vines
 火花の旋風,2,Whirlwind of Sparks
 烈火の旋風,2,Blazing Whirlwind
-紅蓮の竜巻,2,Tornado of Crimson Blaze
+紅蓮の竜巻,2,Crimson Tornado
 リーモの旋律,2,Reemo's Melody
 ルリィフの協奏,2,Rulief's Concerto
 ルルネフィの楽章,2,Rulnefi's Movement
@@ -15752,7 +15752,7 @@ I've done my share of studying."
 "まあ、実戦の話なんかは、ぜひ聞かせてもらいたいところさ。
 あんたのような腕の立つヤツの、な。",2,"I'd love to hear what it's like in a real fight, though.
 Especially from someone as good as you."
-マーシャル,2,Marshal
+マーシャル,2,Marshall
 ジャスティス,2,Justice
 ピエール,2,Pierre
 ほっほ……,2,Ho ho...
@@ -15783,10 +15783,10 @@ Here to take a request from a resident or try Kibo Duel, meow?"
 テララから話は聞いているぞ！名前はなんだっけ……まあいいや、とにかくシャルル村での生活を楽しんでくれ。,2,"Terara told me about you! What was your name again...? Oh, never mind. Enjoy your time in Charlulu Village."
 鉄牙,2,Iron Fang
 こんにちは、なにか手伝うことはあるか？,2,Hello. Need a hand with anything?
-ロッチ,2,Rotch
+ロッチ,2,Lotch
 会話……いつでもできるように準備しておかないと。……って、ひゃっ！わ、私に話しかけてるの？えっと、こ、こんにちは、よ、ようこそ……うぅ、やっぱりやめておこう……,2,"Conversation... I need to be ready whenever... Eek! Y-you're talking to me? Um, h-hello, w-welcome... Ugh, never mind..."
 ヴォロ,2,Volo
-シャール,2,Sharl
+シャール,2,Charl
 暇なときは、よくここにきてぶらぶらするんだ……,2,I often come here to wander around when I have time...
 ブカ,2,Buka
 ここは地形が険しい。翼がないなら、十分に注意することだ。,2,"The terrain here is rough. If you don't have wings, be very careful."
@@ -15799,13 +15799,13 @@ Here to take a request from a resident or try Kibo Duel, meow?"
 ここにきたばかりのころは、このキノコの大きさが信じられなかったよ……でもいまはもう慣れたけどね。,2,"When I first got here, I couldn't believe how big these mushrooms were... I'm used to them now, though."
 アミ,2,Ami
 かわいいキボがどこにいるか知っているのか？,2,Do you know where to find cute Kibo?
-カルティ,2,Karti
+カルティ,2,Karty
 村の至るところにかわいいキボがいる。それって、とても素晴らしいことだと思わない？,2,There are adorable Kibo everywhere in the village. Isn't that wonderful?
 チャル,2,Charu
 ティナナの屋台に新しいベリーは並んでいるかな……,2,I wonder if Tinana's put out any new berries...
 ラム,2,Ram
 ガヤックと力比べしてみようかな……,2,Maybe I should test my strength against a Gayak...
-アデル,2,Adel
+アデル,2,Adele
 こ、こんにちは、フリスへようこそ……,2,H-hello. Welcome to Fleece...
 ファビアン,2,Fabian
 こんにちは。私は仕事の合間にあぜ道に立つのが好きなんだ。そうすれば、休むときにこの麦畑をゆっくり眺められるからな。,2,Hello. I like to stand on the path between the fields when I take a break. It gives me time to look out over the wheat.
@@ -15823,7 +15823,7 @@ Here to take a request from a resident or try Kibo Duel, meow?"
 な、なにか用ですか……？,2,D-Did you need something...?
 ティエリ,2,Thierry
 何事もはやく行動すべきだ。時間を無駄にしてはならない。,2,Act promptly in all things. Don't waste time.
-エリス,2,Eris
+エリス,2,Ellis
 なんだか……機嫌がよさそうね。,2,You seem... to be in a good mood.
 ブノワ,2,Benoit
 もう、決めたのか。オリヴァー。,2,"Have you made up your mind, Oliver?"
@@ -17847,7 +17847,7 @@ We gathered dozens of baskets of it, didn't we?"
 The Lepidelic turned it into a dream and made it disappear."
 夢にされた……？じゃあ、ボクはこいつらに眠らされたってこと！？,2,A dream...? Then they put me to sleep!?
 大丈夫。最初から、やり直す。,2,It's fine. Start again.
-赤蠍団の狂刃,2,Frenzied Blade of the Red Scorpion Gang
+赤蠍団の狂刃,2,Red Scorpion Mad Blade
 ナナチャを探しに行こうか。|ナナチャを探しに行こう。,2,Let's go find  Nanacha.|Let's go find  Nanacha.
 焦る住民,2,Flustered Resident
 大げさに騒ぐ少女,2,Dramatic Girl
@@ -17909,10 +17909,10 @@ but I think they're going about their lives as usual..."
 じゃあ、行商が現れたら、僕が情報を聞き出してみるよ。|じゃあ、行商が現れたら、私が情報を聞き出してみるよ。,2,"Next time the peddler turns up, I'll see what I can get out of them.|Next time the peddler turns up, I'll see what I can get out of them."
 イエッタ,2,Ietta
 ライルド,2,Laird
-バルプ,2,Balp
+バルプ,2,Balpu
 ヤーヤ,2,Yaya
 マナ,2,Mana
-フーラ,2,Fura
+フーラ,2,Foula
 クーラ,2,Kura
 "どうかな、便利でしょ！
 これでボスが外で忙しいときも、農園の作業は止まらないよ。",2,"Pretty handy, huh?
@@ -18448,8 +18448,8 @@ CVテキスト表示,2,CV Text Display
 星祝合成機能,2,Star Blessing Synthesis Function
 星虹交換,2,Starbow Exchange
 キャラクターレベルアップ2,2,Character Level Up 2
-星識レベル19に達し、メインストーリー【第一章V】クリア後に解放,2,Unlocks upon reaching Star Sense Level 19 and clearing Main Story [Chapter 1-V]
-騎士見習いとの邂逅,2,Encounter with the Knight Apprentice
+星識レベル19に達し、メインストーリー【第一章V】クリア後に解放,2,"Unlocks after reaching Star Sense Lv. 19 and completing Main Story Chapter 1, Part V."
+騎士見習いとの邂逅,2,Meeting the Knight in Training
 嵐の前夜,2,The Eve of the Storm
 暗雲の嵐の下で,2,Beneath the Dark Tempest
 はじまりの星の軌跡,2,Trail of the First Star
@@ -18479,7 +18479,7 @@ CVテキスト表示,2,CV Text Display
 ぽつんと落ちていた一本の羽根。,2,A single feather lying all by itself.
 ひときわ硬い風銅鉱,2,Extra-Hard Windcopper Ore
 ラニが釣り上げた魚。ドゥルにめちゃくちゃにされたあと、これ一匹しか残っていないようだ……,2,A fish caught by Rani. It looks like the only one left after Dur made a mess of the catch...
-カークの謎の積み荷。彼にとっては非常に重要なもののはずだ。,2,Kirk's mystery cargo. It must be extremely important to him.
+カークの謎の積み荷。彼にとっては非常に重要なもののはずだ。,2,Kirk's mysterious cargo. It must be very important to him.
 グランザロスの鱗,2,Granzalos Scale
 モーモのエイプル,2,Flamoo's Aple
 新鮮な飼い葉,2,Fresh Fodder
@@ -18959,11 +18959,11 @@ Head for the tavern and look for anyone suspicious."
 より多くの希少な果実を手に入れたいなら、農園で対応する果樹を植えてみるのがおすすめです。,2,Want more rare fruit? Try planting the corresponding fruit trees on your farm.
 アマルテイアやセレーシャなどの特別な存在は、自然に輝く姿になることはありません。,2,Special beings like Amalteia and Krisha never appear in Shiny form naturally.
 キャラクター訓練,2,Character Training
-追跡ターゲット,2,Tracking Target
+追跡ターゲット,2,Track Target
 装備確認,2,Equipment Check
 既読メールを削除,2,Delete Read Mail
 メール削除,2,Delete Mail
-年齢に関するご案内,2,Age-Related Notice
+年齢に関するご案内,2,Age Notice
 リソース検証,2,Resource Verification
 キャッシュ削除,2,Clear Cache
 牧場管理,2,Manage Ranch
@@ -18974,7 +18974,7 @@ Head for the tavern and look for anyone suspicious."
 星旅の記録のアニマ受け取り,2,Claim Anima
 ピックアップ,2,Rate Up
 外見はキボのタマゴを参考にした乗りもの。奇妙な見た目だが、長い歴史を持っているらしい。塗装は違うが、形状はまったく同じ乗りものがさまざまな地域で見つかっている。,2,"A mount modeled on a Kibo egg. Strange as it looks, it seems to have a long history. Mounts of the exact same shape have turned up in several regions, each with different paintwork."
-耳,2,Ear
+耳,2,Ears
 チャンネル切り替え,2,Switch Channel
 バッグに切り替え,2,Switch to Bag
 座標にNaNまたはInfinityが含まれています。,2,Coordinates contain NaN or Infinity.
@@ -19399,7 +19399,7 @@ Over time, Pammy Post expanded and earned everyone's trust. It still offers conv
 アンドル,2,Andor
 謎の食糧商人,2,Mysterious Food Merchant
 おもちゃ屋の店主,2,Toy Shop Owner
-イルネ,2,Irune
+イルネ,2,Irne
 護衛,2,Guard
 道しるべ草,2,Guidegrass
 進化教団の祭壇,2,Evolutionary Order Altar
@@ -19441,7 +19441,7 @@ Over time, Pammy Post expanded and earned everyone's trust. It still offers conv
 もう、キボたちが驚いてみんな逃げちゃったよ。,2,"Oh, those poor Kibo got scared and ran off."
 急いで探そう。あとはなにが見つからないんだ？,2,Let's hurry and look for them. What else is missing?
 はぁ……危うく死んじゃうところだったよ……,2,Phew... I nearly got killed...
-ポーヤ、あんたは村に戻りなさい。ウーチがきっと心配してる。,2,"Poya, you should go back to the village. Uchi must be worried."
+ポーヤ、あんたは村に戻りなさい。ウーチがきっと心配してる。,2,"Poya, go back to the village. Uchi must be worried."
 監視塔が壊されちゃってる……,2,The Watchtower's been wrecked...
 フレイム、アヒのこと見てないかな？,2,"Flame, have you seen Ahi?"
 なに！すぐ探さなきゃ。怪我をしてどこかに倒れてるかもしれない！,2,What?! We have to find Ahi right away. They might be hurt somewhere!
@@ -19961,7 +19961,7 @@ Why so serious,1,"""Why So Serious?"""
 サブストーリー「メェメェがおがお」をクリアする,1,"Complete the side story ""Bleats and Growls"""
 クロディーメ型ポポティ,1,A Popoty in Clodime's Clothing
 サブストーリー「モフモフ危機一髪」をクリアする,1,"Complete the side story ""A Fluffy Close Call"""
-森の白影,1,The White Shadow of the Forest
+森の白影,1,White Shadow of the Forest
 サブストーリー「森を守る白い影」をクリアする,1,"Complete the side story ""White Shadow of the Forest"""
 サブストーリー「鹿と友達に」をクリアする,1,"Complete the side story ""A Friend in the Deer"""
 霊木の蘇生,1,The Spirit Tree Reborn
@@ -20229,7 +20229,7 @@ It will Cut,1,It Will Cut
 大自然は気前がいい,1,Nature Gives Generously
 フィールドのランダム宝箱を50回開ける,1,Open random treasure chests in the field 50 times
 見つけたら見逃さない,1,Leave No Chest Unopened
-フィールドのランダム宝箱を100回開ける,1,Open 100 random treasure chests in the field.
+フィールドのランダム宝箱を100回開ける,1,Open random treasure chests in the field 100 times
 芽吹の谷の乗り手,1,Sprout Valley Rider
 芽吹の谷エリアのすべてのマウントの試練をクリアする,1,Complete all Mount Trials in Sprout Valley
 芽吹の谷のプロ投手,1,Sprout Valley Ace Pitcher
@@ -20278,11 +20278,11 @@ It will Cut,1,It Will Cut
 星辰の知恵・6,1,Wisdom of the Stars 6
 星識レベルを80にする,1,Reach Star Sense Lv. 80
 群星の弦鳴を傾聴する,1,Listen to the Stars
-キャラクターを5名獲得する,1,Obtain 5 Characters
+キャラクターを5名獲得する,1,Obtain 5 characters
 識海の弦現を洞観する,1,Strings Across the Mind's Sea
-キャラクターを10名獲得する,1,Obtain 10 Characters
+キャラクターを10名獲得する,1,Obtain 10 characters
 星吟旅謡の弦歌,1,A Starstrung Traveling Song
-キャラクターを20名獲得する,1,Obtain 20 Characters
+キャラクターを20名獲得する,1,Obtain 20 characters
 きみしか見えない,1,Eyes Only for You
 1名のキャラクターの好感度を10にする,1,Reach Bond Lv. 10 with 1 character
 きみたちしか見えない,1,Eyes Only for All of You
@@ -20432,13 +20432,13 @@ It will Cut,1,It Will Cut
 堂々と！,1,Loud and Proud!
 マルチプレイで、ソーシャルホイールを100回送信する,1,Use the Social Wheel 100 times in multiplayer
 一緒に遊ぼう！,1,"""Let's Play Together!"""
-フレンドを追加する,1,Add a Friend
+フレンドを追加する,1,Add a friend
 みんなで一緒に遊ぼう！,1,"""Let's All Play Together!"""
-フレンドを10人追加する,1,Add 10 friends.
+フレンドを10人追加する,1,Add 10 friends
 Oh、アズールプロミリアラブ,1,"Oh, Azur Promilia Love!"
 チャット吹き出しを変更する,1,Change your chat bubble
 画像がなければ見えない,1,A Picture Speaks Louder
-スタンプを送信する,1,Send a Sticker
+スタンプを送信する,1,Send a stamp
 Oh、アズールプロミリアショー,1,"Oh, Azur Promilia Show!"
 チャット背景を変更する,1,Change your chat background
 真髄を捉えたね,1,"""You Get It!"""
@@ -20490,9 +20490,9 @@ Oh、アズールプロミリアショー,1,"Oh, Azur Promilia Show!"
 金色の麦も雨のように降るか,1,Does Golden Wheat Fall Like Rain?
 フィールドでセレーシャを倒す,1,Defeat Krisha in the field
 金色の鈴花が風に揺れて鳴る,1,Golden Bells Ring in the Breeze
-マップ難易度IIIでセレーシャを倒す,1,Defeat Krisha on map difficulty III.
+マップ難易度IIIでセレーシャを倒す,1,Defeat Krisha on Map Difficulty III
 豊穂が金色のさざ波を立てる,1,Golden Waves Across the Wheat
-マップ難易度Vでセレーシャを倒す,1,Defeat Krisha at Map Difficulty V
+マップ難易度Vでセレーシャを倒す,1,Defeat Krisha on Map Difficulty V
 怒霆は火の如く、氷を熔かす,1,"Thunder Burns Like Fire, Melting Ice"
 フィールドでライカウモを倒す,1,Defeat Striyak in the field
 雷鳴は天を裂き、声は驚濤を呼ぶ,1,Thunder Splits Sky and Stirs Seas
@@ -21204,7 +21204,7 @@ BWスーニヤの侵蝕,1,BW Sunya's Erosion
 15秒ごとに対象の位置へ空中に浮かぶファイアボールを放つ。その後、爆発し、<color=#d25556>火属性ダメージ</color>を与える。,1,"Every 15s, launches a hovering fireball at the target's location. It then explodes, dealing <color=#d25556>Fire DMG</color>."
 不滅の灼火,1,Undying Flame
 命中した対象に「燃焼」を付与する（効果時間：16秒）。 「燃焼」：対象に1秒ごとに<color=#d25556>火属性ダメージ</color>を与える。,1,"Inflicts ""Burn"" on targets hit for 16s. ""Burn"": Deals <color=#d25556>Fire DMG</color> to the target every 1s."
-火の盾,1,Flame Shield
+火の盾,1,Fire Shield
 烈焔柱,1,Pillars of Flame
 攻撃している時、自身の周囲に炎の柱を継続して召喚し、対象に<color=#d25556>火属性ダメージ</color>を与える。,1,"While attacking, continually summons pillars of fire around self that deal <color=#d25556>Fire DMG</color> to targets."
 灼熱火の玉,1,Searing Fireballs
@@ -21964,7 +21964,7 @@ Pengpeng looks so adorable that no customer has ever complained about these pran
 「がんばって修行に励めば、下手なヤツでもうまくなれるっていうけど……ポンポンは下手なんかじゃないからな！それより、ライバルがなにをしてるか、てーさつに行かないと！」と言うが否や、ポンポンは木の人形を叩くのをやめ、再びあちこちに首を突っ込んでまわる一日をはじめた。,1,"""They say if you train hard, even someone who's bad at it can get good... but Pengpeng isn't bad at all! More importantly, I've gotta go scout out what my rival is up to!"" No sooner said than done: Pengpeng quit hitting the wooden dummy and started another day of poking around everywhere."
 武への一途な思い,1,Devoted to Martial Arts
 小さなパミーでありながら、心に抱いているのはカンフーへの夢。ペイペイは幼いころから山林で育ち、ある日ふたりのカンフーの達人が手合わせしているのを偶然目にした。そして、その機敏な身のこなしに魅了され、武術を学ぶことを決意した。動きがかっこいいだけでなく、竹を折るにも便利だからだ。,1,"Peipei may be a little Pammy, but her kung fu dreams are big. She grew up in the wooded mountains, where one day she chanced upon two kung fu masters sparring. Their nimble movements captivated her, and she decided to learn martial arts herself. The moves looked cool, and they'd come in handy for breaking bamboo, too."
-武侠活劇,1,Wuxia Action Drama
+武侠活劇,1,Martial Arts Action Drama
 なんの気なしに街へ行き、芝居小屋に入って、すばらしいが意味のわからない武侠芝居を観たあと、ペイペイは武侠活劇への情熱を燃え上がらせた。芝居小屋で新しい演目がはじまるたび、客席には必ず、貯めたお金をすべてチケット代につぎ込んで、目を輝かせているペイペイの姿があった。,1,"On a whim, Peipei went into town and caught a martial arts play at a little theater. It was magnificent, even though she couldn't make head or tail of it, and it sparked a passion for tales of martial heroes. Every time a new show opened, there she was in the audience, eyes shining, with all her savings spent on a ticket."
 新しい修行,1,A New Way to Train
 吉逸楼で会計と配膳の仕事を任されるようになってから、ペイペイは以前のようにまとまった時間を修行に当てることができなくなり、しかたなく別の道を切り開いた――ペイペイが葵花点帳手の技を繰り出すと、あっという間に客の会計が終わるのだ。,1,"After being entrusted with accounting and meal delivery work at Jiyi Pavilion, Peipei couldn't dedicate the same amount of time to training as before, so he reluctantly carved out another path—when Peipei demonstrated the skill of the Aoi Hana Tenchō, the customer's accounting was finished in no time."
@@ -22283,7 +22283,7 @@ If she's shielding you with her body and swinging her axe while making merciless
 ""I still have nightmares about the smile on Anais-san's face when she makes me take my medicine..."""
 そう呼ばれると……,1,When You Call Me That...
 子どもたちはみんな、万能な魔法の呪文を知っている。悪いことをして謝りたいとき、傷が痛くて甘えたいとき、「お母さん」とひと言叫ぶだけで、アニスお姉ちゃんがぎゅっと抱きしめてくれる。でも、悪いことをしたらちゃんと謝るのも忘れちゃダメよ？,1,"Every child knows the magic word that works for anything. Whether they've misbehaved and want to apologize, or they're hurt and want some comfort, all they have to do is cry ""Mom!"" and big sis Anais will wrap them in a hug. And if you've done something wrong, don't forget to apologize properly, all right?"
-メリーちゃん,1,Merry
+メリーちゃん,1,Merry-chan
 幼いアニスは、小さなクロディーメのカエアの世話をするという責務を担っていた。彼女は療養院で暮らすこの小さな子を、母親のように気遣った。食事をそっと口元に運び、夜中には毛布をかけてあげた。そのような愛のなかでカエアは育ち、きわめて優しく穏やかで、愛と思いやりを惜しみなく振りまくキボとなったのだった……,1,"As a child, Anais was put in charge of a young Clodime named Kaea. She cared for the little one at the sanatorium like a mother. She gently brought food to Kaea's lips and tucked a blanket around Kaea in the middle of the night. Raised with such love, Kaea grew into a gentle, even-tempered Kibo who gives affection and kindness freely..."
 どこに隠したの？,1,Where Is It Hidden?
 気配り上手なアニスは、いつも『もしかしたら必要になるかもしれない小物』を持ち歩いている。ガーゼや包帯、お薬に髪ゴム、ハンカチ、それにキャンディーまで。彼女のポケットからはほとんどなんでも出てくる。しかし、これだけのものがどうやってスカートに収まっているのだろう？,1,"Thoughtful as ever, Anais carries all sorts of ""little things that might come in handy."" Gauze, bandages, medicine, hair ties, handkerchiefs, even candy. You never know what she'll pull from her pockets next. How does she fit it all into that skirt?"
@@ -22613,7 +22613,7 @@ Good, I wasn't quite satisfied either!"
 腕を磨き、心眼を開く！,1,Hone your skills! Open your Mind's Eye!
 ポンポンがいれば、怖いものなしだっ！,1,Nothing to fear with Pengpeng here!
 だ、大丈夫かっ！？,1,Y-you okay?!
-なにか食べてー！,1,Eat something—!
+なにか食べてー！,1,Eat something!
 し、死んじゃうよぉ……？,1,"Y-you're not gonna die, are ya...?"
 剛よく柔を断つ！,1,Hardness cuts through softness!
 柔よく剛を制す！,1,Softness overcomes hardness!
@@ -22841,7 +22841,7 @@ I've gotten a little better, haven't I?"
 禍根はここで断ち切りましょう。,1,We shall cut this trouble off at its root.
 気をつけて。,1,Be careful.
 呼吸を整えてください。,1,Steady your breathing.
-私の助けが必要でしょうか？,1,Do you require my assistance?
+私の助けが必要でしょうか？,1,Do you need my help?
 月を喰め、朧影……,1,"Devour the moon, Oborokage..."
 百代の刃。,1,Blade of a Hundred Generations.
 一刀両断！,1,One stroke!
@@ -23058,7 +23058,7 @@ It's up to something!"
 アンタ、結構頑張るじゃん？,1,"You're actually trying pretty hard, huh?"
 ふーん、ちょっとはやるじゃない！,1,"Hmm, you're not half bad!"
 助かったわ！,1,That saved me!
-相棒のこと、忘れないでよね！,1,"Don't forget about your partner, okay!"
+相棒のこと、忘れないでよね！,1,Don't forget about your partner!
 なかなかいい動きね。,1,Nice moves.
 地の利がなくても、負けたりしないわ！,1,I'm not losing just because they've got the terrain!
 ふんっ、脅かすくらいだれにでもできるわよ！,1,Hmph! Anybody can give you a scare!
@@ -23149,7 +23149,7 @@ It's up to something!"
 ふぅ、助かりました。,1,Phew. You saved me.
 いいリズムです。,1,Good rhythm.
 迷ってはいけませんよ、さあ。,1,"Come now, no hesitation."
-突き破れ！,1,Pierce through!
+突き破れ！,1,Break through!
 素晴らしい狙いです。,1,Excellent aim.
 "やりました！
 星臨者さま、いかがですか？",1,"We did it!
@@ -23190,7 +23190,7 @@ What do you think, Starborn?"
 さぁ、翼を広げるときだ。,1,It's time to spread your wings.
 風が止まることはない！,1,The wind will never cease!
 無常の風とともに、勝利を。,1,Victory on the shifting wind.
-私の槍は、折れない。,1,My spear will not break.
+私の槍は、折れない。,1,My spear won't break.
 鷹神とともに。,1,With the Hawk God.
 注意するんだ。,1,Be careful.
 油断するな。,1,Stay sharp.
@@ -23218,7 +23218,7 @@ What do you think, Starborn?"
 ご助力に感謝いたします。,1,Thank you for your assistance.
 暗雲を穿て。,1,Pierce the storm clouds.
 雷の音がまだ聞こえませんか？,1,Do you still not hear the thunder?
-雷霆のごとく……！,1,Like lightning...!
+雷霆のごとく……！,1,Like a thunderbolt...!
 徹底的にお掃除しましょう。,1,Time for a thorough cleaning.
 卓越した才をお持ちですね。,1,You have exceptional talent.
 雑草は根こそぎ抜いてしまいましょう。,1,Let's pull the weeds up by the roots.
@@ -23231,7 +23231,7 @@ What do you think, Starborn?"
 その手さばきでは、夕食に間に合いません。,1,"At that speed, you won't be done by dinner."
 終わりません。,1,This isn't over.
 雷鳴は止まず。,1,Let the thunder roll on.
-大地を震わす！,1,The earth trembles!
+大地を震わす！,1,Shake the earth!
 お仕事熱心なのですね。,1,You are dedicated to your work.
 その子もお掃除を手伝いたいようです。,1,"It seems that one wants to help with the cleaning, too."
 すばやい方ですね。,1,You're quick.
@@ -23339,7 +23339,7 @@ What do you think, Starborn?"
 チャンス到来！,1,Here's our chance!
 このときを、待ってたの！,1,I've been waiting for this!
 パーフェクトな戦術！,1,Perfect tactics!
-勝利への近道！,1,The shortcut to victory!
+勝利への近道！,1,A shortcut to victory!
 すっご～い！,1,Amaaaazing!
 メイプルのターン！,1,Maple's turn!
 大丈夫！メイプルがついてるよ！,1,You're okay! Maple's here!
@@ -23644,7 +23644,7 @@ M-may I go home and lie down...?"
 採集できるものが、あるようですよ……,1,It looks as though we can gather something here...
 掘ってみますか？,1,Shall we dig here?
 わたくしが預かっておきましょうか？,1,Shall I keep it safe?
-お役に立てました……ふふっ。,1,I was able to be of service... hehe.
+お役に立てました……ふふっ。,1,I was able to help... Hehe.
 なるほど……うん、覚えておきます。,1,"I see... Yes, I'll remember."
 コツがあるのですね。,1,"Ah, there's a trick to it."
 なにか、足りないようです……,1,Something seems to be missing...
@@ -23800,7 +23800,7 @@ How dare you challenge me like this..."
 ていっ。,1,Hup.
 行こっか！,1,Shall we go?
 雲の上まで行こう！,1,Let's go above the clouds!
-あたしのアートはぜんぶ防水処理済み！,1,All my art is fully waterproofed!
+あたしのアートはぜんぶ防水処理済み！,1,All my art is waterproof!
 ずーっと潜ったら……異世界に行けちゃったりして！？,1,"What if I dive way, way down... and end up in another world?!"
 さあ、行こう――新世界へ！,1,Come on—onward to a new world!
 うぅ……連邦のエージェントに会いたくないなあ。,1,Ugh... I don't want to run into any Union agents.
@@ -24250,7 +24250,7 @@ I'll stay by your side."
 なにか、必要みたい……？,1,I think we... need something?
 が、頑張る！うん……できる……！,1,I-I'll try! Yeah... I can do this...!
 あそこになにかある、けど……よく見えない……,1,"There's something over there, but... I can't see it clearly."
-あっ、これは……,1,"Ah, this is..."
+あっ、これは……,1,"Oh, this is..."
 て、ててて敵！,1,E-e-enemy!
 わ、わたしの後ろへ！,1,G-get behind me!
 頑張って隠れたのにぃ……,1,I tried so hard to hide...
@@ -24275,7 +24275,7 @@ I'll stay by your side."
 また一歩前進、だね！,1,That's another step forward!
 わたしも……遠くまで、行けるかなぁ。,1,"I wonder if I can... go that far, too."
 むぅ！,1,Ngh!
-気を、つけなきゃっ！,1,I-I need to be careful!
+気を、つけなきゃっ！,1,I need to... be careful!
 おはよう、星臨者さん。今日は早起きね。,1,"Good morning, Starborn. You're up early."
 "なにを食べるのか悩んでいるの？
 それなら、全部買えばいいじゃない。 
@@ -24325,7 +24325,7 @@ I only wanted to listen to the sword's voice a little longer."
 忘れずに手配しておくわ。,1,I'll see that it's arranged.
 一区切りね。,1,That's one thing settled.
 これくらい、たやすいことよ。,1,Simple enough.
-風とともに！,1,Together with the wind!
+風とともに！,1,With the wind!
 もっと高く！,1,Higher!
 前進よ。,1,Forward.
 高き空で、風を感じる。,1,Feel the wind this high up.
@@ -24381,7 +24381,7 @@ Wouldn't you say so, Royle?"
 I was hoping for more."
 ここは……すごいです。,1,This place... It's incredible.
 解決しましたか？よかったです。,1,You solved it? I'm glad.
-なにか重要なものが抜けているようです。,1,It seems something important is missing.
+なにか重要なものが抜けているようです。,1,Something important seems to be missing.
 私が道を拓きます。,1,I will clear a path.
 あそこは、突撃に適していますね。,1,That would be a good place to charge from.
 この構造……とてもおもしろいです。,1,This design... How fascinating.
@@ -24520,7 +24520,7 @@ Let's prepare to dispose of it."
 鎖の重み？問題ございません。,1,The weight of the chains? It's no trouble.
 このまま沈んでいたい……,1,I'd like to stay under a little longer...
 お仕事の時間です。,1,Time to get to work.
-貴方さまについて行きます。,1,"I will follow you, Master."
+貴方さまについて行きます。,1,I will follow you.
 ……安らぎに身を任せるのは、危険なことです。,1,...It's dangerous to get too comfortable.
 いつも飛びまわっておられますね。,1,"You are always on the move, aren't you?"
 貴方さまの好奇心に終わりはあるのでしょうか？,1,Is there any end to your curiosity?
@@ -24707,7 +24707,7 @@ I'd like the rain if it weren't for that."
 こうやって……こうだ！,1,Like this... and then this!
 ふぅ～成功だにゃ！,1,"Phew, it worked, meow!"
 なにか足りないかも……,1,We might be missing something...
-必要なもの、探しに行こうよ！,1,Let's go look for what we need!
+必要なもの、探しに行こうよ！,1,Let's go find what we need!
 えへへっ、メイプルのこと、考えてた？,1,"Hehe, were you thinking about Maple?"
 この建物、すっご～い！,1,This building is amaaazing!
 あそこになにかあるよ！,1,Perfect strategy!
@@ -24738,8 +24738,8 @@ Were you waiting for Maple, meow?"
 世界がぐ～んと広がったみたいだにゃ！,1,"It's like the whole world just got bigger, meow!"
 にゃっ！危ない危ない……,1,Meow! That was close...
 シーモ,1,Shimo
-シリィフ,1,Shirif
-シルネフィ,1,Shirunefi
+シリィフ,1,Silif
+シルネフィ,1,Silnefi
 ハーモ,1,Harmo
 ハリィフ,1,Harif
 ハルネフィ,1,Harunefi
@@ -26427,7 +26427,7 @@ There's no right or wrong way to reach out to them.
 I use prayers and gestures. How do you speak with them, Starborn?
 ...Oh, perhaps you could try dancing to the beat of a drum?"
 はい！行きましょう。,1,Yes! Let's go.
-アウラが、集まっています……,1,The Aura are gathering...
+アウラが、集まっています……,1,The Aura is gathering...
 これでもっとみなさんのお役に立てますね。,1,Now I can be of more help to everyone.
 魂の鼓動を……より強く感じられるようになりました。,1,I can feel the soul's heartbeat... more strongly now.
 命を繋いでいくために……,1,To carry life onward...
@@ -26787,7 +26787,7 @@ Um... Is that a bother? B-but I'd really like to... I want to wish you safe trav
 うん！準備できた！,1,Okay! I'm ready!
 自分を、信じる……！,1,Believe in myself...!
 諦めたり、しない……！,1,I won't give up...!
-もう、ちょっと……！,1,"Oh, come on...!"
+もう、ちょっと……！,1,Just a little more...!
 ほ、ほんとに釣れちゃった！,1,I-I actually caught one!
 あっ！逃げられちゃった……,1,Oh! It got away...
 はっ、なにか動いた？……き、気のせいかな？,1,Oh! Did something move? ...W-was it my imagination?
@@ -27629,7 +27629,7 @@ I'll follow you anywhere."
 うう、みんな、言うこと聞いて、お帽子をかぶっているかしら……,1,"Oh, I hope everyone's listening and keeping their hats on..."
 魚、いるかな？,1,Think there are fish here?
 うう、エサがもったいない……,1,"Ugh, what a waste of bait..."
-んー……なにしようかな？,1,Hmm... what should I do?
+んー……なにしようかな？,1,Hmm... What should I do?
 つぎの目的地はえーっと……あっ、そうだ！,1,"Next stop is, um... Oh, that's right!"
 ここなら行けるかな。,1,I think I can get there from here.
 逃すものかっ。,1,You're not getting away.
@@ -27935,7 +27935,7 @@ Staring like that... You're making me blush..."
 共通スタンプ,1,Common Stamps
 奇跡のキボ・第1弾,1,Miracle Kibo: Part 1
 奇跡のキボ・第2弾,1,Miracle Kibo: Part 2
-奇跡のキボ・第3弾,1,Miracle Kibo Part 3
+奇跡のキボ・第3弾,1,Miracle Kibo: Part 3
 chs,1,chs
 cht,1,cht
 en,1,en
@@ -28024,7 +28024,7 @@ EXダメージの会心率が上昇する。ステータスが高いほどEXダ�
 2人部屋の寮を建設する,1,Build a 2-person Dorm
 1つの寮にあるすべての家具を解放（課金専用、未定）,1,"Unlock all furniture in 1 Dorm (paid only, TBD)"
 寮内で1名のキャラクターと交流する,1,Interact with 1 character in the Dorm
-注文を300件完了する,1,Complete 300 orders.
+注文を300件完了する,1,Complete 300 orders
 難易度{0}の{1}を{2}回クリアする,1,"On difficulty {0}, clear {1} {2} times"
 指定のデイリー依頼を{0}回クリアする,1,Clear the specified Daily Request {0} times
 指定のデイリー依頼を★{0}で{1}回クリアする,1,Earn ★{0} in the specified Daily Request {1} times
@@ -28035,7 +28035,7 @@ EXダメージの会心率が上昇する。ステータスが高いほどEXダ�
 ストーリー注文「{name}」を完了する,1,"Complete the story order ""{name}"""
 {difficulty}以上の難易度のステージを{num}回クリアする,1,"On difficulty {difficulty} or higher, clear a stage {num} times"
 【不明】,1,(Unknown)
-{num}ポイント獲得する,1,Earn {num} points.
+{num}ポイント獲得する,1,Earn {num} points
 全イベントクエストを達成する,1,Complete all event quests
 星識レベルが{min}以上、{max}以下,1,Star Sense Lv. {min} to {max}
 キャラクター戦闘不能,1,Character downed
@@ -28795,7 +28795,7 @@ May there always be a road home when you look back, and a new road opening ahead
 最近出てきた新しいスタイル。耳がよく、器用な者が、銅片を打ち鳴らす音と『ピアッド』の鳴き声がどこか似ていることに最初に気づいたらしい。,1,"A recent design. Apparently, someone with a sharp ear and deft hands was the first to notice how much clinking copper pieces sound like a ""Notepole."""
 公正の儀の置物,1,Scales of Fairness
 自由都市フリスの公平と開放の精神を示すもので、その象徴的な意義は実用性をはるかに上回っている。ただし、小さなものを量るくらいなら、実際に使っても構わない。,1,"These scales embody the fairness and openness of Fleece City. Their symbolic importance far outweighs their usefulness, though you can still use them to weigh small objects."
-木製のポニーロの玩具,1,A wooden Ponylo toy
+木製のポニーロの玩具,1,Wooden Ponylo Toy
 単なる置物では、ポニーロの特徴的な跳躍ステップを表現することはできない。そのため、可動式の玩具が生まれた。,1,A plain figurine can't capture a Ponylo's springy stride. That's why this toy has moving parts.
 ステンドグラス装飾,1,Stained Glass Ornament
 研磨された藍晶を通して差し込む陽光が、机の上に斑模様の影を落とし、静謐で典雅な雰囲気を醸し出す。これはフリスのステンドグラスの安価な代替品と言えるだろう。,1,"Sunlight through the polished Azure Crystal casts dappled shadows on the desk, lending it a quiet elegance. An affordable alternative to Fleece's stained glass."
@@ -29093,7 +29093,7 @@ Star Apex Ultimate Lv. +1
 HP +20
 ATK +4
 DEF +1"
-ボス挑戦-灼熱の領域I,1,Boss Challenge - Scorching Domain I
+ボス挑戦-灼熱の領域I,1,Boss Challenge - Scorching Realm I
 高らかな勝利・輝,1,Triumph III
 "星祝で授与すると、以下のステータスが上昇する。
 通常攻撃レベル+1
@@ -29266,7 +29266,7 @@ Star Apex Ultimate Lv. +1
 HP +40
 ATK +4
 DEF +1"
-ボス挑戦-灼熱の領域II,1,Boss Challenge - Scorching Domain II
+ボス挑戦-灼熱の領域II,1,Boss Challenge - Scorching Realm II
 金穂満ちて・耀,1,Golden Harvest IV
 "星祝で授与すると、以下のステータスが上昇する。
 通常攻撃レベル+2
@@ -29749,7 +29749,7 @@ A few stitches and a bit of effort, and it's as good as new. Carry a few just in
 "携帯可能な工具箱。特定の建築物を修理できる。
 元素の神秘を内包しており、すこし操作するだけで建築物を修復できる。いざというときに備えて、いくつか持ち歩いておくと安心だ。",1,"A portable toolkit used to repair certain structures.
 It holds the mysteries of the elements, so a bit of tinkering is all it takes to restore a structure. Carry a few just in case."
-ソザンカのトーテム,1,Totem of Sozanka
+ソザンカのトーテム,1,Sozanka's Totem
 簡素な造りのトーテム。特定の野外施設の建築に使用できる。,1,A simple totem used to build certain outdoor structures.
 "携帯可能なトーテムの部品。芽吹の谷のフィールドにある、破損したソザンカのはしごを修復できる。
 かつて大いなる神霊と交信するために作られたソザンカのはしごは、芽吹の谷の一帯に点在していたが、手入れされることなく、次第に風化していった。ソザンカのトーテムでそれらのはしごを修復すれば、なにかよいことが起こるかもしれない……",1,"A portable totem piece used to repair damaged Sozanka's Ladders in Sprout Valley.
@@ -29793,7 +29793,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 グラゴ、アルマロ、マグマロスの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Grago, Almaro, or Magmalos."
 スウィーガの共鳴,1,Sweega Resonance
 スウィーガ、シュネルフの源脈の育成に使用できる。,1,Used to develop the Wellspring of Sweega or Schnelf.
-メロウミーの共鳴,1,Melomey's Resonance
+メロウミーの共鳴,1,Melomey Resonance
 メロウミーの源脈の育成に使用できる。,1,Used to develop the Wellspring of Melomey.
 ドロゲコの共鳴,1,Drogeco Resonance
 ドロゲコ、フォローグの源脈の育成に使用できる。,1,Used to develop the Wellspring of Drogeco or Folrog.
@@ -29831,7 +29831,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ラファウ、ラディーバの源脈の育成に使用できる。,1,Used to develop the Wellspring of Rafau or Radiva.
 サンディの共鳴,1,Thundy's Resonance
 サンディ、サンデル、ヴォルテストの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Thundy, Thundel, or Voltest."
-チーキィの共鳴,1,Cheeky's Resonance
+チーキィの共鳴,1,Cheeky Resonance
 チーキィ、ニャバット、チェシャバットの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Cheeky, Titterbat, or Cheshabat."
 ブルーダの共鳴,1,Bluda Resonance
 ブルーダ、ブルーシィグナの源脈の育成に使用できる。,1,Used to develop the Wellspring of Bluda or Blue Signa.
@@ -29841,7 +29841,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 キノカ、ブラウディ、ファウンディの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Kinoka, Browdy, or Foundy."
 フィドロの共鳴,1,Fidro Resonance
 フィドロ、フィーロックの源脈の育成に使用できる。,1,Used to develop the Wellspring of Fidro or Firock.
-グルルの共鳴,1,Gururu's Resonance
+グルルの共鳴,1,Gururu Resonance
 グルルの源脈の育成に使用できる。,1,Used to develop the Wellspring of Gururu.
 モーニャの共鳴,1,Monya Resonance
 モーニャ、メラリード、レオバーンドの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Monya, Melareed, or Leoburn."
@@ -29878,7 +29878,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 クロディーメの源脈の育成に使用できる。,1,Used to develop the Wellspring of Clodime.
 グレイニーの共鳴,1,Grainy Resonance
 グレイニー、グレナード、グレイターグの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Grainy, Grenard, or Graintarg."
-ポニーロの共鳴,1,Ponylo's Resonance
+ポニーロの共鳴,1,Ponylo Resonance
 ポニーロ、ヘヴィーロの源脈の育成に使用できる。,1,Used to develop the Wellspring of Ponylo or Heavylo.
 スキャークの共鳴,1,Scareclaw Resonance
 スキャーク、オータミットの源脈の育成に使用できる。,1,Used to develop the Wellspring of Scareclaw or Autamit.
@@ -29894,7 +29894,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ライドン、ライカウモの源脈の育成に使用できる。,1,Used to develop the Wellspring of Raithump or Striyak.
 メーフィの共鳴,1,Shwoof Resonance
 メーフィ、メーフォン、メーウルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Shwoof, Maefon, or Maewolf."
-ミミックの共鳴,1,Mimic's Resonance
+ミミックの共鳴,1,Mimic Resonance
 ミミックの源脈の育成に使用できる。,1,Used to develop the Wellspring of Mimic.
 ツイーチの共鳴,1,Tweech Resonance
 ツイーチ、ホーミーロウの源脈の育成に使用できる。,1,Used to develop the Wellspring of Tweech or Homiro.
@@ -29990,7 +29990,7 @@ Once the girl lets her guard down, even the wind might stay for this fleeting mo
 チーム全体の防御力40上昇（効果時間：350秒）,1,Party DEF +40 for 350s.
 逸品の金麦パン,1,Exquisite Golden Wheat Bread
 チーム全体の防御力40上昇（効果時間：375秒）,1,Party DEF +40 for 375s.
-至高の金麦パン,1,Supreme Golden Wheat Pan
+至高の金麦パン,1,Supreme Golden Wheat Bread
 チーム全体の防御力40上昇（効果時間：400秒）,1,Party DEF +40 for 400s.
 普通のコーンクラッカー,1,Plain Corn Crackers
 上質なコーンクラッカー,1,Fine Corn Crackers
@@ -34250,9 +34250,9 @@ Early that morning in the forest, he'd seen someone breathtaking. The dance had 
 逃げ道を塞ぐ。,1,Block the escape route.
 シロロに感謝を伝える。,1,Thank Shiroro.
 荷物を詳しく調べる。,1,Inspect the belongings closely.
-左のコップ。,1,The left cup.
-真ん中のコップ。,1,The middle cup.
-右のコップ。,1,The right cup.
+左のコップ。,1,The cup on the left.
+真ん中のコップ。,1,The cup in the middle.
+右のコップ。,1,The cup on the right.
 じっくり観察する……,1,Take a good look...
 メルトレイクの滝を見に行く。,1,Go see the waterfall at Melt Lake.
 麦畑へピクニックに行く。,1,Have a picnic in the wheat fields.
@@ -35695,7 +35695,7 @@ Tongue-tingling heat and a bounty of ingredients."
 まるで波打つ麦畑のなかにいるかのよう。",1,"Focus +45. Training stat gain +15%, Uni cost +25%, Focus cost +25%.
 Lasts 1 day.
 It feels like standing in a field of rippling wheat."
-ハニーパンナコッタ,1,Honey Pan Panna Cotta
+ハニーパンナコッタ,1,Honey Panna Cotta
 "集中+25。
 ミルクの香りに甘みが混ざり合う。",1,"Focus +25.
 Sweet honey blends with the scent of milk."
@@ -36201,7 +36201,7 @@ EX強度が20%上昇する。,1,EX Power +20%.
 ファイトリーグ,1,Fight League
 公式bilibiliアカウントをフォロー,1,Follow the official bilibili account
 https://space.bilibili.com/3546569016085336,1,https://space.bilibili.com/3546569016085336
-公式Weiboアカウントをフォロー,1,Follow our official Weibo account
+公式Weiboアカウントをフォロー,1,Follow the official Weibo account
 https://weibo.com/u/7832445927,1,https://weibo.com/u/7832445927
 公式WeChatアカウントをフォロー,1,Follow the official WeChat account
 https://azurpromilia.manjuu.com/wechat-oa-qrcode/,1,https://azurpromilia.manjuu.com/wechat-oa-qrcode/
@@ -36322,7 +36322,7 @@ DAY7,1,DAY7
 "キボファイトに参加すると、<color=#ef903d>秘虹晶×1,800</color>、<color=#ef903d>源金の実</color>などの報酬を獲得できます。",1,"Play Kibo Duel to earn rewards including <color=#ef903d>Rainbow Crystal ×1,800</color> and <color=#ef903d>Gold Origin Fruit</color>."
 農園名,1,Farm Name
 キボ小屋名,1,Kibo Hut Name
-寮名,1,Dormitory Name
+寮名,1,Dorm Name
 チーム名,1,Team Name
 フレンドメモ,1,Friend Note
 マップマーカーメモ,1,Map Marker Note
@@ -37223,7 +37223,7 @@ Gaining ""Breath of Wind"" increases EX Power by 150 for 15s."
 "アビィが星閃スキルを発動した後、自身のよろけ耐性が1段階上昇し、被ダメージが80%減少する（効果時間：8秒）。
 自身のブレイク効率が20%上昇する。",1,"After Abby uses a Starflash Switch, raises Abby's Stagger RES by 1 level and reduces DMG taken by 80% for 8s.
 Increases Abby's Break Efficiency by 20%."
-幼竜,1,Little Dragon
+幼竜,1,Young Dragon
 アビィは竜なの。もちろんパパもママも竜。でも、アビィはみんなと違うんだって、いつも言われてた……,1,"Abby's a dragon. Mommy and Daddy are dragons too, of course. But everyone always said Abby was different..."
 アビィがEXダメージを与えた後、星響スキルのクールタイムが3秒短縮される（クールタイム：15秒）。また、自身の与ダメージが12%増加する（効果時間：10秒）。,1,"After Abby deals EX DMG, reduces the Star Echo Skill cooldown by 3s (cooldown: 15s) and increases Abby's DMG dealt by 12% for 10s."
 アビィのカチャカチャ,1,Abby's Clickety-Clack
@@ -37523,7 +37523,7 @@ DMG Dealt +3%.
 Wind DMG Amp +8%."
 本当に泣けちゃうね……,1,It really makes you cry...
 この本はもうなんどもなんども読んだはずなのに、読むとすごく感動しちゃうんだよね。,1,"I must have read this book a hundred times, but it still gets to me every time."
-もう一度読んでみようかな？,1,Maybe I'll read it once more?
+もう一度読んでみようかな？,1,Maybe I'll read it again?
 浮世の夢のなかのひと,1,Someone in a Fleeting Dream
 "「縁結び」がある間、塗山小玉の星極チャージを1秒ごとに3回復する。
 星極スキルを発動した時、光の刻印を1つ獲得する。",1,"While ""Fate Binding"" is active, restores 3 Star Apex Charge to Tushan Xiaoyu every 1s.
@@ -37661,7 +37661,7 @@ Picking up a ""Spiritwood Seed"" now restores 2 Star Apex Charge to the party."
 1号建築エリア,1,Building Area No. 1
 2号建築エリア,1,Building Area No. 2
 2号建築エリア-2段階拡張,1,Building Area No. 2 - Phase 2 Expansion
-1号建築エリア-2段階拡張,1,Building Area No. 1 - Stage 2 Expansion
+1号建築エリア-2段階拡張,1,Building Area No. 1 - Phase 2 Expansion
 Lv.1牧場,1,Lv. 1 Ranch
 緑豊かな牧場。キボを配置すると、対応するドロップアイテムを獲得できます。,1,A lush Ranch. Assign Kibo here to collect the items they produce.
 散策エリア1,1,Strolling Area 1
@@ -43731,30 +43731,30 @@ PrintScreenキー,1,Print Screen
 まだやるの？もちろん私は問題ないわよ！,1,Another round? Fine by me!
 芽吹の谷 チャレンジ依頼,1,Sprout Valley Challenge
 フリス チャレンジ依頼,1,Fleece Challenge
-見習いⅤ,1,Apprentice Ⅴ
-見習いⅣ,1,Apprentice Ⅳ
+見習いⅤ,1,Apprentice V
+見習いⅣ,1,Apprentice IV
 見習いⅢ,1,Apprentice III
-見習いⅡ,1,Apprentice Ⅱ
-見習いⅠ,1,Apprentice Ⅰ
-ルーキーⅤ,1,Rookie Ⅴ
-ルーキーⅣ,1,Rookie Ⅳ
-ルーキーⅢ,1,Rookie Ⅲ
-ルーキーⅡ,1,Rookie Ⅱ
-ルーキーⅠ,1,Rookie Ⅰ
+見習いⅡ,1,Apprentice II
+見習いⅠ,1,Apprentice I
+ルーキーⅤ,1,Rookie V
+ルーキーⅣ,1,Rookie IV
+ルーキーⅢ,1,Rookie III
+ルーキーⅡ,1,Rookie II
+ルーキーⅠ,1,Rookie I
 エリートⅤ,1,Elite V
-エリートⅣ,1,Elite Ⅳ
-エリートⅢ,1,Elite Ⅲ
-エリートⅡ,1,Elite Ⅱ
-エリートⅠ,1,Elite Ⅰ
+エリートⅣ,1,Elite IV
+エリートⅢ,1,Elite III
+エリートⅡ,1,Elite II
+エリートⅠ,1,Elite I
 エキスパートⅤ,1,Expert V
-エキスパートⅣ,1,Expert Ⅳ
-エキスパートⅢ,1,Expert Ⅲ
-エキスパートⅡ,1,Expert Ⅱ
+エキスパートⅣ,1,Expert IV
+エキスパートⅢ,1,Expert III
+エキスパートⅡ,1,Expert II
 エキスパートⅠ,1,Expert I
 マスターⅤ,1,Master V
-マスターⅣ,1,Master Ⅳ
-マスターⅢ,1,Master Ⅲ
-マスターⅡ,1,Master Ⅱ
+マスターⅣ,1,Master IV
+マスターⅢ,1,Master III
+マスターⅡ,1,Master II
 マスターⅠ,1,Master I
 レジェンドランクでは、敗北してもポイントやランクは下がりません。,1,"At Legend rank, defeats never cost points or lower your rank."
 向こうもルーキー,1,A Fellow Rookie
@@ -47952,7 +47952,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 ギガンシャウラに騎乗するための鞍。,1,A saddle for riding Giganshaula.
 ギガンシャウラの体型に合わせて作られた鞍。ギガンシャウラの背中のラインにフィットし、乗り手とギガンシャウラがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Giganshaula. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 グランザロスの鞍,1,Granzalos Saddle
-グランザロスに騎乗するための鞍。,1,A saddle for riding a Granzalos.
+グランザロスに騎乗するための鞍。,1,A saddle for riding Granzalos.
 グランザロスの体型に合わせて作られた鞍。グランザロスの背中のラインにフィットし、乗り手とグランザロスが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Granzalos. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ウィングリフの鞍,1,Wingriff Saddle
 ウィングリフに騎乗するための鞍。,1,A saddle for riding Wingriff.
@@ -47988,7 +47988,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 グルマンクに騎乗するための鞍。,1,A saddle for riding Gurumonk.
 グルマンクの体型に合わせて作られた鞍。グルマンクの背中のラインにフィットするため、乗り手とグルマンクが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Gurumonk. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ガヤックの鞍,1,Gayak Saddle
-ガヤックに騎乗するための鞍。,1,A saddle for riding a Gayak.
+ガヤックに騎乗するための鞍。,1,A saddle for riding Gayak.
 ガヤックの体型に合わせて作られた鞍。ガヤックの背中のラインにフィットし、乗り手とガヤックが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Gayak. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 スカーレックの鞍,1,Scarleck Saddle
 スカーレックに騎乗するための鞍。,1,A saddle for riding Scarleck.
@@ -48003,7 +48003,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 モルフォーレに騎乗するための鞍。,1,A saddle for riding Phantomfly.
 モルフォーレの体型に合わせて作られた吊り下げ式の鞍。体の下に安定した形で固定でき、同行者が持ち手をしっかりと握ることで、乗り手とモルフォーレが軽やかな空の旅を楽しめるようになっている。,1,A sling saddle shaped for Phantomfly and secured beneath its body. A companion can grip the handle firmly for an easy flight with Phantomfly.
 トランゴの鞍,1,Trango Saddle
-トランゴに騎乗するための鞍。,1,A saddle for riding a Trango.
+トランゴに騎乗するための鞍。,1,A saddle for riding Trango.
 トランゴの体型に合わせて作られた鞍。トランゴの背中のラインにフィットし、乗り手とトランゴがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Trango. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ファウンディの鞍,1,Foundy Saddle
 ファウンディに騎乗するための鞍。,1,A saddle for riding Foundy.
@@ -48018,7 +48018,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 キングラーガに騎乗するための鞍。,1,A saddle for riding King Raga.
 キングラーガの体型に合わせて作られた鞍。キングラーガの背中のラインにフィットし、乗り手とキングラーガが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to King Raga. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 タウリックの鞍,1,Taurick Saddle
-タウリックに騎乗するための鞍。,1,A saddle for riding a Taurick.
+タウリックに騎乗するための鞍。,1,A saddle for riding Taurick.
 タウリックの体型に合わせて作られた鞍。タウリックの背中のラインにフィットし、乗り手とタウリックがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Taurick. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ガルティガーの鞍,1,Galtigar Saddle
 ガルティガーに騎乗するための鞍。,1,A saddle for riding Galtigar.
@@ -48039,7 +48039,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 クックルクに騎乗するための鞍。,1,A saddle for riding Kukulk.
 クックルクの体型に合わせて作られた鞍。クックルクの背中のラインにフィットし、乗り手とクックルクが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Kukulk. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ロイレーの鞍,1,Royle Saddle
-ロイレーに騎乗するための鞍。,1,A saddle for riding a Royle.
+ロイレーに騎乗するための鞍。,1,A saddle for riding Royle.
 ロイレーの体型に合わせて作られた鞍。ロイレーの背中のラインにフィットするため、乗り手とロイレーが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Royle. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ニィトールの鞍,1,Owlnighter Saddle
 ニィトールに騎乗するための鞍。,1,A saddle for riding Owlnighter.
@@ -48237,7 +48237,7 @@ GI品質,1,GI Quality
 好きな料理,1,A Favorite Dish
 多忙な身の上,1,A Busy Few Days
 奇妙な感覚,1,A Curious Feeling
-はじめての手紙,1,The First Letter
+はじめての手紙,1,My First Letter
 はじめての返事,1,My First Reply
 雨が降ってきた,1,It's Raining
 キラキラしたの,1,Something Shiny
@@ -48265,7 +48265,7 @@ GI品質,1,GI Quality
 味見してみて,1,Try a Bite
 難しいだろうか……,1,Am I Hard to Understand...?
 パミー武館,1,Pammy Martial Arts School
-噂,1,Rumor
+噂,1,Rumors
 方術,1,Esoteric Arts
 超記憶,1,Perfect Recall
 探検,1,Exploration
@@ -48341,7 +48341,7 @@ GI品質,1,GI Quality
 ポンポンマスター、サインをいただけますか？お願いします！,1,"Master Pengpeng, may I have your autograph? Pretty please!"
 大切にするね,1,I'll treasure it.
 ポンポンのサイン、将来プレミアがつくかな？がんばって！,1,Think Pengpeng's autograph will be worth a fortune someday? Keep at it!
-本当に招待されたの？,1,Was I really invited?
+本当に招待されたの？,1,Were you really invited?
 本当に『招待』されて、食べに行ったのかな？,1,"Were you really ""invited"" to go eat there?"
 賢くなったね,1,Look at you learning!
 『グルメ』、ちゃんと書けるようになったね。,1,"You know how to spell ""gourmet"" now."
@@ -48391,7 +48391,7 @@ It's natural to have doubts. Work through them and you'll reach a whole new leve
 もしかしたら、悲しい出来事も貴重な経験なのかもしれないよ。それに未来には、たくさんの素敵な出来事が待ってるんだから。,1,"Maybe sad times can teach us something worth knowing, too. And there are still plenty of wonderful things waiting for us."
 同じ気持ちだよ,1,I feel the same way.
 小玉と仲間になれたことは、これ以上ないくらい素敵な縁だったよ。,1,"Becoming friends with you, Xiaoyu, is about as wonderful a twist of fate as I could wish for."
-見せて見せて,1,"Show me, show me"
+見せて見せて,1,"Show me, show me!"
 そんなに生き生きと書かれてる物語なんて、気になっちゃうな。今度、青華郷に行ったとき、見せてくれない？,1,Those stories sound so vivid. You've got me curious. Could you show me next time I visit Qinghua Village?
 初心をずっと大切にね,1,Hold on to what got you started.
 小玉が初心を忘れなかったから、みんな幸せを見つけられたんだ。「狐の力、天にも勝る」ってやつだね！,1,"Everyone found happiness because you stayed true to what got you started, Xiaoyu. I guess it's true what they say: ""A fox's power can outdo heaven""!"
@@ -48983,7 +48983,7 @@ I'll start reading it right away. Wait till you hear what I think!"
 凄腕の武術パミー,1,Pammy Martial Arts Prodigy
 ペイペイの夢はすごく素敵だね。ずっとペイペイを応援するよ！,1,"That's a wonderful dream, Peipei. I'll always be rooting for you!"
 ペイペイの支持者,1,Peipei's Supporter
-大きくなったね……,1,You've grown up...
+大きくなったね……,1,You've grown so much...
 うぅ……ペイペイ、本当に大きくなったね……,1,"Oh... Peipei, you've really grown so much..."
 パミー武館！？,1,A Pammy martial arts school?!
 パミー武館、別の意味でとても威力がある気がする……,1,"I get the feeling a Pammy martial arts school would really pack a punch, in a whole different way..."
@@ -50425,7 +50425,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 グルルを孵化できるタマゴ,1,An egg that hatches into Gururu.
 フーモのタマゴ,1,Fumo Egg
 フーモを孵化できるタマゴ,1,An egg that hatches into Fumo.
-メロウミーのタマゴ,1,Melomey's Egg
+メロウミーのタマゴ,1,Melomey Egg
 メロウミーを孵化できるタマゴ,1,An egg that hatches into Melomey.
 フィフィのタマゴ,1,Fifi Egg
 フィフィを孵化できるタマゴ,1,An egg that hatches into Fifi.
@@ -51212,7 +51212,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 背景画像,1,Background Image
 少量ドロップ,1,Small Drops
 中量ドロップ,1,Medium Drops
-大量ドロップ,1,Large Amount Drop
+大量ドロップ,1,Large Drops
 確率ドロップ,1,Chance Drop
 超レア,1,Ultra Rare
 極低確率,1,Very Low Chance
@@ -51637,7 +51637,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 メテオバースト,1,Meteor Burst
 降り注ぐ炎,1,Cascading Flames
 ファイアストーム,1,Firestorm
-烈炎ハリケーン,1,Blazing Flame Hurricane
+烈炎ハリケーン,1,Flame Hurricane
 爆砕ハンマー,1,Blast Hammer
 火柱噴射,1,Flame Pillar Jet
 火柱連発,1,Flame Pillar Barrage
@@ -51670,7 +51670,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 水弾連射,1,Water Shot Barrage
 大津波,1,Great Tsunami
 跳ねる水泡,1,Bouncing Bubbles
-浮遊バブル,1,Floating Bubble
+浮遊バブル,1,Floating Bubbles
 流転の響泉,1,Echoing Spring
 流水の守護,1,Flowing Water Ward
 爆破水弾,1,Explosive Water Shot
@@ -51692,7 +51692,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 水 - 謎解きスキル,1,Water - Puzzle Skill
 バブル爆雷,1,Bubble Depth Charge
 バブル雷陣,1,Thunder Bubble Array
-治癒バブル,1,Healing Bubble
+治癒バブル,1,Healing Bubbles
 バブルポーション,1,Bubble Potion
 バブル温泉,1,Bubble Hot Spring
 水波の残響,1,Echo of the Waves
@@ -51774,7 +51774,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 大玉螺旋弾,1,Giant Spiral Shot
 風弾乱射,1,Wind Shot Salvo
 風弾の散弾,1,Wind Scattershot
-風刃の渦,1,Vortex of Wind Blades
+風刃の渦,1,Wind Blade Vortex
 風刃三旋,1,Triple Wind Blade Spin
 投擲螺旋弾,1,Spiral Shot Throw
 移動風刃,1,Moving Wind Blade
@@ -51847,7 +51847,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 落石の爆裂,1,Rockfall Burst
 落石の咆哮,1,Rockfall Roar
 岩柱,1,Rock Pillar
-多重岩柱,1,Multi Rock Pillar
+多重岩柱,1,Multiple Rock Pillars
 岩柱陣列,1,Rock Pillar Array
 岩柱狂乱,1,Rock Pillar Frenzy
 L5運動会-岩柱突きの鎖,1,L5 Field Day - Rock Pillar Thrust Chain
@@ -51952,7 +51952,7 @@ Ban - ボス用,1,Ban - Boss Use
 暗星の崩壊,1,Dark Star Collapse
 星華拡散弾,1,Starbloom Scattershot
 星辰一極砲,1,Focused Star Cannon
-暗黒レーザー,1,Darkness Laser
+暗黒レーザー,1,Dark Laser
 殲星,1,Star Annihilation
 アズールコメット,1,Azure Comet
 ダークバウンサー,1,Dark Bouncer
@@ -52268,7 +52268,7 @@ SSR,1,SSR
 農園-待ちきれなくて,1,Farm - Can't Wait
 農園-『キラキラ』を捕まえて,1,"Farm - Catch the ""Sparkle"""
 農園-鋭き矢の威光,1,Farm - Glory of the Keen Arrow
-農園-温もりを紡いで,1,Farm - Spinning Warmth
+農園-温もりを紡いで,1,Farm - Weaving Warmth
 農園-ドゥルの心得,1,Farm - Dur's Know-How
 農園-ごちそうまであと少し,1,Farm - Almost Feast Time
 農園-火力強化,1,Farm - Firepower Boost
@@ -52388,7 +52388,7 @@ SSR,1,SSR
 アビィダッシュ,1,Abby Dash
 奔る槍閃,1,Flashing Spear
 灼熱の炎舞,1,Dance of Searing Flames
-兎のアウラ,1,Rabbit's Aura
+兎のアウラ,1,Rabbit Aura
 巨狼の加護,1,Great Wolf's Blessing
 通常攻撃5,1,Normal Attack 5
 水柱,1,Water Pillar
@@ -52521,7 +52521,7 @@ Can trigger while off-field.[6]"
 キメラの打撃による仮死,1,Chimera Strike Stasis
 イースガル旋尾,1,Ysgar's Tail Spin
 木霊弾,1,Wood Spirit Shot
-木霊の葉刃,1,Tree Spirit Leaf Blade
+木霊の葉刃,1,Wood Spirit Leaf Blade
 電力放射,1,Electric Discharge
 ライカウモの突撃,1,Striyak's Charge
 ライカウモの稲妻,1,Striyak's Lightning
@@ -52662,7 +52662,7 @@ Can trigger while off-field.[6]"
 レイニィの水球,1,Rainy's Water Orb
 レインエルの水球,1,Rainel's Water Orb
 農園-水やり,1,Farm - Water
-農園-収穫,1,Farm - Harvesting
+農園-収穫,1,Farm - Harvest
 タイダレストの水球,1,Tidalest's Water Orb
 フィフィの火球,1,Fifi's Fireball
 ファイエルの火球,1,Firel's Fireball
@@ -52682,7 +52682,7 @@ Can trigger while off-field.[6]"
 ボアラーガ-専用収穫,1,Boaraga - Exclusive Harvesting
 激流連珠,1,Raging Current Volley
 アズドラーンの尻尾なぎ払い,1,Azudran's Tail Sweep
-水竜の渦潮,1,Water Dragon's Vortex
+水竜の渦潮,1,Water Dragon Whirlpool
 カメレウスの砕撃,1,Camereus's Crushing Strike
 森踏の震撃,1,Forest Tremor
 カメレウス-専用伐採,1,Camereus - Exclusive Logging
@@ -52711,7 +52711,7 @@ Can trigger while off-field.[6]"
 チョノコ突進,1,Chonoko's Charge
 サラマンドの体当たり,1,Salamand's Ram
 爆炎,1,Flame Burst
-ホークルの突撃,1,Hawkle's Assault
+ホークルの突撃,1,Hawkle's Charge
 スカイホークの刺撃,1,Skyhawk's Thrust
 裂空の風刃,1,Sky-Rending Wind Blade
 スイープテール,1,Sweep Tail
@@ -52720,8 +52720,8 @@ Can trigger while off-field.[6]"
 連潮の激流,1,Tidal Torrent
 エレキリーの突撃,1,Electrily's Charge
 エレキカッターの衝撃,1,Electrocutter's Impact
-ウルの斬撃,1,Ur Slash
-フィンヴォルフの突撃,1,Luporime Charge
+ウルの斬撃,1,Ur's Slash
+フィンヴォルフの突撃,1,Luporime's Charge
 桃花の舞,1,Peach Blossom Dance
 小桃の体当たり,1,Xiaotao's Ram
 桃花流水,1,Peach Blossoms on the Water
@@ -52757,10 +52757,10 @@ Can trigger while off-field.[6]"
 キラミィの爪撃,1,Kirami's Claw Strike
 スターミィの爪撃,1,Starmy's Claw Strike
 ハーチャの尻尾攻撃,1,Harcha's Tail Attack
-活力ダッシュ,1,Vigor Dash
+活力ダッシュ,1,Vitality Dash
 フーモの突撃,1,Fumo's Charge
 フリィフの突撃,1,Fulief's Charge
-フルネフィの突撃,1,Furnefi's Assault
+フルネフィの突撃,1,Furnefi's Charge
 ウィンディの旋風,1,Windy's Whirlwind
 ウィンデルの旋風,1,Windel's Whirlwind
 テンペストの旋風,1,Tempest's Whirlwind
@@ -52815,7 +52815,7 @@ Can trigger while off-field.[6]"
 メラリードの猛撃,1,Melareed's Fierce Strike
 レオバーンドの猛撃,1,Leoburn's Fierce Strike
 爆発突進,1,Explosive Charge
-ネビュリオンの突撃,1,Nebula Eon's Assault
+ネビュリオンの突撃,1,Nebula Eon's Charge
 ネビュリオンの砕爪,1,Nebula Eon's Crushing Claws
 ラーガの牙,1,Raga's Tusk
 岩脈隆起,1,Rising Rock Vein
@@ -52893,7 +52893,7 @@ Can trigger while off-field.[6]"
 クロディーメの体当たり,1,Clodime's Ram
 甘露の雲,1,Nectar Cloud
 グレイニーの突撃,1,Grainy's Charge
-グレナードの重撃,1,Grenard's Heavy Blow
+グレナードの重撃,1,Grenard's Heavy Strike
 グレイターグの重撃,1,Graintarg's Heavy Strike
 ポニーロの突撃,1,Ponylo's Charge
 ヘヴィーロの突撃,1,Heavylo's Charge
@@ -52904,7 +52904,7 @@ Can trigger while off-field.[6]"
 雷霆の一撃,1,Thunderbolt Strike
 種の飛射,1,Seed Volley
 茨の頭突き,1,Thorn Headbutt
-ウッダの重撃,1,Udda's Heavy Blow
+ウッダの重撃,1,Udda's Heavy Strike
 荊棘の生長,1,Thorn Growth
 茨の爆発,1,Thorn Burst
 リンディの重撃,1,Lindy's Heavy Strike
@@ -99880,7 +99880,7 @@ Lv.MAX未満,1,Below Max Lv.
 急いで仲間と一緒に村に戻る。,1,Hurry back to the village with your companions.
 不思議なガイドに導かれ,1,Follow the Mysterious Guide
 フリスに住む者ならだれもが知っている。この街を最もよく知る『不思議なガイド』を見つければ、行きたい場所ならどこへでも行けるということを……,1,"Everyone in Fleece knows that once you find the ""mysterious guide"" who knows the city better than anyone, you can go anywhere you like..."
-美しい秘密,1,Beautiful Secret
+美しい秘密,1,A Beautiful Secret
 美術の宿題のため、ポリーはブルーシィグナをモデルにしたいと考えている。しかし、彼女が追い求めてきた『美しさ』は、意外な形で現れることになり……,1,"Polly wants Blue Signa to model for an art assignment. But the ""beauty"" Polly has been searching for is about to take an unexpected form..."
 パミー郵便局の飛空船に乗ってフリスへとやってきたフログーレが、この地の住民たちに向けて楽しい歌を奏でている。,1,Froglee arrived in Fleece aboard a Pammy Post airship and is playing a cheerful song for the locals.
 リオリオ,1,"Rio, Rio"
@@ -100205,7 +100205,7 @@ NPCとインタラクトする,1,Interact with an NPC
 中級ギフトボックス,1,Intermediate Gift Box
 精巧なギフトボックス。,1,An exquisitely made gift box.
 きっとなかになにか入っている。,1,There's bound to be something inside.
-上級ギフトボックス,1,High-grade Gift Box
+上級ギフトボックス,1,Advanced Gift Box
 上質な素材で作られた美しいギフトボックス。,1,A beautiful gift box made from fine materials.
 きっとなかになにか価値のあるものが入っている。,1,There's bound to be something valuable inside.
 道具箱,1,Toolbox
@@ -100381,7 +100381,7 @@ Its crescent-shaped seeds have a rich aroma. Wingfolk traditional medicine ascri
 壊れた古剣。,1,A broken ancient sword.
 剣身は錆に覆われ、刃は欠け落ち、武器としては到底使えない。,1,"Rust coats the blade, and chunks of the edge are missing. It could hardly serve as a weapon."
 修復された古剣,1,Restored Ancient Sword
-修復された古剣。,1,A restored old sword.
+修復された古剣。,1,A restored ancient sword.
 現代に普及している剣とは形状が異なり、古代の戦士のために設計された武具である。,1,"Different in shape from the swords in use today, it was designed for warriors of old."
 バターシュガーパン,1,Butter-Sugar Bread
 焼くことで、溶けたバターがふわふわのパンに完全に染み込んでいる。,1,The melted butter soaks all the way into the fluffy bread as it bakes.
@@ -100582,7 +100582,7 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 村長から受け取った冒険の手引書。,1,An adventure guide given to you by the Village Chief.
 各地の風土や人情が記されているというが、幾種類もの達筆な筆跡が入り乱れており、非常に判読しづらい。このひょろひょろと歪んだ文字を見ていると、なぜか不思議と自由な気分にさせられてしまう。,1,"It's said to describe the lands and peoples of many places, but it's hard to decipher the jumble of different flourishes. Somehow, looking at those spindly, crooked letters makes you feel free."
 磁器の人形,1,Porcelain Doll
-かわいらしい磁器人形。,1,A lovely porcelain doll.
+かわいらしい磁器人形。,1,A cute porcelain doll.
 木彫りの焼き魚,1,Wooden Grilled Fish Carving
 焼き魚をかたどった木彫り。,1,A woodcarving in the shape of a grilled fish.
 ゴンドラの帆,1,Gondola Sail
@@ -100605,7 +100605,7 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 エネルギーコア,1,Energy Core
 小型エネルギー装置。電力を発生させ、エレキリーを引き寄せるために用いられる。,1,A small power device that generates electricity to attract Electrily.
 『剣刃と爪牙、祈雲群山の頂で決戦！』,1,"""Blade and Claw: Showdown in the Qiyun Peaks!"""
-一冊の本。,1,A single book.
+一冊の本。,1,A book.
 祈雲一の剣、祈雲一の妖と大激突！,1,Qiyun's finest swordsman clashes with its fiercest monster!
 シャルの特選料理,1,Shalle's Special Dish
 シャル特製の料理。騎士の想いが込められている。,1,"A dish specially made by Shalle, with a knight's feelings simmered into it."
@@ -102069,7 +102069,7 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 エイプルをライトに渡す。,1,Give the Aple to Light.
 使える素材を収集する,1,Gather useful materials
 素材をライトに渡す,1,Give the materials to Light
-素材を渡す,1,Give the Material
+素材を渡す,1,Hand over the materials
 素材をライトに渡す。,1,Give the materials to Light.
 巣穴を離れる,1,Leave the den
 ライトに別れを告げる,1,Say goodbye to Light
@@ -102106,7 +102106,7 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 羽根を錬金炉に投入する,1,Put the feather in the alchemy furnace
 羽根を投入する,1,Add the feather
 ニャアホの羽根を投入する。,1,Add Nyahoo's feather.
-実験結果,1,Experiment results
+実験結果,1,Experiment Results
 ウィンベルを入手する,1,Obtain Windbell
 ハルシヨンの粉塵を集める村民たち,1,Find the villagers gathering Lepidelic Dust
 清らかな水を集める村民たち,1,Find the villagers collecting pure water
@@ -102156,7 +102156,7 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 アビィを休ませる,1,Let Abby rest
 アビィの夢,1,Abby's Dream
 アビィのプレゼント,1,Abby's Gift
-どこにいるの,1,Where Are You?
+どこにいるの,1,Where are you?
 アビィを待つ,1,Wait for Abby
 悪い子の記録,1,Bad Kid Record
 いい子の秘訣,1,How to Be Good
@@ -102317,7 +102317,7 @@ Try it out."
 キャラクターレベルアップ1,1,Character Level Up 1
 次へ,1,Next
 スタミナ回復,1,Restore Stamina
-キー設定,1,Key Settings
+キー設定,1,Key Bindings
 精算して退出,1,Settle and Exit
 ステージ再挑戦,1,Retry Stage
 星祝情報,1,Star Blessing
@@ -104630,7 +104630,7 @@ To reach Hunter Lv. {1}, raise the total by {2}."
 キャラクター切替のクールタイム中です。,1,Character swap is on cooldown.
 性別,1,Gender
 種を預けるパネルを展開,1,Expand Seed Deposit Panel
-セット【{0}】,1,Set 【{0}】
+セット【{0}】,1,Set [{0}]
 兵士を素材にすると、強化経験値は100%引き継がれます。,1,Using Soldiers as materials transfers 100% of their Enhancement EXP.
 遊歴終了,1,Travels Complete
 チュートリアル中はワープできません。,1,You can't warp during the tutorial.
@@ -105656,7 +105656,7 @@ FINALSKILL,1,FINALSKILL
 プレイヤーUIDがコピーされていません。もう一度コピーしてください。,1,Player UID wasn't copied. Try again.
 騎乗中のキボはキボの謎解きに参加できません。,1,A Kibo you're riding can't help with Kibo puzzles.
 プリセットを読み込む,1,Load Preset
-【{0}】{1},1,【{0}】{1}
+【{0}】{1},1,[{0}]{1}
 餌箱が空ではないか、キボが食事中です。,1,"The feeder isn't empty, or a Kibo is eating."
 通常攻撃の4段目または5段目を発動した後、攻撃ボタンを長押ししてチャージ攻撃の第三形態を発動する {0}/{1},1,"After Normal Attack hit 4 or 5, hold Attack for Charged Attack Form III. {0}/{1}"
 新しく挑戦を始める,1,Start a New Challenge
@@ -106610,9 +106610,9 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 アティオ,1,Atio
 フーリィ,1,Foori
 マルモッコ,1,Marmocco
-バングース,1,Bangoose
-ゼリートン,1,Zeliton
-ルーメリー,1,Lumery
+バングース,1,Bangoos
+ゼリートン,1,Jellyton
+ルーメリー,1,Rumery
 風化した星輝鉱脈,1,Weathered Starglow Vein
 レッドオーク,1,Red Oak
 ペペツリー,1,Pepe Tree
@@ -106632,7 +106632,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 花の生長02速,1,Flower Growth 02 (Fast)
 地面に埋まったキャベッコ,1,Buried Birdling
 果樹園の入口,1,Orchard Entrance
-石の壺,1,Stone Jar
+石の壺,1,Stone Pot
 鳥の巣,1,Bird's Nest
 スカイホークの巣,1,Skyhawk Nest
 テント,1,Tent
@@ -106655,7 +106655,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 銀の宝箱 ミミック_芽吹の谷5エリア,1,Silver Chest Mimic - Sprout Valley Area 5
 銀の宝箱 ミミック_フリス,1,Silver Chest Mimic - Fleece
 アイノ,1,Aino
-イティ,1,Iti
+イティ,1,Itty
 ミレカ,1,Mireka
 ヘム,1,Hem
 コーウィン,1,Corwin
@@ -106663,18 +106663,18 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 アーリャ,1,Arya
 バルーン,1,Balloon
 堅尾,1,Jianwei
-ヘルヤ,1,Helja
+ヘルヤ,1,Hellya
 ベターン,1,Betarn
-レカノ,1,Recano
+レカノ,1,Rekano
 ミグロン,1,Migron
 ロウク,1,Rouk
 カトゥ,1,Katu
 ホラク,1,Holak
 ウカド,1,Ukado
-アーロイ,1,Aroi
+アーロイ,1,Arroy
 エルマン,1,Elman
 マテオ,1,Mateo
-ロザン,1,Rosan
+ロザン,1,Rozan
 レミ,1,Remi
 ブリジット,1,Bridget
 マエル,1,Mael
@@ -106696,7 +106696,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 サベル,1,Sabel
 上品な旅客,1,Elegant Passenger
 厳格な旅客,1,Stern Passenger
-グリッド,1,puzzle grid
+グリッド,1,Grid
 ハイエルフの従者,1,High Elf Attendant
 交易所の職員,1,Trading Post Clerk
 トレジャーハンター,1,Treasure Hunter
@@ -106746,7 +106746,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-ドゥル,1,Common Kibo Egg: Dur
 普通のキボのタマゴ-トランゴ,1,Common Kibo Egg: Trango
 クエスト-プレート1,1,Quest Plate 1
-クエスト-プレート2,1,Quest - Plate 2
+クエスト-プレート2,1,Quest Plate 2
 クエスト-プレート3,1,Quest Plate 3
 クエスト-プレート4,1,Quest Plate 4
 クエスト-食物：肉食1,1,Quest Food: Meat 1
@@ -106773,7 +106773,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 ピィピィ,1,Pippi
 ハンナ,1,Hanna
 ケリー,1,Kelly
-メイヴィス,1,Maevis
+メイヴィス,1,Mavis
 ケニー,1,Kenny
 アステリオン,1,Asterion
 エミリー,1,Emily
@@ -106785,8 +106785,8 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 オーウェン,1,Owen
 ボニー,1,Bonnie
 クルテン,1,Kurten
-ケリン,1,Kelin
-モイーズ,1,Moise
+ケリン,1,Kerin
+モイーズ,1,Moyes
 フィオナ,1,Fiona
 農園管理者リチャード,1,Farm Manager Richard
 見習いオリヴァー,1,Apprentice Oliver
@@ -106799,7 +106799,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 カルホーン,1,Calhorn
 操舵手,1,Helmsman
 ヤコブ,1,Jacob
-ロザリン,1,Rosalyn
+ロザリン,1,Rosalind
 ロリ,1,Lori
 少女,1,Girl
 お姉さん,1,Young Woman
@@ -106853,19 +106853,19 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 街灯,1,Streetlamp
 猿頭の黄水晶,1,Monkey-Head Citrine
 水のアウラの家,1,House of the Water Aura
-メムメム,1,Memumemu
-ジェノラ,1,Genora
+メムメム,1,Memmem
+ジェノラ,1,Genola
 パチ,1,Pachi
 チャラキ,1,Charaki
 ククヤ,1,Kukuya
-ララカ,1,Raraka
+ララカ,1,Laraca
 アテナ,1,Athena
-ライラ,1,Lyla
-テティ,1,Teti
+ライラ,1,Lyra
+テティ,1,Tetty
 赤牙,1,Red Fang
-シラヴィ,1,Shiravi
+シラヴィ,1,Silavi
 ティラ,1,Tira
-ペラキ,1,Peraki
+ペラキ,1,Pelaki
 シャルル村一番のハンターの号令訓練だ,1,It's drill time with Charlulu Village's best hunter!
 試してみるぞ。1！,1,Let's give it a go. 1!
 続けて、2！,1,Keep going. 2!
@@ -107160,7 +107160,7 @@ zZZ……,1,zZZ...
 本当に静かです……,1,It's so quiet...
 新鮮でキレイな果物よ。,1,"Fresh, beautiful fruit."
 はあ……だれも来ませんね……そろそろ店じまいして釣りに行きますか……,1,Sigh... Nobody's coming... Maybe I'll close up and go fishing...
-もうすこし休んでていいですよ。,1,You can rest a little longer if you'd like.
+もうすこし休んでていいですよ。,1,You can rest a little longer.
 なんだって？もっと大きな声で言うんだ！,1,What's that? Say it louder!
 そろそろ木の実を摘みに行く時間だね。,1,It's about time to go pick some nuts.
 一杯やりたいね……,1,I could use a drink...
@@ -107169,7 +107169,7 @@ zZZ……,1,zZZ...
 もっと使いやすい釣り竿があればな……,1,I wish I had a rod that was easier to use...
 これとこれを合わせたらできるかな……,1,Will it work if I put these two together...?
 もうすこし頑張って……,1,Just a little more...
-木材をもうひとつ探さなきゃ……,1,I need to find one more piece of wood...
+木材をもうひとつ探さなきゃ……,1,I need to find another piece of wood...
 みんな知ってるだろう……,1,Everyone knows that...
 すぐに終わるぞ！,1,This won't take long!
 狩猟用具の手入れをしなくちゃな……,1,I need to look after my hunting gear...
@@ -107295,7 +107295,7 @@ Have you visited the Harvest Garden? How about the airship landing?"
 あんな事故が起きて、金麦穂カーニバルは続けられるんでしょうか？,1,Can the Golden Wheat Carnival go on after an accident like that?
 いまの状況を見る限り、期待薄ね。,1,"The way things look now, I wouldn't count on it."
 街には帝国の兵士もたくさんいます。かっこいい……けど、ちょっと怖いです。,1,There are lots of Imperial soldiers in town too. They look so cool... and a little scary.
-見た？あの日の……,1,Did you see? That day...
+見た？あの日の……,1,Did you see it? That day...
 ええ、見ましたよ。あのときは怖くて助けを呼ぶ気力もなくて……,1,"Yes, I did. I was too scared to even call for help..."
 ロージア帝国の兵士たちのおかげです。彼らがここに駐屯してくれているから、安心できるんです。,1,It's thanks to the Rosia Empire's soldiers. I feel safer with them stationed here.
 恐ろしい……,1,How dreadful...
@@ -107324,20 +107324,20 @@ Have you visited the Harvest Garden? How about the airship landing?"
 ルルカの舞、楽しみだなぁ。,1,I can't wait to see Luruka dance.
 お客さんがいっぱいいるね。,1,There sure are a lot of guests.
 いよいよ火祭りがはじまる……！,1,The Fire Festival is finally starting...!
-ノノ！もうすぐ始まるよ！,1,Nono! It's starting soon!
+ノノ！もうすぐ始まるよ！,1,Nono! It's about to start!
 すごい賑わい……,1,It's so lively...
 やっとこの日が来た！,1,The day is finally here!
 ご先祖さまたちはソガタールから私たちを見守ってくれている……,1,Our ancestors watch over us from Sogatar...
 勝利！勝利！,1,Victory! Victory!
 俺たちの勇気を見届けろ！,1,Witness our courage!
 ソザンカが子どもたちを守ってくださいますように……,1,May Sozanka watch over the children...
-……お父さん。,1,...Father.
+……お父さん。,1,...Dad.
 忘れない！,1,I won't forget!
 いつまでも忘れない……,1,I'll never forget...
 去りゆく者たちに栄光あれ……,1,Glory to the departed...
 意志を継ぐ……！,1,We will carry on their will...!
 ソザンカさまのご加護を……,1,May Sozanka-sama bless us...
-ううう……,1,Uuuu...
+ううう……,1,Ugh...
 勇士たちの魂がプチェに辿りつけますように……,1,May the warriors' souls reach Puche...
 ソザンカさま、見守ってください！,1,"Sozanka-sama, watch over us!"
 鷹神さま、この伝説をどうか見届けてください！,1,"O Hawk God, please bear witness to this legend!"
@@ -108476,7 +108476,7 @@ One holds that you gain the nutrition of whatever part you eat, so eating leg me
 All you need to do is give them a little scare and send them away. Could you do that for me?"
 『「<ruby=スターリンク>星絆</ruby>」の手引き』という本を読んだんだけど、『キボファイト』をするとキボと絆を結びやすくなる、って書いてあったんだ。,1,"I read a book called ""A Guide to <ruby=Star Link>Star Bond</ruby>"", and it said that playing ""Kibo Duel"" makes it easier to form a bond with Kibo."
 サプライズ,1,Surprise
-侵蝕されるまえは群れのリーダーだった個体。凶獣化してからもミステルフを率いて、狂気の狩りを続けている。ディーガルムはよく、一体のミステルフを尖兵として偵察と敵を誘き寄せるエサに使い、物陰に隠れて奇襲のタイミングを伺う。,1,"An individual that was the leader of its pack before being corrupted. Even after becoming a Fiendbeast, it continues to lead Mistelfs in a frenzy of hunting. Deegarm often uses a single Mistelf as a vanguard for scouting and as bait to lure enemies, hiding in the shadows while waiting for the right moment to ambush."
+侵蝕されるまえは群れのリーダーだった個体。凶獣化してからもミステルフを率いて、狂気の狩りを続けている。ディーガルムはよく、一体のミステルフを尖兵として偵察と敵を誘き寄せるエサに使い、物陰に隠れて奇襲のタイミングを伺う。,1,"An individual that was the leader of its pack before being corrupted. Even after becoming a Fiendbeast, it continues to lead Mistelfs in a frenzy of hunting. DeeGarm often uses a single Mistelf as a vanguard for scouting and as bait to lure enemies, hiding in the shadows while waiting for the right moment to ambush."
 キラミィは夜間に活動することが多く、その最大の目的は、できるだけ多くの星の光を集めることだ。吸収した星の光は胸の宝珠に蓄えられ、魔力の源となる。だがキラミィの宝珠はまだ小さいため、蓄えられる星の光もわずかで、魔力もすぐに尽きてしまう。それでも星の光は成長に役立ち、毛並みを滑らかにするだけでなく、やがて尻尾を光らせるようにもなる。,1,"Kirami is often active at night, and its greatest purpose is to gather as much starlight as possible. The absorbed starlight is stored in the orb on its chest and becomes a source of magic power. However, Kirami's orb is still small, so it can only store a little starlight, and its magic power runs out quickly. Even so, starlight helps it grow—not only making its fur smoother, but eventually causing its tail to glow as well."
 大人しく優雅な外見に反して、キノカはとても活発だ。その体は俊敏で力強く、森のなかを自由自在に駆け抜ける。よく林の小川のほとりを歩き回っている。,1,"Despite its docile and elegant appearance, Kinoka is very lively. Its body is agile and powerful, and it races freely through the forest. It is often seen wandering along the banks of woodland streams."
 美しい青緑の毛皮を持ち、森を歩く姿は軽やかさと優雅さに溢れている。ほとんどのファウンディはエルフの言葉を理解できるため、いざという時は肩を並べて敵と戦ってくれると言われている。,1,"With beautiful teal fur, its figure walking through the forest is full of lightness and elegance. Most Foundy can understand the Elvish, so it is said that in times of need they will fight shoulder to shoulder against enemies."
@@ -108651,9 +108651,9 @@ Spawner設定のタイプに誤りがあります。,1,The Spawner setting type 
 シーンのworld_cityの設定が存在しません。,1,The scene's world_city settings don't exist.
 このシーンでは星癒力は使用できません。,1,Star Healing Power cannot be used in this scene.
 星癒力がありません。,1,You have no Star Healing Power.
-マウントおやつ袋のカテゴリ数が上限を超えています。,1,The number of categories in the mount snack bag exceeds the limit.
-マウントおやつ袋に追加するおやつの数量が0です。,1,The quantity of snacks to add to the mount snack bag is 0.
-マウントおやつ袋のアイテムサブタイプ設定に誤りがあります。,1,The mount snack bag's item subtype setting is invalid.
+マウントおやつ袋のカテゴリ数が上限を超えています。,1,The number of categories in the Mount Treat Bag exceeds the limit.
+マウントおやつ袋に追加するおやつの数量が0です。,1,The quantity of snacks to add to the Mount Treat Bag is 0.
+マウントおやつ袋のアイテムサブタイプ設定に誤りがあります。,1,The Mount Treat Bag's item subtype setting is invalid.
 クライアント側以外から実績カウントが発生しました。,1,An achievement count was triggered from a source other than the client.
 チュートリアルグループと設定の関連付けに誤りがあります。,1,The association between the tutorial group and settings is invalid.
 GMモードが有効になっていないため、スキップできません。,1,Cannot skip because GM mode is not enabled.
@@ -113423,7 +113423,7 @@ When Peipei comes to my shop, she usually doesn't buy anything. She doesn't seem
 Once, she was staring intently at a rough stone that had just arrived. The stone wasn't polished yet, and it looked quite plain.
 When I asked Peipei what she liked about it, she thought for a moment and then answered slowly, ""I don't know... but it seems kind of interesting.""
 I wanted to hear more, but she'd already been drawn away by the voice selling Pepea candy, and I ended up brooding alone in front of the rough stone for half a day. What on earth did Peipei find so interesting?
-— Gladia, the jewelry shop owner
+— Gradia, the jewelry shop owner
 
 That day, I had just finished making candy from a new recipe, and I wanted someone to taste it. Peipei happened to be passing by the shop, so I took the candy and went out to greet her.
 The girl must have thought I was there to make a sale, because she shook her head. I hurriedly told her it was free, just a taste test.
@@ -113915,7 +113915,7 @@ Foley are gentle and like quiet places, but anyone who deliberately harms the en
 「雪のように白く、綿毛のように温かく、花のように美しい」――それが、リリィがハイディと名付けた理由だ。",1,"Heidi drifted down to Lily, who was in dire straits, as suddenly as a soft snowflake.
 Whenever it sees something new, it tilts its head and studies it with curiosity, and even when it runs into difficulties, it never gets discouraged and quickly perks up again. Though still a young beast, its protective instinct has already awakened. It never lets its guard down even while asleep, and wakes Lily at the slightest sound.
 ""White as snow, warm as down, beautiful as a flower""—that is why Lily named it Heidi."
-凶獣の大軍の主力であり、数の優位性を保ちつつ戦力も向上している非常に手強い敵である。ダルクナイトは心も感情も持たないが、その敏捷で鋭い攻撃からは、死を恐れないかすかな『熱狂』が感じられる――彼らが求めるのは、自らを含めた万物の完全な滅びなのだ。,1,"As the main force of the Fiendbeast army, this is a very formidable enemy that maintains numerical superiority while also improving its combat strength. Dalc Knights have neither heart nor emotion, yet from their agile, sharp attacks one can sense a faint ""fervor"" that knows no fear of death—what they seek is the complete destruction of all things, themselves included."
+凶獣の大軍の主力であり、数の優位性を保ちつつ戦力も向上している非常に手強い敵である。ダルクナイトは心も感情も持たないが、その敏捷で鋭い攻撃からは、死を恐れないかすかな『熱狂』が感じられる――彼らが求めるのは、自らを含めた万物の完全な滅びなのだ。,1,"As the main force of the Fiendbeast army, this is a very formidable enemy that maintains numerical superiority while also improving its combat strength. DARC Knights have neither heart nor emotion, yet from their agile, sharp attacks one can sense a faint ""fervor"" that knows no fear of death—what they seek is the complete destruction of all things, themselves included."
 "メーガルムは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーガルムは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
 不思議なことに、これほど凶暴なメーガルムであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。",1,"Megarm has long hair that covers its eyes and claws. Many Kibo fear the dangerous aura it gives off and refuse to approach. At night, Megarm reveals its true form: its long, silky fur bristles, exposing a vicious gaze and sharp claws. Its claw strikes are fearsome, and those marked as its prey have almost no way to survive.
 Strangely, even a creature as ferocious as Megarm never attacks the herds of Clodime living near its habitat."
@@ -118969,7 +118969,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 天道の塔の調査も一段落した。そろそろ芽吹の谷へ発ち、シャルル村へ戻る時が来た。,1,The investigation of the Tower of the Heavenly Path has wrapped up for now. It's about time to leave for Sprout Valley and return to Charlulu Village.
 翼人を助けてスパイトホーンを撃破した。次は村に戻って野菜肉団子の件を進める時だ。ティティとノノに、運搬作業の準備がどうなっているか聞いてみよう。,1,You helped the Wingfolk and defeated Spithorn. Now it's time to return to the village and move forward with the vegetable meatball matter. Ask Tiffy and Nono how the preparations for the transport work are coming along.
 村長は村民大会を開き、シャルル村が現在直面している深刻な状況を皆に説明することにした。星臨者もこの大会へ招待された。,1,The Village Chief decided to hold a village meeting to explain the danger facing Charlulu Village. The Starborn was invited to attend.
-村民たちは村長の家の前に集い、凶獣の来歴と、シャルル村の先祖たちが芽吹の谷を守り抜いてきた功績に耳を傾けていた。そして今、最も重要な火祀による大狼さまの召喚に向けて、皆が自分にできることを果たそうと心に誓った。,1,"The villagers gathered before the Chief's House, listening to the history of the Fiendbeast and the deeds of Charlulu Village's ancestors who protected Sprout Valley through the ages. And now, with the all-important fire ritual to summon the Great Wolf at hand, everyone resolved in their hearts to do what they could."
+村民たちは村長の家の前に集い、凶獣の来歴と、シャルル村の先祖たちが芽吹の谷を守り抜いてきた功績に耳を傾けていた。そして今、最も重要な火祀による大狼さまの召喚に向けて、皆が自分にできることを果たそうと心に誓った。,1,"The villagers gathered before the Village Chief's House, listening to the history of the Fiendbeast and the deeds of Charlulu Village's ancestors who protected Sprout Valley through the ages. And now, with the all-important fire ritual to summon the Great Wolf at hand, everyone resolved in their hearts to do what they could."
 近くに「儀式用のかがり火」を配置する。,1,"Place the ""Ritual Bonfire"" nearby."
 モフンガについて行き、一体どこへ向かおうとしているのか確かめる。,1,Follow Snowpup and find out where it's trying to go.
 テララは、御霊さまと交信するための水晶を採集しに、村を出る準備をしていた。だが今のカルマーナ湖畔には凶獣がはびこっている。彼女の身を案じた星臨者は、自ら同行を申し出るのだった。,1,"Terara was about to leave the village to gather the crystals needed to contact the Elder Spirits. With fiendbeasts all around Lake Kalamana, the Starborn worried about Terara and offered to go along."
@@ -119270,7 +119270,7 @@ Due to its geographical importance and neutral stance, the trading companies of 
 「この世に釣れない魚はないしぃ～、渡れない川もなーいのだぁ～」
 オタタはいつもこんな難解な言葉を口ずさみながら、みんなが度肝を抜かれるような大物を平然と釣り上げる――オウオウギョからパミーの行商メムメムまで、なにが釣れるかわからない。",1,"A supply station opened by Otata, a master angler. Besides selling a variety of bait and catches, it also offers specially made fishing rods of Otata's own design that raise the fishing success rate in the area.
 ""There's no fish in this world that can't be caught, and no river that can't be crossed~"" Humming such cryptic words, Otata calmly reels in huge catches that leave everyone stunned.
-From Ouougyo to the Pammy Merchant Memumemu, you never know what you'll hook."
+From Ouougyo to the Pammy Merchant Memmem, you never know what you'll hook."
 "パミー郵便局はもともとパミーの奇跡工房が、パミーたちがお互いにやり取りできるように設置した郵便局だった。しかし、パミーたちが世界の各地に赴き、さまざまな種族と交流するにつれ、パミー郵便局は次第にほかの種族の業務も受け付けるようになった。
 ときとともにパミー郵便局は徐々に発展し、みんなから信頼されるようになり、そしてパミー郵便局のほうも、常に迅速・正確、かつ温かいサービス精神で、便利な郵便サービスを提供し続けている。",1,"The Pammy Post Office was originally established by the Pammy Miracle Workshop so that the Pammies could correspond with one another. However, as the Pammies traveled to every corner of the world and interacted with various races, the Pammy Post Office gradually began accepting business from other races as well.
 Over time, the Pammy Post Office developed steadily and earned everyone's trust, and it continues to provide convenient postal services with a spirit of always being swift, accurate, and warm."
@@ -119356,7 +119356,7 @@ The reason Fleece's crops yield abundantly every new moon is mainly thanks to Am
 村の戦士として、住民の避難を護衛し、殿を務めるんだ。,1,"As warriors of the village, you will escort the residents to safety and serve as the rear guard."
 いざ凶神が攻めてきたときは、命を懸けて村を守るんだ！,1,"If the Malevolent God attacks, we will defend the village with our lives!"
 お礼なんていりません。ご近所で長いこと付き合ってきたんですから。,1,"No thanks needed. We've been neighbors for a long time, after all."
-それにしてもミクル、こんなにたくさんの荷物を全部持っていくんですか？,1,"Still, Mikul, are you really taking all this luggage with you?"
+それにしてもミクル、こんなにたくさんの荷物を全部持っていくんですか？,1,"Still, Mikuru, are you really taking all this luggage with you?"
 捨てられないよ。すべて自分の手で作ったものだからね。,1,I can't throw it away. I made every bit of it with my own hands.
 それに……よそへ行ってもこれを売れば、みんなの生活の足しにできるかもしれないし……,1,"Besides... even if we go elsewhere, selling these might help everyone get by..."
 まさか、村を離れる日が来るとは思いもしなかった。,1,I never thought the day would come when we'd leave the village.
