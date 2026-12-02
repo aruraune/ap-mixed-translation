@@ -3439,7 +3439,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 すごい！,5,Amazing!
 だいじょうぶ？,5,Are you all    right?
 援護します！,5,I'll back you up!
-よし！,5,Alright!
+よし！,5,All right!
 やったわね！,5,You did it!
 この出会いこそ、星の導き！,5,The stars brought us together!
 はあ！,5,Hah!
@@ -16305,7 +16305,7 @@ Stealing mine... It's too much!"
 私の魚をドゥルから取り返したんですか？,2,You got my fish back from the Dur?
 ははは！！ありがとうございます、星臨者さん！,2,"Hahaha! Thank you, Starborn!"
 ドゥルから魚を取り返せる奴なんて、あなたがはじめてだ！,2,You're the first person to get fish back from Dur!
-一匹しか残ってないけど……平気？,2,"There's only one left, but... is that alright?"
+一匹しか残ってないけど……平気？,2,"There's only one left, but... is that all right?"
 構いませんよ。一番大事なのは、あいつらに一泡吹かせてやれたことですから、ははは！,2,That is fine. What matters is that you gave them a nasty surprise! Hahaha!
 さぁ、これはお礼です。遠慮なく受け取ってください。,2,"Here, take this as my thanks. Please accept it."
 か、返せぇ！,2,G-Give that back!
@@ -17807,9 +17807,9 @@ Please follow me."
 You think she might be hiding inside?"
 きゃー！！,2,Aaaah!!
 なるほど……,2,I see...
-ええ、そうですね。,2,"Yes, that's right."
+ええ、そうですね。,2,"Yes, you're right."
 えーっと……,2,Um...
-うん、そうだね。,2,"Yeah, that's right."
+うん、そうだね。,2,"Yeah, you're right."
 それが示すほうに進めば、きっと抜け出せるはず！,2,"If we follow wherever it points, I'm sure we'll find the way out!"
 "グランザロスと一緒に閉じ込められた鉱員さんもいるって聞いたけど。
 なにか知ってるかな？",2,"I heard there's another miner trapped in here with a Granzalos.
@@ -18109,7 +18109,7 @@ All to shatter heaven's decree."""
 キィィィ～♪,2,Screee♪
 星臨者さま？どうしたのですか？,2,Starborn? What's wrong?
 まったく……,2,Honestly...
-ああ、そうだな。,2,"Yeah, that's right."
+ああ、そうだな。,2,"Yeah, you're right."
 メーツァ……,2,Metsa...
 ガルル――,2,Grrr—
 くっ！,2,Ngh!
@@ -18210,7 +18210,7 @@ Not that you would ever become like me, Cathbelle-san. Only..."
 あっ！き、ききき、聞くのを忘れてしまいました！,2,Oh! I-I-I forgot to ask!
 やれやれなのだ……,2,Good grief...
 それに？,2,And...?
-そうだね。,2,"Yeah, that's right."
+そうだね。,2,Yeah.
 フララ～フララ～,2,"Chirp, chirrup~"
 ふらら……,2,Furara...
 だれだ！？,2,Who's there?!
@@ -33656,7 +33656,7 @@ SSS,1,SSS
 基本の借金,1,Base Debt
 ショップの借金,1,Shop Debt
 遊歴の借金,1,Travel Debt
-うちの準備はできてるよ！さあ、修行開始！,1,"I'm all set! Alright, let the training begin!"
+うちの準備はできてるよ！さあ、修行開始！,1,"I'm all set! All right, let the training begin!"
 修行の時間？集中しなきゃ……！,1,Time to train? Gotta focus...!
 "うぅ、疲れたぁ……
 侠客さんの肩と桃花餅で充電したいよう……",1,"Ugh, I'm tired...
@@ -57384,7 +57384,7 @@ I think I know why the Red Scorpion members fell asleep.)"
 （このひとの顔、すごく苦しそう……なにか困っているのかな？）,1,(That person looks distressed... Is something wrong?)
 （視線はずっと……あっちの跳ね上げ戸に向いてる……）,1,(Their eyes keep drifting toward... that trapdoor...)
 （そういえば、どうしてパミーの奇跡工房の近くにあんな跳ね上げ戸があるんだろう……）,1,(Why is there a trapdoor like that near the Pammy Miracle Workshop...?)
-（……よし、行って見てみよう）,1,"(...Alright, I'll go check it out.)"
+（……よし、行って見てみよう）,1,"(...All right, I'll go check it out.)"
 戸はぴくりとも動かない。,1,I could not get the trapdoor to budge.
 （ノックしたときの音からすると、向こう側に空間があるのはたしかだけど……）,1,(It sounded hollow when I knocked. There must be a space behind it...)
 （まさか、あのひとのものが戸の向こうに落ちているのかな？）,1,(Did they drop something on the other side of the trapdoor?)
@@ -57712,7 +57712,7 @@ We were on our way to show this sample to a foreign peddler."
 "……しかし、パット、この道は金輪際お断りですね。
 生きた心地がしませんよ、まったく。",1,"...But, Pat, I never want to take this road again.
 I was scared out of my wits!"
-あはは……そうだね。,1,Ahaha...that's right.
+あはは……そうだね。,1,Ahaha... Yeah.
 "{playerName}、ほんとうにありがとうございます。
 きみがいなかったら、どうなっていたことか。",1,"Thank you so much, {playerName}.
 I dread to think what would have happened without you."
@@ -58297,7 +58297,7 @@ Now we can get back to the treasure hunt in peace!"
 "ふたつ合わせたら、地図かんぺき。
 このままいけば、お宝、すぐそこ！",1,"Put 'em together, and the map's whole.
 Keep going this way. Treasure's close!"
-よし、行こう！,1,"Alright, let's go!"
+よし、行こう！,1,"All right, let's go!"
 あっちの草むらに、タマゴある。,1,Egg in the grass over there.
 よく見えたね？,1,How'd you spot that?
 タマゴなんてあった……？,1,There's an     egg...?
@@ -65894,7 +65894,7 @@ Ur's proud of running super fast with a rider!"
 それぞれのキボの体型に合わせて作るもんなんだ。",1,"Of course. A ""Saddle""
 has to fit the shape of the Kibo it's made for."
 『鞍』があれば、ウルだってアンタを乗せて動きやすくなるぞ。,1,"A ""Saddle"" will make it easier for Ur to carry you."
-なるほどね。うん、作ってみよう！,1,"I see. Alright, let's make one!"
+なるほどね。うん、作ってみよう！,1,"I see. All right, let's make one!"
 "『鞍』の製作には作業台が必要なんだけど……
 あっ！もう作ってあるんだな。それなら、話がはやい。",1,"You'll need a Workbench to make a ""Saddle""...
 Oh! You've already got one. That makes this easy."
@@ -68405,7 +68405,7 @@ and in the end you had to find me, Starborn..."
 "まあまあ……あれは完全な事故！だーれも悪くないのだ！
 それよりも、こうしてまた会えたことに感謝しないと！",1,"Hey, it was an accident! Nobody's to blame!
 Let's just be glad we're together again!"
-……ええ、そうですね！,1,"...Yes, that's right!"
+……ええ、そうですね！,1,"...Yes, you're right!"
 ところで、こちらにはどうやって来たのですか？,1,"By the way, how did you get here?"
 うーん、話せば長くなるのだ……,1,"Hmm, it's a long story..."
 ここ数日のことをシンフォーリアに伝えた。,1,I told Symphoria what had happened over the last few days.
@@ -69674,7 +69674,7 @@ As the village shaman, I can't stand by and do nothing!"
 むぅ……ううん……,1,Mmm... no...
 星臨者さん、どうしよう？,1,"What should we do, Starborn?"
 緊急事態だ。はやく助けないと……みんなで行くほうが効率よく探せるはず。|緊急事態ね。はやく助けないと……みんなで行くほうが効率よく探せるはず。,1,"We need to help them, fast... We'll find them sooner if we all go.|We need to help them, fast... We'll find them sooner if we all go."
-う、うん！そうだね。,1,Y-yeah! That's right.
+う、うん！そうだね。,1,Y-yeah! You're right.
 気をつけてね。みんなまで消えちゃったら――,1,Be careful. If everyone disappears too—
 "心配いらないのだ！
 危険なのはもうわかってるから、なにかあればすぐ逃げる！",1,"We'll be fine!
@@ -69861,7 +69861,7 @@ Drink this and the mushroom spores won't hurt you!"
 おい、星臨者！大丈夫か？,1,"Hey, Starborn! You all right?"
 妙な味はまだ口内に残っているが、次第に体がぽかぽかしてきた。,1,"The strange taste lingered in my mouth, but I started to feel warm all over."
 うん、大丈夫そう。行こう。,1,"Yeah, I think I'm fine. Let's go."
-よーし、行くぞ！毒キノコはちゃーんと避けるのだ！,1,"Alright, let's go! Just avoid poisonous mushrooms!"
+よーし、行くぞ！毒キノコはちゃーんと避けるのだ！,1,"All right, let's go! Just avoid poisonous mushrooms!"
 でも……解毒薬は頼りになるけど、この味を毎回我慢するのはちょっと……,1,"The antidote works, but... having to put up with that taste every time is a bit much."
 コホン！い、いや、その……村のみんなが不便じゃないかなって！,1,"Ahem! N-no, I mean... Wouldn't that be a nuisance for the villagers?"
 ほかに方法があるならいいけどなぁ～,1,If only we had another way...
@@ -70002,7 +70002,7 @@ She looks too worn out to hold it anyway. Two birds with one stone!"
 私も支えるのを手伝います！,1,I'll help hold it steady!
 翼人たちはウルを盾に乗せ、危うげなく飛び立った。,1,I watched the Wingfolk settle Ur onto the shield and lift off without a wobble.
 よかった！うまくいきましたね！,1,Thank goodness! It worked!
-よし、出発しよう！アタシが先導する！,1,"Alright, let's set off! I'll lead the way!"
+よし、出発しよう！アタシが先導する！,1,"All right, let's set off! I'll lead the way!"
 あっ！星臨者とシャーマンさまが戻ってきた！,1,Oh! The Starborn and the shaman are back!
 待って！後ろに……翼持ちの連中がいるわ！,1,Wait! Behind them... there are Wingfolk!
 へーぜんと境界を越えてきたぞ！？おい、みんな構えろ！,1,"They just crossed the border like they owned the place! Everyone, get ready!"
@@ -72485,7 +72485,7 @@ That forbidden area and the sudden appearance of fiendbeasts aren't normal, eith
 "このスーニヤは奥のほうから流れてきてるみたいだね。
 たどって行けば、なにかわかるかも。",1,"It looks like the Sunya is flowing from deeper inside.
 We might learn something if we follow it."
-ええ……そうですね。,1,Yes... that's right.
+ええ……そうですね。,1,Yes... you're right.
 はっ！シンフォーリア！危ない！,1,"Ah! Symphoria, look out!"
 「<ruby=進化……復讐……>Kuratak……nar……</ruby>」,1,"<ruby=Evolution... Revenge...>""Kuratak...nar...""</ruby>"
 "や……やったぞ！
@@ -83063,7 +83063,7 @@ There's no need to be so formal with me."
 うわぁ……すごい量だぞ……,1,Wow... There's so much...
 それでは、いただきますね。,1,"Well, let's eat."
 シャル、私たちのことは気にせず食べなさい。,1,"Go right ahead, Shalle. Don't mind us."
-よーし、あたしも！,1,"Alright, me too!"
+よーし、あたしも！,1,"All right, me too!"
 シンフォーリア、いまなら、あのときの質問に答えてもらえるかしら？,1,"Symphoria, will you answer the question I asked you earlier?"
 あのときの質問？,1,The question you asked before?
 この人間はいったい、何者なの？,1,"Who is this human, really?"
@@ -84765,7 +84765,7 @@ They only realized she was missing in the morning."
 "村のなかはくまなく探したが、手がかりすら見つからない。
 人手を増やして、村の外も捜索するつもりだ。",1,"We have searched every corner of the village without finding a single clue.
 I plan to gather more people and search outside the village as well."
-よし！じゃあアタシたちも村の外を探してみよう！,1,Alright! Then let's look outside the village too!
+よし！じゃあアタシたちも村の外を探してみよう！,1,All right! Then let's look outside the village too!
 なにか見つけたら報告してくれ。くれぐれも無茶はするな。,1,Report anything you find. And don't do anything rash.
 任せろ！シャルル村いちのハンターは伊達じゃないぞ！,1,Leave it to me! They don't call me Charlulu Village's best hunter for nothing!
 "今回はいつもとは違う。星臨者、こいつのことを頼んだぞ。
@@ -85071,7 +85071,7 @@ The Cabbirds don't stand a chance...)"
 other Kibo that disappear sometimes are thinking the same thing...?)"
 ついたよ！だけど、かこいが……,1,We're here! But the fence...
 このかこい、てんでボロボロだコッコ！みんなでぶっこわしてやるコッコ！,1,"This fence is falling apart, cluck! Let's smash it down together, cluck!"
-よーし！！,1,Alright!!
+よーし！！,1,All right!!
 コココッ！！くだものがてんこもりだコッコ！,1,"Cluck, cluck!! A whole heap of fruit, cluck!"
 ごちそうだコッコ！,1,"A feast, cluck!"
 おまえ、すごいコッコ！イノシシをやっつけて、ごちそうまで見つけたコッコ！,1,"You're amazing, cluck! You beat the boar and found us a feast, cluck!"
@@ -89837,7 +89837,7 @@ Sozanka-sama wanted us to find this gem! That must be it!"
 "そいつはわからんが……ひょっとすると、こいつらも宝石が目当てだったってことかもな？
 ルビッツが欲しがる宝石ってなると、ますます楽しみになってきたぜ！",1,"Couldn't say... Maybe they wanted the gems too?
 If even Rubitz want them, now I'm really excited!"
-さあ、ひとつ残らずいただくぞ！,1,"Alright, let's take every last one!"
+さあ、ひとつ残らずいただくぞ！,1,"All right, let's take every last one!"
 え……！？いま、なにか見えたような……,1,Huh...!? Did I just see something...?
 ん、そうか？ただの気のせいだろ。,1,Hm? Did you? Probably just your imagination.
 "さてと、こんなもんか……それじゃ村に戻ろうぜ。
@@ -92740,7 +92740,7 @@ it might bring their smiles back. I'm sure Ozzie-kun and Kelly-chan would be hap
 ...Wait, why are you pushing me? Do you want me to perform too?|Looks like Froglee's ready to help.
 ...Wait, why are you pushing me? Do you want me to perform too?"
 ゲロ～ゲロロ～,1,Ribbit~ Ribbiit~
-わかったよ、みんなのために一緒に歌おう！,1,"Alright, let's sing together for everyone!"
+わかったよ、みんなのために一緒に歌おう！,1,"All right, let's sing together for everyone!"
 陽気な歌声のなか、重い雰囲気は消え去り、療養院のみんなは再び元気を取り戻した。,1,I watched the gloomy atmosphere lift as the cheerful singing restored everyone's spirits at the clinic.
 本当にありがとうございました……,1,Thank you so much...
 "あら、こんなところで{playerName}さまに会えるなんてね。
@@ -110866,7 +110866,7 @@ Take a look!"
 『悠久の円環』のすべてのステージをクリアすると、さらに『潮汐の円環』も解放される。,1,"Clear all stages of ""Eternal Ring"" to unlock ""Tidal Ring"" as well."
 『潮汐の円環』は常時解放されていて、一定周期でステージと報酬が入れ替わるのだ！,1,"""Tidal Ring"" is always available, and its stages and rewards rotate at regular intervals!"
 周期ごとに、ステージの環境も変化する。,1,"The stage environments change with each cycle, too."
-よし、『創流の円環』に入って、最初の挑戦をはじめよう！,1,"Alright, let's enter ""Ring of Creation"" and begin the first challenge!"
+よし、『創流の円環』に入って、最初の挑戦をはじめよう！,1,"All right, let's enter ""Ring of Creation"" and begin the first challenge!"
 <color={highlight}>マウント</color>を獲得したのだ。さっそく試してみよう！,1,You've obtained a <color={highlight}>mount</color>. Let's try it out!
 星臨者！ここでは現在のマップにいるすべてのキボファイトの<color={highlight}>ファイター</color>を見つけられるぞ。,1,Starborn! Here you can find all the <color={highlight}>fighters</color> in the current Kibo Duel map.
 このファイターを<color={highlight}>選択</color>してみよう。,1,Let's <color={highlight}>select</color> this fighter.
@@ -115400,7 +115400,7 @@ Next time I'll come up with a different way to make an entrance..."
 Oh right, {playerName}, where did you go with Lily yesterday?"
 ええ、領主さまは強いお方です。,1,"Yes, the lord is a strong person."
 わぁ〜すっごく大きい金精鉱なのだ！,1,Wow~ that's a super huge Gold Essence Ore!
-よし、バッチリなのだ！,1,"Alright, perfect! "
+よし、バッチリなのだ！,1,"All right, perfect! "
 幽霊村の大冒険、はじまりはじまり〜,1,"The great Ghost Village adventure, let the fun begin~"
 "ふふーん、こんな薄気味悪い場所まで来るのは
  これのためと言っても過言じゃない！",1,"Heh, what did you think I came to a creepy place like this for?
@@ -115518,7 +115518,7 @@ I sensed no life inside it."
 nat aiivon, faor.""</ruby>"
 "完全に浄化されてる。
 さすがは星臨者なのだ！よーしーー",1,"It's completely purified.
-As expected of the Starborn! Alright—"
+As expected of the Starborn! All right—"
 それなら<color=#fed196>、あの砂時計に光を当てる</color>のかな？,1,Then maybe we <color=#fed196>shine light on that hourglass</color>?
 "この像、球形のくぼみがある……
 もとは、なにか持ってみたいだな。",1,"This statue has a spherical hollow...
@@ -116271,7 +116271,7 @@ Normally you'd say something like, ""I'm the strongest hunter in Charlulu Villag
 （せっかく肩に乗ったのにぃ〜！）,1,"(I finally got on your shoulder, and now this~!)"
 よっ、力持ち！頼れる〜,1,"Hey there, strong one! So reliable~"
 "よーし、いっくぞ〜！
-散々な一日も終わり！やっと休めるのだ！",1,"Alright, here we go~!
+散々な一日も終わり！やっと休めるのだ！",1,"All right, here we go~!
 What a rough day, but it's finally over! Time to rest at last!"
 "ほら、先生の話を聞くんだ、若造が……
 つまらん意地と勇敢さを履き違えるな。いますぐ行って来い！",1,"Come on, listen to the teacher, you young whelp...
