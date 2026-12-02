@@ -400,7 +400,7 @@ Stamina Potion x3"
 9B0964A2,テスト動画,Test Video
 9BC16613,乗りものの効果：,Mount Effects:
 9C4D7B34,プレイヤーが見つかりませんでした,Player not found
-9D5E42C0,Up to seven characters,'''Up to seven characters '''
+9D5E42C0,Up to seven characters,Up to seven characters
 9D8EB4B2,成熟期,Mature Form
 9DC2CDD4,有効化済みポイント,Active Points
 9DCBF642,1111111111111,1111111111111
@@ -674,7 +674,7 @@ Unlocks at Lv. 10"
 044DCBC4,スタート,Start
 047F7871,異彩,Variant
 04F11051,キャラクターの最大HPの9%を回復し、さらにHPを4000回復する1,Restores 9% of the character's Max HP plus 4000 HP. 1
-04FEBE01,lv:,'lv:'
+04FEBE01,lv:,lv:
 0530287B,平原エリア,Plains
 0537A64D,クイック選択,Quick Select
 0541026D,X3,X3
@@ -807,10 +807,7 @@ Unlocks at Lv. 10"
 1278FDBD,キボ（3番目）,Kibo (3rd)
 12795470,Dialogue option is an optiona 15-character option,Dialogue option is an optiona 15-character option
 12918B4E,建築に切り替え,Switch to Building
-12982FAE,Space\n\n\n,"'Space
-
-
-'"
+12982FAE,Space\n\n\n,Space\n\n\n
 12B942D8,殺意の剣気00000000000,Killing Aura Blade00000000000
 12C19AB0,華麗なカゴ？？,Fancy Basket??
 1307F6DC,テスト終了後にデータが削除されるクローズドβテスト版のため、最終的な品質を表すものではありません。,Closed beta data will be wiped after testing. Quality is subject to change.
@@ -818,10 +815,7 @@ Unlocks at Lv. 10"
 1318633C,完了！,Done!
 131F6F6B,露出,Exposure
 1327D7A0,チーム脱退,Leave Party
-132BF2BE,Q\n\n\n,"'Q
-
-
-'"
+132BF2BE,Q\n\n\n,Q\n\n\n
 133E95A5,MI_準備,MI_Ready
 133FD33A,星祝を完了すると以下のアイテムを消費します。一括で星祝を行いますか？,Apply Star Blessings in bulk using the items below?
 1347135B,智慧の星泉,Star Spring of Wisdom
@@ -1141,10 +1135,7 @@ Defeat in One Hit"
 306DAFA7,SoulEssence,SoulEssence
 307345BF,韓悠悠,Han Youyou
 307DD9D6,未達成,Incomplete
-30ACC1AC,MAX\n\n\n,"'MAX
-
-
-'"
+30ACC1AC,MAX\n\n\n,MAX\n\n\n
 30CF3873,派遣へ,Go to Dispatch
 30E2A471,ゲーム内で星臨者の外見を変更できます,Change the Starborn's appearance in-game.
 31878984,再挑戦,Retry
@@ -1229,7 +1220,7 @@ Defeat in One Hit"
 3A723A09,スタンドパネルの外見を確定,Confirm Stand Panel Look
 3A84B850,CHAPTER.3,CHAPTER.3
 3A9CB790,レベルアップ報酬,Level-Up Rewards
-3AB24C01,- S E N T -,- S E N T -'
+3AB24C01,- S E N T -,- S E N T -
 3AD2CBA2,マッチングキャンセル,Cancel Matchmaking
 3B415FBA,1111111111111111111111111111111111111111111111111111111111111111111111111111111111111,1111111111111111111111111111111111111111111111111111111111111111111111111111111111111
 3B8EB3C9,同意済み,Agreed
@@ -1682,7 +1673,7 @@ CMD"
 68A31BD0,群狼の力,Pack Strength
 68B14D6B,産出,Production
 68B6C810,完了,Complete
-68E5696C,APPVER:,APPVER:'
+68E5696C,APPVER:,APPVER:
 68E69347,~作成~,~Create~
 68F414A8,"毎年恒例のフリスアマチュア低木剪定コンテストが予定通り開催されたが、今回は驚くべき出来事が起きた。駆け出しの新人記者である筆者にとって、この天から降ってきたようなスクープはまさに天からの恵みであり、筆者はフォローグが餌に飛びつくように、跳ねるように現場へ駆けつけた。
 ロージア帝国から来たパルムさんは、友人に誘われて今回のコンテストに参加し、作品『完璧な四角』で歴代最高得点を獲得し優勝を果たした。しかし祝福すべきだったその瞬間、彼は受賞直後、園芸ハサミを手に、二位作品の前に突進した。たった三回の剪定で、二位作品『踊る小桃』が『つるつるの小玉』と化し、すべての枝が切り落とされ、低木は真ん丸な球体になってしまった。
@@ -1824,7 +1815,7 @@ Grants one extra festival entry."
 74DECD73,指定,Assign
 750E576C,御霊の試練,Elder Spirit Trial
 7533EFC2,背部,Back
-7536BA42,TIME:,TIME:'
+7536BA42,TIME:,TIME:
 7547C4A4,通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。,"The third basic attack deals area Fire DMG and inflicts Burn, dealing 30% ATK as DMG per second for 8s."
 757F1AB3,設定へ,Go to Settings
 758520CB,ALLIY MISSION,ALLIY MISSION
@@ -1855,10 +1846,7 @@ Grants one extra festival entry."
 786CCB51,募集情報を公開,Post Recruitment
 78720FED,キボレベルアップ,Kibo Level Up
 787B5677,性別,Gender
-787C9A8E,E\n\n\n,"'E
-
-
-'"
+787C9A8E,E\n\n\n,E\n\n\n
 789A9E7F,採集の心得,Gathering Mastery
 78B41BD8,職種経験値なし,No Job EXP
 78BF126A,装備中,Equipped
@@ -2199,10 +2187,7 @@ exceeds 50%, gain another 15% DEF."
 986FFB30,選択済み：,Selected: 
 9875E246,後に報酬リセット,until rewards reset
 98AB49E4,一括装備,Equip All
-98C521BC,Lv.60\n\n\n,"'Lv.60
-
-
-'"
+98C521BC,Lv.60\n\n\n,Lv.60\n\n\n
 98C8D052,青ボタン,Blue Button
 98F364D4,料理開始,Start Cooking
 98FB8F58,外見変更,Appearance
@@ -2375,7 +2360,7 @@ AA8FB77E,completed,completed
 AA9BF9C8,プレゼントできる贈りものはありません。,No gifts available.
 AAA46765,6日5時間32分,6d 5h 32m
 AAAB9C59,テストテキスト,Test Text
-AAAF2515,FOV:,FOV:'
+AAAF2515,FOV:,FOV:
 AAE35592,会心率 + 5%,CRIT Rate +5%
 AAEE2921,高レアリティの種を優先してまく,Sow higher-rarity seeds first.
 AAEE2921+1,高レアリティの種を優先してまく,Sow higher-rarity seeds first.
@@ -2674,7 +2659,7 @@ C58C43A3,キャラ切替ignore,Switch Character ignore
 C5C75EF1,ライトを選択,Select Light
 C5DF2D64,料理,Cooking
 C5E1F01E,タップして選択,Tap to select.
-C5E2B926,Lv.35,Lv.35'
+C5E2B926,Lv.35,Lv.35
 C5EA2CA1,ステータス情報,Stat Info
 C5FA2B8D,探索方針を選択してください。,Select an exploration approach.
 C61EB884,未解放,Locked
@@ -3022,7 +3007,7 @@ E7C23911,ライティングのパラメータ,Lighting Parameters
 E7CF0E00,過去の収入,Past Income
 E7E35CF1,MI_未建設,MI_Not Built
 E83A256E,確認,Confirm
-E868DA28,- COMPLETED -,- COMPLETED -'
+E868DA28,- COMPLETED -,- COMPLETED -
 E868F29A,77mm,77mm
 E869E776,追跡解除,Stop Tracking
 E8746583,バフ建築【水車】,Buff Building [Waterwheel]
@@ -3107,7 +3092,7 @@ F02E7CEE,魔法防御＋,Magic DEF+
 F0409ECF,未選択,Not Selected
 F047EF69,<color=green>12+1</color>/12,<color=green>12+1</color>/12
 F0523BF3,ボス,Boss
-F0591C80,THE CHAPTER,THE CHAPTER '
+F0591C80,THE CHAPTER,THE CHAPTER
 F0705F3D,所要時間,Time Required
 F094E416,今期のバフ,Season Buff
 F09564C9,Q,Q
@@ -3193,10 +3178,7 @@ F6B5A813,安定レベル,Stability Level
 F6C2363E,スキップしますか？,Skip?
 F6EBF8F5,有効,Enabled
 F6EDFE55,スキル詳細,Skill Details
-F6F2572C,UP\n\n\n,"'UP
-
-
-'"
+F6F2572C,UP\n\n\n,UP\n\n\n
 F6F9D7A8,<color=#f45757>20</color>/10,<color=#f45757>20</color>/10
 F737DC80,毎週月・水・金曜日は2倍になります,"Doubled every Mon, Wed, and Fri."
 F760FF22,地元素の微粒子,Earth Particles
