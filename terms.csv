@@ -412,7 +412,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 アルブタケ,9,Mushroom,0.67,,0,0.0,Arbu Mushroom,torikushiii 1.6.7 (reviewed name)
 マルティナ,8,Martina,1.0,,0,0.0,Martina,keep (ours consistent)
 ポール,8,Paul,1.0,,0,0.0,Paul,keep (ours consistent)
-エリアクエスト,8,Area Quests,0.75,,0,0.0,Area Quests,make ours consistent
+エリアクエスト,8,Area Quests,0.75,,0,0.0,Area Quest,torikushiii reviewed name (2026-12-02; was Area Quests)
 禍津丸,8,Magatsumaru,0.88,,0,0.0,Magatsumaru,keep (ours consistent)
 鏡鉄鉱,8,Mirror Iron Ore,0.75,,0,0.0,Mirror Iron Ore,make ours consistent
 金精鉱,8,spirit ore,0.38,,0,0.0,Gold Essence Ore,torikushiii reviewed (user 2026-11-29: prefer tori)
@@ -508,10 +508,10 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 スターリンクの印,,,,,,,Star Link Mark,user pick 2026-11-26 (Star-Link as verb)
 ベルベットの共鳴,,,,,,,Velvet Resonance,Lani + torikushiii agree
 元素の微粒子,,,,,,,Elemental Particles,Lani + torikushiii agree
-先駆者の前哨地,,,,,,,Pioneer's Outpost,Lani + torikushiii agree
-原初の雫,,,,,,,Primordial Drop,Lani + torikushiii agree
-幻彩のステラカード,,,,,,,Phantom Stella Card,Lani + torikushiii agree
-幻彩の霊精,,,,,,,Phantom Spirit,Lani + torikushiii agree
+先駆者の前哨地,,,,,,,Pioneers' Outpost,torikushiii reviewed name (2026-12-02; was Pioneer's Outpost)
+原初の雫,,,,,,,Primordial Droplet,torikushiii reviewed name (2026-12-02; was Primordial Drop)
+幻彩のステラカード,,,,,,,Iridescent Stella Card,torikushiii reviewed name (2026-12-02; was Phantom Stella Card)
+幻彩の霊精,,,,,,,Iridescent Spirit Essence,torikushiii reviewed name (2026-12-02; was Phantom Spirit)
 怨念の息吹,,,,,,,Breath of Resentment,Lani + torikushiii agree
 星の律動,,,,,,,Star Rhythm,Lani + torikushiii agree
 普通のペペ,,,,,,,Plain Pepe,tori (all lines; user 2026-11-30)
@@ -519,10 +519,10 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 波動の果実,,,,,,,Pulse Fruit,tori (all lines; user 2026-11-30)
 源流の地,,,,,,,Headwaters,Lani + torikushiii agree
 皮革の手帳,,,,,,,Leather Notebook,Lani + torikushiii agree
-織物のレシピ,,,,,,,Textile Recipe,Lani + torikushiii agree
+織物のレシピ,,,,,,,Weaving Pattern,torikushiii reviewed name (2026-12-02; was Textile Recipe)
 赤蠍針の射手,,,,,,,Red Scorpion Archer,torikushiii 1.6.6 (reviewed name)
-追憶の糸緒,,,,,,,Thread of Memories,Lani + torikushiii agree
-闇元素の微粒子,,,,,,,Dark Element Particle,Lani + torikushiii agree
+追憶の糸緒,,,,,,,Thread of Remembrance,torikushiii reviewed name (2026-12-02; was Thread of Memories)
+闇元素の微粒子,,,,,,,Dark Elemental Particles,torikushiii reviewed name (2026-12-02; was Dark Element Particle)
 鷹の断崖,,,,,,,Hawk Cliffs,Lani + torikushiii agree
 青華の幼狐,,,,,,,Jadefox,official (site azurpromilia.juumy-pte.com; user 2026-12-01)
 綺華の霊狐,,,,,,,Silkbloom Spiritfox,torikushiii 1.6.6 (reviewed name)

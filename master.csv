@@ -8288,7 +8288,7 @@ and raise your area level!"
 傷ついたのが盾でよかった……こんなのが、みんなの体にできてたら……,3,I'm glad it was just the shield... Imagine if those claws had hit any of us...
 そんなこと、想像もしたくない……絶対、そんなことはさせない……！,3,I don't even want to think about it... I won't let it happen...!
 そ、そのために……わたしは勇気を出すの。みんなのまえに立つ、なによりも堅い盾になりたいの。,3,Th-that's why I have to be brave... I want to stand in front of everyone and be the strongest shield they have.
-僕も一緒に戦うよ。|私も一緒に戦うよ。,3,I'll fight     with you too. | I'll fight    with you too.
+僕も一緒に戦うよ。|私も一緒に戦うよ。,3,I'll fight     with you too.|I'll fight    with you too.
 僕も同じ気持ちだ。|私も同じ気持ちだよ。,3,I feel the same way.|I feel the same way.
 うん、星臨者さんが一緒に戦ってくれる。そう思うと、わたし……,3,"Right. The Starborn will fight with me. When I think of it like that, I..."
 大丈夫。もう、怖くないよ！,3,I'm okay. I'm not scared anymore!
@@ -18311,7 +18311,7 @@ Then I wouldn't have ended up heartbroken..."""
 やっぱり……！あなたが星臨者さまなんですね！,2,I knew it...! You really are the Starborn!
 星臨者さま、どうかお助けください！,2,"Starborn, please help me!"
 どのあたりが複雑なの？,2,What's so      complicated?
-どうして僕なの？|どうして私なの？,2,Why me? | Why me?
+どうして僕なの？|どうして私なの？,2,Why me?|Why me?
 "アヴィーナは具体的になにがあったのかは
 話してくれなかったんです……",2,"Avina didn't tell me exactly
 what happened..."
@@ -56596,7 +56596,7 @@ I'd never heard a voice like it. It sounded different from everyone else..."
 というわけで、もうひとつ手伝いをしてくれないかのう。,1,Then could you do me one more favor?
 では早速じゃが……翼人の里の子どもたちにも連絡を取ってくれぬか？,1,"Then, to begin with... Could you contact the children in Wingfolk Village?"
 シャルル村の『おどし祭り』に招待したいと伝えてほしい。,1,"Tell them I would like to invite them to Charlulu Village's ""Fright Festival""."
-僕が招待するの？|私が招待するの？,1,Am I inviting  them? | Am I inviting them?
+僕が招待するの？|私が招待するの？,1,Am I inviting  them?|Am I inviting them?
 ほっほ、もっと自分の人望を信じなさい。おぬしは自分が思っている以上に人気者なんじゃからの。,1,"Ho ho, have more faith in yourself. You are more popular than you realize."
 では頼んだ、おぬしからの良い知らせを待っておるぞ。,1,"I leave it to you, then. I look forward to good news."
 ほっほっほ、おぬしらの戦利品が一番多いようじゃのう。まさか、キングラーガのたてがみまで持って帰ってくるとは……！,1,"Ho ho ho, your group has brought back the most trophies! To think you even returned with King Raga's mane...!"
@@ -58261,7 +58261,7 @@ Let's go."
 みんなでおいしい食事とひさしぶりの休息を楽しんだ……,1,I enjoyed a good meal and a much-needed rest with everyone...
 パン……おいしい……甘くて、ふわふわ。,1,Bread... So good... Sweet and fluffy.
 最近、{playerName}に会うと、なんだか、うれしくなる。,1,Seeing {playerName} makes Nono happy lately.
-僕も楽しかった。|私も楽しかった。,1,I had fun too. | I had fun     too.
+僕も楽しかった。|私も楽しかった。,1,I had fun too.|I had fun     too.
 これからもたくさん会おうね。|これからもたくさん会おうね。,1,Let's meet up  more often.|Let's meet up  more often.
 いっしょに探検したい、それから……,1,"Nono wants to go exploring together, and..."
 ふわあ……ん……,1,Yaaawn... Mmm...
@@ -67449,7 +67449,7 @@ I want to stay the ""strongest."" That's all."
 We'd barely left the village when all sorts of things I never saw coming started happening..."
 ルルカを守るどころか、危険な目にあわせちゃった。,1,"Far from protecting Luruka, I put her in danger."
 頼りになったよ。|頼りになったよ。,1,You were a big help.|You were a big help.
-僕のせいだよ。|私のせいだよ。,1,It's my fault. | It's my       fault.
+僕のせいだよ。|私のせいだよ。,1,It's my fault.|It's my       fault.
 "いやいや、自分を責めるなって！
 アンタを助けるって決めたのは、アタシたちなんだからさ。",1,"Hey, don't blame yourself!
 Helping you was our choice."
@@ -68112,8 +68112,8 @@ It's high up and far away. What's the appeal? We've got twice this far left to g
 "いたいけなルミィちゃんを見てくれ……
 もうくたくたで、羽ばたくこともできないのだ。かわいそうだと思わないか？",1,"Just look at poor little Lumi-chan...
 I'm too worn out to even flap my wings. Don't you feel sorry for me?"
-うーん、あまり……|うーん、あまり……,1,"Hmm, not       much... | Hmm, not      much..."
-僕も疲れた。|私も疲れた。,1,I'm tired too. | I'm tired     too.
+うーん、あまり……|うーん、あまり……,1,"Hmm, not       much...|Hmm, not      much..."
+僕も疲れた。|私も疲れた。,1,I'm tired too.|I'm tired     too.
 肩に乗っていいよ。|肩に乗っていいよ。,1,You can sit on my shoulder.|You can sit on my shoulder.
 うえぇーん、冷たいヤツぅ！,1,Waaah! You're so mean!
 やだやだやだ、もう飛べない！星臨者の肩に乗るのだ～！,1,"No, no, no! I can't fly another step! I'm riding on the Starborn's shoulder!"
@@ -68831,7 +68831,7 @@ Pamora looks nothing like the other Skyhawks here."
 Wings of thunder, feathers swift as the wind, and a proud head that won't bow to just anyone!"
 さっきは乗せてくれて、ありがとう。|さっきは乗せてくれて、ありがとう。,1,Thanks for the ride earlier.|Thanks for the ride earlier.
 凛々しいね、すごくかっこいい。|凛々しいね、すごくかっこいい。,1,"So gallant, so cool.|So gallant, so cool."
-雷鳴よ、僕に力を！|雷鳴よ、私に力を！,1,"Thunder, give  me power! | Thunder, give me power!"
+雷鳴よ、僕に力を！|雷鳴よ、私に力を！,1,"Thunder, give  me power!|Thunder, give me power!"
 フフン、完全に無視されたのだ。,1,Heh. Pamora ignored you completely.
 "あはは……いつものことよ。
 パモーラは<ruby=ホークガル>鷹主</ruby>さまにしか反応しないの。アタシもよく無視されてるわ。",1,"Ha ha... That's normal.
@@ -69336,7 +69336,7 @@ I can't stand by and watch fiendbeasts lay waste to such a lovely place."
 "目が覚めてすぐに、私を探しに出たとルミィから聞きました。
 どうしてそんな無茶を……",1,"Lumi told me you went looking for me as soon as you woke up.
 Why would you risk doing that...?"
-心配だったから……|心配だったから……,1,Because I was  worried... | Because I was worried...
+心配だったから……|心配だったから……,1,Because I was  worried...|Because I was worried...
 だって特別な存在だから。|だって特別な存在だもん。,1,Because you're special to me.|Because you're special to me.
 仲間なんだ。放っておけない。|仲間だもん。放っておけないよ。,1,We're friends. I had to help.|We're friends. I had to help.
 シンフォーリア？どうかした？,1,Symphoria? Is something wrong?
@@ -69369,7 +69369,7 @@ In just a few days, you've already found yourself surrounded by friends."
 Perhaps that's the special power of a ""Starborn""."
 星臨者ってなんなのかまだわからない。|星臨者ってなんなのかまだわからない。,1,What's a       Starborn?|What's a       Starborn?
 どうすればいいか迷ってる……|どうすればいいか迷ってる……,1,I'm torn about what to do...|I'm torn about what to do...
-もしかして、それが僕の使命？|もしかして、それが私の使命？,1,Could it be my mission? | Could it be   my mission?
+もしかして、それが僕の使命？|もしかして、それが私の使命？,1,Could it be my mission?|Could it be   my mission?
 "星臨者さまの迷いや不安はわかります。
 ですが、私は信じているんです。あなたならきっとみずからの道を見つけられると……",1,"I understand why you feel uncertain, Starborn.
 But I believe in you. I'm sure you'll find your own path..."
@@ -70705,7 +70705,7 @@ To think the honored Yekuu had a skill like this. I am impressed."
 無論ただではないだろう。条件を教えてくれないか。,1,I take it these aren't free. What are your terms?
 シャルル村の凶獣対策を支援すること。|シャルル村の凶獣対策を支援すること。,1,Help Charlulu  Village fight.|Help Charlulu  Village fight.
 僕と一緒に凶獣と戦ってくれること。|私と一緒に凶獣と戦ってくれること。,1,Fight beside   me!|Fight beside   me!
-きみたち自身のために。|きみたち自身のために。,1,For your own   sake. | For your own  sake.
+きみたち自身のために。|きみたち自身のために。,1,For your own   sake.|For your own  sake.
 すまない、シャルル村に協力することは承諾できない。,1,"I'm sorry, but I can't agree to work with Charlulu Village."
 "どうしてですか？
 これは食料を提供するシャルル村、凶獣と戦う翼人、双方に利益が――",1,"Why not?
@@ -71521,7 +71521,7 @@ That giant bird the Yekuu mentioned... Could it be...?"
 風隠れ岩の皆に知らせ、戦闘準備を整えるんだ。",1,"Zank, assemble all the Wingguard Warriors at once.
 Warn everyone at Windbreak Weir and get them ready for battle."
 承知！,1,Understood!
-そんなに深刻なことなのか？|そんなに深刻なことなの？,1,Is it really   that serious? | Is it really  that serious?
+そんなに深刻なことなのか？|そんなに深刻なことなの？,1,Is it really   that serious?|Is it really  that serious?
 大規模な戦いになるのか？|大規模な戦いになるの？,1,Will it be a   big battle?|Will it be a   big battle?
 "イェクウ……君にはわからないだろう。
 我々にとってスパイトホーンの襲来がなにを意味するか……",1,"Yekuu... you may not realize
@@ -71746,7 +71746,7 @@ Would you mind if we took a little detour?"
 固まると、取り除くのが難しくなる。",1,"Let's rinse off the slime before it dries.
 Once it hardens, it's tough to get off."
 ああ、それなら……,1,"Ah, in that case..."
-手伝おうか？|手伝おうか？,1,Should I help? | Should I      help?
+手伝おうか？|手伝おうか？,1,Should I help?|Should I      help?
 翼は僕に任せて！|翼は私に任せて！,1,Leave your     wings to me!|Leave your     wings to me!
 それは、どういう意味だ？,1,What do you mean by that?
 "乾くまえになんとかしないとなんだよね。
@@ -74015,7 +74015,7 @@ The flames of calamity roared through the gaps in that armor."
 As if an ancient calamity had taken shape before us."
 鱗、角、それに刃のような尾……？それって……,1,"Scales, horns, and a blade-like tail...? That sounds like..."
 ルダリスは竜人なのか？|ルダリスは竜人なの？,1,Is Rudalis a Dragonkin?|Is Rudalis a Dragonkin?
-ルダリスは悪魔なのか？|ルダリスは悪魔なの？,1,Is Rudalis a   demon? | Is Rudalis a  demon?
+ルダリスは悪魔なのか？|ルダリスは悪魔なの？,1,Is Rudalis a   demon?|Is Rudalis a  demon?
 "悪魔？なんだそれは。
 聞いたことのない種族なのだ……",1,"A demon? What's that?
 I've never heard of a people by that name..."
@@ -74246,7 +74246,7 @@ We need to find a way to actually save Luruka-san."
 メーツァに聞いてみよう。きっと助言をくれるはずだよ。,1,Let's ask Metsa. She'll know what to do.
 ほら行こう、テララ。,1,"Come on, let's go, Terara."
 星臨者……アタシを手伝ってくれるのか……？,1,Starborn... You're going to help me...?
-僕に任せておいて。|私に任せておいて。,1,Leave it to    me. | Leave it to   me.
+僕に任せておいて。|私に任せておいて。,1,Leave it to    me.|Leave it to   me.
 星臨者……やっぱりアンタがいちばん頼れるヤツだ！,1,Starborn... I knew I could count on you!
 "あら、星臨者。
 来てくれたのね……深刻な顔をして、どうしたの？",1,"Oh, Starborn.
@@ -76782,8 +76782,8 @@ their plans could bring a calamity beyond imagining to the whole continent."
 "さればこそ、タナにそなたを連れてきてもらった。
 星臨者よ、進化教団の企みを阻止するために力を貸してもらいたいのだ。",1,"That's why I asked Tana to bring you here.
 Starborn, I need your help to stop the Evolutionary Order."
-どうすればいい？|どうすればいいの？,1,What should I  do? | What should I do?
-僕にできるかな？|私にできるかな？,1,Can I do it? | Can I do it?
+どうすればいい？|どうすればいいの？,1,What should I  do?|What should I do?
+僕にできるかな？|私にできるかな？,1,Can I do it?|Can I do it?
 案ずるな。運命がそなたの道を指し示す。,1,Fear not. Fate shall show you the way.
 "そして、数多くの仲間と生命が
 その道をそなたとともに歩み、力となってくれるだろう。",1,"Many companions and living beings
@@ -83073,7 +83073,7 @@ You know I won't believe it."
 その……この方は……,1,Well... They're...
 シンフォーリア、自分で答えるよ。,1,"Symphoria, I'll answer for myself."
 実は記憶がないんだ。|実は記憶がないの。,1,I've lost my   memory.|I've lost my   memory.
-自分がだれかわからないんだ。|自分がだれかわからないの。,1,I don't know   who I am. | I don't know  who I am.
+自分がだれかわからないんだ。|自分がだれかわからないの。,1,I don't know   who I am.|I don't know  who I am.
 記憶がない……？,1,Lost your memory...?
 まさか……記憶喪失だとでも言うの？,1,You mean... you have amnesia?
 "うん。目が覚めたら知らない森のなかにいて、
@@ -93983,7 +93983,7 @@ that's what a good bond looks like!"
 だって、それはうちの縁じゃないもん。",1,"I don't have to be part of it.
 It's their bond to share."
 うちの縁なら――もうここにある。でしょ？,1,My bond is right here with me. Isn't it?
-僕が？|私が？,1,Me? | Me?
+僕が？|私が？,1,Me?|Me?
 えへへっ。,1,Hehe.
 そう、あんたがうちの……,1,That's right. You're my...
 "うちはね、だれにでもそれぞれ
@@ -97550,7 +97550,7 @@ But I'm an expert Boaraga hunter!"
 テララ先生、お願いします！,1,"Teach me,      Terara-sensei!"
 ふっふーん、よし！まずは……気合いだ！,1,"Hah, good! First... get fired up!"
 それから、槍先に全神経を集中して――はあっ！,1,Then focus everything on the tip of your spear—hah!
-効いてるよ！|効いてるね！,1,It's working! | It's working!
+効いてるよ！|効いてるね！,1,It's working!|It's working!
 ふふん、当然だっ！,1,"Heh, of course!"
 "だけど、コイツもなかなかやるな！
 さっすがアタシが見込んだ好敵手だ！",1,"But this one's putting up a good fight!
@@ -98569,7 +98569,7 @@ Is this little figure a religious totem too?"
 なるほどな、つまり君は赤辛子ソースのような存在ということか。",1,"But the greatest change is having you beside me...
 I see. So you are something like red chili sauce."
 赤辛子ソース……？,1,Red chili      sauce...?
-僕が……？|私が……？,1,Me...? | Me...?
+僕が……？|私が……？,1,Me...?|Me...?
 ああ、それ以上かもしれないな。君といると、料理がおいしく感じられる。,1,"Yes, perhaps even better. Food tastes better with you here."
 見慣れたこの森も、いつになく心地よい。,1,Even this forest I know so well feels especially inviting today.
 また食事をともにしよう、星臨者。,1,"Let us share a meal again, Starborn."
@@ -98673,7 +98673,7 @@ Could it be... because of the stone she had just eaten?"
 It took me ages to get from the design to the finished thing, but—"
 どう？なかなかの出来栄えでしょ！,1,"Well? Turned out pretty well, didn't it?"
 このパワーとスピード、ただの機関鳶じゃ足元にも及ばないよね……ふふっ。,1,"That power, that speed! An ordinary clockwork kite could never keep up... hehe."
-すごいな！|すごいね！,1,Amazing! | Amazing!
+すごいな！|すごいね！,1,Amazing!|Amazing!
 一気に追い抜かれちゃった！,1,You flew right past me!
 まだまだ改良は必要だけどね……後ろに君を乗せられないところとか。,1,There's still room for improvement... Like not being able to carry you behind me.
 いまのところ一緒に飛ぶには、キボの力を借りてもらうしかないんだ。,1,"For now, if we want to fly together, you'll have to rely on a Kibo."
@@ -99380,7 +99380,7 @@ would anything have changed?"
 絶対にみんなを守ると、あなたに約束したのに……！,1,"I promised you I'd protect everyone, no matter what...!"
 いまのわたしには……,1,And now...
 もうその姿すらはっきり思い出せない……,1,I can't even picture you clearly anymore...
-カルホーンもティカもテラナももういない……みんな、あなたと同じように……,1,"Calhorn, Tika, Terana... They're all gone now, just like you..."
+カルホーンもティカもテラナももういない……みんな、あなたと同じように……,1,"Calhorn, Tika, Terrana... They're all gone now, just like you..."
 もし、これが星に願いを託した代償なら……わたしはどうすれば……,1,If this is the price of wishing on a star... what am I to do...?
 雪？,1,Snow?
 「そう、だったのですね……」,1,"""I see now..."""
@@ -103030,7 +103030,7 @@ NORMAL,1,NORMAL
 ランクアップに使用する同名装備を選択してください。,1,Select matching gear to use for rank-up.
 相手のフレンド申請リストが上限に達しています,1,The other player's friend request list is full.
 キボ移動,1,Move Kibo
-エリアクエスト-{0},1,Area Quests-{0}
+エリアクエスト-{0},1,Area Quest - {0}
 %sはマウントホイールに登録されています。編成するとホイールから除外されます。よろしいですか？,1,%s is on the Mount Wheel. Adding it to your party will remove it from the wheel. Continue?
 新たなエンディング{0}を解放しました。,1,New ending unlocked: {0}.
 このキボは謎解き編成に含まれています。切り替えますか？,1,This Kibo is in your puzzle party. Swap it?
