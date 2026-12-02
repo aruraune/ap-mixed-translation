@@ -8133,7 +8133,7 @@ I finally understand."
 うん、行こう！,3,"Yeah, let's go!"
 頑張って！,3,Good luck!
 モゥ！！,3,Moo!!
-（行ってみよう）,3,(Let's go.)
+（行ってみよう）,3,(I'll go take a look.)
 見つけた。,3,Found you.
 ……ティティ。,3,...Tiffy.
 ブルルゥ！！,3,Oiiink!!
@@ -17861,7 +17861,7 @@ yet I had the nerve to claim I could help..."
 とにかく、こうなったらあたしたちがやるしか――",2,"I'm not so sure her social skills improved...
 Anyway, we'll just have to do it ourselves—"
 あの、皆さま。,2,"Um, everyone."
-追いかけよう！,2,Let's chase them!
+追いかけよう！,2,Let's go after it!
 赤蠍団と友達になれるってある意味すごいね。,2,Red Scorpion   pals? Wow.
 みんなの助けになろうとする小玉は、すごく素敵だと思うよ。,2,"Xiaoyu, you're so kind."
 どこから手をつけよう……,2,Where should I start...?
@@ -18234,7 +18234,7 @@ Not that you would ever become like me, Cathbelle-san. Only..."
 たしかにご褒美に買ってあげると、約束したし。",2,"I was wrong. I shouldn't break a promise.
 I did say I'd buy it as your reward."
 さあ、もう一度並ぼうか。,2,"Come now, let's get back in line."
-ほんと！？パパ、ありがとう！,2,"Really!? Thanks, Papa!"
+ほんと！？パパ、ありがとう！,2,"Really?! Thank you, Daddy!"
 "でも、これで『おかしな巡り合わせ』を『縁』に変えられたって言えるよね？
 修行がずいぶん進んだ感じがするよ！",2,"Still, I turned a ""strange Twist of Fate"" into a ""bond"", didn't I?
 It feels like my training has come a long way!"
@@ -18295,7 +18295,7 @@ Then I wouldn't have ended up heartbroken..."""
 ううぅ～侠客さん！助けて――,2,Aww~ Wanderer! Help—
 （フリスの街は、人々でにぎわっている）,2,(I saw Fleece bustling with people.)
 塗山小玉＆シンフォーリア,2,Tushan Xiaoyu & Symphoria
-そ、それは……,2,Th-that is...
+そ、それは……,2,Th-that's...
 取り乱したフリスの住民＆熱狂的なロージア商人,2,Distraught Fleece Residents & Excited Rosia Merchants
 気高い少女の声,2,Noble Girl's Voice
 小玉！大丈夫？,2,Xiaoyu! Are you all right?
@@ -89068,7 +89068,7 @@ Let's hope it tells them we mean no harm."
 すると、すぐにエレキカッターの触角から電気の光が消え、エレキカッターが静止して信号を受信しはじめる。",1,"I watched Han Youyou take out a small device and operate it.
 The sparks on Electrocutter's antennae vanished. It stood still, listening for the signal."
 聞いてる……どうやら、ちゃんと意味は伝わってるみたいだね！,1,It's listening... I think it understands!
-お願いだからさ……もう二度と感電はごめんだよ……,1,"Please, I'm begging you... I never want to get shocked again..."
+お願いだからさ……もう二度と感電はごめんだよ……,1,Please... I never want to get shocked again...
 金属片をまた並べはじめたぞ。ということは、和解できたってことかな。,1,They're arranging the scrap metal again. So we're on good terms now?
 "でもこの後はどうしよう……？
 雷の原因はわかったけど、この子たちを無理やり追い出すっていうのはさすがに乱暴すぎるし……",1,"What now...?
@@ -89143,12 +89143,12 @@ I took a closer look, and found this!"
 We ought to accept it with thanks!"
 すごい、冒険の記念品だ！,1,Wow! A souvenir of our adventure!
 まるで……エレキカッターからの贈りものだね。,1,A gift from Electrocutter...
-ふふっ、そうかもしれないね！,1,"Heh, maybe so!"
+ふふっ、そうかもしれないね！,1,"Hehe, maybe so!"
 "めずらしいキボに会って、悪党を倒して、
 おもしろい記念品まで手に入って……完璧な冒険だったね！",1,"We met a rare Kibo, beat the bad guys,
 and got an interesting keepsake... A perfect adventure!"
 {playerName}、またおもしろいことがあったら、絶対に呼んでよね！,1,"{playerName}, promise you'll call me next time something interesting happens!"
-{playerName}、わざわざここまで足を運んでもらったこと、感謝する！,1,"{playerName}, I'm grateful you came all this way!"
+{playerName}、わざわざここまで足を運んでもらったこと、感謝する！,1,"{playerName}, thank you for coming all this way!"
 トラブルでもあったの？,1,Any trouble?
 "恥ずかしい話なんだが……最近、フリス周辺で異常事態が頻発していてな。
 警備隊だけでは手が回らなくなっているんだ。",1,"I am sorry to admit it, but Fleece has had a string of unusual incidents lately.
@@ -89223,7 +89223,7 @@ I think I read it there..."
 あれ、なんだっけ……思い出せない……書斎に戻って調べないと。",1,"And it said...
 Oh, what was it? I can't remember. I'll have to go back to the study and check."
 僕も一緒に行くよ。|私も一緒に行くよ。,1,I'll come along too.|I'll come along too.
-あ、これだよ！わたしが言ってた古い本！,1,"Ah, this is it! The old book I was talking about!"
+あ、これだよ！わたしが言ってた古い本！,1,"Oh, this is it! The old book I was talking about!"
 "栄養を土地に還元し、作物の成長を促進する……
 なるほど。異常な成長も成長には違いないのだ。ただ制御を失っているだけで。",1,"Returns nutrients to the soil and helps crops grow...
 I see. Even abnormal growth is still growth. It's just out of control."
@@ -89279,7 +89279,7 @@ They're bad people, but I don't think they're behind the strange crop growth."
 There might be a clue in it."
 ああ、もちろんだ。ハーヴェイが持っているから、彼から受け取ってくれ。,1,Of course. Harvey has it. Ask him for it.
 集めた報告書？ほら、これだよ。,1,The reports we collected? Here you go.
-なるほど……問題が起きてる場所はバラバラなのだ。,1,I see... The places where the problems occur are all over the place.
+なるほど……問題が起きてる場所はバラバラなのだ。,1,I see... The problems are all over the place.
 うーん……この異変、別の共通点があるような気がするね……,1,Hmm... I think there may be something else linking these incidents...
 {playerName}、なにか気づいたことでも？,1,"{playerName}, did you notice something?"
 いや、まだわからないよ。もうすこし情報を集めてから……ね。,1,"No, I'm not sure yet. Let me gather a little more information first..."
@@ -89308,13 +89308,13 @@ So water is the connection?"
 たしかに異変が同時に発生したという証拠はない。が、そのことにどんな意味があるんだ？,1,"True, we don't know that they happened at the same time. But what does that tell us?"
 たしかに、そのとおりなのだ。,1,"Yes, that's right."
 んん？どうしてわかったのだ？まさか当てずっぽうか？,1,Hmm? How did you know? Were you just guessing?
-というわけで僕の推測は――|というわけで私の推測は――,1,"So, my deduction is—|So, my deduction is—"
+というわけで僕の推測は――|というわけで私の推測は――,1,"So, my guess is—|So, my guess is—"
 アマルテイアが移動してるってことだよ。,1,Amalteia's     moving.
 これは赤蠍団の陰謀だね。,1,It's a Red     Scorpion plot.
 新種の不思議なキボが現れたんだよ。,1,"A new, strange Kibo."
 赤蠍団が……川沿いで作物を異常なまでに育てているというのか……？,1,Red Scorpion are... making crops grow out of control along the river...?
 つまり……異変の場所とアマルテイアの位置が連動している、と言いたいのか？,1,You mean the incidents follow Amalteia's movements?
-えっ？それって……これまでの手がかりとなんの関係があるのだ？,1,Huh? And how does that relate to the clues we've gathered so far?
+えっ？それって……これまでの手がかりとなんの関係があるのだ？,1,Huh? What does that have to do with the clues so far?
 "そう、異変はアマルテイアが引き起こしたものである可能性が高いと思うよ。
 以前はメルトレイクに住んでいたから、その付近での異変が多く発生したんだ。
 そして、移動をはじめたから、異変が起きる場所も変わったんじゃないかな……|そう、異変はアマルテイアが引き起こしたものである可能性が高いと思うよ。
@@ -89350,7 +89350,7 @@ Keep us informed of any new incidents, Jirus!"
 "問題ない。シロロは{playerName}と一緒に行ってくれ。
 迷跡の森へ向かうのなら、お前の方向感覚が役に立つはずだ。",1,"Of course. Shiroro, go with {playerName}.
 Your sense of direction will be useful in the Forest of Lost Trails."
-ちょっと待って……ここ、もしかして……,1,Wait a moment... Could this place be...
+ちょっと待って……ここ、もしかして……,1,Hold on... Could this place be...?
 はい、とても馴染みがある感じがします。,1,"Yes, it feels very familiar."
 "エネルギーの残留があるのだ。
 アマルテイアが火事の現場に現れたときの気配と全く同じなのだ。",1,"There's energy lingering here.
@@ -89382,9 +89382,9 @@ If it really wanted to leave, would it keep stopping?"
 マズい、僕たちの声が大きすぎて気づかれたみたいです！,1,Oh no! We were too loud. It heard us!
 待って、アマルテイア！僕たちは話がしたいだけなんだ！|待って、アマルテイア！私たちは話がしたいだけなの！,1,"Wait, Amalteia! We just want to talk!|Wait, Amalteia! We just want to talk!"
 フォ、ウゥ――！,1,"Whoo, woo—!"
-飛んでいきました！,1,She flew off!
+飛んでいきました！,1,It flew away!
 フォ……ウゥ……,1,Whoo... woo...
-あ、止まった！,1,"Ah, she stopped!"
+あ、止まった！,1,"Oh, it stopped!"
 よかった、僕たちの話を聞いてくれるんですね！,1,Good! It's willing to hear us out!
 "ねえ、アマルテイア。
 どうしてフリスを離れるんだ？なにか困ったことでもあった？|ねえ、アマルテイア。
@@ -89419,7 +89419,7 @@ The book said you lived quietly without using your power after Fleece developed�
 how long was that, Amalteia?"
 ウッ～？,1,Woo~?
 なるほど――たぶん一千朔ぐらいだそうなのだ。,1,"I see—about a thousand cycles, apparently."
-あっ、もしかして――,1,"Ah, could it be—"
+あっ、もしかして――,1,"Oh, could it be—"
 "うん、アマルテイアが数百朔も休んでいる間にエネルギーを蓄積しすぎたんだと思う。
 だから、このまえ火事を消したのをきっかけに、その力が溢れ出したんだろうね。",1,"Yes. Amalteia must have built up too much energy during those hundreds of cycles of rest.
 Putting out that fire triggered the overflow."
@@ -89433,7 +89433,7 @@ And {playerName} is the perfect opponent. Strong enough for anything!"
 うん！気持ちのいい戦いだったね！,1,Now that was a good fight!
 アマルテイアが、「力が元に戻った」と言ってるのだ！,1,"Amalteia says, ""My power is back to normal""!"
 これがアマルテイアの『恩寵の甘露』……,1,"Amalteia's ""Nectar of Grace""..."
-すごく綺麗だ……|すごく綺麗……,1,It's so beautiful...|It's so beautiful...
+すごく綺麗だ……|すごく綺麗……,1,It's so beautiful...|So beautiful...
 "アマルテイアが言ってる。
 「フリスは数千朔もの間、さまざまな困難を乗り越えて立派に成長した、
 誇らしい子どもたちなんだ」って。",1,"Amalteia says,
@@ -89579,7 +89579,7 @@ It feels as though the forest is suffering, and this little one is falling ill a
 "森のなかで、こんなに侵蝕が広がっていたなんて……
 これじゃあリンディが弱ってしまうのも無理ないわね。",1,"I had no idea the Erosion had spread so far into the forest...
 No wonder Lindy is so weak."
-{playerName}ちゃん、この汚染……なんとかできるかしら？,1,"{playerName} dear, this contamination... can you do something about it?"
+{playerName}ちゃん、この汚染……なんとかできるかしら？,1,"{playerName}-chan, this contamination... Can you do something about it?"
 そうだね……やってみるよ。,1,Yeah... I'll give it a try.
 "よかった……生命の気配が戻ってきてる……！
 周りの植物も元気になったわ！",1,"Thank goodness... I can feel life returning...!
@@ -89656,7 +89656,7 @@ But if it hasn't..."
 農場のなかの妙な痕跡を調べてもらえるかしら。",1,"While Phimmy has them out grazing,
 could you investigate the strange traces around the farm?"
 31、32……33匹！,1,"31, 32... 33!"
-ママ、またクロディーメが1匹増えてるよ！,1,"Mommy, there's one more Clodime again!"
+ママ、またクロディーメが1匹増えてるよ！,1,"Mom, there's one more Clodime again!"
 ……ねえ星臨者さん、このなかにメーフィはいるのかしら？,1,"...Starborn, is there a Shwoof among them?"
 "あたしには、どこがおかしいのかさっぱりわからないの……
 クロディーメのことならよく知っているつもりなんだけどね……",1,"I can't see anything wrong with them at all...
@@ -89669,10 +89669,10 @@ We might be able to use that to tell them apart."
 "なるほど……それじゃ、獣肉でメーフィをおびき出しましょう――
 本当にそれがメーフィなら、だけど。",1,"I see... Then let's use some meat to draw Shwoof out—
 if it really is a Shwoof."
-本当にメーフィだったのね！,1,So it really was Shwoof!
+本当にメーフィだったのね！,1,So it really was a Shwoof!
 星臨者さん、はやくあの子を連れ出しましょ！,1,"Starborn, let's get that little one out of there!"
 ……ど、どっかに行っちゃった！,1,...I-it ran off!
-どうしよう！,1,What do we do!?
+どうしよう！,1,What do we do?!
 "メーフィはずる賢いって聞いたことがあるわ。
 もし牧場の近くに潜み続けて、狼の群れなんかを呼び寄せたら大変よ。",1,"I've heard Shwoof are cunning.
 If it stays near the Ranch and attracts a pack of wolves, we'll be in trouble."
@@ -89683,7 +89683,7 @@ could you check whether Shwoof is hiding near the Ranch?"
 これは……どういう状況！？,1,What... is happening here!?
 なんか変だね。この2匹のワオッキー、メーフィにどいてほしそうにしてる……,1,That's strange. Those two Waokey seem to want Shwoof out of the way...
 まさか、ワオッキーは農場に入り込もうとしているの？,1,Are the Waokey trying to get into the farm?
-とにかく、まずは追い払わないと……,1,"Anyway, we have to drive them off first..."
+とにかく、まずは追い払わないと……,1,"Anyway, we've got to drive them off first..."
 あれ、ワオッキーがなにか落としたみたいだ。|あれ、ワオッキーがなにか落としたみたいね。,1,"Oh, the Waokey dropped something.|Oh, the Waokey dropped something."
 あの……そっちからなにか騒ぎ声が聞こえたけど……メーフィと戦ったの？,1,Um... I heard a commotion over there... Were you fighting Shwoof?
 サンディアに、起きたことを説明した……,1,I explained to Sandia what had happened...
@@ -89785,7 +89785,7 @@ Phil watched me with a mixture of amazement and envy."
 ねえ星臨者さん、どこかに隠れてるはずだから、連れ戻してもらえないかな？",1,"Feeling down again? Honestly...
 Starborn, it must be hiding somewhere. Could you bring it back?"
 あいつはなにも悪くないし、手を切るつもりなんてすこしもないって伝えないと……！,1,"I have to tell it that none of this is its fault, and I would never give up our partnership...!"
-きっと、あっちのほうに隠れてるはずだ。,1,He must be hiding over that way.
+きっと、あっちのほうに隠れてるはずだ。,1,It must be hiding over that way.
 シーリリィの花……フィルのために薬を探していたんだね。,1,Sea Lily flowers... You were looking for medicine for Phil.
 ヨォォ！ヨォ……,1,Wheee! Whee...
 大丈夫、フィルはきみを責めたりしないよ。,1,"Don't worry, Phil won't blame you."
@@ -89928,7 +89928,7 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 "お帰りなさい、{playerName}さま。
 モーキュンはお店探しの役に立ちましたか？",1,"Welcome back, {playerName}-sama.
 Did Mokoon help you find the shop?"
-うん、お店は見つかったんだけど……,1,"Yeah, we found the shop, but..."
+うん、お店は見つかったんだけど……,1,"Yeah, I found the shop, but..."
 さきほどの出来事をソフィアとディレッタに伝えた……,1,I told Sophia and Diletta what had happened...
 "あたしが特別賞を当てた？しかも、景品も昨日受け取ったって？
 ……でも、なにも覚えていないよ……",1,"I won the special prize? And I picked it up yesterday?
@@ -90026,7 +90026,7 @@ And Rosa-sensei told us not to go too far..."
 "いいんですか、星臨者さま？ありがとうございます、なんて頼もしい……
 それではさっそく、向かいましょう！",1,"Really, Starborn? Thank you! I feel so much safer with you...
 Let's go, then!"
-ブルーシィグナは……ここにはいないみたいです。,1,Blue Signa... doesn't seem to be here.
+ブルーシィグナは……ここにはいないみたいです。,1,The Blue Signa... doesn't seem to be here.
 見て、なにか落ちてる……,1,"Look, there's something on the ground..."
 "ん？羽根、でしょうか……？きれいですね。
 なぜかすこし汚れてるみたいですが……",1,"Hmm? A feather...? It's lovely.
@@ -90193,7 +90193,7 @@ I gave it raw milk because it likes it."
 "キボの専門家にも相談しました。
 トランゴに害のないものなら、少量与えても問題ないんです。",1,"I consulted a Kibo expert too.
 As long as it's harmless to Trango, a small amount is fine."
-それは本当ですか……？,1,Is that really true...?
+それは本当ですか……？,1,Is that true...?
 "たしかに、あなたが言う通り、トランゴは魚や野菜、果物を主食としています。
 ただ、個体によって好みが異なります。",1,"You're right that Trango mainly eat fish, vegetables, and fruit.
 But each one has its own preferences."
@@ -90257,7 +90257,7 @@ This is important for the well-being of Trango throughout the city-state!"
 "わかったよ。調査がはやく終われば、
 その分はやくローザおばあさんのところにも行けるだろうしね。",1,"All right. The sooner we finish investigating,
 the sooner you can visit Grandma Rosa."
-本当ですか！？ありがとうございます！,1,Really!? Thank you so much!
+本当ですか！？ありがとうございます！,1,Really?! Thank you so much!
 こんにちは！あのトランゴのこと、すこしお聞きしてもいいですか？,1,Hello! Could you tell me a little about that Trango?
 あ、あのトランゴ……とてもかわいそうなんだ……,1,Th-that poor Trango...
 とても疲れているように見えますが……なにか知っていますか？,1,It looks exhausted... Do you know anything about it?
@@ -90294,7 +90294,7 @@ There's no way you can call that healthy!"
 What, do you think they're pets?"
 それは……キボを虐待してるのと同じです！,1,That's... no different from abusing Kibo!
 商売の邪魔だ、どっか行け！お前に構ってる暇はない！,1,You're getting in the way of business. Get lost! I haven't got time for you!
-ポリー、落ち着いて。僕の話を聞いてくれ。|ポリー、落ち着いて。私の話を聞いて。,1,"Polly, calm down. Listen to what I have to say.|Polly, calm down. Listen to me."
+ポリー、落ち着いて。僕の話を聞いてくれ。|ポリー、落ち着いて。私の話を聞いて。,1,"Polly, calm down. Listen to me.|Polly, calm down. Listen to me."
 "今夜また様子を見にこよう。もしさっきの少年が言った通り、
 トランゴが夜も働いているとしたら、証拠をつかめるでしょ？",1,"Let's come back tonight. If it's as that boy said
 and the Trango is still working, we'll have proof. Right?"
@@ -90348,7 +90348,7 @@ You have my heartfelt thanks for your efforts to keep our city prosperous and ha
 "この件については、ありのまま領主さまに報告いたします。
 必ずや、トランゴの環境を改善するための適切な措置を講じてくださるはずです。",1,"I will report everything you have told me to the lord.
 I am certain the lord will take the necessary steps to improve the Trango's living conditions."
-それでは、これにて失礼いたします。,1,"Well then, I shall take my leave now."
+それでは、これにて失礼いたします。,1,"Well then, I'll take my leave."
 ポリー、すこしは安心できたかな？,1,"Do you feel a little better now, Polly?"
 "はあ……そうですね、ナナチャさまのお言葉を聞いて、安心しました。
 この件をとても真剣に受け止めていただき、本当に良かったです。",1,"Phew... Yes, Nanacha-sama's words put me at ease.
@@ -90357,8 +90357,8 @@ I'm so glad she took this matter seriously."
 自分たちにできることはすべてやったしね。",1,"Then let's leave the rest to the lord and the others.
 We've done everything we can."
 "そうですね……これでようやく一息つけます！
-……ですが、なにかを忘れてしまったような気が……",1,"Yes... Now I can finally catch my breath!
-...But I feel as though I've forgotten something..."
+……ですが、なにかを忘れてしまったような気が……",1,"Yes... Now I can finally take a breather!
+...But I feel like I've forgotten something..."
 "そうそう。ローザおばあさんに会いに行ってあげてね。
 ポリーのことをすごく心配していたから。",1,"Oh, right. Go and see Grandma Rosa, won't you?
 She's been very worried about you."
@@ -90468,8 +90468,8 @@ You found my dear friend for me, after all."
 "もちろんいいと思うの！糸のほつれもないし、すり切れてもないし、継ぎ当てもないの。
 オータミットもきっと気に入るの！",1,"Of course! No loose threads, no worn spots, not a single patch.
 I'm sure the Autamit will love it!"
-でも……うーん……,1,But... hmm...
-どうしたの、リビー？なにを考えてるの？,1,"What is it, Libby? What are you thinking about?"
+でも……うーん……,1,But... Hmm...
+どうしたの、リビー？なにを考えてるの？,1,"What's wrong, Libby? What are you thinking?"
 笑顔って、やっぱりすごくあったかいものなんだなって思ったの。,1,I was just thinking how a smile can make you feel all warm inside.
 "『エイプルパイ』とエルフのお姉ちゃんが仲直りして、
 口がニコニコッてなったら、私の心もぽかぽかしてきたの。",1,"When Aple Pie and that Elf lady made up
@@ -90679,7 +90679,7 @@ If not, stop getting in the way of my business."
 "ごめん……あの行商、警戒心が強くて、しっぽのことは聞き出せなかったよ。
 でも、シロロの言う通り、かなり怪しいと思う。",1,"Sorry... That peddler was too guarded. I couldn't find out where he gets the tails.
 But you're right, Shiroro. He's very suspicious."
-となりますと……残された方法はひとつしかないですね……,1,"In that case... there's only one method left, isn't there..."
+となりますと……残された方法はひとつしかないですね……,1,In that case... there's only one way left...
 そうだね、尾行するしかないね。,1,We'll have to  tail him.
 そうだね、誘拐するしかないね。,1,We'll have to  kidnap him.
 ええ、彼が店を閉めたあと、その後をつければ、仕入れ先がわかるかもしれません。,1,"Yes. If we follow him after he closes up, we may find out where he gets his stock."
@@ -90730,7 +90730,7 @@ so it would be hard to get him convicted."
 でもそれだと、また同じことを繰り返す可能性が……",1,"Even if he were convicted, he'd probably get away with a fine.
 Then he might just do it all again..."
 シロロ&寒悠悠&{playerName},1,Shiroro & Han Youyou & {playerName}
-あっ！いい考えがあるよ！,1,Ah! I've got a great idea!
+あっ！いい考えがあるよ！,1,Oh! I've got a great idea!
 "ただ、この計画にはキボのことをよく知っているひとに
 協力してもらう必要があるから、まずはコロコロのところへ行こう。",1,"But I'll need help from someone who really knows Kibo
 to make this plan work. Let's go to Cocco first."
@@ -90769,7 +90769,7 @@ but that person was lying, ribbit."
 グル……？,1,Grr...?
 みんな、グルルを嫌いなんかじゃないんだよ。,1,No one hates   you.
 グルルの生活を邪魔したくないだけだからね。,1,They let you   live in peace.
-そういうこと！あのひどい行商が嘘をついてるんだよ！,1,Exactly! That awful merchant is the one lying!
+そういうこと！あのひどい行商が嘘をついてるんだよ！,1,Exactly! That awful peddler's been lying!
 "うーん、なるほど……
 グルルたち、「しっぽは再生できるから」って、あんまり怒ってないんだケロ。",1,"Hmm, I see...
 The Gururu say, ""Our tails grow back,"" so they're not very angry, ribbit."
@@ -90885,7 +90885,7 @@ which makes the soil around them incredibly fertile."
 だからあんなに多くのツリィフがあそこに集まるんだね……,1,That explains why so many Tsulief gathered there...
 でも……あそこの霊木はもう破壊されたから……,1,But... the spirit tree there has already been destroyed...
 そっか……じゃあ、ツリィフたちはもう家を失っちゃったんだ……,1,Then... the Tsulief have lost their home...
-……あっ、そうだ！,1,"...Ah, that's it!"
+……あっ、そうだ！,1,...Oh! That's it!
 この種を農園に植えたら、星輝霊木がまた育つかも！,1,"If we plant this seed on the Farm, we could grow another Starglow Spirit Tree!"
 "実はね、最近土地を整理してたんだけど、
 すこし離れた湖畔に小さな島を見つけたんだ。",1,"I've been clearing the land lately,
@@ -90955,7 +90955,7 @@ If we don't buy it now, it'll sell out..."
 "だから、すっごく気になってるの。
 ねぇお母さん――もう4日もいい子にしてたよ！",1,"That's why I want to read it so much.
 Come on, Mom—I've been good for four whole days!"
-（まえに見たピンクのキボも、喉を鳴らすような音を出していた気がする……）,1,(The pink Kibo I saw earlier also seemed to make a purring sound...)
+（まえに見たピンクのキボも、喉を鳴らすような音を出していた気がする……）,1,(I think the pink Kibo I saw earlier was making a purring sound...)
 "はあ……しょうがない子ね。
 でもいまは果物畑の方が忙しくて、離れられないのよ。",1,"Sigh... What am I going to do with you?
 I'm too busy with the fruit field to leave right now."
@@ -91003,7 +91003,7 @@ Maybe I'll find out if I touch it.)"
 フルルル……,1,Purrr...
 やっぱり！声の主はきみなんだね！,1,I knew it! You're the one making that sound!
 ニッ……ニニニッ！？,1,Squeak... squeak-squeak!?
-えっ？あっ！ちょっと待って、逃げないで――,1,"Huh? Ah! Wait, don't run away—"
+えっ？あっ！ちょっと待って、逃げないで――,1,"Huh? Oh! Wait, don't run away—"
 "（あれがモフリーネかな？ずっと跡をつけてきたけど、
 どうやったら気を引けるんだろう……よし！）",1,"(Could that be a Downybrinny? I've followed it all this way,
 but how can I get its attention...? I've got it!)"
@@ -91189,7 +91189,7 @@ Hmm... Have we met before?"
 今日は楽しい一日を過ごしてね！",1,"Of course! This Fairy Fox...
 Hmm... Oh, never mind. It's nothing.
 Have a lovely day!"
-うん、ありがとう！ふたりも、デートを楽しんでね！,1,"Yeah, thank you! You two enjoy your date too!"
+うん、ありがとう！ふたりも、デートを楽しんでね！,1,"Yeah, thanks! You two enjoy your date, too!"
 で、デートなんかじゃ……,1,A d-date? It's not...
 ふたりに教えないの？,1,Aren't you going to tell them?
 "『縁』は口に出しちゃいけないの。
@@ -91222,7 +91222,7 @@ Grandma meant a Twist of Fate between me and those limited-edition sweets!"
 Get in line for the limited-edition Peach Blossom Red Bean Mochi.
 I'll try that line over there~"
 小玉はここ数日修行を頑張ってたし、願いを叶えてあげよう。,1,Xiaoyu's trained hard these past few days. I'll grant her wish.
-本日の限定品『桃花の小豆餅』は完売いたしました――,1,"Today's limited edition ""Peach Blossom Red Bean Cake"" is sold out—"
+本日の限定品『桃花の小豆餅』は完売いたしました――,1,"Today's limited-edition ""Peach Blossom Red Bean Mochi"" is sold out—"
 "誠に申し訳ございませんが、
 お求めいただけなかったお客さまは、つぎの機会をお待ちください――",1,"We sincerely apologize.
 If you missed out, please come back another time—"
@@ -91230,7 +91230,7 @@ If you missed out, please come back another time—"
 "あの……もしかして、
 桃花の小豆餅を買うために並んでいるんですか……？",1,"Um... Are you, by any chance,
 waiting to buy Peach Blossom Red Bean Mochi...?"
-ふたつ持っているので、もしよければ、お譲りします……,1,"I have two, so if you'd like, I can give you one..."
+ふたつ持っているので、もしよければ、お譲りします……,1,"I have two, so if you'd like, I'll give them to you..."
 きみはいらないの？,1,Don't you want them?
 "ええ、彼女は来ませんでしたし……
 想いも伝えられないのに、プレゼントだけ持っていたところで
@@ -91343,7 +91343,7 @@ sells fox-shaped sweets. Would you like to go, Lisa-san...?"
 "もう……信奉者を得る絶好の機会だったのに！
 みすみす逃しちゃった……",1,"Aww... That was my perfect chance to gain a follower!
 And I let it slip away..."
-で……ここでいったいなにがあったの？,1,So... what on earth happened here?
+で……ここでいったいなにがあったの？,1,So... what exactly happened here?
 "気になるなら、うちがじっくり話してあげる。
 あのふたりに起こったことは、まるで物語みたいだったよ！",1,"If you're curious, I'll tell you all about it.
 What happened to those two was like something from a story!"
@@ -91580,7 +91580,7 @@ Something's wrong with that young woman's bond!"
 "それなのに、風澄澄は辰王朝からきた
 巡回医の『許鮮』に一目惚れしてしまった？",1,"And Feng Chengcheng fell in love at first sight
 with ""Xu Xian"", a traveling doctor from the Chen Dynasty?"
-ええ、ええ、その通りです！,1,"Yes, yes, that's right!"
+ええ、ええ、その通りです！,1,"Yes, yes, that's exactly right!"
 で、その許鮮は、あんたに片思いしてるって！？,1,And Xu Xian is hopelessly in love with you!?
 そ、そんな、複雑すぎる……！,1,Th-that's far too complicated...!
 "小玉さん、この方々の関係は一見複雑に思えますが、
@@ -91608,7 +91608,7 @@ If you're meant to be, your love will be returned. Leave it to me!"
 残念なことに、だーれも気持ちを変えようとしないんだよね。",1,"I've tried talking to everyone...
 But not one of them will change their mind."
 わたしでいいなら変えますよ！,1,"If you need someone to change, I'll do it!"
-えっと……お恥ずかしい話ですが、つい先日……,1,"Um... this is a little embarrassing, but just the other day..."
+えっと……お恥ずかしい話ですが、つい先日……,1,"Um... I'm embarrassed to admit this, but just the other day..."
 商会の入口で、遠くからとても颯爽とした男の方を見かけたんです！,1,"I saw such a dashing man from afar, by the merchant association's entrance!"
 "あの乱れた前髪……深みのある瞳……わずかに上向いた顎――
 その瞬間、あの方……『傲天』がわたしの心に深く刻まれました。",1,"Those tousled bangs... Those soulful eyes... That slightly raised chin—
@@ -91704,7 +91704,7 @@ There isn't any special trick to it!"
 すこしずつ積み重ねていけば、みんなに好かれるにゃ！",1,"Listen, watch, and pay attention!
 Notice the little things. Spot the moment someone needs help.
 Keep doing that, one step at a time, and everyone will love you, meow!"
-うん、それならできるかも！試してみるよ！,1,"Yeah, I think I can do that! I'll give it a try!"
+うん、それならできるかも！試してみるよ！,1,"Yeah, I might be able to do that! I'll give it a try!"
 "こうなったら、ギルドに決めてもらおう！
 どっちが天下一のボスなのか！",1,"Then let the guild decide!
 Which of our bosses is the greatest in the world!"
@@ -91719,7 +91719,7 @@ Can yours do that!?"
 Can yours!?"
 もちろん！うちのボスだって食えるさ！2杯でも！,1,Of course! Ours can eat two bowls of it!
 ちょっとちょっと！ふたりともケンカはやめて！,1,"Hey, hey! Stop fighting, both of you!"
-お前だれだ？なんで受付の耳がピンクになってるんだ？,1,Who are you? And why are the receptionist's ears pink?
+お前だれだ？なんで受付の耳がピンクになってるんだ？,1,Who are you? Why are the receptionist's ears pink?
 "メイプルの黄色い耳のほうがかわいいのに。
 ピンクの受付なんていらない！",1,"Maple's yellow ears are cuter.
 We don't want a pink receptionist!"
@@ -91746,7 +91746,7 @@ If this is about love, shouldn't you talk it through calmly?"
 "あんたになにがわかるの！？
 私が彼とスターリンクするために、どれだけ苦労したか！",1,"What do you know about it!?
 Do you know what I went through to form a Star Link with him!?"
-スター……リンク？,1,Star...link?
+スター……リンク？,1,Star... Link?
 "そうよ！うちのポニーロのことよ！
 この女が飼い葉でだまして連れて行ったの！",1,"Yes! My Ponylo!
 This woman lured him away with fodder!"
