@@ -42581,7 +42581,7 @@ Master, help Chiyo train so she can bring out the full power of ""Oborokage"" an
 <size=24>Complete the quest ""Looming Shadows"".</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event, the Starborn plans Chiyo's training in 4 skills: Draw Cut, Subdue Foes, Counterstrike, and Mind's Eye. Help Chiyo master ""Oborokage"", earn Expedition Points, and win the tournament.
+<size=24>During the event, the Starborn plans Chiyo's training in 4 skills: Quick Draw, Subdue Foes, Counterstrike, and Mind's Eye. Help Chiyo master ""Oborokage"", earn Expedition Points, and win the tournament.
 During her training and travels, Chiyo experiences various Chance Encounters that have different effects when she hunts.
 Choose different training plans for Chiyo to unlock a range of endings and earn generous rewards.</size>
 
@@ -52376,7 +52376,7 @@ SSR,1,SSR
 燃えあがる心,1,Blazing Heart
 牙突,1,Fang Thrust
 刹那百連斬,1,Instant Hundred Slashes
-暗影・居合,1,Shadow: Quickdraw
+暗影・居合,1,Shadow: Quick Draw
 穿流の舞,1,Torrent-Piercing Dance
 烈風のロンド,1,Gale Rondo
 消えない余韻,1,Lingering Echo
@@ -102448,7 +102448,7 @@ Any excess will be lost."
 <color=#F06F6E>{0}</color>,1,<color=#F06F6E>{0}</color>
 対象のチームは解散しました。,1,That team has disbanded.
 パック交換,1,Bundle Exchange
-制敵修行施設のレベルアップ,1,Upgrade the Combat Training Facility
+制敵修行施設のレベルアップ,1,Upgrade the Subdue Foes Training Facility
 マッチングがタイムアウトしました。しばらくしてからお試しください。,1,Matchmaking timed out. Try again shortly.
 チーム6,1,Party 6
 訓練効果絶大,1,Highly Effective Training
@@ -104329,7 +104329,7 @@ Chiyo has reached the Hunter Level cap!"
 キャラクター未獲得,1,Character Not Obtained
 出征の祭典へ向かう,1,Go to the Expedition Festival
 ウォーターマークの読み込みに失敗しました。しばらくしてから再試行してください {0},1,Couldn't load the watermark. Try again later. {0}
-居合修行施設のレベルアップ,1,Upgrade the Iaijutsu Training Facility
+居合修行施設のレベルアップ,1,Upgrade the Quick Draw Training Facility
 アクション＆表情ホイールを編集,1,Edit Action & Emote Wheel
 お待ちください,1,Please Wait
 合計,1,Total
@@ -119242,7 +119242,7 @@ Rのアニマを自動でスタックする,1,Automatically stack R Anima
 Be careful not to startle the other Kibo."
 クロディーメを{0}匹、正しく数える,1,Correctly count {0} Clodime
 装飾チェンジ,1,Change Decoration
-返し技修行施設のレベルアップ,1,Counterattack Training Facility Level Up
+返し技修行施設のレベルアップ,1,Upgrade the Counterstrike Training Facility
 修行が行き詰まっています。バイトをして気分転換しましょう。,1,Your training has hit a wall. Take a part-time job to refresh yourself.
 レベル超過,1,Level Exceeded
 HPが高すぎます,1,HP is too high
@@ -123379,7 +123379,7 @@ Master, help Chiyo train so she can bring out the full power of ""Oborokage"" an
 <size=24>Complete the quest ""Looming Shadows"".</size>
 
 <size=26><b>◆Event Rules◆</b></size>
-<size=24>During the event, the Starborn plans Chiyo's training in 4 skills: Draw Cut, Subdue Foes, Counterstrike, and Mind's Eye. Help Chiyo master ""Oborokage"", earn Expedition Points, and win the tournament.
+<size=24>During the event, the Starborn plans Chiyo's training in 4 skills: Quick Draw, Subdue Foes, Counterstrike, and Mind's Eye. Help Chiyo master ""Oborokage"", earn Expedition Points, and win the tournament.
 During her training and travels, Chiyo experiences various Chance Encounters that have different effects when she hunts.
 Choose different training plans for Chiyo to unlock a range of endings and earn generous rewards.</size>
 
