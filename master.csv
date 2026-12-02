@@ -2868,7 +2868,7 @@ HPシールド,8,HP Shield
 絶地,7,Last Resort
 猪突猛進,7,Headlong Charge
 闇炎の侵蝕,7,Darkflame Erosion
-一緒に行きましょう。,7,Let's go together.
+一緒に行きましょう。,7,Come with me.
 はあっ！,7,Hah!
 いけるいける♪,7,"We can do it, we can do it♪"
 うん、いいよ。,7,"Sure, I can do that."
@@ -5943,7 +5943,7 @@ I'm going to choose my own fate."
 私の仲間になるのも、悪くないでしょう？,3,"You could do worse than join me, you know."
 ね、心を開いて？,3,"Come now, won't you open your heart?"
 私たちは、同じ空を見ている。,3,We look up at the same sky.
-危険だ、避けろ！,3,Look out! Dodge!
+危険だ、避けろ！,3,Danger! Dodge!
 フルーツ、デザート、キャンディ。お好きなものは？,3,"Fruit, dessert, or candy. Which would you prefer?"
 おいで……大切にお世話するわ。,3,Come here... I'll take good care of you.
 続けて！,3,Keep it up!
@@ -5964,7 +5964,7 @@ I've got a feeling something strange is bound to happen if we stick together."
 すぅー……,3,Inhale...
 うんしょっ！,3,Heave-ho!
 しょっと！,3,Hup!
-運がいいわね。,3,Lucky us.
+運がいいわね。,3,Lucky you.
 お願いね！,3,I'm counting on you!
 よし。,3,All right.
 みんな、お疲れさま。,3,"Good work, everyone."
@@ -8891,7 +8891,7 @@ HP<color=#B07373>%s</color>アップ,2,HP Up: <color=#B07373>%s</color>
 攻撃力<color=#B07373>%s</color>アップ,2,ATK Up: <color=#B07373>%s</color>
 物理防御力<color=#B07373>%s</color>アップ,2,Physical DEF Up: <color=#B07373>%s</color>
 魔法防御力<color=#B07373>%s</color>アップ,2,Magic DEF Up: <color=#B07373>%s</color>
-メインストーリー「狼の導き」をクリアする,2,"Complete the Main Story quest ""The Wolf's Guidance"""
+メインストーリー「狼の導き」をクリアする,2,"Clear ""The Wolf's Guidance"""
 メインストーリー「迫り来る影」をクリアする,2,"Complete the main story quest ""Looming Shadows"""
 メインストーリー「分かれ道」をクリアする,2,"Complete the Main Story quest ""The Fork in the Road"""
 サブストーリー「ミィティの飛翔の儀」をクリアする,2,"Clear the side story ""Mitty's Rite of Flight"""
@@ -10587,20 +10587,20 @@ Do we still need something?"
 頼んだわ！,2,It's up to you!
 今度は逃さないわ。,2,You won't get away this time.
 危ない……,2,That was close...
-ふぅ、すこし楽になった。,2,"Phew, that's a bit better."
+ふぅ、すこし楽になった。,2,"Phew, I feel a little better."
 いいタイミング！,2,Good timing!
 さすが！,2,Nicely done!
-邪魔しないで！,2,Stay out of my way!
+邪魔しないで！,2,Out of the way!
 私の番だね！,2,My turn!
 みんな、攻撃は任せた！,2,"Everyone, I'll leave the attack to you!"
 はじまるよ！,2,Here we go!
 出番ね。,2,I'm up.
 後悔させてあげる。,2,I'll make you regret that.
 ようすが変だよ……,2,Something's off...
-もうすこし頑張れそう？,2,Think you can keep going a little longer?
+もうすこし頑張れそう？,2,Can you hold out a little longer?
 最後まで！,2,All the way to the end!
 チャンス！相棒の出番だよ！,2,"An opening! You're up, partner!"
-的確な判断ね！,2,Nice call!
+的確な判断ね！,2,Good call!
 集中して。,2,Focus.
 気を抜かないで。,2,Stay sharp.
 急いで。,2,Hurry.
@@ -10638,12 +10638,12 @@ Do we still need something?"
 ふん。,2,Hmph.
 こ、これは……！,2,Th-this is...!
 ふぅ……よかったぁ……,2,Phew... that was close.
-役に立ちそうなもの、あるかな？,2,Is there anything useful around here?
+役に立ちそうなもの、あるかな？,2,Anything useful here?
 ここにいるよ。,2,I'm here.
 変わった見た目だね？,2,"Looks unusual, doesn't it?"
 このあたりは危険かも。,2,Could be dangerous around here.
 うん、私たちの勝ち！,2,"Yep, we won!"
-すこし休んだほうがいいかも。,2,Maybe we'd better rest for a bit.
+すこし休んだほうがいいかも。,2,Might be time for a break.
 来て！,2,Come here!
 上に行ってみよ。,2,Let's see what's up there.
 流れにのって……,2,Go with the current...
@@ -11506,7 +11506,7 @@ Reason: {0}"
 01.01-12.05,2,01.01-12.05
 キボ偵察隊,2,Kibo Scouts
 11.26-12.17,2,11.26-12.17
-メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア,2,"Complete the main story quest ""The Treasure Keeper and the Thieving Mouse."""
+メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア,2,"Complete the main story quest ""The Treasure Keeper and the Thieving Mouse"""
 01.03-10.07,2,01.03-10.07
 刃鳴散る！狩猟の祭典,2,Blades of the Hunt
 修行方針が「起式」のストーリーを完了後に解放される。,2,"Unlocks after completing the ""Opening Form"" training path story."
@@ -19921,7 +19921,7 @@ Grip it and feel a fierce power, as though you could break mountains and cleave 
 分かち合う歓び,1,Joy Shared
 メインストーリー「宝を守る少女と泥棒ネズミ」をクリアする,1,"Complete the main story quest ""The Treasure Keeper and the Thieving Mouse"""
 迫りくる嵐,1,The Approaching Storm
-メインストーリー「暗雲の嵐の下で」をクリアする,1,"Complete the Main Story quest ""Beneath the Dark Tempest"""
+メインストーリー「暗雲の嵐の下で」をクリアする,1,"Clear ""Beneath the Dark Tempest"""
 それぞれの事情,1,Everyone Has Their Reasons
 サブストーリー「謎めいた村長さん」をクリアする,1,"Complete the side story ""The Mysterious Village Chief"""
 送料はいくら？,1,"""How Much for Shipping?"""
@@ -32466,7 +32466,7 @@ Hopes carried across generations still flow through this land.
 The wolf pack that stayed behind waits for the day it can set out again."
 『星旅の記録・旅立ち』期間中、指定された旅録の内容をクリアすると、『時を紡ぐ誓い』、『はじまりのキボの共鳴』などの重要な報酬を獲得できます。同時に、これらの旅録は『星啓経験値』を蓄積し、世界を知るための重要な架け橋となります。,1,"Complete the designated Star Journey Log entries during the event to earn rewards such as ""Timeweaver's Vow"" and ""First Kibo Resonance."" These entries also grant Star Revelation EXP and help you learn more about the world."
 一覧のキボを探してスターリンクし、レポートをまとめて報酬を受け取ろう！,1,Find the Kibo on the list and Star-Link with them. Put together your report to claim your rewards!
-メインストーリークエスト「あなたに星の輝きを」をクリア,1,"Complete the main story quest ""Starlight for You."""
+メインストーリークエスト「あなたに星の輝きを」をクリア,1,"Complete the main story quest ""Starlight for You"""
 公式SNS情報,1,Official Social Media
 公式SNSをフォローしていただきありがとうございます！最新のゲーム情報をチェックしましょう！,1,Thanks for following our official social media! Check back for the latest game news.
 "桃花の御札が青華郷からの挨拶を届けてくれた。
@@ -32477,7 +32477,7 @@ It also brought some unwelcome news: the ""Training Trial"" is coming up..."
 大会の1位になれば百万ユニの報酬を獲得できる。千代は絶対にそれを手に入れようと意気込んでいる！",1,"The ""Fiendbeast Hunter Tournament"" is in full swing in Fleece.
 First prize is a million Uni, and Chiyo is determined to win it!"
 夕霞を追いかけて,1,Chasing the Dusk
-メインストーリークエスト「幼き翼」をクリア,1,"Complete the main story quest ""Young Wings."""
+メインストーリークエスト「幼き翼」をクリア,1,"Complete the main story quest ""Young Wings"""
 『天道の余塵』に挑戦し、★4キャラクター『寒悠悠』を獲得しよう！,1,"Take on ""Heavenly Dust"" to earn the ★4 character ""Han Youyou""!"
 星影の予兆,1,Omen in the Stars
 04.30-05.25,1,04.30-05.25
@@ -59793,7 +59793,7 @@ I could see why Fleece had become such an important trading hub."
 この地図には……ロージア帝国行きの航路しか残ってないぞ？",1,"Airships from Fleece used to go all over the place.
 But the only routes still on this map go to the Rosia Empire. See?"
 詳しく見てみようか？,1,Should I take a closer look?
-いいえ。,1,No.
+いいえ。,1,No
 "北にはロージア帝国、南には辰王朝、西にはシャルル村とアヴァリアンがある。
 大きな勢力に囲まれたフリスは、まさに商業の要衝と言える。",1,"The Rosia Empire lay to the north, the Chen Dynasty to the south and Charlulu Village and Averian to the west.
 Surrounded by powers like these, Fleece certainly lived up to its name as a trading hub."
@@ -103118,7 +103118,7 @@ UIDをコピー,1,Copy UID
 マッチング受付時間：毎日%s,1,Matchmaking Hours: Daily %s
 ランク継承に使用する同名装備を選択してください。,1,Select matching gear for rank transfer.
 選択確認,1,Confirm Selection
-~孵化~,1,~Hatching~
+~孵化~,1,～Hatching～
 以下のアイテムから報酬を選択してください（重複選択可）。,1,Choose your rewards below. You can select the same item more than once.
 現在マルチモードではありません。,1,You're not in multiplayer mode.
 現在の状況では時間を変更できません。,1,You can't change the time right now.
@@ -103292,7 +103292,7 @@ Password: {1}"
 「{0}」の解放後、{1}つの恒常★5アニマから任意の1つを「{0}」に追加できます。選択後、観測で★5アニマを獲得した場合、必ず選択したアニマが出現します。,1,"After unlocking ""{0}"", you can add one of {1} permanent ★5 Anima to ""{0}"". Once selected, any ★5 Anima you pull is guaranteed to be that Anima."
 仕掛けを投げました。魚がかかるのを待っています。,1,Line cast. Waiting for a bite.
 過去の戦績に基づき、今回は<color=#3452a3>{0}</color>を自動で★3クリアしました。挑戦を続けてください。,1,"Based on your past results, <color=#3452a3>{0}</color> was cleared automatically with 3★. Continue the challenge."
-~牧場の派遣~,1,~ Pasture Dispatch ~
+~牧場の派遣~,1,～Pasture Dispatch～
 百兆,1,100 Trillion
 ミュートとブロックリスト,1,Mute and Blocklist
 {0}はまだ建設されていません。,1,{0} hasn't been built yet.
@@ -103363,7 +103363,7 @@ The resulting Factor will be lower quality."
 旅を始める,1,Begin Your Journey
 編成コストが上限を超えています。,1,Party cost exceeds the limit.
 現在の状態では騎乗を解除できません。,1,You can't dismount right now.
-～欲しいものリスト {0}/{1}～,1,~ Wishlist {0}/{1} ~
+～欲しいものリスト {0}/{1}～,1,～Wishlist {0}/{1}～
 輝く個体の出現確率アップ・中,1,Moderately Increased Shiny Spawn Rate
 2人以上のプレイヤーが必要です。,1,At least 2 players are required.
 スキルの2段目を発動した後、「玉龍の姿」になる {0}/{1},1,"Use the skill's second stage to enter ""Jade Dragon Form"". {0}/{1}"
@@ -103409,7 +103409,7 @@ notice_charge_closeは未設定です。,1,notice_charge_close is not set.
 現在のホイールスロットにはアイテムが装備されていません。編集画面に移動しますか？,1,This wheel slot is empty. Open the edit screen?
 選択中のキャラクターの調律はすべて解放済みです。それでも受け取りますか？受け取ると<color=#4D92E7>{0}</color>は{1}×{2}に変換されます。,1,All Tuning upgrades for the selected character are unlocked. Claim anyway? <color=#4D92E7>{0}</color> will convert to {1} x{2}.
 【{0}】は【{1}】に使用されているため、変更できません。,1,[{0}] is in use by [{1}] and can't be changed.
-~建設~,1,~Build~
+~建設~,1,～Build～
 このステラカードは未獲得のため、設定できません。,1,You don't own this Stella Card and can't set it.
 通常攻撃の連続攻撃を2セット最後まで発動する {0}/{1},1,Complete two full Normal Attack combos. {0}/{1}
 ［図鑑］,1,(Codex)
@@ -103590,7 +103590,7 @@ Lv.{0},1,Lv.{0}
 クッションを積み重ねる,1,Stack the Cushions
 スターリンクの印が破壊されました。,1,The Star Link Mark was destroyed.
 心得ノードを{0}個アクティブにするとレベルアップできます。,1,Activate {0} Mastery nodes to level up.
-～機縁未所持～,1,~No Chance Encounter~
+～機縁未所持～,1,～No Chance Encounter～
 星極スキルを1回発動する {0}/{1},1,Use a Star Apex Ultimate once. {0}/{1}
 交戦状態ではこの操作を行えません。,1,You can't do this during combat.
 この引き換えコードは無効です。,1,Invalid redemption code.
@@ -103764,7 +103764,7 @@ KIBODUEL_DEBUG,1,KIBODUEL_DEBUG
 今週の獲得上限{0}/{1},1,Weekly limit: {0}/{1}
 [{0}]-{1}チャンネルに入りました。,1,Joined [{0}]-{1}.
 キャラクター詳細,1,Character Details
-~{0}の派遣~,1,~ {0} Dispatch ~
+~{0}の派遣~,1,～{0} Dispatch～
 <color=#ba3f2e>満腹度不足</color>,1,<color=#ba3f2e>Low Fullness</color>
 コンボ,1,Combo
 分解する対象を選択,1,Select Items to Dismantle
@@ -103858,7 +103858,7 @@ subworldmap flow taskのアンロード中にエラーが発生しました！,1
 {0} {1},1,{0} {1}
 指定アニマ出現率アップ,1,Featured Anima Rate Up
 まもなく出現,1,Spawning Soon
-～能力～,1,~ Abilities ~
+～能力～,1,～Abilities～
 スーニヤの侵蝕を浄化する,1,Cleanse Sunya's corruption
 実績報酬,1,Achievement Rewards
 実績を達成しました。,1,Achievement earned.
@@ -104163,7 +104163,7 @@ NPCの昼夜の出現時間帯に、インタラクト可能な時間帯が含�
 すべての選択をクリアしました。,1,Cleared all selections.
 味方スキルを選択,1,Select Ally Skill
 ログのアップロードに成功しました。,1,Logs uploaded.
-~{0}~,1,~{0}~
+~{0}~,1,～{0}～
 騎乗中のため、調律のレベルアップはできません。,1,Dismount before leveling up Tuning.
 現在の緊急依頼数：,1,Current Urgent Requests:
 騎乗中はキャラクターを切り替えられません。,1,You can't switch characters while mounted.
@@ -104172,7 +104172,7 @@ NPCの昼夜の出現時間帯に、インタラクト可能な時間帯が含�
 検索結果はありません。,1,No results.
 対象のアニマのロックを解除しました。,1,Anima unlocked.
 まだ準備していません。,1,Not ready yet.
-授与可能,1,Can Grant
+授与可能,1,Grantable
 地区の精鋭に挑戦した後に解放,1,Unlocks after challenging the region's elite.
 先に難易度ノーマルをクリアする必要があります。,1,Clear Normal difficulty first.
 マッチング中...,1,Matchmaking...
@@ -104559,7 +104559,7 @@ Progress: %sGB/%sGB"
 栽培開始,1,Start Growing
 長押ししてキャラクターの詳細を見る,1,Hold to view character details.
 報酬の受け取りに必要な消費,1,Spend to Claim:
-～訪問中～,1,~ Visiting ~
+～訪問中～,1,～Visiting～
 対象エリアの物理衝突データのストリーミング読み込みが完了していません。,1,Collision data for the target area is still loading.
 ローテーションリスト,1,Rotation List
 キボの満腹度が不足しています。キボの食堂に料理を補充してください。,1,Kibo Fullness is low. Restock food in the Kibo Dining Hall.
@@ -106000,7 +106000,7 @@ ADVENTURESGDHI,1,ADVENTURESGDHI
 {0} 畑小屋,1,{0} Farm Hut
 現在のハンターレベルは<color=#e7782d>{0}</color>、今回の出征の推奨レベルは<color=#e7782d>{1}</color>です。狩猟難度は<color=#e7782d>高め</color>です。,1,Current Hunter Level: <color=#e7782d>{0}</color>. Recommended for this expedition: <color=#e7782d>{1}</color>. Hunting difficulty is <color=#e7782d>high</color>.
 プロフィールカードを見る,1,View Profile Card
-~作成~,1,~Create~
+~作成~,1,～Create～
 購入しますか？,1,Buy this?
 現在の装いを保存,1,Save Current Outfit
 追跡中の実績を達成しました。,1,Tracked achievement completed.
@@ -113506,7 +113506,7 @@ They may be strangers to one another, but tonight, as if by some unspoken agreem
 幽夜の礼儀,1,Etiquette of the Gloomy Night
 初心者おすすめ,1,Beginner Recommendations
 デイリープレゼント,1,Daily Present
-キボの衣替え,1,Kibo's Change of Clothes
+キボの衣替え,1,Kibo Skin
 新規マウント登場！,1,A New Mount Appears!
 "複数の素材から霊液を抽出して作られたシャーマンの霊薬。
 行動不能状態の仲間ひとりを完全に回復させる。",1,A shaman's elixir made from the spiritual essences of several ingredients. Revives one downed ally at full HP.
@@ -116608,8 +116608,8 @@ and carefully tied it with the red cord in her hand."
 村長……ごめん。僕の独断でみんなを集めて、決定を覆してしまった……|村長……ごめん。私の独断でみんなを集めて、決定を覆してしまった……,1,Village Chief...I'm sorry. I gathered everyone on my own and overturned the decision...|Village Chief...I'm sorry. I gathered everyone on my own and overturned the decision...
 待ってよ！その『ルダリス』がきみと同じ竜人だとしても？|待ってよ！その『ルダリス』があなたと同じ竜人だとしても？,1,"Wait! Even if that ""Rudalis"" is a Dragonkin like you?|Wait! Even if that ""Rudalis"" is a Dragonkin like you?"
 "王朝は転覆し、天変地夭に見舞われた。
-天より下された罰が、我らを呑み込んだのだ。",1,"The dynasty was overthrown, and calamity struck the heavens and earth.
-The punishment sent down from above swallowed us whole."
+天より下された罰が、我らを呑み込んだのだ。",1,"Our dynasty fell, and calamities shook heaven and earth.
+Punishment fell from the heavens and swallowed us whole."
 でも……きみは本当に、それでいいの？戦い、守り抜こうとした故郷が、スーニヤに侵されて、死の荒野に変わり果てるのを、ただ黙って眺めているつもり？|でも……あなたは本当に、それでいいの？戦い、守り抜こうとした故郷が、スーニヤに侵されて、死の荒野に変わり果てるのを、ただ黙って眺めているつもり？,1,"But... is that really what you want?
 The homeland you fought so hard to protect is being swallowed by Sunya. It'll become a lifeless wasteland.
 Are you just going to stand by and watch?|But... is that really what you want?
@@ -116803,8 +116803,8 @@ Heh! Ahahaha!"
 (Alternate version)
 ""The Gambler""...""Rhapsody""...Don't forget our goal."
 "進化は止まることはない。
-すべてはこの世界の未来のため。",1,"Evolution never stops.
-All for the future of this world."
+すべてはこの世界の未来のため。",1,"Evolution will never stop.
+Everything we do is for this world's future."
 "ふふっ、あなたにぴったりの新しい賭けの盤面ね……
 どう出るか楽しみにしているわ。",1,"Hehe, a brand-new betting board, just right for you...
 I'm looking forward to seeing how you play it."
@@ -117788,17 +117788,17 @@ From now on, you're the Grandmaster of Fleece, nya!"
 <color=#3266b4>簡易クラフト</color>を押して、<color=#3266b4>ステラカード</color>を探してみろ！,1,Press <color=#3266b4>Quick Craft</color> and go look for <color=#3266b4>Stella Cards</color>!
 "お前さんはもう、かなりの数のキボとスターリンクしてるみたいだな。
 キボたちを設備に<color=#3266b4>派遣</color>して、お前さんの右腕として活躍してもらおう！",1,"Looks like you've already Star-Linked with quite a few Kibo.
-<color=#3266b4>Dispatch</color> the Kibo to facilities and have them serve as your right hand!"
+Use <color=#3266b4>Dispatch</color> to send them to your facilities and have them lend a hand!"
 "キボにはそれぞれの才能があるんだ。
 得意じゃないことを無理にやらせるのはよくないぞ！",1,Every Kibo has its own talents. Don't make them do work they're no good at!
 "畑仕事に必要な種は、もう仕入れてあるよ！
-ボス、こっちこっち。",1,"I've already stocked up on the seeds you need for farming!
-Boss, over here, over here."
-育てたい作物を選んで、<color=#3266b4>種</color>を買ってみて。,1,Pick the crop you want to grow and buy some <color=#3266b4>seeds</color>.
-オイラは定期的に仕入れてるからね。,1,"I restock regularly, you know."
+ボス、こっちこっち。",1,"Boss, over here!
+I've already stocked the seeds you'll need for farming!"
+育てたい作物を選んで、<color=#3266b4>種</color>を買ってみて。,1,Buy some <color=#3266b4>seeds</color> for whichever crop you'd like to grow.
+オイラは定期的に仕入れてるからね。,1,I get new seeds in regularly.
 "いまボスの欲しいものがなくても、
-すこし待ったら入荷してるかもしれないよ！",1,"Even if I don't have what you want right now,
-if you wait a little, it might come in!"
+すこし待ったら入荷してるかもしれないよ！",1,"If I don't have what you want right now, Boss,
+check back in a bit. It might be in stock then!"
 "落としても、割れない……
 手で割るのも、むり……
 ブルルちゃんも、歯たたない。",1,"Even if you drop it, it won't break...
@@ -121905,7 +121905,7 @@ The rich soil nourishes the seeds and brings them to life."
 チーム全体のHP回復効率が15%上昇する（375秒間）。,1,Party Healing Bonus +15% for 375s.
 チーム全体のHP回復効率が15%上昇する（400秒間）。,1,Party Healing Bonus +15% for 400s.
 満腹,1,Fullness
-メインストーリークエスト「暗雲の嵐の下で」をクリア,1,"Complete the main story chapter ""Beneath the Dark Tempest."""
+メインストーリークエスト「暗雲の嵐の下で」をクリア,1,"Complete the main story quest ""Beneath the Dark Tempest"""
 "フリスで『凶獣ハンター大会』が絶賛開催中だ。
 大会の1位になれば100万ユニの報酬を獲得できる。千代は絶対にそれを手に入れようと意気込んでいる！",1,"The ""Fiendbeast Hunter Tournament"" is in full swing in Fleece.
 First prize is 1 million Uni, and Chiyo is determined to win it!"
@@ -122959,7 +122959,7 @@ The Pammies act out a story about a Furrian hunt."
 味方キボの地属性ダメージが50%増加する。,1,Allied Kibo Earth DMG +50%.
 メインストーリー「第一章Ⅲ」をクリアすると解放,1,"Unlocks after completing Main Story Chapter 1, Part III"
 「第一章Ⅶ」をクリアし、エンカクと話すと解放,1,"Unlocks after completing Chapter 1, Part VII and talking to Enkaku"
-メインストーリー「あなたに星の輝きを」をクリアする,1,"Complete the Main Story quest ""Starlight for You"""
+メインストーリー「あなたに星の輝きを」をクリアする,1,"Clear ""Starlight for You"""
 「星旅の記録」のクエストを完了すると、報酬として<color=#ef903d>選べる★5アニマ</color>、<color=#ef903d>無垢な痕跡×40</color>、<color=#ef903d>秘虹晶×700</color>を獲得できます。,1,"Complete Star Journey Log quests to earn a <color=#ef903d>★5 Anima of your choice</color>, <color=#ef903d>Untouched Trace ×40</color>, and <color=#ef903d>Rainbow Crystal ×700</color>."
 "トーテム。農園内の適切なエリアに設置可能。チーム全体に『火属性ダメージ増幅』を付与する。
 神秘的なエネルギーを秘めたトーテム。伝説によると、心を込めて祈りを捧げれば、知られざる力を呼び覚ますことができるという……",1,"A totem that can be placed in a suitable area of the Farm. Grants ""Fire DMG Up"" to the entire party.
@@ -126199,55 +126199,55 @@ Complete 1 order on the Order Board."
 よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,3,A close friend at <color={highlight}>Bond Level 1 or higher</color> has a chance to provide <color={highlight}>Bond Support</color>!
 好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,3,Bond Support gives that session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
 『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,3,"The ""Colorful Parade Troupe"" sells <color={highlight}>paints</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
-一緒に参りましょう。,2,Let us go together.
-ラッキー。,2,Lucky.
+一緒に参りましょう。,2,Let's go together.
+ラッキー。,2,Lucky us.
 神秘の絵具・心眼,2,Mystic Paint: Mind's Eye
 神秘の絵具・制敵,2,Mystic Paint: Subdue Foes
 神秘の絵具・居合,2,Mystic Paint: Quick Draw
 神秘の絵具・返し刀,2,Mystic Paint: Counterstrike
-<color={highlight}>大道芸</color>を押してみて！,2,Tap <color={highlight}>Street Performance</color> to try it!
+<color={highlight}>大道芸</color>を押してみて！,2,Press <color={highlight}>Street Performance</color>.
 <color={highlight}>狩猟パス</color>を押して確認！,2,Tap <color={highlight}>Hunting Pass</color> to check it!
 ここを押すと<color={highlight}>購入</color>できるにゃ！,2,"Tap here to <color={highlight}>buy</color>, meow!"
 危機討伐・難易度Ⅱのクリア,2,Clear Crisis Hunt: Difficulty II
 危機討伐・難易度Ⅲのクリア,2,Clear Crisis Hunt: Difficulty III
 "（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。
 ……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。
-もしかして、キボの友達が欲しいのかも）",2,"(It's standing all alone in the wheat field, looking kind of dejected...
-Wait, that Autamit is watching the other Kibo playing.
-Maybe it wants some Kibo friends.)"
+もしかして、キボの友達が欲しいのかも）",2,"(Autamit is standing all alone in the wheat field, looking sad.
+...Wait, it's watching the other Kibo playing.
+Maybe it wants a Kibo friend.)"
 ペイペイ、お手伝いします！,1,Peipei's here to help!
 へーきですか？,1,Are you okay?
 最期の言葉をどうぞ。,1,Any last words?
 ふぅ、すこし楽になったよ。,1,"Phew, that's a bit better."
 時が来た！,1,The time has come!
 決断のときだ！,1,Time to decide!
-邪魔をするな！,1,Don't get in my way!
+邪魔をするな！,1,Stay out of my way!
 こっちの番だ！,1,My turn!
-はじめようか。,1,Shall we begin?
+はじめようか。,1,Here we go!
 出番だ。,1,I'm up.
 そこをどいてくれ。,1,Step aside.
-まだいけそう？,1,Can you keep going?
+まだいけそう？,1,Think you can keep going a little longer?
 続けっ！,1,Keep going!
-いい判断だ！,1,Good call!
+いい判断だ！,1,Nice call!
 こっちも集中しなくちゃ。,1,I need to focus too.
 急ごう。,1,Let's hurry.
 わっ……！,1,Whoa...!
 役に立ちそうなものはあるかな？,1,Is there anything useful around here?
-いったいなにが足りないんだ……,1,What on earth are we missing...?
+いったいなにが足りないんだ……,1,What could we possibly be missing...?
 僕がいく。,1,I'll go.
-うん、僕たちの勝ちだ！,1,"Yeah, we won!"
-すこし休んだほうがいいよ。,1,We should rest for a bit.
+うん、僕たちの勝ちだ！,1,"Yep, we won!"
+すこし休んだほうがいいよ。,1,Maybe we'd better rest for a bit.
 "あ、これ……！ねぇ、知ってる？これには魔法がかかってるんだよ！
 むっ。その顔は、信じてないね？じゃあ、『ペペアメどーこだ』を3回しよう。
 魔法の力であなたがずっと勝ち続けるよ！",1,"Oh, this...! Did you know? It's enchanted!
-Hmm. You don't believe me, do you? Let's play three rounds of ""Find the Pepe Candy.""
+Hmm. You don't believe me, do you? Then let's play three rounds of ""Find the Pepe Candy.""
 The magic will make you win every time!"
 "あっ……これは……！
 私のために用意してくださったのですか？身にあまる光栄です……
 ikhantare laedor Elenu.",1,"Oh... This is...!
 You prepared this for me? You honor me beyond measure...
 ikhantare laedor Elenu."
-この空が……翼の成長を見届けてくれる。,1,This sky... will watch over my wings as they grow.
+この空が……翼の成長を見届けてくれる。,1,The sky will show me how far these wings have come.
 "ここここれを……！わ、わたしに！？
 あ、あああ……ありがとう！",1,"Th-th-this is...! F-for me?!
 Oh, oh... thank you!"
@@ -126260,9 +126260,9 @@ I simply... Um... Ah, I'll repay you even if it takes my life!"
 持って帰って、保管しておきますね。
 星臨者さんが見たくなったときに、お出しできるように！",1,"Hehe, it all goes in the bag...
 I'll bring it home and keep it safe.
-If you ever want to see it, Starborn, Peipei can bring it out again!"
+That way Peipei can bring it out whenever you want to see it, Starborn!"
 銃剣連携,1,Gun and Sword in Sync
-冒険者ギルドが新しい狩猟クエストを発行したよ！<actionkey>UI/Submit</actionkey> で確認しに行こう！,1,The Adventurers' Guild has posted a new hunting quest! Press <actionkey>UI/Submit</actionkey> to take a look!
+冒険者ギルドが新しい狩猟クエストを発行したよ！<actionkey>UI/Submit</actionkey> で確認しに行こう！,1,The Adventurers' Guild has posted a new hunting quest. Press <actionkey>UI/Submit</actionkey> to take a look!
 <actionkey>UI/Submit</actionkey> で<color={highlight}>狩猟パス</color>を確認！,1,Press <actionkey>UI/Submit</actionkey> to check the <color={highlight}>Hunting Pass</color>!
 <actionkey>UI/Submit</actionkey> で<color={highlight}>購入</color>できるにゃ！,1,"Press <actionkey>UI/Submit</actionkey> to <color={highlight}>buy</color>, meow!"
 危機討伐・難易度Ⅳのクリア,1,Clear Crisis Hunt: Difficulty IV
@@ -126289,40 +126289,40 @@ By Symphoria and Metsa
 8. Keep plenty of shiny stones around, such as gems, crystals, and diamonds. These are Abby's favorites.
 ..."
 +{0}%,1,+{0}%
-うん、ありがとう,1,"Yeah, thanks."
+うん、ありがとう,1,"Sure, thanks!"
 "こんなふうに手紙をもらえるなんて思わなかったよ。
-メイプルは本当にあったかいんだね。それじゃあ、遠慮なく必要なときは声をかけるね！",1,"I wasn't expecting a letter like this.
-That was really sweet of you, Maple. I'll be sure to call on you whenever I need help!"
-気づいてたの？,1,You noticed me?
+メイプルは本当にあったかいんだね。それじゃあ、遠慮なく必要なときは声をかけるね！",1,"I didn't expect to get a letter like this.
+You're really sweet, Maple. I'll be sure to call on you whenever I need something!"
+気づいてたの？,1,"Wait, you noticed me?"
 "えっ？メイプルに気づかれてたなんて。
-もしかしてメイプルは、協会で見かけたひとをみんな覚えてるの？",1,"Huh? I didn't know you'd noticed me, Maple.
-Do you remember everyone you see at the Association?"
+もしかしてメイプルは、協会で見かけたひとをみんな覚えてるの？",1,"Huh? I didn't think you'd noticed me, Maple.
+Do you remember everybody you see at the Association?"
 "お疲れさま、メイプル。
 冒険者ギルドとキボファイト協会には、これからよく顔を出すと思うから、よろしくね！",1,"Thanks for all your hard work, Maple.
-I'll be stopping by the Adventurer Guild and the Kibo Duel Association a lot, so I'll see you around!"
+I'll be stopping by the Adventurer Guild and the Kibo Duel Association a lot from now on, so I'll see you around!"
 "あんたと出会ってから、どうも気になっちゃって。いろいろ考えたんだけど、まずは手紙を書いてみることにしたの！
 あのね、あのときあんたのことが気になったのは、特別な縁を感じたからなんだ！
 だから、うちとあんたのふたりの物語は、まだまだ続きがあると信じてる。あんたも楽しみにしててね！
 
-そうそう、うちは縁にまつわる問題を解決するのが得意だから、あんたもなにか困ったことがあったら、いつでも声をかけてほしいな！",1,"Ever since we met, I haven't been able to get you out of my head. I thought it over and decided the first thing I'd do was write you a letter!
+そうそう、うちは縁にまつわる問題を解決するのが得意だから、あんたもなにか困ったことがあったら、いつでも声をかけてほしいな！",1,"Ever since we met, I haven't been able to get you out of my head. I thought it over and decided to start by writing you a letter!
 Truth is, you caught my eye that day because I felt a special bond between us!
 So I'm sure our story has plenty more chapters left. I hope you're looking forward to them too!
 
-By the way, I'm good at sorting out trouble with matters of fate. If you ever need help, just ask!"
+By the way, I'm good at sorting out trouble with matters of fate, so if you ever need help, just let me know!"
 "あ！きみ、見覚えがあるにゃ。
 冒険者ギルドでもキボファイト協会でも見かけた、とっても積極的な新人さんにゃ！
 きたばかりで、きっとわからないことも多いよね。
 遠慮しないで、なんでも聞いてほしいにゃ！
 メイプルは冒険者ギルドの受付係で、キボファイト協会のガイド！
-新人さんを正しい道へ導くのが一番大事な仕事なんだにゃ！",1,"Oh! You look familiar.
-Maple's seen you at the Adventurer Guild and the Kibo Duel Association. You're one eager newcomer, meow!
+新人さんを正しい道へ導くのが一番大事な仕事なんだにゃ！",1,"Oh! You look familiar, meow.
+You're that super eager newcomer Maple saw at the Adventurer Guild and the Kibo Duel Association!
 You just got here, so there must be lots you don't know yet.
-Don't be shy. Ask Maple anything!
+Don't be shy. Ask Maple anything, meow!
 Maple's the receptionist at the Adventurer Guild and a guide at the Kibo Duel Association!
 Getting newcomers on the right track is the most important part of the job, meow!"
 限界を超える！この剣で、すべての束縛を断ち切る！,1,I'll push past my limits! This sword will cut through every restraint!
 優れたハンターは、獲物を決して見失わない。,1,A good hunter never loses sight of her prey.
-だれかを救えるのなら……この手がまだ届くなら！,1,If I can save someone... if I can still reach them!
+だれかを救えるのなら……この手がまだ届くなら！,1,If I can save someone... if I can still reach them...!
 "放たれた矢は言葉にならない想いを乗せて
 清らかな風とともに飛んでゆく。
 そして、胸に秘めたる少女の願いは、ひそかに叶えられた。",1,"The loosed arrow carries a feeling words could never express,
@@ -126331,22 +126331,22 @@ And the wish hidden in the girl's heart quietly comes true."
 "アマルテイアか……このまえ、火を消しに現れたときはけっこう格好よかったのだ。
 にしても、雨を降らせるだけじゃなく、作物を成長させる力まであるとは……",1,"Amalteia, huh... That was pretty cool, showing up to put out the fire.
 And now it turns out Amalteia can make crops grow as well as bring rain..."
-この錆止め油2本をあげるの！,1,And two bottles of rust-preventive oil!
-あっ、いました！ほら、そこに！,1,"Oh, there it is! Look, right there!"
+この錆止め油2本をあげるの！,1,And two bottles of rustproofing oil!
+あっ、いました！ほら、そこに！,1,"Ah, found it! Look, over there!"
 "はあ……いつ話しかけられてもいいように、準備しておかないと。
 ……って、わあっ！えっと、こ、こんにちは、ようこそ……うぅ、やっぱりこんなんじゃ……",1,"Sigh... I need to be ready in case someone talks to me.
-...Wha—! Um, h-hello, welcome... Ugh, I knew I'd mess it up..."
+...Eek! Um, h-hello, welcome... Ugh, this is no good..."
 "お姉ちゃん、わたしはここで、御霊さまと交感する儀式の準備をするから。
-星臨者さまと一緒に、この辺りを調べてきて。",1,"Sis, I'm going to prepare the rite to commune with the Elder Spirit here.
-Could you look around nearby with the Starborn?"
+星臨者さまと一緒に、この辺りを調べてきて。",1,"Sis, I'll get the ritual ready here so we can speak with the Elder Spirit.
+Go take a look around with the Starborn."
 "そうだ。
 村長さんが頼んでいたものを受け取りに来たんだ。|そうそう。
 村長さんが頼んでいたものを受け取りに来たの。",1,"Oh, right.
 I'm here to pick up what the Village Chief ordered.|Oh, right.
 I'm here to pick up what the Village Chief ordered."
 "まるで「不安だな、ルミィなんかちょっとした風ですぐ飛ばされそう」
-とでも言いたげだ！",1,"You all look like you're thinking,
-""Oh dear, one little gust and Lumi will blow away!"""
+とでも言いたげだ！",1,"You all look like you're thinking, ""Oh dear, one little gust
+and Lumi will blow away!"""
 "元凶は鷹の連峰の<color=#fed196>凶獣</color>でしょう。
 翼人たちの獲物がシャルル村の縄張りに逃げたから、
 生きるために約束した境を越えるしかなかったのです。",1,"The <color=#fed196>fiendbeasts</color> in the Hawk Range are likely to blame.
@@ -126354,9 +126354,8 @@ When the Wingfolk's prey fled into Charlulu Village's territory,
 the only way to survive was to cross the agreed boundary."
 "そーだぜ……おかしなキボに続いて、今度は凶獣！
 オレがどんだけ大変な思いをしているか
-……って、こんなのおまえに言ったってわかんねぇだろうけどな！",1,"Yeah... First those weird Kibo, and now fiendbeasts!
-You have no idea how rough I've had it...
-Not that you'd understand if I told you!"
+……って、こんなのおまえに言ったってわかんねぇだろうけどな！",1,"Yeah... First the strange Kibo, now these beasts!
+You have any idea what I've been through? No, of course you don't!"
 "私は、恐怖や涙は弱さの証だと教わってきた。
 恐れを乗り越えねば、空を翔けることはできないと。",1,"I was taught that fear and tears were signs of weakness.
 That we'd never take to the sky unless we overcame our fear."
@@ -126371,16 +126370,16 @@ Must she invite just anyone to her estate?"
 聞いたことないんだけど。",1,"Since when do I have a title like that?
 I've never heard of it."
 "新しい靴が入ってるんだが、何日経っても取りに来ないし、きっと忘れちまったんだろう。
-俺はちょいと立て込んでてな。悪いが、届けてきてくれないか？",1,"There's a new pair of shoes in, but nobody's come to pick them up in days. They must've forgotten.
-I'm a bit swamped right now. Sorry, but could you deliver them for me?"
+俺はちょいと立て込んでてな。悪いが、届けてきてくれないか？",1,"There are new shoes inside. It's been days, and he still hasn't collected them. He must have forgotten.
+I've got my hands full. Sorry, but could you take them over?"
 "うん……この子にもすこし休養が必要だし、
-だれかがお世話をした方がいいだろうね。でも……",1,"Yeah... This little one needs some rest too,
-and someone should look after it. But..."
+だれかがお世話をした方がいいだろうね。でも……",1,"Yeah... This little one needs some rest,
+and someone to look after it. But..."
 "……報告を見たかぎり、最近の異変はどれもメルトレイクの近くで起きてるね。
 そして、アマルテイアが隠れ住んでいるとされるのもメルトレイク……",1,"The recent reports all came from near Melt Lake...
 And that's where Amalteia is said to live in hiding..."
 『恩寵の甘露』なんだからね！,1,"It's the ""Nectar of Grace,"" you know!"
-これは……！？,1,What is this...?!
+これは……！？,1,What's this...!?
 "たしか……領主邸の門の外にモーキュンがいたはずです……
 {playerName}さま、そのモーキュンに道案内を頼んでみてはどうでしょう？",1,"If I recall, there's a Mokoon outside the gates of the lord's estate...
 Why not ask that Mokoon for directions, {playerName}-sama?"
@@ -126393,7 +126392,7 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 エレキカッターにエネルギーコアを渡す,1,Give Electrocutter the Energy Core
 エネルギーコアをプレゼントする,1,Give the Energy Core as a gift
 エネルギーコアをエレキカッターに渡す,1,Give the Energy Core to Electrocutter
-マンドラゴンを渡す,1,Hand over the Mandragon
+マンドラゴンを渡す,1,Hand in a Mandragon
 装備ダンジョン――大気の抱擁 難易度1,1,Skyward Embrace Lv. 1
 装備ダンジョン――大気の抱擁 難易度2,1,Skyward Embrace Lv. 2
 装備ダンジョン――大気の抱擁 難易度3,1,Skyward Embrace Lv. 3
@@ -126414,4 +126413,4 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 装備ダンジョン――厳寒の防壁 難易度3,1,Bittercold Bulwark Lv. 3
 装備ダンジョン――厳寒の防壁 難易度4,1,Bittercold Bulwark Lv. 4
 装備ダンジョン――厳寒の防壁 難易度5,1,Bittercold Bulwark Lv. 5
-じゃあ、新しく醸造された麦酒でもどうだ？,1,"How about some freshly brewed ale, then?"
+じゃあ、新しく醸造された麦酒でもどうだ？,1,"How about some freshly brewed beer, then?"
