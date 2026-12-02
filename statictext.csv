@@ -1561,7 +1561,7 @@ Deliver as often as you like each day."
 5B6CE216,探索度,Exploration Progress
 5C00308B,毎秒、現在HPの10%分のダメージを与え、さらに闇属性ダメージ+35%を付与する。,Deals 10% of current HP as DMG per second and grants +35% Dark DMG.
 5C1E16E0,空室,Vacant
-5C380FA5,討伐·ギガンシャウラ,Hunt Giganshaula
+5C380FA5,討伐·ギガンシャウラ,Hunt: Giganshaula
 5C532DED,孵化プレビュー,Hatch Preview
 5C6BA251,TAB,TAB
 5C980C4F,カメラ,Camera
@@ -2842,7 +2842,7 @@ D78E3305,「はいはい、これって……,"""Yeah, yeah, this is..."
 D7EC2D3F,名称,Name
 D81BB206,無,None
 D8217811,装備強化レベル,Gear Upgrade Level
-D83D5389,討伐·キングラーガ,Hunt King Raga
+D83D5389,討伐·キングラーガ,Hunt: King Raga
 D84CE27F,在庫 156/600,Stock: 156/600
 D84FF70C,固有演出：,Unique Animation:
 D8592BD6,所持済み,Owned
@@ -2921,7 +2921,7 @@ DFECC2F1,所持：,Owned:
 E008E6FB,報酬をランダムで1つ獲得,Get 1 random reward
 E017AE58,チームへの招待,Party Invite
 E0200AB2,指を離すと切り替えられます,Release to switch.
-E02CE2F7,討伐·キングラーガ,Hunt King Raga
+E02CE2F7,討伐·キングラーガ,Hunt: King Raga
 E03200A6,レベルを上げる,Level Up
 E0545759,x 500,x 500
 E06A970E,必要なアイテム数             :,Items Required:
