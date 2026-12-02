@@ -115,7 +115,7 @@ with little to show for it."
 2E5017D4,先天因子変異：昇格！,Innate Factor Mutation: Upgrade!
 2E68DD97,花ノ舞,Flower Dance
 2EACA079,時の流れを停止,Stop Time
-2F114899,神獣·霊蝶のタイトル,Divine Beast\xB7Spirit Butterfly Title
+2F114899,神獣·霊蝶のタイトル,Divine Beast: Spirit Butterfly Title
 2FD59848,孵化時に輝くキボが生まれる確率が上昇,Boosts the chance of hatching a Shiny Kibo.
 2FF02A2E,すべてのスキルポイントをリセットしますか？,Reset all skill points?
 2FFAE7FA,キーワードを入力して心得ノードを検索,Search Mastery nodes by keyword
@@ -206,7 +206,7 @@ Stamina Potion x3"
 4B7AA1DC,以下の効果は[爆発]職に適用される,These effects apply to the [Burst] role.
 4BA36D23,111111111111111,111111111111111
 4CCC7E14,このステージを一時退出,Leave Stage Temporarily
-4D19A07C,手作り\xB7武器,Handcrafted Weapon
+4D19A07C,手作り·武器,Handcrafted Weapon
 4D26AEF9,完結,Complete
 4E17246A,検索結果はこちら。クリックすると該当ノードへ移動できます,Click a search result to go to its node.
 4EB57C1C,ダメージ表示を非表示,Hide Damage Numbers
@@ -243,7 +243,7 @@ Stamina Potion x3"
 5CD6DC81,一括解放,Unlock All
 5CD8CB2B,現在のレベル,Current Level
 5CF0D356,キボシリーズ,Kibo Series
-5CF6A9BB,\\xA530,\\xA530
+5CF6A9BB,\xA530,\xA530
 5D3D1089,昇臨プレビュー,Ascension Preview
 5D7B46D6,A  BLANK  SPPACE,A  BLANK  SPPACE
 5DA86BD1,強化・育成素材を返還,Refunds upgrade and training materials.
@@ -301,7 +301,7 @@ Stamina Potion x3"
 731B1D60,完全成長に必要な水量  <color=#96f9ff>100</color>,Water to Full Growth: <color=#96f9ff>100</color>
 73322BBD,金麦,Golden Wheat
 73F00030,芽吹の谷の探索度,Sprout Valley Exploration
-74A643B7,掃討機能・解放済み,Sweep Unlocked
+74A643B7,掃討機能·解放済み,Sweep Unlocked
 74E7E077,スキル名,Skill Name
 751A3CC7,ステージ名,Stage Name
 751D31DD,05,05
@@ -400,7 +400,7 @@ Stamina Potion x3"
 9B0964A2,テスト動画,Test Video
 9BC16613,乗りものの効果：,Mount Effects:
 9C4D7B34,プレイヤーが見つかりませんでした,Player not found
-9D5E42C0,'''Up to seven characters ''','''Up to seven characters '''
+9D5E42C0,Up to seven characters,'''Up to seven characters '''
 9D8EB4B2,成熟期,Mature Form
 9DC2CDD4,有効化済みポイント,Active Points
 9DCBF642,1111111111111,1111111111111
@@ -470,7 +470,7 @@ BC0A4704,生態の豊かさ,Biodiversity
 BCAF02EB,装着者のステータスの10％を継承,Inherits 10% of the wearer's stats.
 BD40094C,縁結びの約束を見る,View Bond Promise
 BEDE9B24,EVENT STORE,EVENT STORE
-BF20FECF,エリート\xB7霊蝶のタイトル,Elite\xB7Spirit Butterfly Title
+BF20FECF,エリート·モルフォーレ,Elite: Phantomfly
 BF3C6A10,未獲得,Unobtained
 BF78F822,回観測で入手,pulls to obtain
 BFB3EB0B,ゲームシステムの説明ゲームシステムの説明ゲームシステムの説明ゲームシステムの説明ゲームシステムの説明,System Description System Description System Description System Description System Description
@@ -513,7 +513,7 @@ D22E1444,獲得済み：,Obtained:
 D34AAC0E,試練をクリアできませんでした,Trial Failed
 D6070BE0,おすすめ順が有効な間は基本の並び順を使用できません,Default sorting is unavailable in Recommended Order.
 D61A1EFB,マーカーを作成,Place Marker
-D6C9CD8D,エリート\xB7未知,Elite\xB7Unknown
+D6C9CD8D,エリート·未知,Elite: Unknown
 D704FC0C,Dialogue option is,Dialogue option is
 D7D8FCFE,[プレイヤー名七文字]からの招待,Invite from [7-character player name]
 D83E7DD6,専用,Exclusive
@@ -549,7 +549,7 @@ E5BA806E,カラーカスタマイズ,Customize Colors
 E5FE3E9A,通常攻撃,Normal Attack
 E6EB7C49,パック名は最大9文字,Pack names can be up to 9 characters.
 E76C4927,キボの因子の品質,Kibo Factor Quality
-E77B9028,勢中刀\xB7百斬一瞬,Shizhong Blade: Hundred Cuts in a Flash
+E77B9028,勢中刀·百斬一瞬,Shizhong Blade: Hundred Cuts in a Flash
 E87EFFDE,クリアで獲得,Clear to Obtain
 E8C24158,ぷくぷくエビ・下,Puffy Shrimp Bottoms
 E8F4B898,孵化確率説明,Hatch Rate Info
@@ -620,9 +620,7 @@ ui_good_sold_out,売り切れ,Sold Out
 00D61084,キャラクターを作成,Create Character
 00DCF32C,必要数：0/25,Required: 0/25
 01132943,大型,Large
-01247419,"2セット：会心+15%\
-2セット：会心+15%","2-Piece: CRIT +15%\
-2-Piece: CRIT +15%"
+01247419,2セット：会心+15%\n2セット：会心+15%,2-Piece: CRIT +15%\n2-Piece: CRIT +15%
 0144478B,～ 欲しいものリスト：15/30 ～,~ Wishlist: 15/30 ~
 0149763D,【碧き空の下で】通常攻撃の3段目で範囲火炎ダメージを与え、命中したターゲットに燃焼効果を付与し、1秒ごとに攻撃力の30%のダメージを与える。,"[Under the Blue Sky] The third basic attack deals area Fire DMG and inflicts Burn, dealing 30% ATK as DMG every second."
 0164520A,報酬プレビュー,Reward Preview
@@ -667,9 +665,7 @@ Unlocks at Lv. 10"
 037661A1,Lv.24,Lv.24
 039445AE,23秒後に再度準備を呼びかけることができます。,You can request readiness again in 23s.
 0398B981,異脈の星巣,Variant Star Nest
-03AF8168,"旅はまだ終わらない、星々の物語は新たな章を待っている……旅はまだ終わらない、星々の物語は新た\
-な章を待っている……","The journey isn't over. The stars await a new chapter... The journey isn't over. The stars await a new\
-chapter..."
+03AF8168,旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……,The journey isn't over. The tale the stars weave is about to begin a new act... The journey isn't over. The tale the stars weave is about to begin a new act...
 03C7C0AC,s,s
 03F38597,速さ,SPD
 04183FF6,確率詳細,Rate Details
@@ -678,7 +674,7 @@ chapter..."
 044DCBC4,スタート,Start
 047F7871,異彩,Variant
 04F11051,キャラクターの最大HPの9%を回復し、さらにHPを4000回復する1,Restores 9% of the character's Max HP plus 4000 HP. 1
-04FEBE01,'lv:','lv:'
+04FEBE01,lv:,'lv:'
 0530287B,平原エリア,Plains
 0537A64D,クイック選択,Quick Select
 0541026D,X3,X3
@@ -700,7 +696,7 @@ chapter..."
 07024743,リセット可能なキャラクターはいません。,No characters can be reset.
 07026F7C,Lv.15,Lv.15
 07348D3D,収穫物から種を自動で受け取る,Auto-collect seeds from harvests
-07569551,討伐\xB7アウラ,Hunt\xB7Aura
+07569551,討伐·フォーレ,Hunt: Fore
 078C9865,偽キャバード、真ボアラーガ,"Fake Cabbird, Real Boaraga"
 07B1830E,操作キャラクターを選択,Select Active Character
 07F7C278,追加獲得：,Bonus:
@@ -811,10 +807,7 @@ chapter..."
 1278FDBD,キボ（3番目）,Kibo (3rd)
 12795470,Dialogue option is an optiona 15-character option,Dialogue option is an optiona 15-character option
 12918B4E,建築に切り替え,Switch to Building
-12982FAE,"'Space
-
-
-'","'Space
+12982FAE,Space\n\n\n,"'Space
 
 
 '"
@@ -825,10 +818,7 @@ chapter..."
 1318633C,完了！,Done!
 131F6F6B,露出,Exposure
 1327D7A0,チーム脱退,Leave Party
-132BF2BE,"'Q
-
-
-'","'Q
+132BF2BE,Q\n\n\n,"'Q
 
 
 '"
@@ -911,7 +901,7 @@ chapter..."
 19A8740A,<size=22>Lv.</size>9,<size=22>Lv.</size>9
 19BF4B07,最近の実績,Recent Achievements
 19C8AC3E,簡易説明,Summary
-19C948BA,ボス\xB7紹介,Boss\xB7Overview
+19C948BA,ボス·紹介,Boss: Overview
 19CE51D2,ここへドラッグしてキボを外す,Drag here to remove Kibo.
 19F30E8F,現在、金レアリティ以下の防具やアクセサリーを製作するとスコアが上がります。,Craft armor or accessories of gold rarity or below to earn points.
 19F8CD4D,絆レベル,Bond Level
@@ -974,16 +964,14 @@ chapter..."
 1F893B13,種を長押しでドラッグ,Hold and drag the seed.
 1F97BB83,栽培ポイント,Farming Points
 1FB68761,GENE,GENE
-1FC508FB,"外出中\
-あとで戻ります","Away\
-Back later"
+1FC508FB,外出中\nあとで戻ります,Away\nBack later
 1FF34386,通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象を燃やし、1秒ごとに攻撃力の30%のダメージを与える（8秒間）。,"The third basic attack deals area Fire DMG and inflicts Burn, dealing 30% ATK as DMG per second for 8s."
 20083A6B,紫ボタンの効果音,Purple Button SFX
 2030FEA0,キボ評価,Kibo Rating
 206EFBCB,フレンド申請を送信しました。,Friend request sent.
 209070F7,MI_レベルアップ,MI_Level Up
 209DE650,未来予告,Coming Soon
-20A88686,作業台\xB7加速Ⅰ,Workbench: Speed I
+20A88686,作業台·加速Ⅰ,Workbench: Speed I
 20A97224,操作キャラクターを選択,Select Active Character
 20CE7470,現在収穫可能,Ready to Harvest
 211CC22E,Lv.9,Lv.9
@@ -1153,10 +1141,7 @@ Defeat in One Hit"
 306DAFA7,SoulEssence,SoulEssence
 307345BF,韓悠悠,Han Youyou
 307DD9D6,未達成,Incomplete
-30ACC1AC,"'MAX
-
-
-'","'MAX
+30ACC1AC,MAX\n\n\n,"'MAX
 
 
 '"
@@ -1244,7 +1229,7 @@ Defeat in One Hit"
 3A723A09,スタンドパネルの外見を確定,Confirm Stand Panel Look
 3A84B850,CHAPTER.3,CHAPTER.3
 3A9CB790,レベルアップ報酬,Level-Up Rewards
-3AB24C01,- S E N T -',- S E N T -'
+3AB24C01,- S E N T -,- S E N T -'
 3AD2CBA2,マッチングキャンセル,Cancel Matchmaking
 3B415FBA,1111111111111111111111111111111111111111111111111111111111111111111111111111111111111,1111111111111111111111111111111111111111111111111111111111111111111111111111111111111
 3B8EB3C9,同意済み,Agreed
@@ -1448,7 +1433,7 @@ Defeat in One Hit"
 4EE1202B,SNOWDLISUK,SNOWDLISUK
 4EEAF2E4,種まき,Sow Seeds
 4EEF8918,3P,3P
-4EF62A0D,先天因子変異\xB7昇格,Innate Factor Mutation: Upgrade
+4EF62A0D,先天因子変異·昇格,Innate Factor Mutation: Upgrade
 4EFE9AA0,バッグ,Bag
 4F199B62,星源の雫,Stardrop
 4F52DF6E,閉鎖中,Closed
@@ -1504,7 +1489,7 @@ Deliver as often as you like each day."
 54DADEE4,合計50点に到達,Reach a total of 50 points
 54DC9AE9,チームメンバーの承認を待っています。,Waiting for party approval.
 54E63F84,分解,Salvage
-5510FD2C,\xB7本日未解放\xB7,- Locked Today -
+5510FD2C,·本日未解放·,- Locked Today -
 5513149D,図鑑選択,Select Index
 551E964A,キボファイトを開始,Start Kibo Duel
 551F2862,クールタイム：1日1時間20秒,Cooldown: 1d 1h 20s
@@ -1576,7 +1561,7 @@ Deliver as often as you like each day."
 5B6CE216,探索度,Exploration Progress
 5C00308B,毎秒、現在HPの10%分のダメージを与え、さらに闇属性ダメージ+35%を付与する。,Deals 10% of current HP as DMG per second and grants +35% Dark DMG.
 5C1E16E0,空室,Vacant
-5C380FA5,討伐\xB7ギガンシャウラ,Hunt Giganshaula
+5C380FA5,討伐·ギガンシャウラ,Hunt Giganshaula
 5C532DED,孵化プレビュー,Hatch Preview
 5C6BA251,TAB,TAB
 5C980C4F,カメラ,Camera
@@ -1607,7 +1592,7 @@ Deliver as often as you like each day."
 5F510057,ランク,Rank
 5F579FA2,昇格,Promote
 5F61D5EB,残り交換時間：,Exchange Time Left:
-5FD1CB10,星辞\xB7星Ⅰ,Star Verse: Star I
+5FD1CB10,星辞·星Ⅰ,Star Verse: Star I
 6007945A,物語の展開を選択,Choose Story Branch
 60233828,向かう,Go
 603744F7,床置き家具,Floor Furniture
@@ -1697,7 +1682,7 @@ CMD"
 68A31BD0,群狼の力,Pack Strength
 68B14D6B,産出,Production
 68B6C810,完了,Complete
-68E5696C,APPVER:',APPVER:'
+68E5696C,APPVER:,APPVER:'
 68E69347,~作成~,~Create~
 68F414A8,"毎年恒例のフリスアマチュア低木剪定コンテストが予定通り開催されたが、今回は驚くべき出来事が起きた。駆け出しの新人記者である筆者にとって、この天から降ってきたようなスクープはまさに天からの恵みであり、筆者はフォローグが餌に飛びつくように、跳ねるように現場へ駆けつけた。
 ロージア帝国から来たパルムさんは、友人に誘われて今回のコンテストに参加し、作品『完璧な四角』で歴代最高得点を獲得し優勝を果たした。しかし祝福すべきだったその瞬間、彼は受賞直後、園芸ハサミを手に、二位作品の前に突進した。たった三回の剪定で、二位作品『踊る小桃』が『つるつるの小玉』と化し、すべての枝が切り落とされ、低木は真ん丸な球体になってしまった。
@@ -1718,7 +1703,7 @@ The creator of ""Dancing Chimomo"" rushed over mid-interview.
 ""It's a Chimomo, not a ball! Those branches aren't extra! They're an abstract rendering of its tentacles!""
 Contestants and spectators turned to watch the shouting. Oops, they're throwing punches again. Looks like my next issue is sorted.
 In any case, the winner was the original third-place finisher, a boy from Fleece named Paul. His inventive ""Art in Flames"" used fire instead of shears to prune the shrub. Scorched patches in lush green marked where the flames tore the plant apart. The branches and leaves that survived reached up, scars and all, a striking display of life's resilience. It captured the pain of growth in a form you could see."
-68F9741E,職種\xB7伐採,Job·Logging
+68F9741E,職種·伐採,Job·Logging
 692E6C27,孵化中,Hatching
 69469F64,キボファイトのマッチングを1回行い、さらにキボファイトのマッチングを1回行う,Matchmake twice in Kibo Duel.
 694F2B6C,装備推奨,Recommended Gear
@@ -1730,7 +1715,7 @@ In any case, the winner was the original third-place finisher, a boy from Fleece
 69D00534,牧場ポイント,Ranch Points
 69D2660B,おすすめ,Recommended
 69F2CB34,風,Wind
-69FA973D,必修旅録\xB7序,Required Travel Log\xB7Prologue
+69FA973D,必修旅録·序,Required Travel Log: Prologue
 6A078DE1,ログイン,Log In
 6A131121,2日24時間後に更新されます。,Refreshes in 2d 24h.
 6A217A0F,－空白部分をタップして続ける－,- Tap an empty area to continue -
@@ -1784,7 +1769,7 @@ Grants one extra festival entry."
 6F4FB3FF,111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111,111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
 6F5AF718,待機,Stand By
 6F66D5FE,初回無料受取,Claim Free Once
-6F7765E1,アンバーパインの試練\xB7上級,Amberpine Trial: Advanced
+6F7765E1,アンボソンの試練·上級,Amboson Trial: Advanced
 6F8E7B9D,ぷんぷん,Angry
 6F8F5771,m,m
 6F912673,装備,Equip
@@ -1839,7 +1824,7 @@ Grants one extra festival entry."
 74DECD73,指定,Assign
 750E576C,御霊の試練,Elder Spirit Trial
 7533EFC2,背部,Back
-7536BA42,TIME:',TIME:'
+7536BA42,TIME:,TIME:'
 7547C4A4,通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。,"The third basic attack deals area Fire DMG and inflicts Burn, dealing 30% ATK as DMG per second for 8s."
 757F1AB3,設定へ,Go to Settings
 758520CB,ALLIY MISSION,ALLIY MISSION
@@ -1858,7 +1843,7 @@ Grants one extra festival entry."
 77303174,紫品質以下,Purple Quality or Lower
 774E1765,交換,Exchange
 7767A38E,過去最高：,Best Record:
-777EDEF2,火\xB7雷神,Fire: Thunder God
+777EDEF2,火·雷神,Fire: Thunder God
 77A390AF,農業の心得,Farming Mastery
 77A9B5BA,育成ルート,Training Path
 77ABD210,テンプレートとして保存,Save as Template
@@ -1870,10 +1855,7 @@ Grants one extra festival entry."
 786CCB51,募集情報を公開,Post Recruitment
 78720FED,キボレベルアップ,Kibo Level Up
 787B5677,性別,Gender
-787C9A8E,"'E
-
-
-'","'E
+787C9A8E,E\n\n\n,"'E
 
 
 '"
@@ -1911,9 +1893,7 @@ Grants one extra festival entry."
 7BB3905B,探索を続けることもできます,You can keep exploring.
 7BB3A861,<color=#EF5743><size=24>1700</size>/5000</color>,<color=#EF5743><size=24>1700</size>/5000</color>
 7C02B9CE,ワープ,Warp
-7C1C4CFA,"祭器の詳細な説明。山林に由来し、パミー族が代々守ってきた宝\
-物。山林に由来し、パミー族が代々守ってきた宝物。","Ritual item details. From the woods, a trea\
-sure guarded by generations of Pammies. From the woods, a treasure guarded by generations of Pammies."
+7C1C4CFA,祭器の詳細な説明。山林に由来し、パミー族が代々守ってきた宝物。\n山林に由来し、パミー族が代々守ってきた宝物。,"Ritual item details. From the woods, a treasure guarded by generations of Pammies.\nFrom the woods, a treasure guarded by generations of Pammies."
 7C1D8628,期間限定クエストをすべて完了する,Complete all limited-time quests
 7C1F079A,基本戦闘テクニック,Basic Combat Techniques
 7C254EBF,初期設定に戻す,Restore Defaults
@@ -1955,7 +1935,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 806BB06D,DAMAGE,DAMAGE
 8079033E,異象,Anomaly
 807D41C3,フィルター,Filters
-807E4C14,装備\xB7トップス,Gear: Tops
+807E4C14,装備·トップス,Gear: Tops
 808D70A7,農園で<color=#D37F25>元素操作</color>レベルを強化すると、元素の微粒子の所持上限を増やせます。,Upgrade <color=#D37F25>Element Control</color> at the farm to raise the elemental particle cap.
 808EC01A,キャラクターの満腹度が1～33の時、2秒ごとにHPを2%回復する。,"At 1-33 Fullness, recover 2% HP every 2s."
 80EA18AA,マルチプレイ,Multiplayer
@@ -1965,7 +1945,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 81233D75,拒否済み,Declined
 81251103,優れた遺伝子,Superior Genes
 81469CC7,指定した味方単体のHPを使用者の最大HPの30%分回復し、さらにHPを300回復する。,Heals one ally for 30% of the user's Max HP plus 300 HP.
-81785B94,喚霊\xB7蘇生,Spirit Call: Revive
+81785B94,霊の呼び声·蘇生,Spirit Call: Revive
 81C14E3A,攻撃力上昇,ATK Up
 81C8E07B,このエリアはまだ解放されていません,This area is still locked.
 822FAFAA,上限に達しました,Limit reached
@@ -1973,7 +1953,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 825A3D98,Shift,Shift
 8266A6AE,スタンド,Stand
 82849E6E,未発見,Undiscovered
-82962A88,シャル\xB7エンシス,Shalle\xB7Ensis
+82962A88,シャル·エンシス,Shalle: Ensis
 8296DF05,ステージギミック,Stage Mechanics
 830738A0,必要経験値,XP Required
 8311DC6C,<size=12>x</size>26,<size=12>x</size>26
@@ -2041,7 +2021,7 @@ Follow the guide to explore this world bit by bit."
 8A08DDC7,準備未完了,Not Ready
 8A2A65BF,参加可能なチームがあまりありません。,Few parties available to join.
 8A402EB0,全員加速中……,Everyone's speeding up...
-8A6D988E,霹靂\xB7一閃,Thunderclap\xB7Flash
+8A6D988E,霹靂·一閃,Thunderclap: Flash
 8A6E61D0,ほかにもあるかな？,Could there be more?
 8A770FF5,アイテムを購入,Buy Items
 8AA54BD9,追加待ち,Pending Addition
@@ -2119,7 +2099,7 @@ exceeds 50%, gain another 15% DEF."
 90C6A41A,消費素材,Materials Consumed
 90E1810F,推奨レベルLv.70。入れ替えますか？,Recommended: Lv. 70. Swap?
 91091FA3,RACE,RACE
-9128999D,難易度Ⅱ\xB7宝箱プレビュー,Difficulty II\xB7Chest Preview
+9128999D,難易度Ⅱ·宝箱プレビュー,Difficulty II: Chest Preview
 912EC803,asdf,asdf
 9133CC2C,Lv.2  |,Lv.2  |
 91399C48,MI_満杯状態,MI_Full
@@ -2219,10 +2199,7 @@ exceeds 50%, gain another 15% DEF."
 986FFB30,選択済み：,Selected: 
 9875E246,後に報酬リセット,until rewards reset
 98AB49E4,一括装備,Equip All
-98C521BC,"'Lv.60
-
-
-'","'Lv.60
+98C521BC,Lv.60\n\n\n,"'Lv.60
 
 
 '"
@@ -2294,7 +2271,7 @@ A030553D,HOME LIFE,HOME LIFE
 A03A2340,星辰伝,Star Chronicles
 A05128ED,総所要時間,Total Time
 A06C3285,待機中,Waiting
-A078EB5E,\xB7 新しいクエスト！,- New Quest!
+A078EB5E,·新しいクエスト！,- New Quest!
 A08D2FC4,すべて交換,Exchange All
 A09002EC,［元素の嵐］,[Elemental Storm]
 A0B1A25F,2P,2P
@@ -2339,7 +2316,7 @@ A4ECA7E9,派遣先：栽培エリア・水やり,Dispatch: Grow Area (Watering)
 A4EE2B55,ボススキル,Boss Skills
 A5326065,マウスの左ボタン,Left Mouse Button
 A53CB810,シャルル村,Charlulu Village
-A5636BCD,星祝\xB7攻撃\xB7Ⅳ,Star Blessing: ATK IV
+A5636BCD,星祝·攻撃·Ⅳ,Star Blessing: ATK IV
 A56A24F0,ステージシミュレーター,Stage Simulator
 A5B02B88,鎌鼬の王（ボス）を倒す,Defeat the Sickle Weasel King (Boss)
 A5CB8EE1,通常攻撃時、10%の確率で自身の物理防御力が10%上昇する。5秒間持続する。,Basic attacks have a 10% chance to raise own Physical DEF by 10% for 5s.
@@ -2358,7 +2335,7 @@ A744A7E1,スキン名数文字,Skin Name (Few Characters)
 A781AEAA,01月06日,Jan 6
 A7BA4711,録画を停止,Stop Recording
 A7BDEE32,Lv.,Lv.
-A7BF38D6,霹靂\xB7雷神,Thunderclap: Thunder God
+A7BF38D6,霹靂·雷神,Thunderclap: Thunder God
 A7E3C506,ARCHIVES,ARCHIVES
 A7F0449C,報酬の一部をプレビュー,Preview Some Rewards
 A8023FD0,外見変更,Appearance
@@ -2398,7 +2375,7 @@ AA8FB77E,completed,completed
 AA9BF9C8,プレゼントできる贈りものはありません。,No gifts available.
 AAA46765,6日5時間32分,6d 5h 32m
 AAAB9C59,テストテキスト,Test Text
-AAAF2515,FOV:',FOV:'
+AAAF2515,FOV:,FOV:'
 AAE35592,会心率 + 5%,CRIT Rate +5%
 AAEE2921,高レアリティの種を優先してまく,Sow higher-rarity seeds first.
 AAEE2921+1,高レアリティの種を優先してまく,Sow higher-rarity seeds first.
@@ -2413,7 +2390,7 @@ AB71F08D,氷封諸島の鎌鼬！！,Sickle Weasels of the Frozen Isles!!
 AB825E70,称号は最大12文字,Titles can be up to 12 characters.
 AC30C16B,Lv.<size=24>16</size>,Lv.<size=24>16</size>
 AC37387A,種族：森のクマ,Race: Forest Bear
-AC3F595D,先天\xB7雷神,Innate: Thunder God
+AC3F595D,固有·雷神,Innate: Thunder God
 AC45D51B,生産,Production
 AC48E202,入居時間▲,Move-In Time ▲
 AC781A49,カメラを正しい位置に移動してください。,Move the camera into position.
@@ -2477,9 +2454,7 @@ B225183B,追跡中,Tracking
 B2489198,風,Wind
 B2598F04,称号,Title
 B27893BF,Lv.60,Lv.60
-B29BC907,"メイン\
-ストーリー","Main\
-Story"
+B29BC907,メイン\nストーリー,Main\nStory
 B2AFE1D1,部位を選択,Select Part
 B2C70337,UI非表示,Hide UI
 B2D4A5D6,ダンジョンに入る,Enter Dungeon
@@ -2487,7 +2462,7 @@ B2DF162F,推奨レベル,Recommended Level
 B2F5B6DC,Lv.,Lv.
 B31F98D1,難易度Ⅰ,Difficulty I
 B333B63B,予想収入,Estimated Income
-B3495CC2,討伐\xB7ハリネズミの巨獣,Hunt\xB7Giant Hedgehog
+B3495CC2,討伐·ハリネズミの巨獣,Hunt: Giant Hedgehog
 B35E6EA3,クエスト完了,Quest Complete
 B37410A1,赤ボタンの効果音,Red Button Sound
 B40F1AF2,楽しく大樽をかき混ぜよう,Have fun stirring the big barrel!
@@ -2506,21 +2481,7 @@ B4E1B508,次のページ,Next Page
 B50339A1,NONE,NONE
 B53171DB,採鉱場に派遣すると、鉱石の採掘時間が5%短縮されます。,Dispatch to a mine to reduce ore mining time by 5%.
 B539D1CF,専用アイコン,Exclusive Icon
-B544585E,"あなたがキャバードと打ち解けたことで、キャバードたちは大喜び。そして、たくさんの\
-タマゴを産み、さらにあなたに2つプレゼントした！
-\
-50%の確率で欠片100個とランダムな★1～★3の聖物を2個獲得する。
-\
-25%の確率で★3の聖物を1個失う。
-\
-25%の確率でなにも起こらない。","You befriended the Cabbird, and they were thrilled! They laid lots of\
-eggs and gave you two!
-\
-50% chance to gain 100 shards and 2 random ★1-★3 Relics.
-\
-25% chance to lose one ★3 Relic.
-\
-25% chance nothing happens."
+B544585E,あなたがキャバードと打ち解けたことで、キャバードたちは大喜び。そして、たくさんのタマゴを産み、さらにあなたに2つプレゼントした！\n50%の確率で欠片100個とランダムな★1～★3の聖物を2個獲得する。\n25%の確率で★3の聖物を1個失う。\n25%の確率でなにも起こらない。,"You befriended the Cabbird, and they were thrilled! They laid lots of eggs and gave you two gifts!\n50% chance to gain 100 shards and 2 random ★1-★3 Relics.\n25% chance to lose one ★3 Relic.\n25% chance nothing happens."
 B568A7D0,因子詳細,Factor Details
 B58C7549,追加,Add
 B5A23BFB,青ボタンの効果音,Blue Button Sound
@@ -2529,7 +2490,7 @@ B5C5F45F,通常装備スキル,Standard Gear Skill
 B5C744DB,飛んでくる短いアニメーション,Short Fly-In Animation
 B5ED6096,必要数：<color=#ff5f5f>0</color>/2,Required: <color=#ff5f5f>0</color>/2
 B608A362,UI非表示時にstackEffectを表示,Show stackEffect when UI is hidden
-B60C4DAA,農園内の建築\xB7第Ⅰ段階,Farm Buildings\xB7Tier I
+B60C4DAA,農園内の建築·第Ⅰ段階,Farm Buildings: Tier I
 B60DB3EB,マーカーを置き換える,Replace Marker
 B66CF64A,ViewLast,ViewLast
 B6948324,コグマ応援団,Bear Cub Cheer Squad
@@ -2559,7 +2520,7 @@ B8CF0905,ランダムマッチング成功,Random Match Found
 B8F00A13,キボの牧場,Kibo Ranch
 B90C7559,続,Continue
 B9377DD2,表紙を変更,Change Cover
-B9733B11,誘敵\xB7パワー,Lure\xB7Power
+B9733B11,誘敵·パワー,Lure: Power
 B9A47CC7,変異結果を確認,Review Mutation Results
 B9A942B9,確率アップ,Rate Up
 B9ACF74C,マーカー,Marker
@@ -2626,7 +2587,7 @@ BE276988,キャラクター名からの情報,Info from Character Name
 BE4AA35C,スタイル切り替え,Switch Style
 BE4CD65B,現在使用中,In Use
 BE5FBBE3,保存,Save
-BE81245C,消耗,Consumption
+BE81245C,消費,Consumption
 BE9A7AEA,星響スキル,Star Echo Skill
 BEC33D31,ローディング済み,Loaded
 BEC436CB,お別れする,Say Goodbye
@@ -2678,7 +2639,7 @@ C233A5FC,アニマ未装備,No Anima Equipped
 C247ADC7,未読メール,Unread Mail
 C25021DA,好感度▼,Bond ▼
 C27F0E6E,<size=50>Lv.</size><size=100>10</size>,<size=50>Lv.</size><size=100>10</size>
-C28CACC0,\xB7先天因子は入れ替え不可,- Innate factors can't be replaced
+C28CACC0,·固有因子は入れ替え不可,- Innate factors can't be replaced
 C29E4097,合成,Synthesize
 C2D06DF0,//通常攻撃の3段目で範囲火炎ダメージを与え、命中した対象に燃焼効果を付与する。対象は毎秒攻撃力の30%のダメージを受ける（8秒間）。,//The third Normal Attack deals AoE Fire DMG and Burns targets hit for 30% ATK per second for 8s.
 C2D7F1AF,初めて,First Time
@@ -2713,7 +2674,7 @@ C58C43A3,キャラ切替ignore,Switch Character ignore
 C5C75EF1,ライトを選択,Select Light
 C5DF2D64,料理,Cooking
 C5E1F01E,タップして選択,Tap to select.
-C5E2B926,Lv.35',Lv.35'
+C5E2B926,Lv.35,Lv.35'
 C5EA2CA1,ステータス情報,Stat Info
 C5FA2B8D,探索方針を選択してください。,Select an exploration approach.
 C61EB884,未解放,Locked
@@ -2881,7 +2842,7 @@ D78E3305,「はいはい、これって……,"""Yeah, yeah, this is..."
 D7EC2D3F,名称,Name
 D81BB206,無,None
 D8217811,装備強化レベル,Gear Upgrade Level
-D83D5389,討伐\xB7キングラーガ,Hunt King Raga
+D83D5389,討伐·キングラーガ,Hunt King Raga
 D84CE27F,在庫 156/600,Stock: 156/600
 D84FF70C,固有演出：,Unique Animation:
 D8592BD6,所持済み,Owned
@@ -2960,7 +2921,7 @@ DFECC2F1,所持：,Owned:
 E008E6FB,報酬をランダムで1つ獲得,Get 1 random reward
 E017AE58,チームへの招待,Party Invite
 E0200AB2,指を離すと切り替えられます,Release to switch.
-E02CE2F7,討伐\xB7キングラーガ,Hunt King Raga
+E02CE2F7,討伐·キングラーガ,Hunt King Raga
 E03200A6,レベルを上げる,Level Up
 E0545759,x 500,x 500
 E06A970E,必要なアイテム数             :,Items Required:
@@ -3024,7 +2985,7 @@ E4BDCE3B,散歩,Stroll
 E4F9E270,星 空 の ご と き 紺 碧,Azure as the Starry Sky
 E500B4CE,調査開始,Start Survey
 E52ACE0E,エリアボス,Area Boss
-E5452BF7,討伐\xB7刺尾の大鷲,Hunt\xB7Barbtail Eagle
+E5452BF7,討伐·スパイトホーン,Hunt: Spithorn
 E5586CEA,すべて交換しました。,All exchanges complete.
 E5857BDA,BATTLE     CLEAR,BATTLE     CLEAR
 E5A0E335,ルルカ,Luruka
@@ -3061,7 +3022,7 @@ E7C23911,ライティングのパラメータ,Lighting Parameters
 E7CF0E00,過去の収入,Past Income
 E7E35CF1,MI_未建設,MI_Not Built
 E83A256E,確認,Confirm
-E868DA28,- COMPLETED -',- COMPLETED -'
+E868DA28,- COMPLETED -,- COMPLETED -'
 E868F29A,77mm,77mm
 E869E776,追跡解除,Stop Tracking
 E8746583,バフ建築【水車】,Buff Building [Waterwheel]
@@ -3146,7 +3107,7 @@ F02E7CEE,魔法防御＋,Magic DEF+
 F0409ECF,未選択,Not Selected
 F047EF69,<color=green>12+1</color>/12,<color=green>12+1</color>/12
 F0523BF3,ボス,Boss
-F0591C80,THE CHAPTER ',THE CHAPTER '
+F0591C80,THE CHAPTER,THE CHAPTER '
 F0705F3D,所要時間,Time Required
 F094E416,今期のバフ,Season Buff
 F09564C9,Q,Q
@@ -3177,7 +3138,7 @@ F22768E6,x1600,x1600
 F23C5F60,MORE,MORE
 F2535079,チーム全員のHPを100回復する。,Restores 100 HP to all party members.
 F259FC6A,~建設~,~Build~
-F260AFC4,幽光の炎核\xB7勇気を5個製作する,Craft 5 Ghostlight Flame Cores: Courage
+F260AFC4,幽光の炎核·勇気を5個製作する,Craft 5 Ghostlight Flame Cores: Courage
 F26225BD,詳細,Details
 F275BF1C,バフを有効化しました,Buff activated.
 F27AB93D,【鍵x1】を消費して宝箱を開けますか？,Spend [Key x1] to open the chest?
@@ -3232,10 +3193,7 @@ F6B5A813,安定レベル,Stability Level
 F6C2363E,スキップしますか？,Skip?
 F6EBF8F5,有効,Enabled
 F6EDFE55,スキル詳細,Skill Details
-F6F2572C,"'UP
-
-
-'","'UP
+F6F2572C,UP\n\n\n,"'UP
 
 
 '"
@@ -3356,7 +3314,7 @@ EC950F48,書籍を獲得,Book Obtained
 9928065A,フレンド招待,Invite Friend
 A7ECCF6B,星巣ショップ,Star Nest Shop
 D316330B+1,段階,Tier
-0294E48E,決闘\xB7キボファイト,Duel\xB7Kibo Duel
+0294E48E,決闘·キボファイト,Duel: Kibo Duel
 03387F72,衣装専用カラー,Outfit-Exclusive Colors
 070F558E,"購入後7日を超えた場合、またはメールボックスからアイテムを受け取った場合、
 またアイテムを使用した場合は、
@@ -3386,7 +3344,7 @@ B4E2D0C4,スターリンク後のキボLv.,Kibo Lv. After Star Link
 3A77A337,相性不利,Disadvantage
 498B9E95,Lv.40,Lv.40
 4F061AAD,変更をキャンセル,Cancel Changes
-565A9460,異生類\xB7翼形族,Unique Class\xB7Feather Family
+565A9460,異生類·翼形族,Unique Class: Feather Family
 888AF1F2,コミュニティ,Community
 56FBACA4,テンプレート名入力,Enter Template Name
 5974D662,スキル比較,Compare Skills
@@ -3447,7 +3405,7 @@ a guardian's consent may be canceled. <link=http://m.nexon.com/terms/60><color=#
 A17B2353,過去最高,Personal Best
 A53CBD5C,千代のスタミナが回復し、いくらかの通貨を獲得した。,Chiyo recovered Stamina and earned some currency.
 A94B60BC,シングルモード,Solo Mode
-AA8104FB,指定の消耗素材,Specified Materials
+AA8104FB,消費アイテム,Consumables
 B8BACF8D,新発見,New Discovery
 E1AA8F5C,キャラクター未入手,Character Not Owned
 E8704720,降臨日,Arrival Date
@@ -3493,7 +3451,7 @@ making the crisp fish crunchier."
 15F30E11,jp*当前商店兑换道具为星至测试期间限定，非正式版本,*Shop exchanges are for Star Arrival testing only and may change at launch.
 161EEB60,jp便携手工,Portable Crafting
 1697C07F,jp显示自己,Show Self
-199349E4,jp完成主线任务 第一章\xB7后解锁,Unlocks after Main Quest Chapter 1\xB7
+199349E4,jp完成主线任务 第一章\xB7后解锁,Unlocks after Main Quest Chapter 1
 19AC677A,jp低,Low
 19C4ABB7,jp完整观看剧情更有助于了解接故事发展，是否确认跳过?,Watching the full story helps you follow the plot. Skip?
 19E81448,jp进入弗里地区后开启下一章节,Enter Fleece to unlock the next chapter.
@@ -3717,13 +3675,13 @@ A7B14D13,jp自定义拍摄,Custom Photography
 A7C802CE,jp天地万象,All Creation
 AA126DDD,jp神话,Mythology
 AC12CDE8,"jp翻到星之手册\xB7其三,你已经逐渐习惯在这片大陆的生活这片大陆还有许多新鲜事等待探索
-但这片大陆还有许多新鲜事等待探索者去发现去发现和体会。","As you read Star Handbook\xB7Part 3, you're getting used to life here. There's much more to explore.
+但这片大陆还有许多新鲜事等待探索者去发现去发现和体会。","As you read Star Handbook: Part 3, you're getting used to life here. There's much more to explore.
 Adventurers still have much to discover and experience on this continent."
 ACAC2545,jp需求：<color=#ff848a>0</color>/2,Required: <color=#ff848a>0</color>/2
-ADEB3981,jp星赐\xB7菜鸡力,Star Gift\xB7Rookie Power
-AE41DF8B,jp锯木效率大师\xB7I,Lumber Efficiency Master\xB7I
+ADEB3981,jp星赐\xB7菜鸡力,Star Gift: Rookie Power
+AE41DF8B,jp锯木效率大师\xB7I,Lumber Efficiency Master: I
 AE673B47,jp水宝宝 ,Water Baby 
-AE6C0BCB,jp副本名称\xB7其三,Dungeon Name\xB7Part 3
+AE6C0BCB,jp副本名称\xB7其三,Dungeon Name: Part 3
 AF366D56,jp孵化台,Hatching Station
 AF394C04,jp游戏图标,Game Icon
 AF7F89C0,jp初始Ⅱ,Starting II
@@ -3775,9 +3733,9 @@ D9E3554A,"jp使用后，立即为我方指定单体恢复等同于自身生命�
 DCC3C8C8,"jp可继承携带者【娜娜米】全属性
 10%","Inherits all stats from the wearer [Nanami] at
 10%"
-DDDE09AA,jp南方山谷\xB7几把,Southern Valley\xB7A Few
+DDDE09AA,jp南方山谷\xB7几把,Southern Valley: A Few
 DE7DFBC2,jp种植,Plant
-DFBC0551,jp锯木效率大师\xB7II,Lumber Efficiency Master\xB7II
+DFBC0551,jp锯木效率大师\xB7II,Lumber Efficiency Master: II
 E2273E96,jp元素祭坛还未建造,Elemental Altar not built.
 E2D3E211,jp配方列表,Recipe List
 E2E99791,"jp放生
