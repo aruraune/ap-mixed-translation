@@ -2869,7 +2869,7 @@ HPシールド,8,HP Shield
 猪突猛進,7,Headlong Charge
 闇炎の侵蝕,7,Darkflame Erosion
 一緒に行きましょう。,7,Come with me.
-はあっ！,7,Hah!
+はあっ！,7,Haaa!
 いけるいける♪,7,"We can do it, we can do it♪"
 うん、いいよ。,7,"Sure, I can do that."
 ふんっ。,7,Hmph.
@@ -4741,7 +4741,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 農民,5,Farmer
 シーナ,5,Sheena
 【実装対象外／【P3】新芽山谷_短支线_失踪的贝壳 文本迭代.xlsx】,5,【Out of Scope／【P3】Newbud Valley_Short Sidequest_The Missing Shell_Text Iteration.xlsx】
-うん、ありがとう。,5,"Yeah, thanks."
+うん、ありがとう。,5,"Yeah, thank you."
 ちょっと見てるだけ。|ちょっと見てただけ。,5,Just browsing.|Just browsing.
 いまなら、果物と交換すると、おまけがついてくるよ。,5,Pay in fruit now and I'll throw in a little extra.
 やっぱりいいや。また今度。,5,Never mind.    Next time.
@@ -5492,7 +5492,7 @@ I can't leave this cauldron. Would you gather it for me?"
 いたた……,4,"Ow, ow..."
 ……えっ？,4,...Huh?
 こんにちは。,4,Hello.
-これは？,4,What's this?
+これは？,4,What is this?
 ブルル……,4,Rrr...
 ……？,4,...?
 うう……,4,Ugh...
@@ -8156,7 +8156,7 @@ I finally understand."
 まあまあかな。,3,"I'm all right, I suppose."
 そうなんだ……,3,"Oh, I see..."
 ドーン！,3,Boom!
-あの……？,3,Um...?
+あの……？,3,Uh...?
 （ん？あれは……）,3,(Hm? What's that...)
 ここは故郷であり、伝承であり、そして未来でもある。,3,This is our home. It's where we keep our traditions alive and build our future.
 おう！鍛冶の依頼か？,3,Hey there! Need something forged?
@@ -14337,7 +14337,7 @@ I haven't felt this free in ages!"
 昨日はちゃんと探せなかっただろ。なんか見逃してるかもしれない。",2,"First, let's go to the Great Wolf's statue.
 We didn't get a proper look yesterday. We might've missed something."
 またいやーなヤツに会わなければいいなぁ～,2,I hope we don't run into another creep...
-あの狼は……,2,That wolf is...
+あの狼は……,2,That wolf...
 勇気こそ、翼衛戦士のすべて！,2,Courage is everything to a Wingguard Warrior!
 いたぞ！ミィティだ！,2,There she is! It's Mitty!
 凶獣に襲われています！加勢しましょう！,2,Fiendbeasts are attacking her! Let's help!
@@ -17755,7 +17755,7 @@ Whoa! Did someone set off fireworks?!"
 まえのほうで、おかしなことが起こってるな！",2,"Ugh! What's that stink?!
 Something weird's going on up ahead!"
 あそこなのだ！,2,Over there!
-い、いいえ！なんでもありません！,2,N-no! It's nothing!
+い、いいえ！なんでもありません！,2,"No, no! It's nothing!"
 ありがとう、シンフォーリア。,2,"Thank you, Symphoria."
 皆さん、気をつけて！,2,"Everyone, be careful!"
 シャルル！西の空を見て！,2,Charlulu! Look to the west!
@@ -17773,7 +17773,7 @@ they keel over on the job?"
 "くうぅ……！まずい、まずいぞ！
 はやく降ろしてくれ！",2,"Ngh...! This is bad. Really bad!
 Get me down, quick!"
-さっき出発したばっかりだぞ……,2,We literally just took off...
+さっき出発したばっかりだぞ……,2,We just left...
 じゃあどうする？,2,So what do we do?
 ふふふ～ん♪,2,Hmm-hmm-hmm♪
 あむ、あむっ！,2,"Nom, nom!"
@@ -18035,7 +18035,7 @@ It does kick up a huge gust when you play around with it!"
 ひと休みしよう。,2,Let's take a break.
 ぐうぅ……,2,Grrr...
 ブルル！！,2,Snort!!
-そ、それは――,2,Th-that's—
+そ、それは――,2,"Uh, that is—"
 メェー！,2,Baa!
 しっぽ！,2,Tail!
 はーね！,2,Fea-thers!
@@ -18043,8 +18043,8 @@ It does kick up a huge gust when you play around with it!"
 おいおい……,2,Come on...
 むむぅーー！,2,Mmmph!
 ピイィー……,2,Peeeep...
-たぶん……,2,Maybe...
-そんなこと……,2,That kind of thing...
+たぶん……,2,Probably...
+そんなこと……,2,That's...
 ……わかりました。,2,...All right.
 あげない。,2,Give nothing.
 こ……これは……,2,Th... this     is...
@@ -67428,7 +67428,7 @@ I didn't hear you coming at all."
 when I was eating fruit earlier, Tinana said, ""That one makes you lighter.""|Really? ...Come to think of it,
 when I was eating fruit earlier, Tinana said, ""That one makes you lighter."""
 おい！そんなにマジメに返すなって……はぁ、まあいいや。,1,"Hey, don't take me so seriously... Oh, never mind."
-あそこの山を見てたんだ。,1,I was looking at that mountain over there.
+あそこの山を見てたんだ。,1,I was looking at that mountain.
 山を……？,1,The mountain...?
 "小さいころ、よくここから眺めてたんだ。
 「いつか絶対てっぺんまで登ってやる！」って思ってた。",1,"I used to look at it from here all the time as a kid.
@@ -67481,8 +67481,8 @@ Guess it wasn't as complicated as I thought."
 難しいことを考えるのは性に合わないし！",1,"Hehe! Guess you're right.
 Overthinking things has never been my style!"
 いまの目標はひとつだけ――,1,I've got just one goal now—
-最強のハンターになること！,1,To become the strongest hunter!
-アンタってほんと……,1,You really are...
+最強のハンターになること！,1,Become the strongest hunter!
+アンタってほんと……,1,You're really...
 "はは……なんか眠くなっちゃったな。
 もう帰るよ。",1,"Heh... I'm getting kinda sleepy.
 I'd better head home."
@@ -67516,7 +67516,7 @@ The Bloom Cycle has only just begun..."
 すぐお薬をお出ししますから。",1,"If you start feeling unwell, Starborn, please come see me.
 I'll have some medicine for you right away."
 だ、ダメですよ！もう！,1,"N-no, you can't! Honestly!"
-どうしましたか？,1,What's the matter?
+どうしましたか？,1,What happened?
 元気になって安心したよ。,1,I'm relieved you're feeling better.
 "ごめんなさい。
 助けようと思っていたのに、逆に心配させてしまって……",1,"I'm sorry.
@@ -67608,7 +67608,7 @@ She always seems busy around this part of the cycle..."
 "ふたりとも早起きで、朝から元気でうらやましいなあ。
 わたしとドゥルは、いくら寝ても眠いのにぃ……",1,"I envy those two. They're up early and full of energy...
 Dur and I are still sleepy no matter how much we sleep..."
-ほら、こうやって話しているあいだにも……,1,"See, even while we're talking like this..."
+ほら、こうやって話しているあいだにも……,1,"Look, even while we're talking like this..."
 ドゥルルル……,1,Zrrr...
 これって……いびきと寝言、どっちなのだ？,1,Is that... snoring or talking in your sleep?
 "寝言……？ん……あれ、わたし、いま起きてる……？
@@ -67670,7 +67670,7 @@ And this is the Starborn, the new friend I just told you about."
 "あなたの事情は村中に伝わっているよ。
 はやく、はぐれてしまった仲間が見つかるといいね。",1,"Word's gotten around the village about what happened to you.
 I hope you find your friends soon."
-こら～！大妖精を無視するんじゃない！,1,Hey! Don't you dare ignore a Great Fairy!
+こら～！大妖精を無視するんじゃない！,1,Hey! Don't ignore the great fairy!
 あ！こ、これが噂の……,1,Oh! Y-you're the one I've heard about...
 フフーン♪そうそう、その顔が見たかったのだ！,1,"Heh heh♪ Yes, that's exactly the look I wanted to see!"
 子どもたちが見たっていう、空飛ぶおかしなキボか！？,1,You're the strange flying Kibo the kids saw?!
@@ -67683,13 +67683,13 @@ I've never met a ""<ruby=fairy>Shaamon</ruby>"" before."
 鷹の連峰のほうで知らない奴を見たと言っていたし。",1,"Not long ago, a militia patrol
 spotted someone they didn't recognize near the Hawk Range."
 "まあ、心配はいらないさ。
-なにがあっても、この村はおれが守るからな！",1,"Well, no need to worry.
-Whatever happens, I'll protect this village!"
+なにがあっても、この村はおれが守るからな！",1,"Well, there's no need to worry.
+No matter what happens, I'll protect this village!"
 ああ！シャルル村を襲ってくるヤツがいたら、アタシらで痛い目にあわせてやろう！,1,"Yeah! If anyone comes after Charlulu Village, we'll make them sorry they did!"
 おう！,1,You bet!
 さてと！そんじゃみんな揃ったし、そろそろ出発するか！,1,All right! Everyone's here. Let's get moving!
 危険な場所にはうかつに近づくなよ！,1,Watch where you're going! Stay out of danger!
-まかせとけって！,1,Leave it to us!
+まかせとけって！,1,Leave it to me!
 タッ、タッ……,1,I heard the soft patter of footsteps...
 "やっほー大狼さま、また来たよ。
 今日こそ星臨者の仲間の居場所を教えてください！気が向いたらでいいからさ！",1,"Hey, Great Wolf! It's me again.
@@ -67782,7 +67782,7 @@ That was ages ago, though. I hear they died out a long time back."
 "子どものころからこの谷で狩りをしてるけど、一度も見たことないし。
 アンタって、ほんとーに運がいいな！",1,"I've hunted in this valley since I was a kid, and I've never seen one.
 You're seriously lucky!"
-羽根か……？,1,A feather...?
+羽根か……？,1,Is it a feather...?
 綺麗な色と形をしてる……アビィが好きそうなのだ！,1,What a lovely shape and color... Abby would love this!
 うーん、でも……このあたりに結局、手がかりは――,1,"Hmm, but... I guess there aren't any clues around here—"
 ウル、避けろ！！,1,"Ur, dodge!!"
@@ -67801,7 +67801,7 @@ I've been flying nonstop since we left Lors Lains. That's a whole lot of exercis
 あ、そうだ。たしか……思い出したぞ！,1,"Oh, right! Hang on... now I remember!"
 じゃーん！ルルカの特製料理～！,1,Ta-da! Luruka's signature dish!
 ルミィ＆{playerName},1,Lumi & {playerName}
-おいおい、なに怯えてるんだ？味の心配でもしてるのか？,1,"Hey, hey, what are you so scared of? Worried about the taste or something?"
+おいおい、なに怯えてるんだ？味の心配でもしてるのか？,1,"Hey, what are you scared of? Are you worried about the taste?"
 "とーぜんなのだ！このまえの『トキメク言霊ノ秘薬』だって、
 危うく星臨者が目覚めなくなるとこだったんだぞ！",1,"Of course I am! Remember the ""Heart-Fluttering Elixir of Magic Words""?
 The Starborn nearly didn't wake up after that!"
@@ -67816,13 +67816,13 @@ The Starborn nearly didn't wake up after that!"
 キミはシフォンたちの捜索をだれより頑張ってるのに！",1,"No way I could eat before the Starborn!
 You've worked harder than anyone to find Chiffon and the others!"
 なにも考えずに食べてみるのだ！ルミィさまが見守ってるぞ！,1,"Go on, take a bite! Lumi-sama is watching over you!"
-うむ……んん……,1,Mm... mmm...
+うむ……んん……,1,Hmm... hmm...
 こ、これは……,1,Th-this is...
-おいしい！！,1,Delicious!!
+おいしい！！,1,It's delicious!!
 "うま味が凝縮されて、ほどよい柔らかさで……
 見た目から想像するよりもずっとおいしい！",1,"It's packed with savory flavor, and it's just tender enough...
 It tastes way better than it looks!"
-だろだろ～？,1,"Right, right~?"
+だろだろ～？,1,Right?
 "しかも、ルルカは栄養が偏らないように気を使うからさ。
 野菜と肉がちょうどよく入ってるんだ！ありがたいことだよな？へへっ。",1,"Luruka makes sure her meals are balanced, too.
 Just the right amount of veggies and meat! Aren't we lucky? Heh heh."
@@ -67832,13 +67832,13 @@ Just the right amount of veggies and meat! Aren't we lucky? Heh heh."
 きゃあああああ――",1,"Huff... huff...
 Aaaah—"
 きゃー。,1,Eek.
-ノノ、もっとはやく！,1,"Nono, faster!"
-ティティ、もっと、ゆっくり。,1,"Tiffy, go... slower."
+ノノ、もっとはやく！,1,"Nono, hurry up!"
+ティティ、もっと、ゆっくり。,1,"Tiffy, take it slow."
 "なんで、私がゆっくり！？
 こんなときも、待ってあげなきゃダメ？",1,"Why do I have to slow down?!
 Do I really have to wait for you at a time like this?"
 ティティとノノの仲、だから。,1,Because Tiffy and Nono are friends.
-私たちの友情って、そんなに脆いの！？,1,Is our friendship really that fragile!?
+私たちの友情って、そんなに脆いの！？,1,Is our friendship really that fragile?!
 あー、ぷーちゃんたち、抜け駆けよ！,1,Hey! Pu-chan and the others are getting a head start!
 わぁああ！だれか！助けてぇぇ！,1,"Aaaah! Somebody, help!"
 ブヒ！,1,Oink!
@@ -67847,7 +67847,7 @@ Do I really have to wait for you at a time like this?"
 角笛でっか……,1,That's a huge horn...
 テララ、このイノシシと戦ったことがあるの？,1,"Terara, have you fought this boar before?"
 ああ！なにを隠そう、この角笛はソイツの牙で作った戦利品だ。,1,Yep! This horn's my trophy. I made it out of that big guy's tusk.
-ほぉ～！,1,Ooh!
+ほぉ～！,1,Wow!
 昔はよく村を襲ってきてさ。そのたびにアタシが撃退してた！,1,It used to raid our village all the time. I drove it off every time!
 "コイツは気が荒くて、とんでもない怪力の持ち主だ。
 星臨者、気をつけろよ！",1,"It's mean and ridiculously strong.
@@ -67917,7 +67917,7 @@ We're looking for a settlement called Charlulu Village."
 "ノノと私はトレジャーハンター。
 世界中を旅しながら、だれも行かないような秘境を訪ねて、失われたお宝を探してるんですが……",1,"Nono and I are treasure hunters.
 We travel the world, venturing into places no one goes to look for lost treasure, but..."
-これを見てください！,1,Take a look at this!
+これを見てください！,1,Please take a look at this!
 ずいぶん古い本なのだ、角がもうボロッボロ。,1,That book's ancient. Just look at those battered corners!
 "表紙のこの文字は……縦の線に横の……
 あっ、最後の字は『レイ』か？",1,"These marks on the cover... vertical lines, horizontal lines...
@@ -67960,12 +67960,12 @@ Once you reach it, just head down from there."
 "そうだ！そのうち平原が見えてくる。アタシらは遠吠え平原って呼んでるんだけど。
 まっ、とにかくまーっすぐ南に進み続ければ村には着く！",1,"Right! Soon you'll come to a stretch of grassland we call the Wolfhowl Plains.
 Anyway, keep going straight south and you'll hit the village!"
-平原には監視塔もある。迷ったら、そこでまた道を聞くといい。,1,"There's a watchtower on the plains too. If you get lost, ask for directions there."
+平原には監視塔もある。迷ったら、そこでまた道を聞くといい。,1,"There's also a watchtower on the plains. If you get lost, ask for directions there again."
 助かりました！本当に、本当に……ありがとうございます！,1,"That helps so much! Really, truly... thank you!"
 いいひとたち。,1,Good people.
-あ！そうだ！ちょっと待ってくださいね。,1,Ah! That's right! Please wait a moment.
+あ！そうだ！ちょっと待ってくださいね。,1,Oh! That's right! Please wait a moment.
 よいしょっと！たしかここに――,1,Heave-ho! I'm sure it's in here somewhere—
-どうしたんだ……？,1,What's going on...?
+どうしたんだ……？,1,What's wrong...?
 "お礼の品を受け取ってください！
 みなさんには命を助けていただきましたから。",1,"Please take this as a thank-you!
 You saved our lives, after all."
@@ -68020,7 +68020,7 @@ We're just returning the favor."
 "またシャルル村でお会いできたらうれしいです！
 道中、お気をつけて！",1,"I hope we see you again in Charlulu Village!
 Safe travels!"
-またね。,1,See you.
+またね。,1,See you later.
 ここ……なんでこんなことになってんだ？,1,What... happened here?
 "雪でも降ったのか……？植物だけじゃない、岩肌まで真っ白だ。
 こんなのはじめてだぞ！",1,"Did it snow...? Even the rocks are white, along with all the plants.
@@ -68030,7 +68030,7 @@ I've never seen anything like this!"
 ちょっと綺麗かも。,1,It's kind of   pretty.
 触ってもいいかな。,1,Can I touch    it?
 たしかに……うっかりスノーブルのアイスと間違えちゃいそうなのだ……！,1,Yeah... You could almost mistake it for Snow Bull ice cream...!
-はっ、いかんいかん！食べもののことを考えてる場合じゃない！,1,"Ah, no, no! This is no time to think about food!"
+はっ、いかんいかん！食べもののことを考えてる場合じゃない！,1,Oh no! This isn't the time to think about food!
 "手を伸ばして地面を撫でる。指先からぞくりとするような冷えきった感覚が伝わってきた。
 生命の気配はどこにも感じられない。",1,"I reached out and brushed the ground. An icy chill ran up from my fingertips.
 I couldn't sense any life here at all."
@@ -68191,7 +68191,7 @@ No point in butting heads with you, Lumi..."
 "フン……ところで、ここが翼人のテリトリーだと言ってたな……
 それなら、翼人たちはシフォンの居場所を知ってるかもしれないぞ。",1,"Hmph... You said this is Wingfolk territory, right?
 Then they might know where Chiffon is."
-いっそのこと、声をかけて聞いてみるのはどうなのだ？,1,Why not just call out and ask them?
+いっそのこと、声をかけて聞いてみるのはどうなのだ？,1,Why not just talk to them and ask?
 聞くまえにケンカにならなきゃいいけどな……,1,I just hope we get to ask before a fight breaks out...
 "まっ、うっかりヤツらに出くわしても心配はいらないぞ。
 このシャルル村いちのハンターがついてるからな！",1,"Well, if we do run into them, don't worry.
@@ -68204,7 +68204,7 @@ then we might've come all this way for nothing..."
 "うむ、ウィスパーツリーはロースランサに生える植物なのだ。
 ほかの場所で見ることはほとんどない。",1,"Right. Whisper Trees grow in Lors Lains.
 You hardly ever see them anywhere else."
-まあ、この森がどうかは……,1,"Well, as for this forest..."
+まあ、この森がどうかは……,1,"Well, I don't know about this forest..."
 待て！！,1,Hold it!!
 この獲物は、アタシがもらったわ。,1,This one's mine.
 "はあぁ？この翼人のガキが。
@@ -68267,7 +68267,7 @@ Of course nobody else could make a noise like that!"
 いつもはだいたい携帯してる干し肉を食べることが多いんだ。",1,"Well, today I had Luruka's home cooking.
 Usually I just eat the jerky I carry with me."
 って、真面目に答えてるし！,1,"Wait, you're actually answering?!"
-ちなみにあたしはフルーツと野菜のパイがだーい好きなのだ！,1,"And for the record, I looove fruit and vegetable pie!"
+ちなみにあたしはフルーツと野菜のパイがだーい好きなのだ！,1,"By the way, I really love fruit and vegetable pies!"
 こうなったらしかたない。ここで白黒つけたら？,1,"Well, if it's come to this, why not settle it here and now?"
 その勝負、僕が預かろう。審判は任せて！|その勝負、私が預かるよ。審判は任せて！,1,I'll oversee the duel. I'll be your referee!|I'll oversee the duel. I'll be your referee!
 待てまて！星臨者のおふざけに乗っちゃダメだぞ！,1,"Whoa, hold on! Don't go along with the Starborn's joke!"
@@ -68314,7 +68314,7 @@ They've been giving us trouble."
 先生が言うには、『凶獣』って名前らしいわ。,1,"My teacher says they're called ""fiendbeasts."""
 凶獣？そっちにも出たのか！,1,"Fiendbeasts? You've got them over there, too?!"
 近ごろヤツらの動きがやけに活発なのだ。原因はいったい――,1,They've been a lot more active lately. What's behind it—
-どうしたのだ？これはさっき言ってた合図じゃないのか？,1,What's wrong? Isn't that the signal she mentioned?
+どうしたのだ？これはさっき言ってた合図じゃないのか？,1,What's wrong? Isn't this the signal you just mentioned?
 違う！これは翼人の救援信号だ！,1,No! That's the Wingfolk's distress signal!
 "ごめん。狩りに出た仲間になにかあったみたい。すぐに行かなきゃ！
 アンタたちは里で待ってて！場所はそこの狼しっぽ娘が知ってるわ！",1,"Sorry! Something must've happened to the hunting party. I have to go!
@@ -68337,7 +68337,7 @@ The Wingfolk caught me and threw me out, though..."
 "アタシは凶獣をボコりに行くんだからな！
 あの翼もちどもを助けるためじゃない！",1,"I'm going to clobber some fiendbeasts!
 Don't think I'm doing it to save those featherheads!"
-……これで最後でしょうか？,1,...Is this the last of them?
+……これで最後でしょうか？,1,...Is this the last one?
 隊長……凶獣の気配、すべて消失……！,1,Captain... I can't sense any more fiendbeasts!
 "恐ろしい敵だったな。
 シンフォーリアの助言に従い、コアを破壊していなければ危ういところだった。",1,"That was a fearsome enemy.
@@ -68405,7 +68405,7 @@ and in the end you had to find me, Starborn..."
 "まあまあ……あれは完全な事故！だーれも悪くないのだ！
 それよりも、こうしてまた会えたことに感謝しないと！",1,"Hey, it was an accident! Nobody's to blame!
 Let's just be glad we're together again!"
-……ええ、そうですね！,1,"...Yes, you're right!"
+……ええ、そうですね！,1,"...Yes, that's right!"
 ところで、こちらにはどうやって来たのですか？,1,"By the way, how did you get here?"
 うーん、話せば長くなるのだ……,1,"Hmm, it's a long story..."
 ここ数日のことをシンフォーリアに伝えた。,1,I told Symphoria what had happened over the last few days.
@@ -68485,11 +68485,11 @@ You held the front line against that pack of fiendbeasts. That's how we made it 
 I'm Zank, captain of the Wingguard Warriors."
 はじめまして、僕は{playerName}。|はじめまして、私は{playerName}。,1,Nice to meet you. I'm {playerName}.|Nice to meet you. I'm {playerName}.
 この大妖精のことは、ルミィさまと呼ぶといい！,1,You may call this great fairy Lumi-sama!
-ンン……アタシはテララだ……よろしく。,1,Nn... I'm Terara... nice to meet you.
+ンン……アタシはテララだ……よろしく。,1,Hmm... I'm Terara... Nice to meet you.
 "あれれ～？いきなり声が小さくなったのだ。
 いつもなら、「アタシはシャルル村の最強ハンターだ！」とか言いそうなのにな～",1,"Oh? Someone got awfully quiet all of a sudden.
 Normally you'd be saying, ""I'm the strongest hunter in Charlulu Village!"""
-こら、黙ってろ……！,1,"Hey, keep quiet...!"
+こら、黙ってろ……！,1,"Hey, just shut up...!"
 "はは！諸君らに翼衛戦士を代表して礼を言う。
 君たちの助けがなければ、我々のなかから空に還る者が出ていただろう。",1,"Ha ha! You have my thanks on behalf of the Wingguard Warriors.
 Without you, some of us might have returned to the sky."
@@ -68513,7 +68513,7 @@ I-I'll go see how everyone else is doing!"
 "ところで、気になっていたのですが……この森の凶獣の数は明らかにおかしいですね。
 皆さんを探すあいだにも、幾度となく凶獣に遭遇しました。",1,"Something's been bothering me... There are far too many fiendbeasts in this forest.
 I kept running into them while I was looking for you."
-もしかしたら、なにか異変が起こっているかもしれません……,1,Perhaps something unusual is happening...
+もしかしたら、なにか異変が起こっているかもしれません……,1,Maybe something unusual is happening...
 "諸君、ひとつ頼みがある。
 もうすこし手を貸してもらえないだろうか。",1,"I have a favor to ask you all.
 Could I count on your help a little longer?"
@@ -68572,7 +68572,7 @@ and Lumi will blow away!"""
 そうだ、ルミィ、星臨者を連れて一緒に飛べないのか？",1,"Sure, but if you fly up there, Lumi, what about everyone else?
 We've got injured people, and the Starborn still needs a way up...
 Wait, could you carry the Starborn up with you?"
-うーっ……,1,Uu...
+うーっ……,1,Ugh...
 そんな無茶だって……,1,That's         ridiculous...
 よっ、力持ち！頼れる～,1,Strong! We can count on you.
 "フン！大妖精にできないことはない！
@@ -68582,7 +68582,7 @@ And now's my chance to prove it!"
 ま、まあ、やってできないことはない。,1,"W-well, it's not like I can't do it..."
 そこまで言うなら、やってやるのだ！,1,"Well, if you insist!"
 そ、そうだぞ！大妖精の偉大さを見せてやるのだ！,1,Th-that's right! I'll show you what a great fairy can do!
-ふぅ、ダメなのだ、これが全力……,1,"Phew, no good. That's all I've got..."
+ふぅ、ダメなのだ、これが全力……,1,"Phew, it's no good. This is all I can do..."
 諦めんのはやっ！,1,You gave up fast!
 （木の枝で小突かれた程度にしか感じなかった。本当に力を入れたのかな？）,1,(It barely felt like a poke from a twig. Was she even trying?)
 パモーラ、それにスカイホークたち！,1,Pamora and the Skyhawks!
@@ -68605,8 +68605,8 @@ Besides, the Starborn and I are a package deal now!"
 それではスカイホーク、出発だ！,1,"All right, Skyhawks, let's go!"
 このさきが風隠れ岩よ。,1,Windbreak Weir is just ahead.
 おぉ！あんな高いところに集落が！さすがは翼人なのだ。,1,"Wow! A whole village, way up there! Leave it to the Wingfolk."
-うっ……まだ胸がドキドキしてるよ……,1,Ugh... my heart's still pounding...
-ん？アンタ、なんで仲間と一緒に行かないんだ？,1,Hm? Why aren't you going with your friends?
+うっ……まだ胸がドキドキしてるよ……,1,Ugh... my heart is still racing...
+ん？アンタ、なんで仲間と一緒に行かないんだ？,1,Huh? Why don't you go with your friends?
 スカイホークに乗ったくらいで腰を抜かすなんて……,1,Riding one Skyhawk was enough to make your legs give out...
 おい、ケンカ売ってんのか……,1,"Hey, are you picking a fight...?"
 ありがと……,1,Thanks...
@@ -68616,19 +68616,19 @@ Besides, the Starborn and I are a package deal now!"
 お、おう……どういたしまして。,1,O-oh... You're welcome.
 見事な戦いぶりだったよ。アタシが見くびってたわ。,1,You fought well. I underestimated you.
 えっ、そ、そうか……そっちもなかなかだったぞ！,1,"O-oh, yeah? You were pretty good, too!"
-アタシはまだまだなの……もっと頑張らなきゃ……,1,I've still got a long way to go... I have to try harder...
+アタシはまだまだなの……もっと頑張らなきゃ……,1,I still have a long way to go... I need to work even harder...
 いきなり弱気になって。どうしたんだ？,1,What's with the sudden lack of confidence?
-なんでもないわ！,1,It's nothing!
+なんでもないわ！,1,It's nothing at all!
 変なヤツ……,1,Weirdo...
 だけど、翼人も……ちゃんと感謝できるんだな……,1,Still... I guess Wingfolk know how to say thanks after all...
-テララ、大丈夫ですか？,1,"Terara, are you all right?"
+テララ、大丈夫ですか？,1,"Terara, are you okay?"
 "あっ……ああ、もちろん！
 ちょっとここで休んでくから、気にしないでさきに行っててくれ！",1,"Oh... yeah, of course I'm okay!
 Just resting here a minute. Go on ahead without me!"
 "ううっ、スカイホークは野生的なのだ。
 さすがのルミィさまもちょっとクラクラするぞ。",1,"Ugh, those Skyhawks are a wild ride.
 Even Lumi-sama feels a little dizzy."
-はぁーあ、アビィが恋しいのだ……,1,*Siiigh*... I miss Abby...
+はぁーあ、アビィが恋しいのだ……,1,Sigh... I miss Abby...
 アビィ、大丈夫かな？,1,I wonder if Abby's okay.
 "心配はいりません。
 アビィが目覚めたら、ガーデナーがすぐに知らせをくれるはずです。",1,"There's no need to worry.
@@ -68796,7 +68796,7 @@ I haven't eaten anything yet!"
 とにかくこの薬を飲んで。何日か安静にすれば治るはずだから。",1,"...Then you've got too many medals.
 Now take this medicine. A few days of rest should do it."
 ぐうぅっ……これ、すごく苦いぞ……,1,Ugh... this is really bitter...
-わかる。,1,I know.
+わかる。,1,I get it.
 あっ！キミたちか！,1,Oh! It's you lot!
 紹介するわ。アタシたちのシャーマン、サトゥルよ。,1,"Let me introduce you. This is Satul, our shaman."
 "あなたたちは……シンフォーリアさんの仲間の方々ね？
@@ -68819,10 +68819,10 @@ They only grow up on high cliffs, so I bet you've never seen them anywhere else.
 ここはキボたちの訓練所よ。教えてるのは鷹匠のパルカ。,1,"This is where we train the Kibo. That's Parca, the falconer who trains them."
 スカイホークは鷹神さまの末裔……それに翼人の大切な戦友でもあるから、みんな頼りにしてるわ。,1,"Skyhawks descend from the Hawk God... They're also the Wingfolk's trusted comrades-in-arms, so we all count on them."
 さあ、お食べ。,1,"Here, eat up."
-おぉっ、なにを食べてるのだ～？,1,"Ohh, what are you eating~?"
-って、草ばっかりなのだ……ガヤックと同じものを食べてるのか？,1,"Wait, it's all grass... Are you eating the same thing as Gayak?"
+おぉっ、なにを食べてるのだ～？,1,Oh! What are you eating?
+って、草ばっかりなのだ……ガヤックと同じものを食べてるのか？,1,"Wait, it's all grass... Are they eating the same thing as Gayak?"
 変だぞ。スカイホークは魚や肉が好きじゃなかったか……？,1,That's odd. Don't Skyhawks like fish and meat...?
-それはそうだけど……,1,"That's true, but..."
+それはそうだけど……,1,That's true... though...
 "おぉ、パモーラなのだ！たしか<ruby=ホークガル>鷹主</ruby>のキボだったか？
 周りのスカイホークとなんだかぜんぜん違うぞ？",1,"Oh, it's Pamora! The Hawkguard's Kibo, right?
 Pamora looks nothing like the other Skyhawks here."
@@ -68847,7 +68847,7 @@ Pamora only answers to the Hawkguard. I get ignored all the time, too."
 ちっちゃい子のちっちゃい子が、やっぱりちっちゃくて主に似てると……）",1,"(Right... so according to the little one,
 the little one's little one is little too, and takes after its owner...)"
 むー？いま、すっごく失礼なことを考えただろう！,1,"Hmm? You just thought something really rude, didn't you?!"
-ふぅ～いい眺めなのだ！,1,Phew~ What a view!
+ふぅ～いい眺めなのだ！,1,"Phew, what a great view!"
 あそこにある大きな彫像はなに？,1,What's that big statue over there?
 あれは、鷹神さま。空を翔ける風隠れ岩の守り神よ。,1,"That's the Hawk God, who soars through the skies and guards Windbreak Weir."
 "すごいでしょ？鷹神さまは、あの頂からいつもアタシたちを見てるんだから。
@@ -68910,7 +68910,7 @@ It's a delicacy any Wingfolk would relish!"
 "君はシャルル村の者か……なるほど？
 以前こっそり風隠れ岩に忍び込んだのは、君だな。",1,"You're from Charlulu Village... I see.
 You're the one who snuck into Windbreak Weir before, aren't you?"
-へへ……えっとぉ、はじめまして。アタシはテララ。,1,"Hehe...um, nice to meet you. I'm Terara."
+へへ……えっとぉ、はじめまして。アタシはテララ。,1,"Hehe... Um, nice to meet you. I'm Terara."
 "ああ、ようこそ。
 シャルル村の村長にもよろしく伝えてくれ。",1,"Well, you're welcome here.
 Give my regards to the Village Chief of Charlulu Village, would you?"
@@ -68935,7 +68935,7 @@ If you ever need help, you can count on me."
 ピィー！,1,Fweee!
 パモーラ、頼んだぞ。,1,"Pamora, I'm counting on you."
 振り落とされないようにね！,1,Hang on tight so you don't get thrown off!
-はあぁ……やっと――,1,Haaah... finally—
+はあぁ……やっと――,1,Haaaa... Finally—
 到着したのだ……,1,We made it...
 ありがとう、パモーラ。ほかのみんなも。,1,"Thank you, Pamora. And thanks to the rest of you, too."
 この子、星臨者を見て喉を鳴らしてるけど……まさか食べようとしてるのか……？,1,"It's looking right at you and making that sound, Starborn... You don't think it wants to eat you, do you...?"
@@ -68947,27 +68947,27 @@ The falconer at Windbreak Weir told me takitobi are a Skyhawk favorite."
 落ち込んでいるようです。私の分をあげましょう。,1,It looks disappointed. It can have my share.
 シンフォーリアが魚を投げると、スカイホークは器用に丸呑みした。,1,"I watched Symphoria toss the fish, and the Skyhawk swallowed it whole with ease."
 シュカーッ♪,1,Skree♪
-まだ食べたいなら、こちらにありますよ。,1,"If you still want more, I have some right here."
-グルル。,1,Gururu.
+まだ食べたいなら、こちらにありますよ。,1,"If you're still hungry, there's more here."
+グルル。,1,Grrr.
 ピシャアアーッ！,1,Screee!
 あ……行ってしまいましたね。,1,Oh... There it goes.
 パモーラのヤツ～プライドが高いのだ。,1,That Pamora sure is proud.
-これ、やるよ。,1,"Here, take this."
-テララは食べないの？,1,"Terara, aren't you going to eat?"
+これ、やるよ。,1,"Here, you can have this."
+テララは食べないの？,1,"Aren't you eating, Terara?"
 "アタシは魚より肉の方が好きなんだ！
 それに、翼人の食べものなんかに興味ない。",1,"I like meat better than fish!
 Besides, I'm not interested in Wingfolk food."
 "いらないならあたしがもらうのだ！
 こっちはもうおなかペコペコだからな～！",1,"If you don't want it, I'll take it!
 I'm starving over here!"
-あーん……,1,Aah...
+あーん……,1,Ahhh...
 なあ……それ、どんな味がするんだ？,1,Hey... what does that taste like?
 "フフン、まだ食べてないのだ！
 まったく……パモーラみたいに強がっちゃって……そのうち後悔するぞ？
 今回は返してやる。ルミィさまは肉なんて食べないからな！",1,"Hmph, I haven't taken a bite yet!
 Honestly, you're putting on a brave face just like Pamora. You'll regret it sooner or later, you know.
 Here, you can have it back. Lumi-sama doesn't eat meat, anyway!"
-うぅ……まあひとくち食べるくらいなら……,1,"Ugh... well, I guess one bite wouldn't hurt..."
+うぅ……まあひとくち食べるくらいなら……,1,"Ugh... well, if it's just a bite..."
 テララは警戒するように、においを嗅いだあと、舌先でぺろりと舐めた。,1,"I watched Terara sniff it warily, then give it a little lick."
 星臨者……前言撤回だ！こっ、この魚……！,1,Starborn... I take it all back! Th-this fish...!
 （僕も食べてみよう……）|（私も食べてみよう……）,1,(I'll try some too...)|(I'll try some too...)
@@ -68989,7 +68989,7 @@ That rich, natural flavor fills my whole mouth!)"
 足りなければ、私の分も差し上げます。あまり肉は食べませんので。,1,"If you want more, you can have my share. I don't eat much meat."
 シンフォーリア、あの……気になってたんだけど……,1,"Symphoria, um... Something's been bothering me..."
 翼人の里って、食料不足だったりする？,1,Is the Wingfolk village running short on food?
-え……？どうしてそう思われたのですか？,1,Huh...? Why would you think that?
+え……？どうしてそう思われたのですか？,1,Huh...? Why did you think that?
 屋台で見かけた料理。,1,A dish I saw   at a stall.
 リンカとシャーマンの話。,1,Linka and the  shaman.
 スカイホークのおねだり。,1,Skyhawk        begging.
@@ -69050,16 +69050,16 @@ When the Wingfolk's prey fled into Charlulu Village's territory, the only way to
 We found your friends safe and sound, Starborn. Now I can go home with my head held high!"
 さあ、ウル！家に帰るぞ！,1,"Come on, Ur! We're going home!"
 こら、起きろ！！,1,"Hey, wake up!!"
-はっ！？だ、だれだ！敵襲かぁ！？,1,Huh?! W-who's there?! Are we under attack?!
+はっ！？だ、だれだ！敵襲かぁ！？,1,Huh?! Who is it?! An enemy attack?!
 なんだぁ、テララと星臨者か……,1,"Oh, it's you, Terara. And the Starborn..."
 あとはシャアモンと……んん？おっきいシャアモンもいるのか？,1,"And the Shaamon... Huh? Is that a big Shaamon with you, too?"
-妖精とエルフは違うのだ！,1,Fairies and elves aren't the same!
+妖精とエルフは違うのだ！,1,A fairy and an elf are not the same thing!
 はじめまして、私はシンフォーリア。星臨者さまのお伴をしています。,1,"Nice to meet you. I'm Symphoria, traveling with the Starborn."
 おおぉ……高貴なエルフがシャルル村に……？,1,Ohhh... A noble elf in Charlulu Village...?
 星臨者、仲間が見つかってよかったなぁ……じゃ、オレ寝るわ。,1,"Glad you found your friends, Starborn... Anyway, I'm going back to sleep."
-この……いいかげんに……,1,You... enough already...
-おーきーろー！！,1,Waaake uuup!!
-いてててぇ！起きてる！起きてるってぇ！,1,"Ouch ouch ouch! I'm up! I'm up, I tell ya!"
+この……いいかげんに……,1,"Why, you... I've had enough of this..."
+おーきーろー！！,1,Wake! Up!
+いてててぇ！起きてる！起きてるってぇ！,1,"Ow, ow, ow! I'm up! I said I'm up!"
 "ソール！いつもいつも手抜きすんのは大目に見てたけど、
 門の見張りしてるときに寝るなんて、どーいうつもりだ！？",1,"Sol! I've always let you get away with slacking off,
 but what were you thinking, falling asleep on gate duty?!"
@@ -69075,9 +69075,9 @@ Look at 'em. All puffy, see...?"
 You have no idea how rough I've had it... Not that you'd understand if I told you!"
 あはは……ごめんごめん。誤解してた……,1,Heh heh... Sorry. I got the wrong idea...
 "まぁいいや。いまカニアが村長と見張りの交代時間を相談してるから……
-ちったぁよくなるだろうしな。",1,"Whatever. Kania's talking with the Village Chief about switching up the watch shifts right now, so...
-it should get a bit better."
-ふむ、村長は家か。あたしたちも行こう。村長にはやく伝えないとな！,1,"Hmm, so the Village Chief is at home. Let's go too. We need to tell him right away!"
+ちったぁよくなるだろうしな。",1,"Ah, forget it. Kania's working out the guard shifts with the chief now...
+Things ought to get a little better."
+ふむ、村長は家か。あたしたちも行こう。村長にはやく伝えないとな！,1,"Hmm, the Chief's at home? Let's go too. We need to tell him soon!"
 あっ！そうだ、ソール。パミーがふたり来なかったか？,1,"Oh, right! Sol, have two Pammies come through here?"
 パミーってなんだぁ？,1,What's a Pammy?
 "えっとな……背が低くて、大きな耳で……
@@ -69088,16 +69088,16 @@ Oh, right! Two travelers with a Boaraga!"
 Come to think of it, they said you showed them the way, Terara."
 村にいるってことは……ほんとに、あの地図でシャルル村にたどり着いたのか！？,1,They're in the village? You mean they actually found Charlulu Village with that map?!
 "ほーらな。言っただろ！アタシは村一番のハンター！
-ガイドなんてラクショーだってさ！",1,"Seee? Told you! I'm the best hunter in the village!
-Guiding is a piece of cake!"
+ガイドなんてラクショーだってさ！",1,"See? I told you! I'm the best hunter in the village!
+Showing people the way is a piece of cake!"
 いやぁ……,1,"Well, see..."
 "話を聞いたら、その地図で逆方向に行っちまったらしいぞ？
 ちょうど木の実を採りに出たやつがいて、連れ帰ったらしい。",1,"From what I heard, they followed that map in the opposite direction.
 Someone out gathering fruit happened to find them and brought them back."
-え……それって……,1,Eh... that means...
+え……それって……,1,Huh... that means...
 "アタシが描いた地図をちゃんと見てなかったのか！？
-はぁ……あんなに細かく描いてやったのになあ……",1,"Didn't they look at my map properly!?
-*Sigh*... And I drew it in so much detail, too..."
+はぁ……あんなに細かく描いてやったのになあ……",1,"Didn't they look at the map I drew?!
+Ugh... I put so much detail into it..."
 いやいや、その地図のせいなのだ！,1,"No, no! It was the map's fault!"
 "まったく、この狼しっぽ娘のガイドでシフォンを見つけられたのは、
 ほんとに運がよかったのだ……",1,"Honestly, with this wolf-tailed girl as our guide,
@@ -69120,7 +69120,7 @@ I see you've found your friends, Starborn."
 シンフォーリアと申します。星臨者さまの旅に同行しています。",1,"It's an honor to meet you, Chief.
 My name is Symphoria. I'm traveling with the Starborn."
 おお……ウッドエルフか。お目にかかるのはひさしぶりじゃのう。,1,Oh... a Forest Elf. It's been a long time since I met one.
-エルフに会ったことが？,1,You've met an elf before?
+エルフに会ったことが？,1,Have you ever met an elf?
 "うむ、若い時分にロースランサまで行ったことがあってのう……
 あの老いた予言者……ルカ……いや、シラルカだったかの……？",1,"Aye, I went all the way to Lors Lains in my younger days...
 That old prophet... Luka... no, Shiraluka, was it...?"
@@ -69134,7 +69134,7 @@ Please allow me to pay my respects on his behalf."
 "ほう、あの老翁の弟子か。どうりでどうりで……
 だが、まだまだ成長途中のようじゃな。このまま精進なさい。",1,"Ah, that old fellow's pupil. That explains it...
 But you've still got room to grow, I see. Keep up your studies."
-あの……見ただけでおわかりに？,1,Um... you could tell just by looking?
+あの……見ただけでおわかりに？,1,Um... can you tell just by looking?
 ほっほ、ウッドエルフのことは、それなりに知っておる。,1,Ho ho. I know a thing or two about Forest Elves.
 も～！じっちゃん、まーた話をでっかくして！,1,"Come on, Grandpa! There you go exaggerating again!"
 "なあ、アンタたちも真に受けすぎるなよ？
@@ -69187,7 +69187,7 @@ They crossed the boundary only the other day!
 They hurt our hunters and stole their game!"
 村を守る手も足りないっていうのに、連中を助ける余裕なんて！,1,We can barely defend our own village! How are we supposed to help them?
 翼人なんて、放っておけばいいんです！,1,We ought to leave the Wingfolk to fend for themselves!
-落ち着かんか、カニア。,1,"Calm yourself, Kania."
+落ち着かんか、カニア。,1,"Calm down, Kania."
 ぐっ……すみません。おれは見回りに、行ってきます。,1,Ngh... Forgive me. I'll go make my rounds.
 では、私も失礼しよう。,1,Then I'd best be going too.
 待たぬか。ラル、おぬしはどう思っておるんじゃ？,1,"Wait a moment. What do you think, Ral?"
@@ -69262,15 +69262,15 @@ Our fields are too small to grow that much."
 こちらは……星臨者さまが仰っていたエルフのお連れの方ですね。",1,"Oh, Starborn.
 And this must be the Elf companion you mentioned."
 はじめまして、シンフォーリアと申します。,1,Nice to meet you. My name is Symphoria.
-エルフの方は、みなさん綺麗ですね……,1,You elves are all so beautiful...
+エルフの方は、みなさん綺麗ですね……,1,"The elves are all beautiful, aren't they..."
 "あっ！ご、ごめんなさい。つい、見惚れてしまいました。
 わたしはルルカ……シャルル村のシャーマンです。",1,"Oh! I-I'm sorry. I couldn't help staring.
 I'm Luruka, the shaman of Charlulu Village."
-オイラはリリカ！ボスのために、この農園を管理してるんだ！,1,I'm Lilica! I manage this farm for the boss!
+オイラはリリカ！ボスのために、この農園を管理してるんだ！,1,I'm Lilica! I run this farm for the boss!
 "農園とその管理者……ですか？
 星臨者さま、知らないうちに仲間がたくさん増えましたね。",1,"A farm, and someone to run it...?
 You've made quite a few friends since we got separated, Starborn."
-ボス！今日はどんなご用でしょうか！,1,Boss! What can I do for you today?
+ボス！今日はどんなご用でしょうか！,1,Boss! What do you need today?
 村長との話をルルカとリリカに伝えた。,1,I told Luruka and Lilica about my talk with the Chief.
 この農園でもっとたくさんの作物を育てて、食料不足を解決する、ということですか……,1,So you want to grow more crops here on the farm to make up for the food shortage...?
 そーいうこと！そんで翼人と手を組んで、凶獣を倒すのだ！,1,That's right! Then we can join forces with the Wingfolk and take down the fiendbeasts!
@@ -69299,9 +69299,9 @@ She can handle even the unruliest magical plants in Highgarden. Tantaloma will b
 "ごめんなさい。お手伝いしたいのですが……
 わたしは火祭りの準備にかかりきりで……",1,"I'm sorry. I'd like to help...
 but getting ready for the fire festival is taking up all my time."
-大丈夫！農園のことは任せて。,1,It's okay! Leave the Farm to me.
+大丈夫！農園のことは任せて。,1,Don't worry! Leave the farm to me.
 ありがとうございます。では、わたしは戻りますね。,1,"Thank you. I'll head back, then."
-やっと終わったぁ～もう眠いのだぁ……,1,It's finally done~ I'm so sleepy now...
+やっと終わったぁ～もう眠いのだぁ……,1,It's finally over! I'm already sleepy...
 お疲れさま、シンフォーリア。ここに座って、ちょっと休もう。,1,"Good work, Symphoria. Let's sit here and rest a little."
 "ふぅ……気持ちのよい汗をかきました。
 ひさしぶりに時間をかけて土地の手入れをしたら、なんだか懐かしい気分です。",1,"Phew... It felt good to work up a sweat.
@@ -69331,7 +69331,7 @@ I meant to set out for Lors Lains as soon as I found you, Starborn..."
 I can't stand by and watch fiendbeasts lay waste to such a lovely place."
 いいえ……お礼なんて。これは、私の意思でもありますから。,1,"Oh, there's no need to thank me. I want to do this, too."
 そうだ。これを返しておくよ。|そうそう。これを返しておくね。,1,"Oh, right. I should give this back.|Oh, right. I should give this back."
-これは……私のウィスパーフラワー？,1,This is... my Whisper Flower?
+これは……私のウィスパーフラワー？,1,Is this... my Whisper Flower?
 この花を手がかりに、シンフォーリアを見つけたんだ。|この花を手がかりに、シンフォーリアを見つけたの。,1,This flower led me to you.|This flower led me to you.
 "目が覚めてすぐに、私を探しに出たとルミィから聞きました。
 どうしてそんな無茶を……",1,"Lumi told me you went looking for me as soon as you woke up.
@@ -69339,10 +69339,10 @@ Why would you risk doing that...?"
 心配だったから……|心配だったから……,1,Because I was  worried... | Because I was worried...
 だって特別な存在だから。|だって特別な存在だもん。,1,Because you're special to me.|Because you're special to me.
 仲間なんだ。放っておけない。|仲間だもん。放っておけないよ。,1,We're friends. I had to help.|We're friends. I had to help.
-シンフォーリア？どうかした？,1,Symphoria? Is something wrong?
+シンフォーリア？どうかした？,1,Symphoria? What's wrong?
 ただ……あのシャドウブレイズとの戦いのときも、こうして私を探しに来てくれたことも……,1,"It's just... You helped me when we fought Shadow Blaze, and then you came looking for me..."
 私の使命は星臨者さまを守ること……なのに、私のほうが守られている気がして……,1,"My duty is to protect you, Starborn... Yet I feel like you're the one protecting me..."
-なんども助けてくださって、本当にありがとうございます。,1,Thank you so much for saving me again and again.
+なんども助けてくださって、本当にありがとうございます。,1,Thank you so much for helping me so many times.
 "翼人の里にいるときも、星臨者さまのことが心配で……
 崖の端に立ち、風のなかにあなたの気配を探していました。",1,"Even while staying with the Wingfolk, I couldn't stop worrying about you, Starborn...
 I would stand at the edge of the cliff, searching for any trace of you in the wind."
@@ -69414,7 +69414,7 @@ I'll never let you face danger alone again—"
 私がこの世界で最初に出会った、特別な存在だもん。",1,"Because, Symphoria...
 you were the first person I met in this world, and you're special to me.|Because, Symphoria...
 you were the first person I met in this world, and you're special to me."
-うう～眠っちゃったのだ……なにかあったのか？,1,Ugh~ I fell asleep... Did something happen?
+うう～眠っちゃったのだ……なにかあったのか？,1,"Ugh, I fell asleep... Did something happen?"
 いいえ、ただ星臨者さまと……いろいろと、お話をしていました。,1,"No, the Starborn and I were just... talking about a few things."
 ええっ！？見逃しちゃいけないとこを見逃した気分だぞ！,1,Huh?! I feel like I missed something important!
 そ、そんな、私たちはなにも。,1,"N-no, really, we weren't doing anything."
@@ -69442,7 +69442,7 @@ What do you say to taking them on as your first apprentices?"
 "この地に来たのははじめてですが、ほんの数日過ごしただけでわかりました。
 ここの獣人の皆さんの風習は、書物に書かれた内容とまるで違っています……",1,"It's my first time here, but one thing became clear after just a few days.
 The customs of the Furrians here are quite different from what I've read in books..."
-この土地のことを、もっと知りたくなってしまいました！,1,I find myself wanting to know more about this land!
+この土地のことを、もっと知りたくなってしまいました！,1,I really want to learn more about this place!
 ほっほ。師と同じで、知識欲が旺盛じゃのう。,1,Ho ho. You're just like your teacher. Always hungry for knowledge.
 だが、すべてを語ろうとすれば、長いながーい話になるぞ。,1,"It'll be a loooong story if I tell you everything, though."
 ええ！ぜひ最初からお願いします！,1,"Yes, please start from the very beginning!"
@@ -69481,7 +69481,7 @@ I'm glad you have, but it's nearly lunchtime. I'm getting hungry myself..."
 それじゃ、遠慮なく！,1,"Well, if you insist!"
 はむ！……にっがぁ～！,1,Nom! ...So bitter!
 この苦みこそ本物の味わい……わしの蔵、秘蔵の一品じゃ。,1,That bitterness is what gives it its flavor... It's the best thing in my cellar.
-ううぅ……！,1,Ughhh...!
+ううぅ……！,1,Ugh...!
 （長い話に苦いフルーツ……ルミィさまはもう我慢の限界なのだ！）,1,(A never-ending story and bitter fruit... Lumi-sama's had enough!)
 あれは……ガドリでしょうか？,1,Is that... a Gadori?
 またわしのユースベリーを盗みに来おったか！,1,"Come to steal my Youth Berries again, have you?!"
@@ -69493,13 +69493,13 @@ This is serious! We have to catch the culprit and see that they're punished!"
 目に砂でも入った？ずっとパチパチしてる。,1,Sand in your   eyes?
 村長の話が聞きたいから、行かないよ。,1,I'll hear the  Chief out.
 探偵が真実を明らかにするときが来たね！,1,Time for the   big reveal!
-くうぅ～キミ、わざととぼけてるのか！？,1,Grrr~ Are you playing dumb on purpose!?
+くうぅ～キミ、わざととぼけてるのか！？,1,"Grr... You're playing dumb on purpose, aren't you?!"
 "とにかく！いまはその腰を上げて、
 あたしと一緒にユースベリー泥棒を追うのだ！村長のために！",1,"Anyway! On your feet!
 Let's go after that Youth Berry thief! For the Village Chief!"
 （なんだか、逆らっちゃいけない空気だ……）|（なんだか、逆らっちゃいけない空気ね……）,1,(I get the feeling I shouldn't argue...)|(I get the feeling I shouldn't argue...)
 おお。若者よ……感心じゃのう……,1,"Oh, my young friend... I'm impressed."
-わしの一生を、すべて語って聞かせてやるとしよう！,1,I shall tell you the whole story of my life!
+わしの一生を、すべて語って聞かせてやるとしよう！,1,I'll tell you everything about my life!
 "そ、それはちょっと重すぎるかも……
 やっぱりユースベリー泥棒を捕まえに行ってくる！",1,"Th-that might be a bit much...
 On second thought, I'll go catch the Youth Berry thief!"
@@ -69524,7 +69524,7 @@ Charlulu Village has such lovely legends..."
 うん。僕たちに任せて。ルミィ、行こう！|うん。私たちに任せて。ルミィ、行くよ！,1,"Yeah. Leave it to us. Lumi, let's go!|Yeah. Leave it to us. Lumi, let's go!"
 ガドリごとき、すぐ捕まえるのだ！,1,A Gadori? We'll catch it in no time!
 あっ、あそこにいたぞ！,1,"Ah, there it is!"
-おい、大丈夫か？気を強くもて！,1,"Hey, are you okay? Hang in there!"
+おい、大丈夫か？気を強くもて！,1,"Hey, are you okay? Stay strong!"
 うぅ……苦い……,1,Ugh... it's bitter...
 おなか……すいたよう……,1,So... hungry...
 え？寝てたんじゃなくて、おなかが空きすぎて気絶してたのか？,1,Huh? You passed out from hunger? I thought you were asleep!
@@ -69534,20 +69534,20 @@ And I've been on the go since morning..."
 "うわぁ～ムリムリ！おなかペコペコすぎて、もうムリなのだ！
 いますぐなにか食べないと！",1,"Ugh, I can't go on like this! I'm starving!
 I need something to eat right now!"
-うん、農園に戻ろうか。,1,"Yeah, let's head back to the Farm."
-まだ動ける？なにか食べに行こう。,1,Can you still move? Let's go get something to eat.
+うん、農園に戻ろうか。,1,"Yeah, let's go back to the farm."
+まだ動ける？なにか食べに行こう。,1,Can you still move? Let's go eat something.
 むぅ……うん……行く。,1,Mmm... yeah... I'll come.
 （どんな料理を作ろうかな）,1,(What should I cook?)
 激辛エイプル。,1,Extra-Spicy    Aple.
 がっつり炭火炙り肉。,1,Hearty         Charcoal Roast
 至高のポポパイ。,1,The Supreme    Popo Pie.
 かっ、辛すぎるぞ！？星臨者、あたしは火の妖精じゃないのだ！,1,"T-too spicy! Starborn, I'm not a fire fairy!"
-辛くしすぎちゃったか……|辛くしすぎちゃったかな……,1,I made it too spicy...|Maybe I made it too spicy...
+辛くしすぎちゃったか……|辛くしすぎちゃったかな……,1,Did I make it too spicy...|Did I make it too spicy...?
 "この感じ、辛いのと甘いのがぶつかって……
 情熱と閃きが、あふれて……！すっごく、おいしいと思う……！",1,"The heat and sweetness collide...
 It's like a rush of passion and inspiration! I think... it's really good!"
 うぅ、でも……,1,"Ugh, but..."
-そ、その……むぅ……,1,U-um... muu...
+そ、その……むぅ……,1,"Uh, um... um..."
 も、もっと食べても……いいかな？,1,C-could I have a little more...?
 （おなかがすいてるときは、やっぱり肉でエネルギー補給だ！）|（おなかがすいてるときは、やっぱり肉でエネルギー補給よ！）,1,(Nothing like meat to get my strength back when I'm hungry!)|(Nothing like meat to get my strength back when I'm hungry!)
 あの……その、お肉、食べないの？,1,Um... Aren't you going to eat that meat?
@@ -69555,7 +69555,7 @@ It's like a rush of passion and inspiration! I think... it's really good!"
 新鮮なフルーツと甘いデザートのほうがおいしいに決まってるのだ！",1,"Look at all that grease...
 Fresh fruit and sweet desserts are obviously better!"
 でも、お肉、食べないと強くなれない……戦うために、食べなきゃ。,1,But... I can't get strong if I don't eat meat. I have to eat it if I'm going to fight.
-肉は……大事！うんっ。,1,Meat is... important! Yeah.
+肉は……大事！うんっ。,1,Meat... is important! Yeah.
 あむっ。,1,Nom.
 "うぅ！こ、これ、すごくおいしい……おいしすぎる……
 うぅ、こんなにおいしいのに、そのうち食べれなくなっちゃったら、ど、どうしよう……？",1,"Oh! Th-this is so good... Too good...
@@ -69580,11 +69580,11 @@ Starborn, I can't eat any of this!"
 "その……昨日の夜、見張り番……交替して、休もうとしたの……
 けど、おなかが空いちゃって……木に寄りかかったら……",1,"Well... I got off watch last night and was going to rest...
 but I was so hungry... I leaned against a tree, and then..."
-そのまま、動けなくなって……,1,I just... couldn't move anymore...
+そのまま、動けなくなって……,1,Then I couldn't move...
 "民兵隊はほんとに疲れてるのだ。あの門番の、ソールだったか？
 あの男も門のまえでうとうとしてたし……",1,"The militia really is worn out. That gatekeeper, Sol, was it?
 He was dozing off at the gate, too..."
-ん……最近、ずっと大変で……,1,Mm... it's been really hard lately...
+ん……最近、ずっと大変で……,1,Hmm... It's been really tough lately...
 "見回りだけじゃなくて……いきなり暴れるキボとか、いきなり現れる凶獣とか……
 全部、なんとかしないと、いけなくて……",1,"It's the patrols... and then Kibo suddenly go on a rampage, or fiendbeasts turn up out of nowhere...
 We have to deal with all of it..."
