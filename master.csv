@@ -5352,7 +5352,7 @@ Born from the Star Vessel, this pure life bears the blessing of Lightning and wa
 星臨者！,4,Starborn!
 タナ……,4,Tana...
 ううっ！,4,Ugh!
-ええ！,4,Yeah!
+ええ！,4,Yes!
 僕も手伝うよ！|私も手伝うよ！,4,I'll help too!|I'll help too!
 もちろん。,4,Of course.
 ムゥ！,4,Moo!
@@ -18307,7 +18307,7 @@ Then I wouldn't have ended up heartbroken..."""
 観客たち,2,Audience
 ガウ～,2,Grr~
 ヨウー,2,Bleat!
-本当……ですか？,2,Truly...?
+本当……ですか？,2,Really...?
 やっぱり……！あなたが星臨者さまなんですね！,2,I knew it...! You really are the Starborn!
 星臨者さま、どうかお助けください！,2,"Starborn, please help me!"
 どのあたりが複雑なの？,2,What's so      complicated?
@@ -18324,7 +18324,7 @@ She just kept asking me to find you..."
 なにがあったの？,2,What happened?
 なんでしょう？,2,What would you like to know?
 はぁ……,2,"...Oh, boy."
-{playerName}さま？,2,{playerName}?
+{playerName}さま？,2,{playerName}-sama?
 アビィがどこに隠れても、必ず見つけるよ。,2,"You can hide anywhere, Abby. I'll always find you."
 コケッ？,2,Cluck?
 ん？,2,Hm?
@@ -91976,8 +91976,8 @@ Then let me help you—"
 どんどん近くに……そう、この男性――",1,"Ah, I see it! Your bond is coming closer...
 Closer and closer... Yes, this man—"
 お嬢さん、なにかご用かな？,1,"Miss, can I help you?"
-突如として、激しい風が吹き抜ける。,1,"Suddenly, a fierce wind blows through."
-あっ、待って！しおりが！,1,"Ah, wait! My bookmark!"
+突如として、激しい風が吹き抜ける。,1,"Suddenly, a fierce wind blew through."
+あっ、待って！しおりが！,1,"Oh, wait! My bookmark!"
 "あのね、ここにあんたの文通相手が……って、あれ？
 どこ行っちゃったの！？",1,"Your pen pal is right here—Wait.
 Where did she go!?"
@@ -92393,7 +92393,7 @@ If they're natural shells, there must be more out there!"
 平原から探してみる？,1,Search the     plains?
 川辺から探してみる？,1,Search the     riverside?
 なるほど、いい考えです！,1,"I see, that's a good idea!"
-貝殻を見つけたのだ！,1,I found a seashell!
+貝殻を見つけたのだ！,1,I found a shell!
 ……でも、これはシャルル村のものとは違うのだ……もうすこし探してみるのだ。,1,...But it's different from the ones in Charlulu Village... Let's keep looking.
 これも……ちがう。,1,This one... isn't right either.
 それは……貝殻によく似た石ころなのだ。,1,That's... a pebble that looks like a shell.
@@ -92422,7 +92422,7 @@ They're furious because you moved the crystal!"
 ノノ！？ま、待って！,1,Nono?! W-wait!
 はぁ……はぁ……なんとか逃げきれましたね……,1,Huff... huff... We made it out...
 怒ったタイダレスト……つよい。,1,Angry Tidalest... strong.
-で結局、貝殻も見つからなかったのだ……,1,"And in the end, we didn't even find a shell!"
+で結局、貝殻も見つからなかったのだ……,1,"And in the end, we didn't even find a shell..."
 一枚の貝殻が、遺跡の石のすきまに挟まっている。,1,I spotted a shell wedged between the stones of the ruins.
 これ、かいがら……！みずべ、違うのに。ふしぎ。,1,A shell...! Not by the water. Strange.
 "これこそまさに「ワザワイ転じて福となす」ってやつなのだ！
@@ -92497,7 +92497,7 @@ The great Lumi-sama and her companions have uncovered the secret of the village'
 ああ、あの貝殻ですね。そのことは私も気になっていましたが、なにがわかったんです？,1,"Ah, those seashells. I've been curious about that myself. What did you find out?"
 それが実は……,1,"Well, the truth is..."
 え、ええ！？ぷーちゃんがなぜかフィンヴォルフに追われてます！,1,W-what?! A Luporime's chasing Pu-chan!
-ぷーちゃーん！！,1,Poo-chaaan!!
+ぷーちゃーん！！,1,Pu-chaaan!!
 "……ってそうそう、貝殻の話でしたよね。危うく忘れるところでした。
 それで星臨者さま、貝殻の真相というのはいったい……",1,"...Oh, yes, the shells! I almost forgot.
 So, Starborn, what exactly did you discover about them...?"
@@ -92567,7 +92567,7 @@ The smoke should bother them enough to make them leave.|Easy. We'll gather wood 
 The smoke should bother them enough to make them leave."
 わかったわ。あなたのアイデアでいこう！,1,All right! Let's try it your way!
 これだけ薪があれば十分じゃないかな。,1,This should be enough firewood.
-私も干し草をすこし拾ってきたけど、ここで火をつけるの？,1,I picked up a little hay too—are we lighting the fire here?
+私も干し草をすこし拾ってきたけど、ここで火をつけるの？,1,"I gathered some hay, too. Are we lighting it here?"
 うん、ここでいいよ。,1,"Yeah, here is fine."
 チチッ！,1,Squeak-squeak!
 キキッ？,1,Squeak?
@@ -92928,14 +92928,14 @@ He was so fond of it. He must be terribly disappointed, don't you think?"
 "そうだね……なにか代わりのものがあればいいんじゃないかな？
 あの人が言っていた、ふわふわで、もこもこで、まんまるなものが……",1,"Hmm... Maybe we could find him a substitute?
 Something soft, fluffy, and round, just like he said..."
-……それって、ぬいぐるみじゃないですか！？,1,...Isn't that a plushie!?
+……それって、ぬいぐるみじゃないですか！？,1,...You mean a stuffed toy?!
 そうですよ。ポポティのぬいぐるみを作って、あの方に贈るんです！,1,Of course! We can make him a Popoty stuffed toy!
 "{playerName}さん、お願いです！
 布と、クロディーメの毛、それからボタン、針、糸を買ってきてもらえませんか？",1,"{playerName}-san, could I ask a favor?
 Would you buy some cloth, Clodime fur, buttons, a needle, and thread?"
 こんにちは。薄緑色の布とクロディーメの毛をすこしと、ボタンをいくつかもらえるかな？,1,"Hello. Could I have some light green cloth, a little Clodime fur, and a few buttons?"
 もちろんです、どうぞお受け取りください！全部で500ユニです。,1,Of course! Here you go! That'll be 500 Uni altogether.
-（必要なものはそろったし、シロロに持っていこう）,1,"(I've got everything I need, time to take it to Shiroro.)"
+（必要なものはそろったし、シロロに持っていこう）,1,(I've got everything I need. I'll take it to Shiroro.)
 頼まれていたものは、全部ここにあるよ。,1,Here is everything you asked for.
 "ありがとうございます！
 ほら、はやく来てください、ベルト。これで作りはじめられますよ！",1,"Thank you!
@@ -93063,7 +93063,7 @@ That's where Teaga really belongs."
 "今日は本当にいい天気だね。帰ったら、またハチミツを仕込めそうだよ。
 もしかしたら、いつかあの子にも持ってきてあげられるかもしれないね。",1,"It's such lovely weather today. I should be able to prepare another batch of honey when I get home.
 Maybe we can bring some to Teaga one day."
-待って。この辺り……なにかおかしいよ。,1,Wait. This area... something feels off.
+待って。この辺り……なにかおかしいよ。,1,Wait. Something's off around here...
 そう？さっきティーガと別れたばっかりで、すこし気持ちが沈んでいるんじゃない？,1,Really? Maybe you're just feeling down because we only just said goodbye to Teaga.
 気をつけて！なにかいる！,1,Watch out! Something's there!
 あれは……凶獣！どうしてこんなところに？,1,That's... a fiendbeast! What's it doing here?
@@ -93102,7 +93102,7 @@ I watched the two white shapes, one large and one small, vanish into the dark fo
 And we... were lucky enough to become part of those bonds..."
 さようなら、ティーガ。,1,"Goodbye, Teaga."
 いつかまた、会える日が来る。僕はそう信じているよ……,1,We'll meet again one day. I truly believe that...
-うっ……痛たたた……,1,Ugh... ow ow ow...
+うっ……痛たたた……,1,"Ugh... Ow, ow, ow..."
 大丈夫？ケガをしているみたいだけど。,1,Are you all right? You look hurt.
 げほっ……おなかが痛くて、もう最悪です……,1,Cough... My stomach hurts so much... This is awful...
 "すみません、薬草を探してきてもらえませんか……
@@ -93331,7 +93331,7 @@ But Puffershark are unpredictable. We don't know what might set them off."
 "ですから、私たちはボマークを見かけると、可能な限り距離を取るんです。
 そうしないと、いまみたいなことになりますから……",1,"That's why we give Puffershark as wide a berth as we can when we spot them.
 Otherwise, this is what happens..."
-ごめんなさい。でも、この問題を解決する方法はあるのよ……！,1,I'm sorry. But there is a way to solve this problem...!
+ごめんなさい。でも、この問題を解決する方法はあるのよ……！,1,I'm sorry. But there's a way to solve this problem...!
 解決する方法？,1,You know how to fix this?
 "さっき、ある法則に気づいたの。
 ボマークの爆発は一見不規則に見えるけど、実はある一定のパターンがある！",1,"I noticed something just now.
@@ -93411,7 +93411,7 @@ Something that keeps the townsfolk safe, keeps the Puffershark safe, and helps e
 ルビーナさん、あなたの才能は本当に素晴らしいですよ。",1,"This padding is cleverly designed.
 It even keeps the Puffershark from getting hurt when they ram it...
 You really have a gift, Ruby-san."
-ふふ、芸術って細部に宿るのよ。,1,"Heh, art lives in the details."
+ふふ、芸術って細部に宿るのよ。,1,"Hehe, art is in the details."
 ところで、この上にある『印字』ですが……なんのために作ったんですか？,1,"By the way, those ""markings"" on top... What are they for?"
 あれはね、守護と導きを表す契約ルーンなの。,1,That? It's a contract rune for protection and guidance.
 "見た目、雰囲気……それがワンランク上のものになるの！
@@ -93530,7 +93530,7 @@ made up...? It can't be..."
 and she wants to help them make up."
 うーん、なるほど……,1,"Hmm, I see..."
 とりあえず……あの子を追いかけよう。,1,Anyway... let's go after her.
-あっ！あなたは……,1,Ah! You're...
+あっ！あなたは……,1,Oh! You're...
 僕を探してたんじゃないの？|私を探してたんじゃないの？,1,Weren't you looking for me?|Weren't you looking for me?
 "そうだよ。それにあんたの縁……
 コホン、さっきはすごく焦ってたし、助けが必要なんでしょ？",1,"Right! And that thread of yours...
@@ -93543,7 +93543,7 @@ Ahem. You were in such a hurry earlier. You need help, right?"
 世間が大騒ぎになっちゃうでしょ？",1,"I had to play dumb back there.
 Just think what would happen if the Starborn went around working miracles.
 Everyone would make a huge fuss, right?"
-ね、{playerName}さん？,1,"Right, {playerName}?"
+ね、{playerName}さん？,1,"Right, {playerName}-san?"
 まあ……,1,Well...
 "じゃあ、その……
 星臨者さま、わたしのこと助けてくれますか？",1,"Well, in that case...
@@ -93649,7 +93649,7 @@ know where that fool Ainz has gone!"
 "アヴィーナにも伝えておいて。
 星臨者の奇跡は必ず実現するって。",1,"Tell Avina from me, all right?
 The Starborn will make that miracle happen."
-わかったわ。気をつけて。,1,Understood. Take care.
+わかったわ。気をつけて。,1,Got it. Be careful.
 あ、来たきた～！,1,"Oh, you're back~!"
 アヴィーナは？,1,Where's Avina?
 いまはエリーナさんが付き添ってるよ！,1,Elina-san is staying with her now!
@@ -93722,7 +93722,7 @@ you could get arrested."
 けど、どうしても方法が見つからなくて……",1,"Elina and I have been trying to figure out how to save enough Uni.
 But we couldn't come up with anything..."
 それでも、悪事に手を出すのはよくないよ。,1,That still doesn't make it right to break the law.
-わかってる。わかってるよ……,1,I know. I know that...
+わかってる。わかってるよ……,1,I know. I know...
 "エリーナさんとアヴィーナちゃんが
 あんたのことを心配してるよ。
 いったん帰って、ちゃんと話し合おう。ね？",1,"Elina-san and Avina-chan are
@@ -93744,7 +93744,7 @@ If it comes to it, I'll take a job scrubbing floors at the manor!"
 "そうじゃなきゃ、私たちみたいな手品師は、
 一生、日の目を見られなくなるんだから。",1,"If we do something like that, magicians like us
 will never get another chance to make a name for ourselves."
-それじゃあ、アヴィーナのことはどうするんだよ！,1,So what are we going to do about Avina?!
+それじゃあ、アヴィーナのことはどうするんだよ！,1,Then what about Avina?!
 "お前がゴンドーロで日雇いで稼ぐユニだけじゃ
 アヴィーナの病気は一生治せないじゃないか！",1,"The Uni you make working day jobs at Gondoro
 will never be enough to get Avina well!"
@@ -93906,7 +93906,7 @@ I'll run to the storeroom and pick out our best stock!"
 "ロミミは興奮しちゃってるのかもね？
 さあさ、つぎの場所に行こう！",1,"I think Romimi just got a little carried away.
 Come on, let's go to the next stop!"
-フェデリカさ～ん！,1,Federica~!
+フェデリカさ～ん！,1,Federica-saaan!
 ひさしぶり！今日のご注文は？,1,Been a while! What can I get you today?
 えへへっ、今日はね、仕事で来たの！,1,"Hehe, I'm here on business today!"
 "フェデリカ、これを見てもらえるかな。
@@ -93965,7 +93965,7 @@ on the way here..."
 も～、さんざん呼んで、やあっと来てくれた！,1,"Oh, finally! I've been calling you forever!"
 ほら、こっちこっち！,1,"Come on, this way!"
 ちょ……引っ張らないで。どうしたの？,1,Wait... quit pulling me. What's going on?
-ほら、見て……,1,"Look, see..."
+ほら、見て……,1,"Here, look..."
 もう一回！もう一回！,1,One more time! One more time!
 エリーナ！飲みものが足りないよ！,1,Elina! We're running out of drinks!
 "ふふっ、うちね。
@@ -93984,7 +93984,7 @@ that's what a good bond looks like!"
 It's their bond to share."
 うちの縁なら――もうここにある。でしょ？,1,My bond is right here with me. Isn't it?
 僕が？|私が？,1,Me? | Me?
-えへへっ。,1,Ehehe.
+えへへっ。,1,Hehe.
 そう、あんたがうちの……,1,That's right. You're my...
 "うちはね、だれにでもそれぞれ
 大事にしなきゃいけない縁があって……
@@ -94110,7 +94110,7 @@ Did {playerName}-sama call you here?"
 食材のことなら、だれより詳しいんだよ。",1,"Lilica runs this Farm!
 Nobody knows the ingredients better.|Lilica runs this Farm!
 Nobody knows the ingredients better."
-えへへ！,1,Ehehe!
+えへへ！,1,Hehe!
 "新鮮な食材の準備はオイラに任せてよ！
 シャルさんが作る料理はもう決まってる？",1,"Leave the fresh ingredients to me!
 What are you making, Shalle-san? Have you decided?"
@@ -94154,7 +94154,7 @@ it's a proper omelet.)"
 （シャルになんて伝えようかな？）,1,(What should I tell Shalle?)
 すごくおいしいよ。,1,It's           delicious.
 エルフの好みに合ってそうだね。,1,I think elves  would like it.
-えっ、本当……ですか？,1,R-really...?
+えっ、本当……ですか？,1,Huh? Really...?
 オイラ、ちょっと味が薄いような気がしたけど……,1,I thought it could use a bit more seasoning...
 "ええ……作っているときは意識していませんでしたが、
 騎士団の食堂の味に近くなっているようです……",1,"Yes... I did not realize it as I was cooking,
@@ -94268,7 +94268,7 @@ But I do want to learn..."
 じゃあ、シャルお姉ちゃん、ひとつ約束してくれる？,1,"Then could you promise me one thing, Shalle-nee?"
 はい……必ず。,1,Yes... I promise.
 なにを話してたの？,1,What were you talking about?
-あっ、いえ！なんでもありません！,1,"Ah, no! It's nothing!"
+あっ、いえ！なんでもありません！,1,"Oh, no! It's nothing!"
 内緒だよ？耳を貸して……,1,"It's a secret, okay? Come closer..."
 マッシマはシャルの耳元に口を寄せ、ひそひそと囁いた……,1,I watched Massima lean in to whisper in Shalle's ear...
 おお～、完成したんだね！,1,Ooh~ It's ready!
@@ -94286,7 +94286,7 @@ please help yourself."
 あ、そうですね。では、いただきます……,1,"Ah, of course. Here goes, then..."
 すこし……味が違うような……,1,The flavor seems... a little different...
 シャル、元気出して。,1,"Chin up, Shalle."
-落ち込んでいるわけではないのです、ただ……,1,"It's not that I'm feeling down, it's just..."
+落ち込んでいるわけではないのです、ただ……,1,I'm not feeling down. It's just...
 ただ？,1,Just what?
 "やはり皆さんが作ってくださった料理とは
 味がすこし違う気がして……",1,"It's just that it doesn't taste quite like
@@ -94313,7 +94313,7 @@ I still won't know how to get the flavor right..."
 ほら、行こう。",1,"You'll find out if you ask them in person.
 Come on, let's go."
 いますぐ出てって！,1,Get out right now!
-あんたのレビューなんかいらないってば！,1,"I'm telling you, I don't need your review!"
+あんたのレビューなんかいらないってば！,1,I don't need your review!
 ふん、いずれ後悔することになるぞ。,1,Hmph. You'll regret this someday.
 "今日はこのまま帰ってやる。
 真剣に考えてみるんだな。",1,"I'll leave you alone for today.
@@ -94341,8 +94341,8 @@ it'll cost you."
 『恐喝』だとはっきり言えばいいのに。,1,"Why don't you call it what it is? ""Extortion."""
 ふん、違いなんてあるか？,1,Hmph. Is there a difference?
 用がないなら消えろ。俺の邪魔をするんじゃない。,1,"If that's all, get lost. Stay out of my way."
-なんだか怪しいよね。,1,Something feels off about this.
-ほかのみんなも脅しを受けてないか聞いてみよう。,1,Let's ask the others whether they've been threatened too.
+なんだか怪しいよね。,1,Seems kind of suspicious.
+ほかのみんなも脅しを受けてないか聞いてみよう。,1,"Let's ask the others if they've been threatened, too."
 シャイン……,1,Shine...
 その様子だと、もう知ってるんだろう。,1,"From the look on your face, you already know."
 悪いレビューを書かれるなら、まだいい……,1,A bad review would be one thing...
@@ -94394,7 +94394,7 @@ with you people. Go on, get them!"
 Even we can't keep that thing under control—"
 大型キボ,1,Large Kibo
 ガオッ！,1,Raaagh!
-{playerName}さま！,1,{playerName}!
+{playerName}さま！,1,{playerName}-sama!
 シャル、避けて！,1,"Shalle, look out!"
 "いいえ……私は決して、
 {playerName}さまを傷つけさせはしません！",1,"No... I will never
@@ -94408,7 +94408,7 @@ we can't control it either..."
 "いまに見てろ！ロージア帝国が
 黙って見過ごすはずがない！",1,"Just you wait! The Rosia Empire
 won't stand by and let you get away with this!"
-代償を払うことになるぞ！,1,You'll pay the price!
+代償を払うことになるぞ！,1,You'll pay for this!
 "さきにフリスで悪事を働いたのは
 あなたの方です！",1,"You were the one who came to Fleece
 and broke the law in the first place!"
