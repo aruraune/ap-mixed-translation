@@ -2223,7 +2223,7 @@ After using a Star Apex Ultimate, increases party EX Power by 24% for 15s."
 "【星極スキル】長槍を投げ、エネミーに合計攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を2つまたは<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を2つ消費して、その属性のEXダメージを1回与えられる。エネミーの体勢ゲージにも大きなダメージを与え、自身のブレイク効率を{1}上昇させる（効果時間：15秒）。刻印を1つ消費するごとにエネミーへ「追い打ち」を1スタック付与する。ブレイク中の対象が受けるEXダメージ以外のダメージが1スタックにつき10%増加する（最大6スタック）。対象の体勢ゲージが回復するまで続く。",12,"[Star Apex Ultimate] Throws a long spear, dealing total {0} of ATK as <color=#d2915d>Wind DMG</color> to enemies. Can consume 2 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link>s or 2 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link>s to deal EX DMG of that element 1 time. Also deals heavy damage to enemy Posture Gauge and increases own Break Efficiency by {1} for 15s. Each 1 Mark consumed applies 1 stack of ""Press the Advantage"". Each 1 stack increases non-EX DMG Taken by Broken targets by 10% (max 6 stacks). Lasts until the target recovers its Posture Gauge."
 ノーマルガチャ,12,Standard Pulls
 アダイヤ,12,Adia
-それは……,12,That's...
+それは……,12,That is...
 パット,12,Pat
 "【実装対象外／【P3】弗利斯_长支线_麦田下的古城 拆分迭代.xlsx】
 ",12,"【Not in scope for implementation / 【P3】Fulis_Long Side Quest_Ancient City Beneath the Wheat Field Split Iteration.xlsx】
@@ -2869,7 +2869,7 @@ HPシールド,8,HP Shield
 猪突猛進,7,Headlong Charge
 闇炎の侵蝕,7,Darkflame Erosion
 一緒に行きましょう。,7,Come with me.
-はあっ！,7,Haaa!
+はあっ！,7,Hah!
 いけるいける♪,7,"We can do it, we can do it♪"
 うん、いいよ。,7,"Sure, I can do that."
 ふんっ。,7,Hmph.
@@ -4741,7 +4741,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 農民,5,Farmer
 シーナ,5,Sheena
 【実装対象外／【P3】新芽山谷_短支线_失踪的贝壳 文本迭代.xlsx】,5,【Out of Scope／【P3】Newbud Valley_Short Sidequest_The Missing Shell_Text Iteration.xlsx】
-うん、ありがとう。,5,"Yeah, thank you."
+うん、ありがとう。,5,"Yeah, thanks."
 ちょっと見てるだけ。|ちょっと見てただけ。,5,Just browsing.|Just browsing.
 いまなら、果物と交換すると、おまけがついてくるよ。,5,Pay in fruit now and I'll throw in a little extra.
 やっぱりいいや。また今度。,5,Never mind.    Next time.
@@ -5492,7 +5492,7 @@ I can't leave this cauldron. Would you gather it for me?"
 いたた……,4,"Ow, ow..."
 ……えっ？,4,...Huh?
 こんにちは。,4,Hello.
-これは？,4,What is this?
+これは？,4,What's this?
 ブルル……,4,Rrr...
 ……？,4,...?
 うう……,4,Ugh...
@@ -5967,7 +5967,7 @@ I've got a feeling something strange is bound to happen if we stick together."
 運がいいわね。,3,Lucky you.
 お願いね！,3,I'm counting on you!
 よし。,3,All right.
-みんな、お疲れさま。,3,"Everyone, great job!"
+みんな、お疲れさま。,3,"Well done, everyone!"
 ねむい……,3,Sleepy...
 おー。,3,Yay.
 フィフィ,3,Fifi
@@ -8140,7 +8140,7 @@ I finally understand."
 ♪～,3,♪~
 ヨォー！！,3,Wheee!!
 まさか……,3,Could it be...
-ここですね。,3,Here it is.
+ここですね。,3,This is the place.
 グァ！,3,Croak!
 ギュップ！,3,Yip!
 えっ……この子は……？,3,Oh... What have you brought...?
@@ -8156,7 +8156,7 @@ I finally understand."
 まあまあかな。,3,"I'm all right, I suppose."
 そうなんだ……,3,"Oh, I see..."
 ドーン！,3,Boom!
-あの……？,3,Uh...?
+あの……？,3,Um...?
 （ん？あれは……）,3,(Hm? What's that...)
 ここは故郷であり、伝承であり、そして未来でもある。,3,This is our home. It's where we keep our traditions alive and build our future.
 おう！鍛冶の依頼か？,3,Hey there! Need something forged?
@@ -8391,7 +8391,7 @@ Remove any you find at once."""
 どうして、みんな……自分を犠牲にするの……,3,Why does everyone... have to sacrifice themselves...?
 古代の獣人,3,Ancient Furrian
 テラナ,3,Terana
-なんで……どうしてこんなことに……,3,Why... why did this happen...?
+なんで……どうしてこんなことに……,3,Why... Why did it have to end like this...?
 "『畑仕事』ができるようになれば、
 自分でいろんな作物や食材を育てられるようになるよ！",3,"Once you learn how to farm,
 you can grow all sorts of crops and ingredients yourself!"
@@ -15148,7 +15148,7 @@ Let's meet outside the lord's residence tomorrow morning!"
 なるほど、それは素晴らしいことだな。,2,"I see, that's wonderful."
 エラハティ,2,Elahati
 フューン！,2,Whee!
-ちょっと待ってて。,2,Wait a minute.
+ちょっと待ってて。,2,Hold on a moment.
 シュ……,2,Hiss...
 ガルル――！！！,2,Grrrr—!!!
 この音は！,2,That sound!
@@ -17757,7 +17757,7 @@ Something weird's going on up ahead!"
 あそこなのだ！,2,Over there!
 い、いいえ！なんでもありません！,2,N-no! It's nothing!
 ありがとう、シンフォーリア。,2,"Thank you, Symphoria."
-皆さん、気をつけて！,2,"Everyone, please be careful!"
+皆さん、気をつけて！,2,"Everyone, be careful!"
 シャルル！西の空を見て！,2,Charlulu! Look to the west!
 わたしが守ると、約束したのに……,2,I promised I'd keep them safe...
 "あの……ボス……
@@ -18008,7 +18008,7 @@ You collapsed out of nowhere. I was worried!"
 ……わからない。前を見てたから。",2,"Its tail?
 ...I don't know. I was looking straight ahead."
 そう……ですか。,2,Oh... I see.
-どうした？なにか気になることが？|どうしたの？なにか気になる？,2,What's wrong? Is something bothering you?|What's wrong? Is something bothering you?
+どうした？なにか気になることが？|どうしたの？なにか気になる？,2,What's wrong? Is something bothering you?|What's wrong? Is something on your mind?
 "実は……わたしも灰色の毛をもつ狼の夢をよく見るんです。
 でも、いつもぼんやりとしか思い出せなくて……",2,"Actually... I often dream about a wolf with gray fur, too.
 But I can only ever remember bits of the dream..."
@@ -18056,7 +18056,7 @@ It does kick up a huge gust when you play around with it!"
 ぐぅ～……,2,Grrr~...
 どうしましょう……,2,What are we going to do...?
 う、うん。みんなの役に立つなら……,2,Y-yeah. If it'll help everyone...
-うん、わかった。,2,"Yeah, I get it."
+うん、わかった。,2,"Yeah, got it."
 たしかに……,2,You're         right...
 あ、あの……お口に合いませんでしたか？,2,Um... isn't it to your liking?
 ゴホゴホッ……たぶん……これじゃないと思う……,2,"Cough, cough... I don't think... this is the one..."
@@ -66296,7 +66296,7 @@ Come on, everyone!"
 「星々だって永遠じゃない」……,1,"""Even the stars aren't eternal""..."
 命とは数多の喜びと悲しみで紡ぐ<ruby=もの>物語</ruby>……,1,Life is a story woven from countless joys and sorrows...
 今度こそ悔いのないように、ね。,1,"This time, live with no regrets, okay?"
-私のお星さま……,1,My star...
+私のお星さま……,1,My little star...
 星臨者……さま……？,1,Starborn...?
 カルマが、集まっていく……,1,Karma is gathering...
 なんて力……！,1,What power...!
@@ -67482,7 +67482,7 @@ Guess it wasn't as complicated as I thought."
 Overthinking things has never been my style!"
 いまの目標はひとつだけ――,1,I've got just one goal now—
 最強のハンターになること！,1,Become the strongest hunter!
-アンタってほんと……,1,You're really...
+アンタってほんと……,1,You really are...
 "はは……なんか眠くなっちゃったな。
 もう帰るよ。",1,"Heh... I'm getting kinda sleepy.
 I'd better head home."
@@ -68953,7 +68953,7 @@ The falconer at Windbreak Weir told me takitobi are a Skyhawk favorite."
 あ……行ってしまいましたね。,1,Oh... There it goes.
 パモーラのヤツ～プライドが高いのだ。,1,That Pamora sure is proud.
 これ、やるよ。,1,"Here, you can have this."
-テララは食べないの？,1,"Aren't you eating, Terara?"
+テララは食べないの？,1,"Aren't you going to eat, Terara?"
 "アタシは魚より肉の方が好きなんだ！
 それに、翼人の食べものなんかに興味ない。",1,"I like meat better than fish!
 Besides, I'm not interested in Wingfolk food."
@@ -69982,7 +69982,7 @@ But just this once, could I ask for your help?
 I'll explain everything to the villagers myself!"
 シャルル村のシャーマンさまでしたか！それなら……,1,Oh! You're the shaman of Charlulu Village! In that case...
 ザンク＆キリ,1,Zank & Kiri
-お手伝いします！,1,I'll help you out!
+お手伝いします！,1,I can help!
 "そうだな、そこのフィンヴォルフは俺とキリで運べそうだが……
 空中で安定させるのは難しいかもしれない。",1,"Kiri and I could probably carry that Luporime...
 Might be hard to keep Ur steady in the air, though."
@@ -70021,7 +70021,7 @@ She looks too worn out to hold it anyway. Two birds with one stone!"
 翼人は必ず恩を返す、これで貸し借りなしだな！",1,"Ha ha ha! You helped us first!
 Wingfolk always repay a favor. We're even now!"
 翼人は盾を地面に下ろし、翼を広げて飛び立とうとする。,1,I watched the Wingfolk set their shields down and spread their wings to take off.
-あっ、ちょっと待って！,1,"Oh, wait a minute!"
+あっ、ちょっと待って！,1,"Oh, hold on a moment!"
 星臨者か。まだなにか？,1,"Oh, Starborn. Was there something else?"
 みんなにお礼を渡したい。なにか欲しいものはある？|みんなにお礼を渡したいの。なにか欲しいものはある？,1,I'd like to thank you all. Is there anything you'd like?|I'd like to thank you all. Is there anything you'd like?
 ハハハ！貸し借りなしと言ったろう？礼などいらん！,1,"Ha ha ha! I told you we're even, didn't I? No need to thank us!"
@@ -70955,7 +70955,7 @@ But out here in the middle of nowhere... Oh! Wait—"
 ガーデナーなら、スーニヤの侵蝕を浄化する方法だって知ってるはずなのだ！",1,"Right! And there's a Yggdrasil sapling here, too!
 A Gardener ought to know how to cleanse Sunya erosion!"
 わたしも、連れて行ってください！,1,Please take me with you too!
-アタシも行くぞ！,1,I'm going too!
+アタシも行くぞ！,1,I'm coming too!
 お姉ちゃん、でも……だれかがウルのことを見てなくちゃ。,1,"But, sis... someone has to watch over Ur."
 "わたしがそのガーデナーさまにウルのことを説明するから。
 お姉ちゃんはウルのそばにいてあげて！",1,"I'll tell the Gardener what's happened to Ur.
@@ -71268,7 +71268,7 @@ and set aside some time to prepare the food?"
 "コホン！薬草はムリだけど、
 ちっちゃい子の面倒を見るくらいなんてことないのだ！",1,"Ahem! I might not be able to gather herbs,
 but looking after a kid is no trouble at all!"
-大丈夫！アタシならできるわ！,1,Don't worry! I can do it!
+大丈夫！アタシならできるわ！,1,Don't worry! I can do this!
 "<ruby=ホークガル>鷹主</ruby>さまみたいな翼衛戦士になるって決めたんだもの！
 薬草を採りに行くくらい、できて当たりまえよ！",1,"I decided I'm going to be a Wingguard Warrior like the Hawkguard!
 Picking a few herbs should be easy!"
@@ -71596,7 +71596,7 @@ If we go in numbers, we'll draw its attention."
 "君たちは風隠れ岩が誇る最強の戦士だ。
 私が不在のあいだ、里を頼む。",1,"You're the finest warriors in Windbreak Weir.
 Look after the village while I'm away."
-はい……承知しました……,1,Yes... I understand...
+はい……承知しました……,1,Yes... Understood...
 "では、どうかご無事で。
 なにかあれば、パモーラですぐにお知らせを！",1,"Then please take care.
 If anything happens, send word with Pamora right away!"
@@ -72390,7 +72390,7 @@ Try turning the device to let the Star Sand pour into the keyhole!"
 ほんとに開いたぞ！,1,It really opened!
 うう～、やっぱりスーニヤの気を感じるのだ！,1,Ugh... I knew it. I can feel the Sunya in here!
 皆さん、気をつけてくださいね。,1,"Everyone, please be careful."
-くっ……！,1,Ugh...!
+くっ……！,1,Ngh...!
 "おい、星臨者！どうしたのだ？
 なにか感じたのか？",1,"Hey, Starborn! What's wrong?
 Did you sense something?"
@@ -72672,7 +72672,7 @@ Its leaves can purify stagnant Sunya!"
 ウル……これできっと、すぐによくなるはず……,1,Ur... This should help you feel better soon...
 ルルカがウルの傷口に薬を塗った葉を当てると、スーニヤの侵蝕が目に見えて弱まった。,1,I saw the Sunya erosion visibly recede as Luruka laid the medicated leaf against Ur's wound.
 すごい！ほんとに効いてるぞ！,1,Amazing! It really works!
-ふぅ……よかった……,1,Phew... I'm glad...
+ふぅ……よかった……,1,Phew... That's a relief...
 ウォン。,1,Woof.
 すこし楽になったみたいだね。,1,You look a little better now.
 このまま体を休めれば、回復するはずです。,1,"With some rest, Ur should recover."
@@ -72863,7 +72863,7 @@ and a song of prayer."
 ソザンカさま、御霊さま、そして大狼さまに願いを届ける。",1,"By Tana's light, the shaman will perform a sacred dance,
 and carry our prayer to Sozanka-sama, the Elder Spirit, and the Great Wolf."
 しからば、大狼さまは我らの声を聞き、谷に戻って来られるじゃろう。,1,Then the Great Wolf will hear our voices and return to the valley.
-はい。わたしの全力を尽くします！,1,"Yes, I'll do my best!"
+はい。わたしの全力を尽くします！,1,Yes! I'll give it my all!
 "シャルルさまの意志を継ぐシャーマンとして……
 なにがあろうと、このシャルル村とみなさんを守り抜きます！",1,"As the shaman carrying on Charlulu-sama's work...
 I'll protect Charlulu Village and everyone in it, whatever happens!"
@@ -73917,7 +73917,7 @@ And less and less energy is flowing through the Star Vessels..."
 "暗く淀んだ死の気配……これほどのスーニヤが集まるなんて……
 進化教団はいったい、ここでなにをしたのでしょう……",1,"The air is thick with death... I've never seen so much Sunya gather in one place...
 What could the Evolutionary Order have done here...?"
-あっ！あそこを見るのだ！,1,Oh! Look there!
+あっ！あそこを見るのだ！,1,Oh! Look over there!
 "あれは……翼人の皆さんです！あの渦のなかで戦闘を……？
 危険すぎます！",1,"Those are... the Wingfolk! They're fighting inside the vortex...?
 It's far too dangerous!"
@@ -74732,7 +74732,7 @@ You have no idea how much that helped!"
 "いいか、俺たちのことは気にするな！
 お前さんたちのやりたいようにやれ！",1,"Listen, don't worry about us!
 Do what you came here to do!"
-おふたりとも、ありがとうございます！,1,Thank you both!
+おふたりとも、ありがとうございます！,1,Thank you both so much!
 "ふぅ！矢塔を作るのはやっぱり大仕事なのだ。
 あれだけ頑張ってもふたつだけか。",1,"Phew! Building arrow towers is hard work.
 All that effort and we've only got two!"
@@ -75768,7 +75768,7 @@ And you needn't blame yourself for what you couldn't do."
 "お前がすべきことは……
 自分の群れを信じ、ともに立ち向かうことだ。",1,"What you need to do now...
 is trust your pack and face what's coming together."
-そうですね……まだ終わっていません。,1,Yes... it's not over yet.
+そうですね……まだ終わっていません。,1,You're right... It isn't over yet.
 "村のみなさんはまだ諦めていない……
 わたしのため……谷の未来のためにいまも戦っている。",1,"The villagers haven't given up...
 They're still fighting for me... and for the future of the valley."
@@ -76687,7 +76687,7 @@ I used some of my tail fur and imbued it with my power as a shaman."
 Come to think of it... Terara gave me some of her tail fur, too..."
 えっ！！お、お姉ちゃんも贈っていたのですか！？,1,"What?! M-my sister gave you some, too?!"
 うぅ、お姉ちゃんにさきを越されていたなんて……,1,Oh no... Sis beat me to it...
-えっと……？,1,Uh...?
+えっと……？,1,Um...?
 ふふっ！あはは！,1,Hehe! Ahaha!
 "お姉ちゃんとわたし……
 やはり血の繋がり以上に、通じあっているのかもしれません。",1,"My sister and I...
@@ -76737,7 +76737,7 @@ Awake now and hear our voices!"
 いくつもの世代を越えて……,1,Across generations...
 あなたたちの願いは、ついに叶ったんだね。,1,"Your wishes have finally come true, haven't they?"
 どうかな、あなたはこの結末に満足できた？,1,What do you think? Are you satisfied with this ending?
-うん、よかった！,1,"Yeah, that's great!"
+うん、よかった！,1,I'm glad to hear it!
 お別れだね――タナ。よい旅路を。,1,"This is goodbye, Tana. May your journey go well."
 星原の上からも……みんなの道を照らしてあげてね。,1,"Even from above the fields of stars... keep lighting the way for everyone, won't you?"
 お姉ちゃん、どうしたの？,1,"What's wrong, sis?"
@@ -77570,7 +77570,7 @@ You don't have to be scared!"
 "シフォン！あそこ！
 テララとミィティだ！",1,"Chiffon! Over there!
 It's Terara and Mitty!"
-おーい！こっちだこっち！,1,"Hey! This way, this way!"
+おーい！こっちだこっち！,1,Hey! Over here!
 シンフォーリア先生！,1,Symphoria-sensei!
 内部にこれほど広い空間があるなんて……,1,I had no idea it was so spacious inside...
 上を見るのだ！すっごく大きな剣があるぞ！,1,Look up! There's a huge sword!
@@ -79623,7 +79623,7 @@ It's okay. I won't get mad."
 うぅ、相手にしてくれない！,1,"Aw, she's not even listening to me!"
 わあ！ここ、いろんな種類のパンがあるね！,1,Wow! There are so many types of bread here!
 ぜんぶ、おいしそう……,1,Everything looks delicious...
-いらっしゃいませ。なにをお求めですか？,1,Welcome. What are you looking for?
+いらっしゃいませ。なにをお求めですか？,1,Welcome. What can I get for you?
 いちばん、おっきいの。,1,The biggest one.
 "ホールケーキは900ユニですが……
 ひと切れ250ユニで販売しています。",1,"A whole cake costs 900 Uni...
@@ -80151,7 +80151,7 @@ I can't pass up a chance like this!"
 "シンフォーリア、ルミィ、鉱員とグランザロスを外まで連れていって。
 道中でまたキボに襲われたら大変だから。",1,"Symphoria, Lumi, can you get the miners and Granzalos outside?
 We can't risk more Kibo attacking them on the way."
-はい、お任せください。,1,"Yes, please leave it to us."
+はい、お任せください。,1,"Yes, leave it to us."
 "いやだいやだ！ルミィさまも{playerName}と冒険に行くのだ～！
 この下にある幽霊村がどうなってるのか気になって仕方ないぞ！",1,"No, no, no! Lumi-sama's going adventuring with {playerName}!
 I've got to see what's going on in that haunted village!"
@@ -82665,7 +82665,7 @@ That principle is how the High Elves have prospered to this day."
 you'll get things done far more efficiently."
 ふたりも、そういう関係なの？,1,Is that how    you two work?
 シャルともそういう関係なの？,1,Same with      Shalle?
-そんなわけないでしょう！,1,That's not how it is!
+そんなわけないでしょう！,1,Of course not!
 "私はハクオン家の後継者。
 そして、シャルと私はともにエルフ王座の剣なのよ。
 単なる利害で結びついた間柄などではないわ。",1,"I'm the heir to House Halkon.
@@ -84043,7 +84043,7 @@ clearing Aiolian's name won't be easy..."
 アイオリアンの名誉を、ちゃんと取り戻したいの。",1,"I know... but I want to find out all I can!
 I want to restore Aiolian's honor."
 よく言ったのだ！このルミィさまが最後まで付き合うぞ！,1,That's the spirit! Lumi-sama's with you to the end!
-うん！みんなありがとう！,1,Yeah! Thank you all!
+うん！みんなありがとう！,1,"Yeah! Thanks, everyone!"
 そうだ。飛空船の残骸からこんなものも見つかって――,1,"Oh, right. We also found this in the wreck—"
 見つけた貨物申告書をコムギに渡した。,1,I handed Komugi the cargo declaration I'd found.
 これは……バルニ号の貨物申告書だね。,1,This is... the Barni's cargo declaration.
@@ -84991,7 +84991,7 @@ To think fiendbeasts have such a power... That worries me..."
 "大丈夫、また来たら追い返してやるから！
 これからはシャルル村の夜の安全もアタシに任せとけ！",1,"Don't worry! If they come back, I'll drive them off!
 You can count on me to keep Charlulu Village safe at night too!"
-安心して、僕もいるから。|安心して、私もいるから。,1,"Don't worry—I'm here too.|Don't worry, I'm here too."
+安心して、僕もいるから。|安心して、私もいるから。,1,"Don't worry, I'm here too.|Don't worry, I'm here too."
 うわぁあ！来るな来るなぁあーっ！,1,Aaaah! Stay away! Stay awaaaay!
 （あれは……フレイム！？）,1,(Is that... Flame?!)
 ふぅ……た、助かったよ！あやうく空の向こうまでぶっ飛ばされるところだった！,1,Phew... y-you saved me! I nearly got sent flying right over the horizon!
@@ -86318,7 +86318,7 @@ I wonder if it evolved that way?"
 あっ！おい！まだよく見てないんだよ！戻って！降りてきてよ！,1,Hey! I haven't had a proper look yet! Come back! Come down here!
 飛んでいっちゃったね。,1,There it goes.
 あぁ……このままじゃ、いつまで経っても国に帰れないよ！,1,Oh... I'll never get back to my country at this rate!
-もう……どうすればいいんだ……,1,What should I do...?
+もう……どうすればいいんだ……,1,What am I supposed to do...?
 なにか事情でも？,1,What's the     matter?
 はぁ……頑張ってね。,1,Well... Good   luck.
 うぅ……僕の話を聞いてくれる？,1,Ugh... Can I tell you about it?
@@ -86938,7 +86938,7 @@ All right. I'll get something ready."
 ターシャだけで大丈夫？,1,"Can you manage on your own, Tasha?"
 任せて。助手さんはフリスの中央広場のあたりで待っててちょうだい。,1,"Leave it to me. Wait near Fleece's Central Plaza, Assistant."
 あの……こんにちは。,1,Um...hello.
-こんにちは。なにか用か？,1,Hello. Is there anything you need?
+こんにちは。なにか用か？,1,Hello. What can I do for you?
 私はフリスの錬金術士よ。最近、錬金術の本を偶然手に入れたの……,1,I'm an alchemist from Fleece. I recently came across a book on alchemy...
 "ただ、この本はエルフ語で書かれていてね、できればエルフの方に解読してほしくて……
 もちろん、相応のお礼はするつもりよ。",1,"But it's written in Elvish, so I was hoping an Elf could help me read it...
@@ -87015,7 +87015,7 @@ I'll stay here and get the next experiment ready."
 to complete this ancient ritual...?"
 ん？もしかして、なにか方法があるの……？,1,Hm? Do you have an idea...?
 ……もしかして……この羽根を『錬金炉』に入れるつもり……！？,1,"...Wait... You want me to put this feather in the ""alchemy furnace""...!?"
-わかった、試してみるよ。,1,"Got it, I'll try it."
+わかった、試してみるよ。,1,"Got it, I'll give it a try."
 ニャアホの羽根を錬金炉に入れた瞬間、炉のなかで激しい反応がはじまった……,1,"The moment I put Nyahoo's feather into the alchemy furnace, a violent reaction began inside..."
 クウ？,1,Coo?
 こんな……こんな反応、見たことないわ……！,1,I've never... never seen a reaction like this...!
@@ -88565,7 +88565,7 @@ so they're bound to know a thing or two."
 "いいか、金のない者ほど薄氷を踏もうとするんだ。
 むしろ我々のような金持ちこそ、大胆に勝負すべきなんだよ！",1,"Listen, the less money people have, the more willing they are to take risks.
 We wealthy people should be bold with our investments!"
-たしかに、それも一理あるけどねぇ……,1,"Sure, that makes some sense, but..."
+たしかに、それも一理あるけどねぇ……,1,"Well, you do have a point there, but..."
 あの、すみません、お尋ねしたいことが……,1,Excuse me... There is something I wish to ask...
 "フリスが農業都市だった時代は、もう過去なんだ！
 私はな、全財産を飛空船事業に投じようと思う。",1,"Fleece's days as a farming town are over!
