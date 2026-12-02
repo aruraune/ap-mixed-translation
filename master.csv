@@ -5513,7 +5513,7 @@ I can't leave this cauldron. Would you gather it for me?"
 グワッ！,4,Creak!
 フ～フララ～,4,La... la-la~
 キュポッ、キュポンッ！,4,Squeak! Squeak-squeak!
-えっ！？,4,Huh!?
+えっ！？,4,Huh?!
 媚びる手下,4,Fawning Underling
 女商人,4,Female Merchant
 優しそうな女性,4,Kind-Looking Woman
@@ -5967,7 +5967,7 @@ I've got a feeling something strange is bound to happen if we stick together."
 運がいいわね。,3,Lucky you.
 お願いね！,3,I'm counting on you!
 よし。,3,All right.
-みんな、お疲れさま。,3,"Good work, everyone."
+みんな、お疲れさま。,3,"Everyone, great job!"
 ねむい……,3,Sleepy...
 おー。,3,Yay.
 フィフィ,3,Fifi
@@ -15054,7 +15054,7 @@ It all began with one small, wounded Dur..."
 リッチモモ、食べたい。,2,Want to eat Rich Momo.
 メロウミー、待って――,2,"Melomey, wait—"
 あっ、ノノ！どこにいくのだ？,2,Nono! Where are you going?
-おお！かわいいですね！,2,Oh! How cute!
+おお！かわいいですね！,2,Oh! So cute!
 もう、そっちは関係ないのだ！あちこち走り回っちゃだめなのだ！,2,"Oh, forget about that! Stop running off all over the place!"
 ごめん、ノノ、もどる。,2,Sorry. Nono's coming back.
 今度はちゃんとついてくるのだ！,2,And stay with us this time!
@@ -15145,10 +15145,10 @@ Let's meet outside the lord's residence tomorrow morning!"
 ",2,"【Not Implemented／【P3】Fulis_ShortSideQuest_ChasingEvilThieves.xlsx】
 "
 なにか困ってる？,2,Need a hand?
-なるほど、それは素晴らしいことだな。,2,I see. That's wonderful.
+なるほど、それは素晴らしいことだな。,2,"I see, that's wonderful."
 エラハティ,2,Elahati
 フューン！,2,Whee!
-ちょっと待ってて。,2,Hold on a moment.
+ちょっと待ってて。,2,Wait a minute.
 シュ……,2,Hiss...
 ガルル――！！！,2,Grrrr—!!!
 この音は！,2,That sound!
@@ -18175,7 +18175,7 @@ Aiolian brought this ship down."
 クニャッ！,2,Mew!
 もちろんだよ。,2,Of course.
 ちょうど同じことを考えてたよ。|ちょうど同じことを考えてたの。,2,Same here.|Same here.
-……ん？,2,...Hm?
+……ん？,2,...Hmm?
 ピィ？,2,Peep?
 はいっ！,2,Yes!
 "気をつけて、小さなあなた。ここはあなたが来るべき場所ではないわ……
@@ -18210,7 +18210,7 @@ Not that you would ever become like me, Cathbelle-san. Only..."
 あっ！き、ききき、聞くのを忘れてしまいました！,2,Oh! I-I-I forgot to ask!
 やれやれなのだ……,2,Good grief...
 それに？,2,And...?
-そうだね。,2,Yeah.
+そうだね。,2,"Yeah, that's right."
 フララ～フララ～,2,"Chirp, chirrup~"
 ふらら……,2,Furara...
 だれだ！？,2,Who's there?!
@@ -85879,7 +85879,7 @@ One day, this little one will become a Master Beaver and ""carry the glory of th
 "ほっほっほ……戻ってきたか。
 ビリバーの作品の出来はどうだったかのう？",1,"Ho ho ho... Back at last.
 How did Beaver's creation turn out?"
-とても順調だったよ。,1,It went very well.
+とても順調だったよ。,1,It went very smoothly.
 "小さなひとつの木彫りから、魚橋水車なんてものを思いつき、
 設計までしてしまうとはのう。",1,"To take inspiration from one little carving and devise a fish-passage waterwheel,
 then even draw up plans for it..."
@@ -85891,7 +85891,7 @@ then even draw up plans for it..."
 the first step toward success."
 そろそろ約束通り、ルマに盛大な祝宴を開いてもらうころじゃな。,1,It is time Luma gave us that grand feast she promised.
 もしかしてそれ、村長が食べたいだけでしょ？,1,"You just want something to eat, don't you, Chief?"
-ほっほ……わしだけじゃない。みんなも楽しみにしておる。,1,Ho ho... It's not just me. Everyone's looking forward to it.
+ほっほ……わしだけじゃない。みんなも楽しみにしておる。,1,Hoho... It's not just me. Everyone is looking forward to it too.
 こら！なにをするつもりだ？,1,Hey! What do you think you're doing?
 待って、この子たちなら知ってるよ。,1,"Wait, I know these Kibo."
 シュ、フシュ！,1,"Hiss, hiss!"
@@ -85913,19 +85913,19 @@ so it does look rather messy..."
 効果はすごくある気がします。さあ、はやく試してみましょう。,1,"I think it should work very well. Come, let's try it now."
 ……じゃあ飲んでみるよ！,1,"...All right, I'll give it a try!"
 全力で薬を飲み干した。,1,I steeled myself and drained the medicine.
-どうでしょうか？,1,How is it?
+どうでしょうか？,1,What do you think?
 ちょっと頭がふらふらする……,1,I feel a little dizzy...
 あ、あの……？,1,U-um...?
-ん？僕を探してる？|ん？私を探してる？,1,Hm? Are you looking for me?|Hm? Are you looking for me?
+ん？僕を探してる？|ん？私を探してる？,1,Huh? Are you looking for me?|Huh? Are you looking for me?
 あの、リーフォって……星臨者さんのキボですよね……？,1,"Um... Leafox is your Kibo, is that right, Starborn...?"
-そうだけど……どうしたの？,1,That's right... What's wrong?
-あの……実はですね……チィルが助けを求めてきたんですけど……,1,Um... actually... Chil came asking for help...
+そうだけど……どうしたの？,1,That's right... but what's wrong?
+あの……実はですね……チィルが助けを求めてきたんですけど……,1,Um... actually... Chil came for help...
 どうやらリーフォのことで悩んでいるみたいで……,1,Chil seems upset about Leafox...
 えっ？！リーフォがなにかしたの？,1,Huh?! What did Leafox do?
 もしかして、リーフォとチィルが喧嘩してるとか……？,1,Are the two    fighting...?
 "詳しくはわからないんですが……
-チィルはすごく落ち込んでいるみたいです。",1,"I don't know the details, but...
-Chil seems really down."
+チィルはすごく落ち込んでいるみたいです。",1,"I don't know the details...
+Chil seems really depressed."
 この様子から察するに……リーフォに巣を奪われてしまった、とか？,1,Judging by this... did Leafox take over your nest?
 （いや、ちょっと待って……！なんで急にキボの話がわかるようになったの？）,1,(Wait a moment...! Since when could I understand Kibo speech?)
 え？いまチィルの巣の話をしましたか？……？,1,Huh? Did you just mention Chil's nest...?
@@ -85977,10 +85977,10 @@ But... this one looks sad...)"
 ルビッツ、どうしたの？,1,"Rubitz, what's wrong?"
 キュポ……キュポキュポ……キュポ……,1,Squeak... squeak-squeak... squeak...
 え？メロウミーが僕のことを紹介したの？,1,Huh? Did Melomey tell you about me?
-リーフォがきみの巣の入口を踏み壊した……？,1,Leafox stepped on and broke the entrance to your nest...?
+リーフォがきみの巣の入口を踏み壊した……？,1,Leafox smashed the entrance to your nest...?
 ……しかも、リーフォはきみのことも踏みそうになった……？,1,"...And Leafox nearly stepped on you, too...?"
 （リーフォ、またきみか！）|（リーフォ、またきみなのね！）,1,"(Leafox, you again?!)|(Leafox, you again?!)"
-ねえ、きみの巣まで連れて行ってくれない？リーフォを捕まえるからさ。,1,"Hey, could you take me to your nest? I'll go catch Leafox."
+ねえ、きみの巣まで連れて行ってくれない？リーフォを捕まえるからさ。,1,"Hey, could you take me to your nest? I'll catch Leafox."
 "キュウ？キュウキュウ！
 （{playerName}！遊びに来たの？）",1,"Squeak? Squeak-squeak!
 ({playerName}! Did you come to play?)"
@@ -86038,7 +86038,7 @@ I didn't know this was your nest...)"
 (And I won't step here again!)"
 （そういえば、ここ何日かリーフォを見てない気がするけど……）,1,"(Now that I think about it, I haven't seen Leafox for a few days...)"
 （またどこかでトラブルを起こしたりして……？）,1,(Has Leafox caused trouble somewhere else again...?)
-どうしたの？まさかリーフォのことじゃないよね……？,1,What's wrong? Don't tell me it's about Leafox...?
+どうしたの？まさかリーフォのことじゃないよね……？,1,"What's wrong? It's not about Leafox, is it...?"
 （思った通りか……）|（思った通りね……）,1,(I knew it...)|(I knew it...)
 今度はなにをしたの、リーフォ？,1,"What did you do this time, Leafox?"
 ゴゴッ……ンゴゴゴ！,1,Cluck... cluck-cluck!
@@ -86308,7 +86308,7 @@ Taking on fiendbeasts alone is far too dangerous. What brought you here?"
 It's finally coming down—hurry, or we'll miss it!"
 どうしていきなり……あっ、この鳴き声はまさか……,1,"Why the sudden... Oh, that cry... Could it be...?"
 あー！もうすこし低く！これじゃ全然見えないよ！,1,Ah! A little lower! I can't see properly!
-あれがスカイホーク？,1,Is that a Skyhawk?
+あれがスカイホーク？,1,Is that the Skyhawk?
 "そうだよ。あの子たちはこのあたりを縄張りにしてるんだ。
 あ、そうそう、もっと近くに！",1,"Yes. This is their territory.
 Oh, yes, closer!"
@@ -86318,7 +86318,7 @@ I wonder if it evolved that way?"
 あっ！おい！まだよく見てないんだよ！戻って！降りてきてよ！,1,Hey! I haven't had a proper look yet! Come back! Come down here!
 飛んでいっちゃったね。,1,There it goes.
 あぁ……このままじゃ、いつまで経っても国に帰れないよ！,1,Oh... I'll never get back to my country at this rate!
-もう……どうすればいいんだ……,1,What... what am I supposed to do...
+もう……どうすればいいんだ……,1,What should I do...?
 なにか事情でも？,1,What's the     matter?
 はぁ……頑張ってね。,1,Well... Good   luck.
 うぅ……僕の話を聞いてくれる？,1,Ugh... Can I tell you about it?
@@ -86332,7 +86332,7 @@ This is a grand, heart-rending tale. It will have us both in tears!"
 もうむり……これ以上歩けない。,1,I can't... I can't walk another step.
 もうすこし頑張ろうよ、ここまで来たんだから。,1,"Come on, a little farther. We've made it this far."
 もう……十分だろ？,1,Isn't that... enough already?
-えっ、どうして？,1,"Huh, why?"
+えっ、どうして？,1,Huh? Why?
 スカイホークを追ってこんなに遠くまで来たのに、一度もちゃんと観察できなかったんだよ？,1,"We've followed that Skyhawk all this way, and I still haven't had one proper look at it!"
 このまま続けても意味がない。絶対うまくいかないよ。,1,What's the point in going on? This is never going to work.
 "追い出したければ追い出せばいいよ！
@@ -86345,7 +86345,7 @@ Someone else can do the observations and draw the plans!"
 突然現れたスカイホークが、あなたとライトを掴み、見たことのない場所へと飛び去る……,1,"A Skyhawk suddenly appeared, seized you and Light, and flew off to an unfamiliar place..."
 こ、ここはどこ！？,1,Wh-where are we!?
 あれはスカイホークのヒナ？まさかここは……,1,Are those Skyhawk chicks? Then this must be...
-間違いない、ここはきっとスカイホークの巣だ！,1,"No doubt about it, this must be the Skyhawk's nest!"
+間違いない、ここはきっとスカイホークの巣だ！,1,No doubt about it—this must be a Skyhawk nest!
 "まさか僕たちをヒナたちの餌にしようとしてる！？
 やめて、やめて！僕、おいしくないって！",1,"Is it going to feed us to its chicks!?
 No, stop! I don't taste good!"
@@ -86372,7 +86372,7 @@ The airship development team I've always dreamed of joining!"""
 見たことのないようなものを造り上げてみせる！」",1,"""I'll achieve something! Anything! I'll show them what I can do!
 I'll build something no one has ever seen!"""
 「空を自由に飛び回る、見たことのない飛空船を造り上げるんだ！」,1,"""I'll build an airship unlike any other, one that can fly freely through the skies!"""
-チームに加わったばかりのころは、あんなに楽しかったのに。,1,"Back when I'd just joined the team, it was so much fun."
+チームに加わったばかりのころは、あんなに楽しかったのに。,1,"When I first joined the team, it was so much fun."
 いつから、空を見上げるのがめちゃくちゃ憂鬱なことになったんだろう……,1,When did looking up at the sky start making me feel so miserable...?
 僕もまた、一から……,1,Maybe I could start over too...
 やっと目を覚ましたね、{playerName}。,1,"You're finally awake, {playerName}."
@@ -86478,7 +86478,7 @@ This little one must have learned plenty of fighting techniques."
 "うん、あなたをあそこまで追い込めるなら、
 回復具合はよさそうですね。",1,"Yes, if this little one can push you that hard,
 its recovery must be going well."
-ただ……もうひとつ問題があります。,1,There's just... one more problem.
+ただ……もうひとつ問題があります。,1,But... there's another problem.
 "回復ははやいのですが……
 備蓄していた傷薬ももうすぐ尽きてしまいそうなんです。",1,"The recovery is progressing quickly, but...
 we are nearly out of the wound medicine we had stored."
@@ -86486,7 +86486,7 @@ we are nearly out of the wound medicine we had stored."
 もちろん、私たち森番は、ただ働きなど絶対にさせません！,1,"Of course, we Forest Wardens would never ask you to work for free!"
 ユニに免じて。,1,For the Uni.
 ガルティガーに免じて。,1,For Galtigar.
-本当にありがとうございます！では、ご武運を。,1,"Thank you so much! Then, good luck out there."
+本当にありがとうございます！では、ご武運を。,1,"Thank you so much! Well then, good luck."
 "これだけ採集すれば十分かな……
 待って、あそこになにか痕跡がある？",1,"This should be enough...
 Wait, are those tracks over there?"
@@ -86518,7 +86518,7 @@ Report it to us Forest Wardens or the city sheriff."
 ",1,"【Not for implementation / 【P3】Furis_Long Sidequest_Crossroads in the Woods Split Iteration.xlsx】
 "
 いや、だれを悪党って言ってるの？,1,"Wait, who are you calling a villain?"
-ほかにだれがいるってんだ！？もちろん――,1,Who else could there be?! Of course—
+ほかにだれがいるってんだ！？もちろん――,1,Who else is there?! Of course—
 親分、俺たちの負けってことでいいだろ？,1,"Boss, can we just admit we've lost?"
 "あんたはこんなに強いし、手口もえげつない。
 罠を仕掛ける、挟み罠を置く、煙でいぶす、火で焼く、なんでもありだ。
@@ -86562,7 +86562,7 @@ Then someone might be doing this just for the thrill of it.)"
 "どういたしまして。つぎに来たときは、
 調合したブルーヴィンジュースをごちそうするよ！",1,"You're welcome. Next time you visit,
 I'll make you some of my Bluevine juice!"
-スーザン、手がかりを見つけ――,1,"Susan, I've found a clue—"
+スーザン、手がかりを見つけ――,1,"Susan, I found a clue—"
 "おや、失礼しました。このような場所に腕の立つ冒険者が
 いらっしゃるとは思いませんでした。",1,"Oh, forgive me. I did not expect to find
 such a capable adventurer out here."
@@ -86597,10 +86597,10 @@ Fires are restricted elsewhere in the forest, after all."
 I cannot believe their reasons for coming are as simple as they claim."
 彼らの長靴の型は、あなたがあのとき説明した足跡と同じです。,1,Their boot soles match the tracks you described earlier.
 それに、野営経験が豊富だと言うなら、なぜ林区で食事を温める問題を考えていなかったのでしょう？,1,"And if they are such experienced campers, why did they not plan how to heat their food in the forest?"
-彼らが密猟者だと疑っているんだね。,1,"You suspect they're the poachers, don't you?"
+彼らが密猟者だと疑っているんだね。,1,"You suspect they're poachers, huh?"
 ええ、ですがまだ疑いにすぎません。証拠はありません。,1,"Yes, but it is only a suspicion. We have no proof."
 たとえ証拠があっても、森番である私に容疑者を逮捕する権限はありません。,1,"Even with evidence, I have no authority to arrest suspects as a Forest Warden."
-もし本当に彼らなら、証拠は私が見つける。,1,"If it really is them, I'll find the evidence."
+もし本当に彼らなら、証拠は私が見つける。,1,"If it's really them, I'll find the evidence."
 あなたは保安官と警備兵を呼んで、手伝ってもらって。,1,Call the sheriff and the guards to help.
 ええ、わかりました。くれぐれも気をつけて。,1,All right. Take care of yourself.
 合図を残しておいてください。そうすれば、すぐにあなたを見つけられます。,1,Leave us a sign so we can find you quickly.
@@ -86642,13 +86642,13 @@ and let me watch that beautiful struggle and despair. Ahahahaha!"
 ただの野獣ごときが、つけあがりおって……,1,An insolent beast... Know your place!
 グルル……！,1,Grrr...!
 そこまでだ。,1,That's far enough.
-全員、ただちに武器を捨てろ！,1,"Everyone, drop your weapons immediately!"
+全員、ただちに武器を捨てろ！,1,"Everyone, lay down your weapons immediately!"
 警備兵？なぜ警備兵がここに……,1,Guards? What are they doing here...?
 それはこちらが聞きたい、高貴なるロージア帝国の男爵殿。どうしてここでキボを密猟している？,1,"I should be asking you that, noble baron of the Rosia Empire. Why are you poaching Kibo here?"
 ちっ……,1,Tch...
 もう十分だ。すべてここで終わりにしよう。,1,Enough. Let's put an end to this.
 尊敬すべき警備兵殿、森番のお嬢さん、そしてこちらの……星臨者殿。,1,"Honored guards, young Forest Warden, and... Starborn."
-我々は保安官の仲裁を受け入れ、すべての責任を負う。,1,We accept the sheriff's mediation and will take full responsibility.
+我々は保安官の仲裁を受け入れ、すべての責任を負う。,1,We accept the sheriff's mediation and take full responsibility.
 テロップ,1,On-Screen Caption
 警備兵は密猟者たちを護送し、フリス市街へ戻っていった……,1,The guards escorted the poachers back to Fleece...
 これで、ひとまず一段落だな。,1,That settles things for now.
@@ -86660,18 +86660,18 @@ and let me watch that beautiful struggle and despair. Ahahahaha!"
 喜んで。,1,Gladly.
 ええ、あなたのそばなら、きっとこの子もよりよく成長できるだろう。,1,"Yes, I am sure it will thrive by your side."
 あっ……またお会いしましたね、星臨者さま。,1,"Oh... We meet again, Starborn."
-正直、こんなことになるとは思っていませんでした……,1,"Honestly, I never thought it would come to this..."
-ほかのみんなは？,1,What about the others?
+正直、こんなことになるとは思っていませんでした……,1,"Honestly, I didn't expect this to happen..."
+ほかのみんなは？,1,What about everyone else?
 ホルンたちのことですか？すでにフリスからの退去を命じられ、終身再入国を禁じられました。,1,Horn and the others? They've been ordered out of Fleece and banned from ever returning.
 なぜか、領主さまは僕だけ大目に見てくださって……,1,"For some reason, the lord chose to be lenient with me alone..."
 あなたは共犯ではないからだ。,1,Because you're not an accomplice.
-え？それは……どういう意味ですか？,1,Huh? What... do you mean by that?
+え？それは……どういう意味ですか？,1,Huh? What does that mean...?
 密かに灯火でキボに警告し、森番の注意を引いたのは、あなたなのだろう。,1,"You were the one using a light to warn the Kibo and draw the Forest Warden's attention, weren't you?"
 気づかれていたんですね……,1,So you noticed...
 その通りです。僕はホルンたちと同じロージア帝国貴族の出ですが、幼いころから軟弱すぎる、上に立つ者にふさわしい勇気がないと叱られてきました。,1,"Yes. Like Horn and the others, I come from a noble family in the Rosia Empire. Ever since I was little, I've been scolded for being too soft, for lacking the courage a leader should have."
 今回、彼らがわざわざ野生のキボを狩りに来たのも、僕にない『勇気』を見せつけるためだったんです……,1,"They came all this way to hunt wild Kibo to show me the ""courage"" they said I lacked..."
 彼らは弱い者いじめしかできない臆病者の集まりだ。,1,They're just cowards who pick on the weak.
-本当の勇気とは、あなたのように不義に立ち向かうことだ。,1,"True courage is standing up to injustice, the way you do."
+本当の勇気とは、あなたのように不義に立ち向かうことだ。,1,True courage is facing injustice like you do.
 そ、そうですか？そう言っていただけるなんて、身に余る光栄です……,1,R-really? You honor me far more than I deserve...
 だが、まだひとつわからないことがある。,1,But there's still one thing I don't understand.
 え？なんでしょう？,1,Oh? What is it?
@@ -86761,7 +86761,7 @@ so I need to get to my next observation spot."
 あの子はすこし臆病だから、影響を与えるかもしれないんだ。",1,"Shh... Find somewhere to hide, quickly. I haven't quite befriended Browdy yet,
 and that little one is timid. We might frighten it."
 ……わかったよ。じゃあ約束して。観察が終わったら一緒に帰るって。,1,...All right. But promise we'll go home together once you're done watching.
-約束するよ、これが今日の最後の観察だしね。,1,"I promise. This is the last observation for today, after all."
+約束するよ、これが今日の最後の観察だしね。,1,"I promise, this is my last observation of the day."
 うん……今日の食事量は普段より多いな。どうやら機嫌が良いみたいだ。,1,Hmm... Eating more than usual today. Must be in a good mood.
 もしかして、毎日あの子の食生活を記録してるの？,1,Do you record what Browdy eats every day?
 "観察できたときはね。ブラウディの食の進め方はすごくおもしろいんだ。
@@ -86819,7 +86819,7 @@ I'll make sure to take good care of my new friend!"
 それとも、懸賞金が目当てか？そんなもの、いくらでも渡すから……！,1,Or is it the bounty you want? I'll pay whatever you ask...!
 黙れ！おとなしくついてこい。|黙って！おとなしくついてきて。,1,Shut up! Come quietly.|Shut up! Come quietly.
 ふんっ、俺が優しく言ってやってるのに聞く耳を持たねえんなら……,1,Hmph. If you won't listen when I'm asking nicely...
-これはいったい……？,1,What in the world is this...?
+これはいったい……？,1,What on earth is this...?
 しまった、煙のポーションを投げた！逃げる気だ……！,1,Oh no! He threw a smoke potion! He's trying to escape...!
 あれ！？レオバーンド？もしかして、密猟者の行く手を阻んでる！？,1,Huh!? Leoburn? Is it blocking the poacher's escape!?
 助けてくれてありがとう、レオバーンド！,1,"Thanks for helping us, Leoburn!"
@@ -86840,9 +86840,9 @@ they'd put the whole forest under tight security..."
 I can only come and go in this forest because the Kibo are friendly to me."
 さあ、はやく街に戻ろう。ブラウディにもゆっくり休んでもらわないと。,1,"Come on, let's hurry back to town. Browdy needs a good rest."
 バレット！お前という子は心配ばかりかけて！,1,Barrett! You never stop making me worry!
-……って、おやまぁ……その鹿はどうしたのかしら？,1,...Oh my... what happened to that deer?
+……って、おやまぁ……その鹿はどうしたのかしら？,1,"...Wait, oh dear... what happened to that deer?"
 おばあちゃん……実は森で密猟者に会って、そいつがこのブラウディを傷つけたんだ……,1,"Grandma... I met a poacher in the forest, and he hurt this Browdy..."
-バレットとふたりで、ラリンにことの顛末を説明した。,1,Barrett and I explained the whole story to Larin.
+バレットとふたりで、ラリンにことの顛末を説明した。,1,Barrett and I explained the situation to Larin.
 "そういうことだったの……ありがとう、若いかた。
 私の孫と、この可哀想な小鹿を救ってくれて。",1,"I see... Thank you, young one,
 for saving my grandson and this poor little fawn."
@@ -86852,7 +86852,7 @@ for saving my grandson and this poor little fawn."
 I know, but right now, we need to find a doctor for Browdy."
 ……そうね、この子をちゃんと世話してあげないとね。,1,...You're right. We need to look after this little one properly.
 それにしても、そこのにっくき密猟者は――,1,But as for that wretched poacher over there—
-僕がこの男を保安官に引き渡してくるよ。|私がこの男を保安官に引き渡してくるよ。,1,I'll hand this man over to the sheriff.|I'll hand this man over to the sheriff.
+僕がこの男を保安官に引き渡してくるよ。|私がこの男を保安官に引き渡してくるよ。,1,I'll hand this man over to the sheriff.|I'll hand him over to the sheriff.
 よし……この者には必ず相応の罰を受けさせないとね……！,1,Good... We must see that he gets the punishment he deserves...!
 "申し訳ない……街の外に密猟者が現れるとは、私の失態だ。
 しかし、これほど堂々と現れたということは……",1,"My apologies... I have failed in my duty by letting poachers operate outside the city.
@@ -86906,7 +86906,7 @@ Grandma will probably ground me when I get back, though..."
 あれ？あのニャアホ、野生のキボじゃないのかな。まえに、街で見かけたような気がするけど……,1,Huh? Isn't that Nyahoo wild? I feel like I've seen it in town before...
 リリッ！,1,Chirp!
 ウグッ！,1,Ugh!
-ちょっと！やめるんだ！|ちょっと！やめて！,1,Hey! Cut it out!|Hey! Stop it!
+ちょっと！やめるんだ！|ちょっと！やめて！,1,Hey! Stop it!|Hey! Stop it!
 ウグ……,1,Ugh...
 "もう大丈夫そうだし、僕はもう行くね。
 きみははやく街に帰って、今後は野生のキボの縄張りには入っちゃだめだよ。|もう大丈夫そうだし、私はもう行くね。
@@ -86917,7 +86917,7 @@ Get back to town soon, and stay out of wild Kibo territory from now on."
 石に下敷きになってるのは……本かノートみたいだけど……これが欲しいの？,1,"There's something under that rock... A book, or a notebook, maybe... Is that what you want?"
 えっと……きみが欲しかったのってこれ？,1,Um... is this what you wanted?
 クウッ！ク……クククウッ！,1,Coo! C... coo-coo!
-僕についてきてほしいの？でも、どこに？|私についてきてほしい？でも、どこに？,1,You want me to follow you? But where to?|You want me to follow you? But where to?
+僕についてきてほしいの？でも、どこに？|私についてきてほしい？でも、どこに？,1,Do you want me to follow you? But where?|Do you want me to follow you? But where?
 ちょ、ちょっと待って！,1,W-wait a second!
 ターシャ、待って。,1,"Tasha, wait."
 "こんなときになに？
@@ -86938,7 +86938,7 @@ All right. I'll get something ready."
 ターシャだけで大丈夫？,1,"Can you manage on your own, Tasha?"
 任せて。助手さんはフリスの中央広場のあたりで待っててちょうだい。,1,"Leave it to me. Wait near Fleece's Central Plaza, Assistant."
 あの……こんにちは。,1,Um...hello.
-こんにちは。なにか用か？,1,Hello. Do you need something?
+こんにちは。なにか用か？,1,Hello. Is there anything you need?
 私はフリスの錬金術士よ。最近、錬金術の本を偶然手に入れたの……,1,I'm an alchemist from Fleece. I recently came across a book on alchemy...
 "ただ、この本はエルフ語で書かれていてね、できればエルフの方に解読してほしくて……
 もちろん、相応のお礼はするつもりよ。",1,"But it's written in Elvish, so I was hoping an Elf could help me read it...
@@ -86960,7 +86960,7 @@ It seems to involve Kibo, but it's probably a form of magic someone devised for 
 "そう……とにかく、手伝ってくれて本当にありがとう。
 これは私からのお礼よ。",1,"I see... Well, thank you so much for your help.
 Here, this is for you."
-あれ、これは……,1,"Oh, this is..."
+あれ、これは……,1,"Wait, this is..."
 ニャアホの尾羽よ。とても貴重な錬金術の素材なの。,1,A Nyahoo tail feather. It's a very rare ingredient for alchemy.
 "そう……これまで見たことなかったけど、とても興味深い。
 素敵な贈りものをありがとう。",1,"Oh... I've never seen one before. How interesting.
@@ -86974,7 +86974,7 @@ Not even the High Elves can make sense of the whole book..."
 "それは前半についてだけよ……最後のステップや最終的な結果は、
 破れたページと一緒に失われちゃってるんだから。",1,"Only the first half... The final steps and the outcome
 were on the pages that got torn out."
-でもやっぱり……この本のことをもっと深く知りたい……!,1,But still... I want to know more about this book...!
+でもやっぱり……この本のことをもっと深く知りたい……!,1,But still... I want to learn more about this book...!
 "るつぼも賛成してくれるわよね？
 それなら、とりあえずわかっている部分だけでも、儀式をしてみようかしら。",1,"You agree too, don't you, Crucible?
 Then perhaps we should try as much of the ritual as we understand."
@@ -87009,23 +87009,23 @@ I'll stay here and get the next experiment ready."
 よし……それじゃ、二回目の実験をはじめるわ。,1,All right... Time for our second attempt.
 {playerName}さん、るつぼ、見ててね。,1,"Watch closely, {playerName}-san, Crucible."
 ク……クウ？,1,C... coo?
-また失敗したわ……どうして……？,1,It failed again... Why...?
+また失敗したわ……どうして……？,1,I failed again... Why...?
 "これが現実だとでもいうの……？いまの私の経験値じゃ、
 まだこの古の儀式を完成させることはできないの……？",1,"Is this really it...? Am I still too inexperienced
 to complete this ancient ritual...?"
 ん？もしかして、なにか方法があるの……？,1,Hm? Do you have an idea...?
 ……もしかして……この羽根を『錬金炉』に入れるつもり……！？,1,"...Wait... You want me to put this feather in the ""alchemy furnace""...!?"
-わかった、試してみるよ。,1,"Got it, I'll give it a try."
+わかった、試してみるよ。,1,"Got it, I'll try it."
 ニャアホの羽根を錬金炉に入れた瞬間、炉のなかで激しい反応がはじまった……,1,"The moment I put Nyahoo's feather into the alchemy furnace, a violent reaction began inside..."
 クウ？,1,Coo?
 こんな……こんな反応、見たことないわ……！,1,I've never... never seen a reaction like this...!
-あの霧は……,1,That mist is...
+あの霧は……,1,That fog...
 る、るつぼ！,1,C-Crucible!
 クニャッ！！,1,Coo!!
 そういうことね……この儀式の意味って……,1,So that's it... That's what this ritual was for...
 キボの成長の儀式みたいだね。,1,A Kibo growth  rite?
 きみたちでやり遂げないといけないね。,1,You two must   do it.
-思いもよらなかった……,1,I never would have imagined...
+思いもよらなかった……,1,I never imagined...
 "キボはこの世界の不思議な生物で、その成長の仕方もさまざま。
 まだまだ私たちが知らない成長の形はたくさんあるってことね……",1,"Kibo are such mysterious creatures. They grow in all sorts of ways.
 There must be so many ways of growing that we still know nothing about..."
@@ -87038,7 +87038,7 @@ Especially since Crucible and I achieved it together."
 "あなたのおかげよ。
 儀式の前半が準備できたことも、最後まで諦めなかったこともね。",1,"It's thanks to you.
 You helped me prepare the first half of the ritual, and kept me from giving up."
-この本に残された謎はまだまだたくさんあるけど……私、研究をやめないからね！,1,There are still so many mysteries left in this book... but I won't stop researching!
+この本に残された謎はまだまだたくさんあるけど……私、研究をやめないからね！,1,There are still many mysteries left in this book... but I won't stop researching!
 "すぅ……はぁ……すぅ……はぁ……はぁ……わたしならできる、きっとできるよ……！
 まえだって、翼人のみんなとは、仲良くできたんだし……ううぅ……",1,"In... out... in... out... out... I can do this. I know I can...!
 I got along with the Wingfolk before, after all... Ohhh..."
@@ -87167,7 +87167,7 @@ They're far tastier than any Aple."
 バグザ、まさか敵襲……？,1,"Bugzat, is it an attack...?"
 ……急げ！陣形を整えるんだ！！,1,...Quick! Get into formation!!
 ああー！もう止まるのだ～！,1,Aah! Stop already~!
-ちょっと！攻撃しちゃだめ！だめなのだ！あたしたちは敵じゃないのだ――,1,Hey! Don't attack! Don't! We're not enemies—
+ちょっと！攻撃しちゃだめ！だめなのだ！あたしたちは敵じゃないのだ――,1,Hey! Don't attack! No! We're not enemies—
 味方だよ！,1,We're on your  side!
 君は……星臨者……？,1,You're... the Starborn...?
 "それとシャルル村の者たちに……パミーまで？
@@ -87282,7 +87282,7 @@ Maybe it got so stressed that it started wandering off in its sleep..."
 "そんなこと、あるかな？あんなにたくさん農具があるのに、
 だれも使ってなさそうな古いクワをわざわざ持っていくなんてこと……",1,"Would they really? There are so many tools to choose from.
 Why take an old hoe that looks like nobody uses it...?"
-たしかにすこし変だね……,1,"True, that is a little odd..."
+たしかにすこし変だね……,1,It's definitely a bit strange...
 "そうだ、昨日なんだけどさ、クワの刃のところに蜜の粉をまいたんだよ。
 ほら、クワが消えたら後を追おうと思ってね。
 ただ、そのあと農作業で手が離せなくなっちゃったんだけど……",1,"Oh, yesterday I sprinkled nectar powder on the hoe's blade.
@@ -87344,7 +87344,7 @@ Someone keeps digging them and filling them in again. I reckon... they're lookin
 "キボのフンなんて掘るかぁ？
 掘り当てたものはキボのフンとは限らないんじゃないか？",1,"Who'd dig for Kibo droppings?
 Whatever they're finding, it doesn't have to be that, does it?"
-むっ……たしかに一理あるな。,1,Hmm... you've got a point there.
+むっ……たしかに一理あるな。,1,Hmm... there's definitely some truth to it.
 "なにが「一理あるな」だ！なんの話をしてるのか
 ぜーんぜんわからないぞ、まったく！",1,"What do you mean, ""there's some truth to it""!? I have no idea
 what you're talking about! Honestly!"
@@ -87552,7 +87552,7 @@ Kibo eat too, you know... Wait a minute...!"
 4つの視線が、地面の匂いを嗅ぎながらまえへ進むウルに注がれた。,1,"All four of us watched Ur move on, sniffing at the ground."
 ……な、なんだよ、ウル！びっくりさせるなよ。,1,"...Y-you scared me, Ur!"
 むむ、危なかったのだ……あれを拾って帰ることになるのかと思ったのだ……,1,Phew... That was close. I thought we'd have to pick that up and take it home...
-この石……きれいだな！,1,This stone... it's beautiful!
+この石……きれいだな！,1,This stone... is beautiful!
 「とてもなめらかで、琥珀みたいにきれいな石」……リリカの説明のとおりだね。,1,"""Very smooth, as beautiful as amber""... Just like Lilica said."
 "キボの排泄物からもうすこし離れたところにあればよかったのにな。
 なんだかまだ臭いが残ってる気がするのだ。",1,"Couldn't it have been a little farther from the Kibo droppings?
@@ -87605,14 +87605,14 @@ such a holy-sounding name as ""Blessing Stone""!?"
 "テララさん、キボの排泄物と『恩恵石』は本当に違うんだって。
 同じものとして扱っちゃだめなんだよ！",1,"Terara-san, Kibo droppings and ""Blessing Stones"" really are different.
 You can't lump them together!"
-だから、どこが違うのだ！？,1,So how are they different!?
+だから、どこが違うのだ！？,1,"So, what's the difference?!"
 "キボの排泄物はキボの排泄物だけど、
 『恩恵石』は、自然の風雨に磨かれ、鍛えられた……キボの排泄物なの！",1,"Kibo droppings are just Kibo droppings.
 But ""Blessing Stones"" are what wind and rain have polished and tempered... Kibo droppings!"
 結局、排泄物じゃないか！,1,So they're droppings after all!
 ち、違うよ。『恩恵石』は命を育み、命をつないでいく存在なんだよ！,1,"N-no! ""Blessing Stones"" nurture life and keep it going!"
 結局はフンじゃん！,1,It's still poop!
-……まあ、たしかにそうかもしれないね。,1,"...Well, I guess you might be right."
+……まあ、たしかにそうかもしれないね。,1,"...Well, maybe that's true."
 くそっ！,1,Damn it!
 "星臨者さま、お姉ちゃん、ここにいらしたのですね。
 こちらを見てください、わたしが新しく開発した――",1,"Starborn, Sis, there you are.
@@ -87641,7 +87641,7 @@ I should've shown you how to use ""Blessing Stones"" before all this."
 にしても、まさかこんなことで意見が一致するなんて……",1,"You said it. For once we agree.
 Though I never thought we'd agree over something like this..."
 よし、みんながいつまでも立ち直らないなら、オイラはカタルさんにだけ教えるよ。,1,"All right, if everyone's gonna stay down forever, I'll just teach Katalua-san."
-わたし、いつでも準備できているよ！,1,I'm ready anytime!
+わたし、いつでも準備できているよ！,1,I'm always ready!
 よーし。それじゃ、この『恩恵石』を砕いて、畑にまくんだよ！,1,"Right! Crush this ""Blessing Stone"" and spread it over the field!"
 わかったよ……って、畑にまくの？,1,"Got it... Wait, we're spreading it on the field?"
 大丈夫、カタルさん？急に笑顔が消えちゃったけど……,1,"Are you okay, Katalua-san? Your smile suddenly vanished..."
@@ -87858,7 +87858,7 @@ I was shorter than my spear back then, with little awareness of the battlefield.
 "敵は翼をめがけて攻撃をしてきました。もしあれを止められていなかったら……
 いま私は、大空を抱きしめる力を奪われていたかもしれません。",1,"The enemy aimed for my wings. If I hadn't stopped that attack...
 I might have lost the ability to embrace the open sky."
-試練って、本物の武器を使って行うのか？|試練って、本物の武器を使って行うの？,1,So you use real weapons in the trial?|So you use real weapons in the trial?
+試練って、本物の武器を使って行うのか？|試練って、本物の武器を使って行うの？,1,Do trials use real weapons?|Do trials use real weapons?
 "もちろんよ！そうでなければ、アタシだってこんなに悩ん……
 な、なんでもないから……！",1,"Of course! Otherwise I wouldn't be so wor...
 N-never mind...!"
@@ -87898,7 +87898,7 @@ Believe me, and do your best."
 "またなにを企んでおるのだ、ミィティ？
 飛翔の儀の準備をしているのではなかったか？",1,"What are you scheming now, Mitty?
 Should you not be preparing for the Rite of Flight?"
-えっと、準備は……だいたい……終わったので……,1,"Um, the preparations... are... more or less... finished..."
+えっと、準備は……だいたい……終わったので……,1,"Well, the preparations... are mostly done..."
 "ザッハ長老、僕がミィティに頼んで連れてきてもらったんだ。
 飛翔の儀の要点を知りたくて。|ザッハ長老、私がミィティに頼んで連れてきてもらったの。
 飛翔の儀の要点を知りたくて。",1,"Elder Zaha, I asked Mitty to bring me here.
@@ -87918,7 +87918,7 @@ You cannot free yourself from the earth and soar into the sky."
 "当然、羽ばたきで角度を制御することも不可能。
 そんなおぬしでは、最初の試練すら通過できないだろう。",1,"Nor can you adjust your angle with a beat of your wings.
 You would not make it through even the first trial."
-でも……キボが……,1,But...Kibo is...
+でも……キボが……,1,But... Kibo...
 それに、鷹神さまから授かるはずの鋭い視力もおぬしにはない。,1,You also lack the keen eyesight bestowed by the Hawk God.
 敵の反応や、つぎの動きを瞬時に捉えることができないから、第二の試練も難しい。,1,"Without the ability to read an enemy's reactions and next move in an instant, the second trial would be difficult too."
 "また、軽やかな体躯と素早い反応も不可欠だ。
@@ -87968,8 +87968,8 @@ You'd better hurry too, Starborn!"
 ……色々と感謝している……凶神のこと、そしてミィティのこと……,1,"...I'm grateful for so much... For dealing with the fiend god, and for Mitty..."
 "僕はできることをしただけだよ。
 ここは僕にとっても特別な意味を持つ場所だからね。|私はできることをしただけだよ。
-ここは私にとっても特別な意味を持つ場所だからね。",1,"I only did what I could.
-This place holds special meaning for me too.|I only did what I could.
+ここは私にとっても特別な意味を持つ場所だからね。",1,"I just did what I could.
+This place holds special meaning for me too.|I just did what I could.
 This place holds special meaning for me too."
 そうそう、新しい野菜肉団子はもうすぐ入荷するはずだから。楽しみにしててね。,1,"Oh, and the next batch of vegetable meatballs should arrive soon. You have that to look forward to."
 "ほう、それはなんと……
@@ -88112,13 +88112,13 @@ Then we give them to Metsa to nourish the World Tree.
 Metsa performs the ritual, seals the hole... Problem solved!"
 えっと、うん、なるほど……,1,"Um, yeah, I see..."
 （やっぱりルミィさまの説明はわかりやすいのだ。テララまで感嘆しているのだ！）,1,(Lumi-sama explains things so clearly! Even Terara is impressed!)
-……なあ、もう一度最初から説明してくれない？,1,"...Hey, could you explain it again from the start?"
+……なあ、もう一度最初から説明してくれない？,1,"...Hey, could you explain it from the beginning again?"
 "……テララはほかに仕事があるのだ！
 お願いだから、ここはあたしたちに任せておいて、そっちをやるのだ！",1,"...You have other work to do, Terara!
 Please, leave this to us and go see to it!"
 あ、そういえばそうだな……なあウーチ、結界の修復の件だけど、まかせてもいい？,1,"Oh, right... Uchi, can I leave the barrier repairs to you?"
 必要な素材、多い。みんなを集めて、素材、一緒に探す。,1,Need many materials. Gather everyone. Search together.
-ねえ、あなたたち……,1,"Hey, you all..."
+ねえ、あなたたち……,1,"Hey, you guys..."
 祭りの出しものを用意しているのかしら？,1,Are you preparing something for the festival?
 "違うよ、おばあちゃん。
 星臨者と一緒に素材を集めて、森の女神さまのために結界を修復するんだよ。",1,"No, Grandma.
@@ -88142,7 +88142,7 @@ to repair the Forest Goddess's barrier."
 "あぁ、そうそう、森の女神さまを手伝うんだったわ……
 大事なことだから、忘れないようにしないと……首飾りの結び目をひとつふやしておこうかね……",1,"Ah, yes... We're helping the Forest Goddess...
 I mustn't forget something so important... I'll add another knot to my necklace..."
-首飾り？,1,Necklace?
+首飾り？,1,A necklace?
 そうよ。この首飾りに結び目を結ぶ――それが、重大な出来事を記録する方法なの。,1,Yes. I tie knots in this necklace—that's how I record important events.
 その首飾り、作りがロースランサのものにすこし似ているような……,1,That necklace looks a little like the work of Lors Lains...
 "その首飾り、もう結び目でいっぱいだから新しいものを作ったほうがいいよ……
@@ -88161,7 +88161,7 @@ Something dreadful happened then... That's the last thing I should forget..."
 キアラにジュカ？,1,Kiara and Juka?
 ……イェクウさま？,1,...Yekuu-sama?
 もしかして、喧嘩してるの？,1,Are you two fighting?
-喧嘩……？そんな、ちがいます……！,1,"Fighting...? No, it's not like that...!"
+喧嘩……？そんな、ちがいます……！,1,"A fight...? No, that's not it...!"
 "誤解だ、星臨者。
 俺たちはフレイザーの近くへ向かい、紅熱の土を集めようとしていたんだ。",1,"You've got the wrong idea, Starborn.
 We were going to gather Red-Hot Soil near the Fraser plants."
@@ -88202,7 +88202,7 @@ Perhaps it was the Forest Goddess in another form."
 "ところでさ……オレも森の女神さまに会いに行ってもいいかな？
 このまえは挨拶もできなくてよ……",1,"Say... Could I come meet the Forest Goddess too?
 I didn't even get to greet her last time..."
-ジュカ、戦いの後始末はまだたくさん残っているのですが……忘れたのですか？,1,"Juka, there's still plenty of cleanup left from the battle... Have you forgotten?"
+ジュカ、戦いの後始末はまだたくさん残っているのですが……忘れたのですか？,1,"Juka, there's still a lot left to clean up after the battle... Did you forget?"
 ああ……それもそうだな……,1,"Oh... Right, of course..."
 "私も森の女神さまに直接、感謝をお伝えしたいのですが、
 いまはそのときではありませんね……",1,"I would like to thank the Forest Goddess in person too,
@@ -88292,7 +88292,7 @@ But if you try anything again, you'll answer to me!"
 メーツァ。ドームの修復を手伝いに来たぞ。,1,Metsa. We've come to help repair the dome.
 わざわざ来ていただき、ありがとうございます。,1,Thank you for coming all this way.
 ……シャルル村の住民たちは、やはり来なかったんですね。,1,...The people of Charlulu Village didn't come after all.
-なんだ、見てたのか。どう説明しようか悩んでいたところなのだ。,1,"What, you were watching? I was just wondering how to explain it."
+なんだ、見てたのか。どう説明しようか悩んでいたところなのだ。,1,"Wait, were you watching? I was wondering how to explain it."
 もしかして……すこし落ち込んでるの？,1,Feeling a bit  down?
 "落ち込んでいる？私が？……そうかもしれないわね。
 自分でも気づいていなかったわ。",1,"Down? Me...? Perhaps you're right.
@@ -88323,8 +88323,8 @@ But it will take a while to repair the barrier completely."
 よかった！これで芽吹の谷の安全は守られたね。,1,That's a relief! Sprout Valley is safe now.
 ……ってそうだ、この首飾りをきみに。,1,"...Oh, right. This necklace is for you."
 "これは……私があの小さな子に渡したお守りね……
-この紐は彼女が付けたのかしら？",1,"This is... the charm I gave that little child...
-Did she tie this cord on it herself?"
+この紐は彼女が付けたのかしら？",1,"This is... the charm I gave to that little child...
+Did she attach this string?"
 "『小さな子』……っていうことは、
 ふたりが会ったのは彼女が子どもだったときかな？",1,"""Little child""...?
 Then you met her when she was little?"
@@ -88361,10 +88361,10 @@ But the traits we're born with don't make any of us worth more or less as people
 I only did everything I could."
 これを受け取れて嬉しいわ……私も、皆さんに感謝しているからね。,1,"I'm so glad to have this... I'm grateful to everyone, too."
 芽吹の谷のひとたちと隣り合って生きる……本当に幸運なことよね。,1,How fortunate I am... to share this valley with the people of Sprout Valley.
-ん？……ねえみんな、空を見て！,1,"Huh?... Hey, everyone, look at the sky!"
+ん？……ねえみんな、空を見て！,1,"Huh? ...Hey everyone, look at the sky!"
 結界、ゆっくり、塞がる……！,1,Barrier... Slowly closing...!
 星臨者とメーツァさまだ……結界を修復してくれたんだ！,1,The Starborn and Metsa-sama... They repaired the barrier!
-……あれ、気のせいかな……なんだか暖かくなってきたような……,1,"...Huh, is it just me... it feels like it's getting warmer somehow..."
+……あれ、気のせいかな……なんだか暖かくなってきたような……,1,"...Wait, is it just my imagination? It feels like it's getting warmer..."
 "懐かしい温もり……ああ、思い出したわ……！
 はじめてメーツァさまに出会ったときのことを……！",1,"That familiar warmth... Oh, now I remember...!
 The first time I met Metsa-sama...!"
@@ -88465,7 +88465,7 @@ But nobody else drags a coffin around the manor asking for directions."
 "わたくしはただ……道術や符篆で事件を解決して、
 お世話になったご恩に報いることができればと思っていたのに……",1,"I only hoped to use Daoist arts and talismans to solve their troubles
 and repay their kindness in taking me in..."
-まさか、迷惑をかけていたのがわたくし自身だったなんて！,1,To think that I myself was the one causing trouble!
+まさか、迷惑をかけていたのがわたくし自身だったなんて！,1,Who would have thought I was the one causing the trouble!
 "わたくしのようなものを受け入れていただいた屋敷の皆さまに、
 なんというご迷惑をおかけしてしまったのでしょう……",1,"Everyone here was kind enough to take in someone like me,
 and I have caused them so much trouble..."
@@ -88479,7 +88479,7 @@ Someone like me has no right to remain in such a pure and noble house."
 屋敷のみんなも気にしないんじゃないかな。",1,"Yes. Once you explain what happened,
 I'm sure everyone here will understand."
 えっ……？わたくしが皆さまに説明をするのですか？,1,Pardon...? You wish me to explain it to everyone?
-うぅ……わたくし……その……,1,Uuu... I... um...
+うぅ……わたくし……その……,1,Ugh... I... um...
 "まさか「だれかに説明するくらいなら、追い出されたほうがまし」
 なんてことを思っているんじゃないだろうな？",1,"Don't tell me you're thinking, ""I'd rather be thrown out
 than have to explain this to anyone""?"
@@ -88543,8 +88543,8 @@ This is your chance."
 "たしかに、あなたさまのおっしゃる通りです。
 これはわたくしにとって……し、試練でもあります。",1,"You are right.
 For me, this is... a t-test of courage as well."
-でも……それでも……,1,But... even so...
-だれに聞けばいいのか、見当もつかないのです……,1,I have no idea whom I should ask...
+でも……それでも……,1,But... still...
+だれに聞けばいいのか、見当もつかないのです……,1,I have no idea who to ask...
 だれって……あそこにはひとがたくさんいるじゃないか。,1,Who...? There are plenty of people right over there.
 "その……みなさまお忙しそうに見えます。
 それなのに、わたくしがいきなりお声をかけてしまったら……
@@ -88565,13 +88565,13 @@ so they're bound to know a thing or two."
 "いいか、金のない者ほど薄氷を踏もうとするんだ。
 むしろ我々のような金持ちこそ、大胆に勝負すべきなんだよ！",1,"Listen, the less money people have, the more willing they are to take risks.
 We wealthy people should be bold with our investments!"
-たしかに、それも一理あるけどねぇ……,1,"Well, you do have a point there, but..."
+たしかに、それも一理あるけどねぇ……,1,"Sure, that makes some sense, but..."
 あの、すみません、お尋ねしたいことが……,1,Excuse me... There is something I wish to ask...
 "フリスが農業都市だった時代は、もう過去なんだ！
 私はな、全財産を飛空船事業に投じようと思う。",1,"Fleece's days as a farming town are over!
 I'm putting my entire fortune into airships."
 全財産？あなた、そんなにお金を持ってるの？,1,Your entire fortune? You have that much?
-あの、お聞きしたいのですが……,1,"Um, I'd like to ask you something..."
+あの、お聞きしたいのですが……,1,"Um, I'd like to ask..."
 "恐れることなどなにもないさ。
 私はすでに、すべての蓄えを売り払って、すべてを賭けるよ！",1,"Nothing to fear!
 I've already sold off everything I had. I'm staking it all!"
@@ -88593,7 +88593,7 @@ Wait... Don't tell me it's the one from the rumors..."
 では……行ってまいります……,1,Then... I shall go...
 あら、お嬢ちゃん。なにかご用かしら？,1,"Oh, hello, dear. Can I help you?"
 おやまあ……その服装って、辰王朝の方かしら？,1,Oh my... Those clothes... Are you from the Chen Dynasty?
-その……わたくしは……,1,Um... I...
+その……わたくしは……,1,Well... I...
 "実はね、おばさんの娘が辰王朝で商いをしているのよ。
 あなたを見てたら、あの子のことを思い出したわ！",1,"My daughter does business in the Chen Dynasty, you see.
 You reminded me of her!"
@@ -88613,7 +88613,7 @@ I have Pepe Candy in my pocket—"
 そうでしたか。怪異の噂、でございますね。,1,I see. The rumors of hauntings.
 本当に申し訳ございません。みなさまにご迷惑を……,1,I am truly sorry. To have caused everyone such trouble...
 そのようなこと、お気になさらないでくださいませ、香子さま。,1,"Please do not worry, Xiangzi-sama."
-そのような取るに足らない流言を理由に、あなたを責めることはございません。,1,We would never blame you on account of such trifling gossip.
+そのような取るに足らない流言を理由に、あなたを責めることはございません。,1,I won't blame you for such trivial rumors.
 "むしろあなたは、被害者なのです。
 皆さまの好奇心によって生まれた噂に巻き込まれてしまったのですから。",1,"You are the victim here.
 People's curiosity has dragged you into these rumors."
@@ -88697,7 +88697,7 @@ but I do not know how ghosts greet one another nowadays..."
 『さまよう鬼影』が現れるのはその時間だからね。",1,"Let's come back and investigate at midnight.
 That's when the ""Wandering Specter"" appears."
 噂が発生した時間が違うことだ。|噂が発生した時間が違うことなの。,1,The times don't match.|The times don't match.
-では、はじめましょう！,1,Then let's begin!
+では、はじめましょう！,1,"Now, let's get started!"
 昼間より、夜の香子のほうが緊張してなさそうだね。,1,"You seem less nervous at night, Xiangzi."
 はい！夜は明かりもなく、ひともあまりいませんから……,1,"Yes! It is dark, and there are hardly any people around..."
 見ろ！あそこにいるのはなんなのだ！,1,Look! What's that over there!?
@@ -88707,7 +88707,7 @@ That's when the ""Wandering Specter"" appears."
 ちょっと待って……なんだか、様子がおかしいよ……,1,Wait... Something's not right...
 ……って、香子は！？,1,...Wait. Where's Xiangzi!?
 え？こんなときに、どこへ行ったのだ！,1,What!? Where did she go at a time like this!?
-……いま、あのふたりのどっちが怖いのかわからなくなったのだ……,1,"...Right now, I can't tell which of those two is scarier..."
+……いま、あのふたりのどっちが怖いのかわからなくなったのだ……,1,...Now I don't know which of those two is scarier...
 見つかったよ。はやく行こう！,1,She spotted us! Run!
 "うぅ……どうしてこんな目に遭うのだ！
 あたしたちは手助けに来たはずなのにぃ！",1,"Ugh... Why does this have to happen to us!?
@@ -88729,7 +88729,7 @@ She did not look possessed. Rather..."
 "眠っているだって！？……だがたしかに、最近のキャスベルはずっと眠そうだったのだ。
 もしかすると、この数日ずっと巡回していたからなのかもしれないのだ。",1,"Asleep!? ...She has looked sleepy lately.
 Maybe she's been patrolling every night these past few days."
-それって、盗難事件のせいかな。,1,Could that be because of the burglary incident?
+それって、盗難事件のせいかな。,1,Is that because of the theft incident?
 キャスベルさん、可哀想に……,1,Poor Cathbelle-san...
 "だが、眠っているのだとしたら、
 どうやって巡回しながらだれ彼かまわず攻撃できるのだ！",1,"But if she's asleep,
@@ -88756,8 +88756,8 @@ We're the only ""someone"" here!"
 本当に……申し訳ございません……,1,I am... deeply sorry...
 ベルちゃん。,1,Belle-chan.
 "……心よりお詫びします。
-私の軽率な行動により、皆さまには必要のないご迷惑をおかけしました。",1,"...I apologize from the bottom of my heart.
-Due to my careless actions, I caused you all unnecessary trouble."
+私の軽率な行動により、皆さまには必要のないご迷惑をおかけしました。",1,"...I sincerely apologize.
+My careless actions caused unnecessary trouble for everyone."
 "ん？ということは……
 『さまよう鬼影』の正体は、残業していたキャスベルだった、ということか？",1,"Then... The ""Wandering Specter""
 was Cathbelle working overtime?"
@@ -88771,22 +88771,22 @@ But... I cannot help thinking they might return, and..."
 それを軽んじるのは……",1,"Indeed. Someone breaking into the house is no small matter.
 To dismiss it..."
 人手が足りないなら、こちらも手伝えるよ。,1,We can help if you're short-handed.
-ん？どうしたのだ？なぜあたしを見るのだ？,1,Hm? What's wrong? Why are you looking at me?
+ん？どうしたのだ？なぜあたしを見るのだ？,1,Huh? What's wrong? Why are you looking at me?
 "以前、あの事件を『盗難』だと考えたのは、倉庫に物色された痕跡があったためです。
 ですが実際には、貴重品はなにひとつ盗まれておりませんでした。",1,"We called it a ""theft"" because someone had rummaged through the storeroom.
 But no valuables were actually missing."
 えっ？倉庫？倉庫……,1,Huh? The storeroom? The storeroom...
-ですが、ナナチャさま……,1,"But, Lady Nanacha..."
+ですが、ナナチャさま……,1,But Nanacha-sama...
 "ただ私は、念のためにほかの物品の数も確認いたしました。
 その結果、倉庫のなかでひとつ減っていたものがあったのです。",1,"Still, I checked the other supplies too, just to be sure.
 And I found one thing missing from the storeroom."
 減っていたものって、なに？,1,What was missing?
 お客さま用に用意していたペペアメでございます。,1,The Pepe Candy we had prepared for our guests.
-うぅー！,1,Uuuu!
+うぅー！,1,Ugh!
 それだけ……,1,That was all...?
 ……ペペアメ、だけですか？,1,...Only Pepe Candy?
 ルミィ、どうしたの？,1,"What's wrong, Lumi?"
-いや、その……,1,"No, it's just..."
+いや、その……,1,"No, um..."
 たとえペペアメひとつといっても、許可なく持ち出すというのは……,1,"Even if it was only one piece of Pepe Candy, taking it without permission..."
 "とにかく、倉庫に入れるだけの力がありながら、持ち出したものはペペアメのみ。
 つまり犯人は財物を狙った盗人ではなく、おそらく――ただの食いしん坊なお客さまだったのでしょう。",1,"Someone strong enough to enter the storeroom took only Pepe Candy.
@@ -88828,7 +88828,7 @@ we would be happy to give you a wake-up call."
 "街のかたとお話ししたいのであれば、
 すくなくとも昼に出かける必要がございますので。",1,"To speak with the townspeople,
 you will need to go out during the day, after all."
-ううっ！それは……！,1,Uugh! That is...!
+ううっ！それは……！,1,Ugh! That's...!
 うむ！これで本当に、完璧に、間違いなく解決なのだ！,1,"Yes! Now it's truly, completely, absolutely solved!"
 翌日――,1,The next day—
 おい、聞いたか！『フリス七大怪異事件』を！,1,"Hey, have you heard about the ""Seven Hauntings of Fleece""!?"
@@ -88847,7 +88847,7 @@ But when you turn around, there's no one there..."
 で、本題なんじゃが、霧隠れの森の奥でミッシュルームをいくつか採ってきてほしいんじゃ。実は、薬の材料にするためのミッシュルームが必要でな。,1,"Now, I'd like you to gather some Mistshrooms deep in the Mist-Veiled Forest.
 I need them to make some medicine."
 ただ、気がかりがあってな……ヨウガ曰く、最近あの辺りでちと奇妙な物音が聞こえるらしいんじゃ……,1,There is one thing that worries me... Youga says he's heard some rather strange noises there lately...
-奇妙な物音？どんな？,1,Strange noises? Like what?
+奇妙な物音？どんな？,1,Strange noises? What kind?
 それがなんとも言えんのじゃ……ヨウガが曖昧なことしか言わんのでのぅ。まあ、おそらく彼の思い過ごしじゃろう。とにかく、気をつけて行ってきなさい。,1,"Hard to say... Youga was rather vague. Probably just his imagination.
 Still, take care out there."
 心配無用だって、じっちゃん！アタシがいるんだから、なにが起きてもへっちゃらだよ！,1,"Don't worry, Gramps! With me here, we'll be fine whatever happens!"
@@ -88858,7 +88858,7 @@ Still, take care out there."
 ってルルカが言ってた気がするな……",1,"I think Luruka said Mistshroom grows in caves
 or along the edge of the forest..."
 ……そうだ！たしか、あっちの山に洞窟があったはずだ！アタシ、むこうを探してみるよ！,1,...That's it! There's a cave on that mountain! I'll try over there!
-えっ？ちょっと待ってよ――,1,"Huh? Hey, wait up—"
+えっ？ちょっと待ってよ――,1,Huh? Wait a minute—
 テララ？なにがあったんだ？|テララ？なにがあったの？,1,Terara? What happened?|Terara? What happened?
 ア、ア、アタシの頭の上でなにかが鳴いてないか！？,1,I-is something squeaking right above my head!?
 見た感じ……バッティじゃないかな？,1,It looks like... a Batty?
