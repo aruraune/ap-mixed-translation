@@ -2223,7 +2223,7 @@ After using a Star Apex Ultimate, increases party EX Power by 24% for 15s."
 "【星極スキル】長槍を投げ、エネミーに合計攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を2つまたは<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を2つ消費して、その属性のEXダメージを1回与えられる。エネミーの体勢ゲージにも大きなダメージを与え、自身のブレイク効率を{1}上昇させる（効果時間：15秒）。刻印を1つ消費するごとにエネミーへ「追い打ち」を1スタック付与する。ブレイク中の対象が受けるEXダメージ以外のダメージが1スタックにつき10%増加する（最大6スタック）。対象の体勢ゲージが回復するまで続く。",12,"[Star Apex Ultimate] Throws a long spear, dealing total {0} of ATK as <color=#d2915d>Wind DMG</color> to enemies. Can consume 2 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link>s or 2 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link>s to deal EX DMG of that element 1 time. Also deals heavy damage to enemy Posture Gauge and increases own Break Efficiency by {1} for 15s. Each 1 Mark consumed applies 1 stack of ""Press the Advantage"". Each 1 stack increases non-EX DMG Taken by Broken targets by 10% (max 6 stacks). Lasts until the target recovers its Posture Gauge."
 ノーマルガチャ,12,Standard Pulls
 アダイヤ,12,Adia
-それは……,12,That is...
+それは……,12,That's...
 パット,12,Pat
 "【実装対象外／【P3】弗利斯_长支线_麦田下的古城 拆分迭代.xlsx】
 ",12,"【Not in scope for implementation / 【P3】Fulis_Long Side Quest_Ancient City Beneath the Wheat Field Split Iteration.xlsx】
@@ -8078,7 +8078,7 @@ The Village Chief said neither you nor Luruka had woken up. I was worried sick!"
 目を覚ましたらお見舞いに行こうと思って、果物をたくさん用意してたんだよ。,3,I'd set aside a lot of fruit to bring over when you woke up.
 果物はほかのみんなにあげて。,3,Give the fruit to the others.
 それなら、ケガしたみんなに果物を配るの、手伝ってもらえる？,3,Then could you help hand out fruit to everyone who was hurt?
-みんな、夜通し戦ってたから。きっとおなかが空いていると思うの。,3,They were all fighting through the night. I'm sure they're hungry.
+みんな、夜通し戦ってたから。きっとおなかが空いていると思うの。,3,Everyone was fighting all night. I think they're probably hungry.
 ティナナ、食料に被害はなかったか？,3,"Tinana, did anything happen to the food supplies?"
 "うん、こっちは大丈夫よ。
 あいつらの狙いは食料じゃなかったみたい。ただ……",3,"No, the supplies are fine.
@@ -8101,7 +8101,7 @@ We've got to drive them out of the valley!"
 "そっか……ほら、これ。
 ティナナが用意してくれた果物だ。食べて元気出せ！",3,"I see... Here, have some of this.
 Tinana got us some fruit. Eat up. It'll do you good!"
-テララ……わたしたち、ここから立て直せるかな……,3,Terara... I wonder if we'll be able to get back on our feet from here...
+テララ……わたしたち、ここから立て直せるかな……,3,Terara... Can we recover from this...?
 "ああ……心配すんなって！アタシがいるんだ！
 なんとかしてみせるよ！",3,"Yeah... Don't worry! You've got me!
 I'll find a way to set things right!"
@@ -8113,7 +8113,7 @@ I'll find a way to set things right!"
 星臨者、目覚めたか。ひと安心だ。,3,"You're awake, Starborn. That's a relief."
 ウーチは大丈夫だった？,3,"Are you all right, Uchi?"
 問題ない。損失、計算中。,3,I'm fine. Still counting losses.
-村の状況はどうだ？,3,What's the situation in the village?
+村の状況はどうだ？,3,How's the situation in the village?
 損失、多い。でも、運はいい。,3,"Heavy losses. Still, we were lucky."
 いまは、士気、最重要。,3,Morale comes first now.
 そうですね、いまは村の皆さんを力づけなければ……,3,"Yes. Right now, we need to lift everyone's spirits..."
@@ -8391,7 +8391,7 @@ Remove any you find at once."""
 どうして、みんな……自分を犠牲にするの……,3,Why does everyone... have to sacrifice themselves...?
 古代の獣人,3,Ancient Furrian
 テラナ,3,Terana
-なんで……どうしてこんなことに……,3,Why... why did it have to come to this...
+なんで……どうしてこんなことに……,3,Why... why did this happen...?
 "『畑仕事』ができるようになれば、
 自分でいろんな作物や食材を育てられるようになるよ！",3,"Once you learn how to farm,
 you can grow all sorts of crops and ingredients yourself!"
@@ -17824,7 +17824,7 @@ You should get out of here first."
 ここでなにがあったのでしょう……？",2,"I don't think this Sunya formed naturally...
 What could have happened here...?"
 凶獣だ！,2,Fiendbeasts!
-ここが……最深部か？,2,So this is... the deepest part?
+ここが……最深部か？,2,Is this... the deepest part?
 "見てください。あそこにいるのは……
 竜人ではないでしょうか？",2,"Look over there. That figure...
 Could it be a Dragonkin?"
@@ -18083,7 +18083,7 @@ Your ""bargaining chip"" didn't work! Think of something else, quick!"
 くっ……,2,Ngh...
 ミィティ、空を恐れるな。,2,"Mitty, don't fear the sky."
 守りたい者を想え。そうすれば、必ず羽ばたける。,2,Think of the people you want to protect. Then you'll be able to fly.
-うぅぅ……！！,2,Uuu...!!
+うぅぅ……！！,2,Ugh...!!
 うわわっ！しっぽを引っ張るなっ！いたたたた！,2,"Whoa! Don't pull my tail! Ow, ow, ow!"
 "なによ……じたばたしないで！
 手を離されたくないならね！",2,"Oh, quit squirming!
@@ -71838,7 +71838,7 @@ but it won't be easy to overcome that fear."
 I can't... I just can't do it!"
 ミィティの恐怖を消し去るには、あの凶神を倒すしかないんだ……,1,"To erase Mitty's fear, we have to defeat that fiend god..."
 ファランタ……,1,Faridah...
-イェクウ……話を聞いてくれて感謝する。,1,Yekuu... thank you for listening to me.
+イェクウ……話を聞いてくれて感謝する。,1,Yekuu... Thank you for listening to me.
 "<ruby=ホークガル>鷹主</ruby>は皆に弱みを見せるべきではない。
 だから、ずっと胸に秘めてきたんだが……",1,"The Hawkguard mustn't show weakness in front of the others.
 That's why I've kept this to myself for so long..."
@@ -71867,7 +71867,7 @@ After three cycles, it's finally time to face that fiend god."
 "すまない……
 固まると剥がれにくくなるのを忘れていた……",1,"I'm sorry...
 I'd forgotten how hard it is to peel off once it sets..."
-あはは……大丈夫。,1,Ahaha... It's fine.
+あはは……大丈夫。,1,Ahaha... it's okay.
 "それに、おかげで思いついたよ……
 スパイトホーンに勝つための作戦を。",1,"Actually, that gave me an idea...
 A way we can beat Spithorn."
@@ -71882,7 +71882,7 @@ Let's give Spithorn a taste of what we just went through!"
 "さすが天空のまれびと。
 君の発想にはいつも驚かされてばかりだ。",1,"I'd expect nothing less of a guest from the skies.
 Your ideas never cease to surprise me."
-どれくらい効果があるかわからないが、試す価値はある。,1,"I don't know how effective it'll be, but it's worth a try."
+どれくらい効果があるかわからないが、試す価値はある。,1,"I don't know how effective it is, but it's worth trying."
 "でも、一発じゃ足りないね。
 スパイトホーンの大きさを考えると、もっとたくさん作らなきゃ。",1,"One shot won't be enough, though.
 Spithorn's huge. We'll need to make a lot more."
@@ -71910,7 +71910,7 @@ Maybe they've already found Symphoria and the others."
 "……話が長くなってしまったな。
 そろそろ行こう。一刻もはやくミィティを探し出さねば。",1,"...I've talked long enough.
 It's time to go. I need to find Mitty as soon as possible."
-うん、きっと大丈夫だよ。,1,"Yeah, I'm sure it'll be alright."
+うん、きっと大丈夫だよ。,1,"Yeah, I'm sure it'll be fine."
 "ううっ……お父さん、このピーチィ……
 家族に捨てられちゃったの？",1,"Oh no... Dad, this Peachy...
 Did its family leave it behind?"
@@ -72018,8 +72018,8 @@ It's our enemy now, both of us! I'm gonna make it pay!"
 けどまずは、この不気味なとこから脱出しないと。",1,"Okay... You don't have to talk if you don't want to.
 But first we've gotta get out of this creepy place."
 星臨者たちもアタシらを探してるはずだ。心配させちゃいけないだろ？,1,"The Starborn and the others must be looking for us. We can't leave them worrying, can we?"
-アタシ……飛べない……,1,I... can't fly...
-飛べなくったって、足があるだろ？,1,"So what if you can't fly? You've got legs, don't you?"
+アタシ……飛べない……,1,I... I can't fly...
+飛べなくったって、足があるだろ？,1,"Even if you can't fly, you have legs, right?"
 足も……震えて……,1,My legs... they're shaking too...
 おい、ミィティ……アタシにおんぶされたいのか？,1,"Hey, Mitty... You want me to carry you on my back?"
 だ、だれが、アンタなんかに！,1,A-as if I'd let you carry me!
@@ -72094,11 +72094,11 @@ I'm sure no one thinks any less of you."
 "ええ、思い出してみてください。
 だれもあなたを笑ってなどいないはずです。",1,"Yes. Just think back.
 Nobody laughed at you, did they?"
-そういえば……そうかも……,1,Now that you mention it... maybe so...
+そういえば……そうかも……,1,Come to think of it... maybe so...
 "そうでしょう？だから無理はしないで……
 あなたなら、きっと乗り越えられます。",1,"See? So don't push yourself too hard...
 I know you can get through this."
-うん……もう一度やってみる！,1,Yeah... I'll try again!
+うん……もう一度やってみる！,1,Yeah... I'll try it again!
 "おいおい！アタシが言うと反抗するくせに！
 なんでシンフォーリアの言うことは素直に聞くんだ！？",1,"Hey! You push back whenever I say anything!
 How come you take Symphoria's advice without arguing?!"
@@ -72115,8 +72115,8 @@ let's return to Windbreak Weir."
 いまごろはミィティを探しているでしょう。",1,"{playerName}-sama went back to Windbreak Weir to get help.
 They're probably looking for Mitty by now."
 うぅ……アタシのせいで迷惑ばっかり……,1,Ugh... I've caused everyone so much trouble...
-なら、なおさらグズグズしてる暇はないな。はやく戻ろう！,1,Then all the more reason not to dawdle. Let's hurry back!
-アタシについてこい！近道がある！,1,Follow me! I know a shortcut!
+なら、なおさらグズグズしてる暇はないな。はやく戻ろう！,1,Then there's no time to fuss over it. Let's get back quickly!
+アタシについてこい！近道がある！,1,Follow me! There's a shortcut!
 "目が回るような感覚だった！
 体はチシキみたいに水のなかであちこちぐるぐるして！
 そんで「ドーン！」と空に吹き上げられたってわけ！",1,"My head was spinning!
@@ -72125,7 +72125,7 @@ Then ""BOOM!"" We shot right up into the sky!"
 "カルマーナの下に地下遺跡があったぁ？
 夢でも見てたんじゃ……",1,"Underground ruins beneath the Kalamana?
 Are you sure you weren't dreaming...?"
-ぜんぶホントの話だって！,1,"It's all true, I tell you!"
+ぜんぶホントの話だって！,1,It's all true!
 "その話は置いておいて、ミィティ、テララ……
 ふたりともケガはしていませんか？",1,"We can talk about that later. Mitty, Terara...
 Neither of you is hurt, are you?"
@@ -72166,7 +72166,7 @@ Getting back safely is enough."
 おまえの相手はこの私だ！,1,You're fighting me!
 いまだ！|いまよ！,1,Now!|Now!
 凶神を逃すな！追いかけるぞ！,1,Don't let the fiend god escape! After it!
-アタシならできるわ……逃げちゃダメ……,1,I can do this... I can't run away...
+アタシならできるわ……逃げちゃダメ……,1,I can do it... Don't run away...
 ミィティ！翼を広げて！！,1,Mitty! Spread your wings!!
 羽ばたけ、ミィティ。,1,"Spread your wings, Mitty."
 空は、勇ましき者への贈りものだ――,1,The sky is a gift to the brave—
@@ -72179,7 +72179,7 @@ Getting back safely is enough."
 皆さん、退避を！,1,"Everyone, get clear!"
 くうぅっ！,1,Nngh!
 あっ……,1,Ah...
-忘れるな……,1,Never forget...
+忘れるな……,1,Don't forget...
 この空は――お父さんがおまえとお母さんのために切り拓いたものだ。,1,This sky... I won it for you and your mother.
 ドォォン！,1,BOOM!
 "うぅ……どうしてお父さんも、ファランタも、怖くないの……
@@ -72194,7 +72194,7 @@ There's no way you're scared of anything..."
 "ははは！お父さんにだって、怖いことは山ほどあるさ。
 一番はおまえだ！",1,"Ha ha ha! There are plenty of things that scare me.
 The biggest one is you!"
-えっ……アタシ？,1,Huh... Me?
+えっ……アタシ？,1,Huh... me?
 "そうだ。おまえがケガをすること、キボにイジメられること、
 腐ったものを食べて腹を壊すこと……",1,"That's right. I worry you'll hurt yourself, or a Kibo will pick on you,
 or you'll eat something rotten and get a stomachache..."
@@ -72226,7 +72226,7 @@ So the credit goes to you, Faridah."
 ほら、私たちは協定を結んだ同盟関係だから。",1,"I just did what I could to help my allies.
 We made a pact, remember? We're in this together.|I just did what I could to help my allies.
 We made a pact, remember? We're in this together."
-イェクウ、君の知恵と力には感服した。,1,"Yekuu, I'm in awe of your wisdom and strength."
+イェクウ、君の知恵と力には感服した。,1,"Yekuu, I'm impressed by your wisdom and power."
 "おかげで長きにわたる宿願も、果たすことができた。
 今日という日は、風隠れ岩の歴史に刻まれるだろう。",1,"Thanks to you, I've finally fulfilled a wish I've carried for a long time.
 This day will go down in the history of Windbreak Weir."
@@ -72234,7 +72234,7 @@ This day will go down in the history of Windbreak Weir."
 "これからは空の災厄と鋭い叫び声に怯える必要もない。
 鷹神が守るこの空は、もっと広く自由になる。",1,"We'll no longer have to fear that scourge of the skies or its piercing cry.
 Under the Hawk God's protection, the sky is ours to roam again."
-ふふっ、素晴らしいです。,1,"Hehe, wonderful."
+ふふっ、素晴らしいです。,1,"Hehe, that's wonderful."
 "イェクウ、風隠れ岩の皆が君たちを歓待したがっている。
 今夜は泊まっていかないか？",1,"Yekuu, the people of Windbreak Weir would like to welcome you and your friends.
 Won't you stay the night?"
@@ -72247,8 +72247,8 @@ We should see how Ur's doing, too."
 わかった。ならば、引き止めるのはよそう。,1,"I understand. I won't keep you any longer, then."
 イェクウ、今回のことで、我々の君への疑念は消えた。,1,"Yekuu, after all you've done, we have no more doubts about you."
 このさきなにがあろうと、全力で君を助けると誓おう。,1,"Whatever comes next, I swear we'll do everything in our power to help you."
-そう言ってもらえて安心したよ。,1,I'm relieved to hear you say that.
-テララ！ちょっと待ちなさいよ！,1,Terara! Wait a second!
+そう言ってもらえて安心したよ。,1,I'm relieved to hear that.
+テララ！ちょっと待ちなさいよ！,1,Terara! Wait a minute!
 今日は……その、ありがと。,1,Um... thanks for today.
 "薬草のこと……
 それに、助けてくれたことも……",1,"For the herbs...
@@ -72256,7 +72256,7 @@ And for saving me, too..."
 "いいっていいって！
 アタシも最後はアンタに助けられたしな！おあいこだよ！",1,"Don't mention it!
 You saved me in the end, too. We're even!"
-そのちっこい翼、結構強いじゃん！,1,Those tiny wings of yours are actually pretty strong!
+そのちっこい翼、結構強いじゃん！,1,"Those tiny wings are pretty strong, aren't they?"
 つぎの狩りは、地面を這う必要もなさそうだな！,1,Guess you won't have to crawl around on the ground next time we go hunting!
 ふん！つぎは絶対負けないんだから！,1,"Hmph! Next time, I'm going to beat you!"
 ほら！この薬草、持っていきなさい！,1,Here! Take this herb with you!
@@ -72309,15 +72309,15 @@ I'd call that a huge success!"
 スパイトホーンに投げつけて、飛べなくさせたあれか？",1,"Mumberries...?
 You mean the berries we threw at Spithorn to keep it from flying?"
 ベリーとはいえあの粘着力では、さすがに食べられないのでは……？,1,"They may be berries, but with juice that sticky, I doubt they're edible..."
-でも、食べてみなきゃわからない！,1,But you never know until you try!
+でも、食べてみなきゃわからない！,1,But you won't know until you try it!
 "アタシもちょっと気になるな……
 最近は、星臨者が作ったもんをいろいろ食べてるからさ。
 なんだって食べれる気がしてきた！",1,"I'm a little curious myself...
 I've been trying all sorts of things the Starborn's made lately.
 I'm starting to think I could eat anything!"
-じゃあ、試してみたら？,1,Then why not give it a try?
+じゃあ、試してみたら？,1,So why not try it?
 （もぐもぐ）,1,"(Munch, munch)"
-どうだ？うまいのか？,1,Well? Is it good?
+どうだ？うまいのか？,1,How about it? Is it good?
 もったいぶらずに教えるのだ～！,1,Don't keep us in suspense! Tell us!
 うぅううううーー！,1,Uuuuu!
 これは……口がくっついたのか……？,1,Wait... Is your mouth stuck shut...?
@@ -72384,20 +72384,20 @@ It's one of the things the Dragon King's era was known for."
 "うーん……星臨者。
 装置を回して、星砂を鍵穴に流し込んでみるのだ！",1,"Hmm... Starborn.
 Try turning the device to let the Star Sand pour into the keyhole!"
-わかった、やってみるよ。,1,"Got it, I'll give it a try."
+わかった、やってみるよ。,1,"Got it, I'll try it."
 この砂……ミィティと一緒に地下遺跡で見たぞ！,1,This sand... I saw it in the underground ruins with Mitty!
 ミィティが言ってた古の伝説って、その時代のことなのか？,1,Was that old legend Mitty told me about from the same era?
 ほんとに開いたぞ！,1,It really opened!
 うう～、やっぱりスーニヤの気を感じるのだ！,1,Ugh... I knew it. I can feel the Sunya in here!
 皆さん、気をつけてくださいね。,1,"Everyone, please be careful."
-くっ……！,1,Ngh...!
+くっ……！,1,Ugh...!
 "おい、星臨者！どうしたのだ？
 なにか感じたのか？",1,"Hey, Starborn! What's wrong?
 Did you sense something?"
 いま、竜の吐息が……それに閉ざされた竜の眼が見えた。,1,"Just now, I felt a dragon's breath... and saw its eyes, closed."
 アタシたちは、なにも感じなかったよな？,1,"We didn't feel anything, did we?"
 まさか、この塔には生きた竜人がいるのか！？,1,Could there really be living Dragonkin in this tower?!
-なあ……ほんとに行くのか？,1,Hey... are we really going in?
+なあ……ほんとに行くのか？,1,Hey... are you really going?
 "ここはスーニヤに汚染されています……
 このまま放置するわけにはいきません。",1,"This place is contaminated with Sunya...
 We can't just leave it like this."
@@ -72413,7 +72413,7 @@ There's something strange about these ruins..."
 "数千朔前の竜王時代の遺跡のはずなのに、
 内部の痕跡を見ると百朔程しか経っていません。",1,"These ruins should date back thousands of cycles to the Dragon King's era,
 but the traces inside are only about a hundred cycles old."
-すごいな、なんでわかるんだ？,1,"Amazing, how can you tell?"
+すごいな、なんでわかるんだ？,1,That's amazing. How do you even know?
 建物の傷み具合？,1,The building's damage?
 スーニヤの濃度？,1,Sunya levels?
 植物の育ち方？,1,How plants     grow?
@@ -72461,7 +72461,7 @@ Lumi-sama sees this kind of thing all the time!"
 "見てください。通路が現れただけでなく……
 壊れていたものまで修復されています。",1,"Look. A passage has opened up...
 Even the things that were broken have been restored."
-おお、そこにあるのはお宝か！？見てみるのだ！,1,"Ooh, is that treasure over there!? Let's take a look!"
+おお、そこにあるのはお宝か！？見てみるのだ！,1,"Oh, is that treasure there?! Let's take a look!"
 この装置のなかにあるのは……タマゴでしょうか？,1,Is that... an egg inside this device?
 ん～竜人のタマゴじゃない。普通のキボのタマゴかも。,1,"Hmm, it's not a Dragonkin egg. Might be an ordinary Kibo egg."
 え？竜人ってタマゴから生まれるのか？,1,Huh? Dragonkin hatch from eggs?
@@ -72469,8 +72469,8 @@ Even the things that were broken have been restored."
 "数はすくないが、プロミリア大陸にはいまも竜人がいる。
 ちゃんと子孫を残してるのだ。",1,"There aren't many left, but Dragonkin still live on the continent of Promilia.
 And they still have children!"
-ですが、このタマゴ……なんだかおかしいですね。,1,But this egg... something seems off about it.
-おい、見ろ！地面からなにか流れてきてるぞ！？,1,"Hey, look! Something's flowing out from the ground!?"
+ですが、このタマゴ……なんだかおかしいですね。,1,"But this egg... it feels strange, doesn't it?"
+おい、見ろ！地面からなにか流れてきてるぞ！？,1,"Hey, look! Something's flowing from the ground!?"
 "これは……スーニヤです！
 この装置に流れ込んでいるようですが……いったい？",1,"That's... Sunya!
 It seems to be flowing into the device... but why?"
@@ -72485,7 +72485,7 @@ That forbidden area and the sudden appearance of fiendbeasts aren't normal, eith
 "このスーニヤは奥のほうから流れてきてるみたいだね。
 たどって行けば、なにかわかるかも。",1,"It looks like the Sunya is flowing from deeper inside.
 We might learn something if we follow it."
-ええ……そうですね。,1,Yeah...you're right.
+ええ……そうですね。,1,Yes... that's right.
 はっ！シンフォーリア！危ない！,1,"Ah! Symphoria, look out!"
 「<ruby=進化……復讐……>Kuratak……nar……</ruby>」,1,"<ruby=Evolution... Revenge...>""Kuratak...nar...""</ruby>"
 "や……やったぞ！
@@ -72518,7 +72518,7 @@ must've been pretty crazy about fighting."
 "なにかの誓約のようですが……
 どういう意味なのでしょう？",1,"It sounds like some kind of oath...
 But what does it mean?"
-なにか出てきたぞ……,1,Something's coming out...
+なにか出てきたぞ……,1,Something came out...
 あっ！飛んできた！！,1,Ah! It's flying right at us!!
 あれは……鱗？,1,That's...a scale?
 "うーん、お宝かもしれないけど……
@@ -72548,7 +72548,7 @@ suggests a power unlike most."
 "空より舞い降りし災厄……
 貴様……神々の手先か？",1,"Calamity descended from the sky...
 Are you an agent of the gods?"
-神々……？,1,The gods...?
+神々……？,1,Gods...?
 "ふん、だが貴様のカルマの輝きは、
 彼奴らに比べればあまりに未熟だ……",1,"Hmph. And yet the light of your Karma
 is so young and feeble beside theirs..."
@@ -72642,7 +72642,7 @@ It's giving me goosebumps..."
 "ええ。隅々まで調べましたが、ほかに通路はありません。
 調べ残した場所もないでしょう。",1,"Quite. I searched every corner and found no other passage.
 I don't think there's anything left to investigate."
-お宝もなかったし！時間を無駄にしたのだ！,1,And there wasn't any treasure either! What a waste of time!
+お宝もなかったし！時間を無駄にしたのだ！,1,There was no treasure! I wasted my time!
 星臨者さま、どうされました？,1,"What's wrong, Starborn?"
 ここのスーニヤは危険すぎる。なんとか浄化しないと……,1,The Sunya here is too dangerous. We need to purify it somehow...
 "うむ！翼人の里のまわりの凶獣と関係してるかはわからないけど……
@@ -72671,8 +72671,8 @@ You should thank me!"
 Its leaves can purify stagnant Sunya!"
 ウル……これできっと、すぐによくなるはず……,1,Ur... This should help you feel better soon...
 ルルカがウルの傷口に薬を塗った葉を当てると、スーニヤの侵蝕が目に見えて弱まった。,1,I saw the Sunya erosion visibly recede as Luruka laid the medicated leaf against Ur's wound.
-すごい！ほんとに効いてるぞ！,1,Amazing! It's really working!
-ふぅ……よかった……,1,Phew... thank goodness...
+すごい！ほんとに効いてるぞ！,1,Amazing! It really works!
+ふぅ……よかった……,1,Phew... I'm glad...
 ウォン。,1,Woof.
 すこし楽になったみたいだね。,1,You look a little better now.
 このまま体を休めれば、回復するはずです。,1,"With some rest, Ur should recover."
@@ -72681,7 +72681,7 @@ Its leaves can purify stagnant Sunya!"
 ずっとここにいるのに、情報通なのだ！,1,You stay in here all day and still hear everything!
 ほっほ、だてに村を治めておらんぞ。,1,"Ho ho, they made me chief for a reason."
 フーン、でも、これは絶対予想できないのだ。見ろ！,1,"Hmph. I bet you didn't see this coming, though. Look!"
-これは――,1,This is—
+これは――,1,This is...
 エヴァーガーデンに行き、ガーデナーのメーツァに会ったことを村長に話した。,1,"I told the Village Chief I'd been to the Garden of Evergreen and met Metsa, the Gardener."
 "ほう……そうか。『森の女神』の頼みとあれば、
 なにを置いても協力せねばならんのう。",1,"Ah... I see. If the ""goddess of the forest"" has asked for our help,
@@ -72702,11 +72702,11 @@ Tana's Fire Festival is coming up.
 Let's take the opportunity to tell the village what's been happening in the valley."
 「<ruby=任せといて>ウーナ！</ruby>」,1,"<ruby=I've got this!>""Una!""</ruby>"
 ふむ……最悪の事態にならなければよいがのう……,1,Hmm... Let us hope it doesn't come to the worst...
-最悪の事態って？,1,The worst? What do you mean?
+最悪の事態って？,1,What's the worst-case scenario?
 "若者よ、おぬしも集会に参加してくれるか。
 その場で皆に説明するつもりじゃ。",1,"Young one, would you join the gathering too?
 I mean to explain it to everyone there."
-なんだか慌ただしいね。なにかあったのかな？,1,Everyone seems so busy. I wonder if something happened?
+なんだか慌ただしいね。なにかあったのかな？,1,"It's a bit hectic, isn't it? Did something happen?"
 おっきい知らせ、来るかも？,1,Maybe big news?
 ティティ、ノノ。物資の輸送は順調かな？,1,"Tiffy, Nono. How are the supply deliveries going?"
 "えっと、実は道中で凶獣を見かけたんですが……
@@ -72719,9 +72719,9 @@ What does the Village Chief plan to do?"
 "村民集会……いいですね！
 獣人の村でよくやっている、全員参加のアレのこと、ですよね！",1,"A village meeting? Wonderful!
 That's the thing Furrian villages do where everyone takes part, right?"
-ノノも、いく。,1,Nono will go too.
+ノノも、いく。,1,Nono is going too.
 場所は村長の家の前――,1,In front of the Chief's House—
-言い終わるまえに、ティティとノノの姿は消えていた。,1,"Before I could finish, Tiffy and Nono had vanished."
+言い終わるまえに、ティティとノノの姿は消えていた。,1,"Before I could finish speaking, Tiffy and Nono were gone."
 ドゥルルル。,1,Rumble...
 皆のもの、静かに。,1,"Quiet, everyone."
 "集まってもらったのは、ほかでもない。
@@ -72733,7 +72733,7 @@ All life in the valley is at stake. The whole village must stand together."
 "皆も気づいておるじゃろう。
 村の周りで凶獣や狂暴化したキボが増えておる。",1,"You will have noticed it yourselves.
 There are more fiendbeasts around the village, and more Kibo turning vicious."
-奴らの爪や牙の鋭さは、ハンターや戦士が身をもって知っておるな。,1,The hunters and warriors know the sharpness of their claws and fangs firsthand.
+奴らの爪や牙の鋭さは、ハンターや戦士が身をもって知っておるな。,1,Hunters and warriors know firsthand how sharp their claws and fangs are.
 "ソザンカさまから授かった勇気で村を守ってきたが……
 すでに大きな代償を払っておる。",1,"We've drawn on the courage Sozanka-sama gave us to defend our village, but...
 We've already paid a heavy price."
@@ -72863,7 +72863,7 @@ and a song of prayer."
 ソザンカさま、御霊さま、そして大狼さまに願いを届ける。",1,"By Tana's light, the shaman will perform a sacred dance,
 and carry our prayer to Sozanka-sama, the Elder Spirit, and the Great Wolf."
 しからば、大狼さまは我らの声を聞き、谷に戻って来られるじゃろう。,1,Then the Great Wolf will hear our voices and return to the valley.
-はい。わたしの全力を尽くします！,1,Yes. I will give it my all!
+はい。わたしの全力を尽くします！,1,"Yes, I'll do my best!"
 "シャルルさまの意志を継ぐシャーマンとして……
 なにがあろうと、このシャルル村とみなさんを守り抜きます！",1,"As the shaman carrying on Charlulu-sama's work...
 I'll protect Charlulu Village and everyone in it, whatever happens!"
@@ -72872,7 +72872,7 @@ I'll protect Charlulu Village and everyone in it, whatever happens!"
 準備はウーチとルルカが取り仕切る。力を合わせて、この苦難を乗り越えるぞ。",1,"That's enough for today, everyone.
 Uchi and Luruka will oversee the preparations. Together, we'll see this through."
 遺志を継ぐ武器か……特別なやり方で打たなきゃな……,1,A weapon to carry on the will of the fallen... I'll have to forge it in a special way...
-食料は私とルタにまかせて！ご先祖さまの好物をたくさん用意するから！,1,Leave the food to me and Ruta! We'll prepare lots of our ancestors' favorite dishes!
+食料は私とルタにまかせて！ご先祖さまの好物をたくさん用意するから！,1,Leave the food to me and Ruta! We'll prepare lots of our ancestors' favorite foods!
 消えぬかがり火？そんなの、ただの薪じゃ無理だ……,1,A bonfire that won't go out? Ordinary firewood won't do...
 魂を象徴する水晶は……カルマーナ湖の近くにたくさんあるね。,1,A crystal to symbolize the soul... There are plenty near Lake Kalamana.
 "みんな、やる気満々だな！
@@ -72918,7 +72918,7 @@ I've always remembered what Grandpa told me."
 フフ～ン、この牛ツノ娘、顔が真っ赤なのだ！,1,Heh! Look at horn girl's face. She's gone all red!
 ティナナ、食材の準備ができたよ。,1,"Tinana, the ingredients are ready."
 ありがとう！御霊さまもきっと喜ぶよ！,1,"Thank you! I'm sure the Elder Spirit will be pleased, too!"
-ぜーんぜん、大したことなかったのだ～,1,It was nooothing at all~
+ぜーんぜん、大したことなかったのだ～,1,It wasn't a big deal at all~
 ……ところで、星臨者。,1,"...By the way, Starborn."
 ここでテストなのだ！あたしの好きな食べもの、なーんだ？,1,Pop quiz time! What's my favorite food?
 デザートと新鮮なフルーツ,1,Dessert and    fresh fruit
@@ -72950,7 +72950,7 @@ How am I supposed to make a bonfire that won't go out with just ordinary wood?"
 "「消えぬ」とは、おそらく……
 風雨に耐え、一晩中燃え続けるかがり火を指しているでしょう。",1,"By ""won't go out,"" he most likely means...
 a bonfire that can burn all night, even in wind and rain."
-それなら、フレイザーの葉と木材を使えばできるかも！,1,Then maybe we can do it using Fraser leaves and wood!
+それなら、フレイザーの葉と木材を使えばできるかも！,1,"In that case, you might be able to use Fraser leaves and wood!"
 "ただなぁ……フレイザーは翼人がよくいる鷹の連峰に生えてるんだ。
 ボクはあのへんあんま詳しくないし……うろついてたら翼人連中もどう思うか……",1,"The trouble is... Fraser trees grow in the Hawk Range, where the Wingfolk spend a lot of time.
 I don't know the area well... And what would they think if I wandered in?"
@@ -72996,8 +72996,8 @@ I need to travel more and see it for myself."
 "星臨者さまが像から授かったキボ……
 あの子がどんなふうに成長するか、見届けたいです。",1,"The Kibo you received from the statue, Starborn...
 I'd like to be there to see how it grows."
-どうしよう、どうしよう……,1,"What should I do, what should I do..."
-なにか手伝える？,1,Is there anything I can help with?
+どうしよう、どうしよう……,1,What should I do? What should I do...?
+なにか手伝える？,1,Can I help with anything?
 星臨者さま！まさかここでお会いできるなんて……,1,Starborn! I never expected to see you here...
 ご、ご挨拶しないとですね。ジュリリです。村では針仕事を任されています……,1,I-I should introduce myself. I'm Juriri. I do the village's sewing...
 実は火祭りの衣と仮面を作るための<color=#fed196>フェザーリーフ</color>がもうないのですが……,1,I've run out of <color=#fed196>Featherleaf</color> for the fire festival costumes and masks...
@@ -73020,7 +73020,7 @@ Luporimes usually live farther north, where it's colder..."
 "まぁいいか。モフンガもこんなに元気だし、
 きっともうこの谷での暮らしに慣れたんだろう！",1,"Oh, well. Snowpup's full of energy,
 so she must've gotten used to life in this valley!"
-うん、連れて帰ってあげよう。,1,"Yeah, let's take it home."
+うん、連れて帰ってあげよう。,1,"Yeah, I'll take her home."
 ジュリリ？どうしてここに？,1,Juriri? Why are you here?
 星臨者さまに妖精さま！それにモフンガも……ふぅ、よかった！,1,"Starborn! And the fairy! Oh, Snowpup's with you... What a relief!"
 "皆さまが行ったあと、この子も姿を消してしまって……
@@ -73035,7 +73035,7 @@ I worried she might have followed you, so I came to the gate."
 しーっ。,1,Shh.
 あれは……ルルカだ！,1,That's... Luruka!
 火祭りで踊る舞の練習をしてるのか？,1,Is she rehearsing her dance for the fire festival?
-まだ完璧じゃない……もう一度通さなきゃ。,1,It's not perfect yet... I have to go through it one more time.
+まだ完璧じゃない……もう一度通さなきゃ。,1,It's not perfect yet... I need to go through it again.
 いつもこんなふうに練習してるの？,1,Do you always practice like this?
 "ええ、シャーマンさまは真面目な方ですから……
 舞だけでなく、ちょっとしたことも、隠れてなんども練習されています。",1,"Yes, the shaman is very diligent...
@@ -73045,7 +73045,7 @@ She doesn't just practice the dance. Even the little things, she'll rehearse ove
 and you came along because you wanted to help?"
 でも！危ない目に遭わないように気をつけないとだぞ？,1,"But! Be careful not to get yourself into trouble, all right?"
 行こう。,1,Let's go.
-え？続きは見て行かないのか？,1,Huh? You're not staying to watch the rest?
+え？続きは見て行かないのか？,1,Huh? Won't you watch the rest?
 "うん。きっと火祭りで最高の舞を見せてくれるから、
 いまは邪魔しちゃダメだよ。",1,"Right. She'll put on a wonderful dance at the fire festival.
 Let's not disturb her now."
@@ -73071,7 +73071,7 @@ But it's pretty dangerous there now, with all those fiendbeasts."
 それなら一緒に行こう。ふたりで行けば大丈夫だよ。,1,Then let's go together. We'll be fine with two of us.
 へへっ、礼は言わないぞ、相棒。,1,"Hehe, don't expect a thank-you, partner."
 これで、よーし！,1,"There, that should do it!"
-あんがいカンタンに終わったな！,1,That was easier than I expected!
+あんがいカンタンに終わったな！,1,It ended up being surprisingly easy!
 さっき凶獣を倒すときの動き、すごく良かったぞ。本当に強くなったな。,1,You had some great moves against that fiendbeast earlier. You've really gotten stronger.
 このままじゃ、『最強のハンター』の称号、譲らなきゃいけなくなるかも……,1,"""Strongest Hunter"" might not be my title for much longer..."
 僕に負けるのは恥ずかしいことじゃない。|私に負けるのは恥ずかしいことじゃない。,1,No shame in    losing to me.|No shame in    losing to me.
@@ -73079,7 +73079,7 @@ But it's pretty dangerous there now, with all those fiendbeasts."
 ダメダメ！アタシももっと鍛えないとな……まずは槍を百回振るとこから！,1,No way! I've got more training to do... I'll start by swinging my spear a hundred times!
 ゼッタイに負けないぞ！それに……,1,No way I'm losing! Besides...
 足を引っ張るなんて、ゼーッタイにイヤだからな！,1,I absolutely REFUSE to hold you back!
-はあ……でも、たしかにアンタには敵わないかもな……,1,Sigh... But maybe I really am no match for you...
+はあ……でも、たしかにアンタには敵わないかもな……,1,Hmm... but I guess I can't compete with you...
 いつからそんなに気弱になったの？,1,Since when were you so unsure of yourself?
 僕が知ってるテララなら、ここで「負けるか！」とか言い出すはずだけど？|私が知ってるテララなら、ここで「負けるか！」とか言い出すはずだけど？,1,"The Terara I know would say something like, ""I won't lose!"" right about now.|The Terara I know would say something like, ""I won't lose!"" right about now."
 "でも、そうだな。いまに見てろ！
@@ -73162,12 +73162,12 @@ Even this great fairy is starting to look forward to the fire festival!"
 "火祭りって……たしか、シャルルの仲間だった
 狼のタナを祀る意味もあるんだったよね？",1,"The fire festival also honors the wolf Tana, doesn't it?
 She was Charlulu's companion, if I remember right."
-はい。彼女は強くて美しい白い狼だったそうです。,1,Yes. They say she was a strong and beautiful white wolf.
+はい。彼女は強くて美しい白い狼だったそうです。,1,"Yes. Apparently, she was a strong and beautiful white wolf."
 タナは……わたしにとっても特別な存在です。,1,"Tana... means a great deal to me, too."
 "タナが亡くなったあと、百朔のあいだに、彼女の子孫はほとんどが谷を離れてしまいました。
 フィンヴォルフもいまでは村にいるほんの数頭だけですが……",1,"Most of her descendants left the valley in the hundred cycles after she died.
 There are only a few Luporimes left in the village now, but..."
-ずっと隣にいてくれる気がするのです。まるで、わたしを導くように……,1,I feel as if she's always by my side. As though guiding me...
+ずっと隣にいてくれる気がするのです。まるで、わたしを導くように……,1,I feel like she'll always be by my side. As if guiding me...
 村のシャーマンであるわたしとタナのあいだには、目に見えない絆があるのかもしれませんね。,1,"As the village shaman, perhaps I share an unseen bond with Tana."
 そういえば、僕も空から落ちたとき、白い狼の背に乗ったような……|そういえば、私も空から落ちたとき、白い狼の背に乗ったような……,1,"Come to think of it, when I fell from the sky, it felt like I was riding a white wolf...|Come to think of it, when I fell from the sky, it felt like I was riding a white wolf..."
 "不思議ですね。お姉ちゃんは像のまえであなたを見つけたと言っていましたが……
@@ -73264,18 +73264,18 @@ Our ancestors came down to this land from there and raised generations of Furria
 then you must be a gift from our ancestors on ""Duya."""
 あなたをわたしの元へ送り、希望と信念を与えてくれた……,1,They sent you to me and gave me hope and faith...
 星臨者さま、あなたとの出会いを無駄にはしません。,1,"Starborn, I'm going to make the most of having met you."
-この刹那が、わたしの生を照らす一筋の光となるように……,1,May this moment become a ray of light that illuminates my life...
+この刹那が、わたしの生を照らす一筋の光となるように……,1,May this moment become a ray of light illuminating my life...
 どうしたの？顔が真っ赤だよ。,1,What's wrong? Your face is bright red.
 "ご、ごめんなさい……果実の搾汁を飲みすぎて……
 すこし酔ったかもしれません……",1,"I-I'm sorry... I drank too much of the fruit juice...
 I think I may be a little drunk..."
 その……肩をお借りしてもよいでしょうか……？,1,Um... may I lean on your shoulder...?
-あっ、うん。もちろん。,1,"Ah, yeah. Of course."
+あっ、うん。もちろん。,1,"Oh, yeah. Of course."
 この光……ルルカがやってるの？,1,"That light... Is that you, Luruka?"
 いいえ、これは……,1,"No, this is..."
 あら、このカードは、期待はずれ。,1,"Oh my, what a disappointing card."
-正義、戦争、災禍、そして……,1,"Justice, war, calamity, and..."
-司教さま、準備はすべて整いました。,1,"Bishop, all preparations are complete."
+正義、戦争、災禍、そして……,1,"Justice, war, disasters, and..."
+司教さま、準備はすべて整いました。,1,"Bishop, everything is ready."
 いままさに、抜き放たれる剣。,1,A sword about to be drawn.
 "あらゆる禁忌を打ち破り、真理が顕現する。
 いざ行かん――生命の果て、進化のさきへ。",1,"Let every taboo be broken and the truth made manifest.
@@ -73289,7 +73289,7 @@ Onward—to the limits of life, beyond evolution."
 まっ……キミのことは知ってるわぁ。,1,Well... I know all about you.
 8番目の星臨者、{playerName}……でしょう？,1,"The Eighth Starborn, {playerName}... Aren't you?"
 うぅっ……星臨者さまに、触らないで！,1,Ngh... Don't touch the Starborn!
-あらぁ？そこの子は……,1,Oh my? That child is...
+あらぁ？そこの子は……,1,Oh? That child...
 "シャルル村のシャーマンとして問います！
 あなたが、この災厄の元凶ですね！？",1,"As the shaman of Charlulu Village, I ask you this!
 Are you behind this calamity?!"
@@ -73306,7 +73306,7 @@ Are you behind this calamity?!"
 ルーレットはとっくに答えを示しているわ。",1,"Who am I?
 The roulette wheel gave you the answer long ago."
 心配しないで。アタシたちは運命の賭博場でまた会える。,1,Don't worry. We'll meet again at the gambling table of fate.
-そのときが来たら……キミはきっとぜーんぶ思い出せるよ……,1,When that time comes... you'll surely remember everything...
+そのときが来たら……キミはきっとぜーんぶ思い出せるよ……,1,When that time comes... you'll definitely remember everything...
 はっ……！,1,Hah...!
 ごめんなさい......,1,I'm sorry...
 ルルカ！しっかりして、諦めちゃだめだ！|ルルカ！しっかりして、諦めちゃだめ！,1,Luruka! Stay with me! Don't give up!|Luruka! Stay with me! Don't give up!
@@ -73350,7 +73350,7 @@ She has yet to regain consciousness, though..."
 目が覚めるかどうかは……ソザンカさまと御霊さまのご加護次第じゃ……,1,Whether she wakes... is in the hands of Sozanka-sama and the Elder Spirit.
 若者よ、教えてくれ。いったいおぬしらになにがあったんじゃ？,1,"Tell me, young one. What happened to the two of you?"
 あの女……黒衣の女を見なかった？あいつがルルカを傷つけたんだ！|あの女……黒衣の女を見なかった？あいつがルルカを傷つけたの！,1,That woman... Have you seen a woman in black? She hurt Luruka!|That woman... Have you seen a woman in black? She hurt Luruka!
-襲撃を受けたときのことをみんなに話した。,1,I told everyone what happened during the attack.
+襲撃を受けたときのことをみんなに話した。,1,I told everyone about the attack.
 "黒衣の女か……
 おぬしらを連れ帰ったのはラルじゃったが、そのような者の報告はなかったのう……",1,"A woman in black...
 Ral brought you both back, but he said nothing about anyone like that..."
@@ -73366,7 +73366,7 @@ gave the village time to prepare. Even so..."
 （村長は、僕がカルマを分け与えたから一命をとりとめたって言ってた……）|（村長は、私がカルマを分け与えたから一命をとりとめたって言ってた……）,1,(The Village Chief said sharing my Karma saved her life...)|(The Village Chief said sharing my Karma saved her life...)
 （もうすこしカルマを分けられたら、目を覚ましてくれるかも……）,1,"(If I share a little more Karma, maybe she'll wake up...)"
 （これは……！）,1,(This is...!)
-あのときの……,1,That time...
+あのときの……,1,Back then...
 ルルカ、目を開けて！気をしっかり持つんだ。|ルルカ、目を開けて！気をしっかり持って。,1,"Luruka, open your eyes! Stay with me.|Luruka, open your eyes! Stay with me."
 （表情が穏やかになった。それに、呼吸も落ち着いたみたいだけど……）,1,"(Her face has relaxed. Her breathing seems steadier, too, but...)"
 （やっぱり目覚めない。なんだか悪夢に囚われているみたいだ……）|（やっぱり目覚めない。なんだか悪夢に囚われているみたい……）,1,(She still won't wake up. It's like she's trapped in a nightmare...)|(She still won't wake up. It's like she's trapped in a nightmare...)
@@ -73387,7 +73387,7 @@ Even Lumi-sama's never heard of that."
 悪夢か……若者よ、なにを見たのか、わしに聞かせてもらえるかのう？,1,"A nightmare... Tell me, young one, what did you see?"
 砕けた月と……泣いているルルカを見た。,1,A shattered moon... and Luruka crying.
 砕けたタナか……なるほどのう。それは、結界が壊れたときの記憶じゃな。,1,Tana shattered... I see. That must be a memory of the barrier breaking.
-谷を守護していた結界は、あやつらの攻撃で破壊されてしまった。,1,The barrier that protected the valley was destroyed by their attack.
+谷を守護していた結界は、あやつらの攻撃で破壊されてしまった。,1,The barrier that protected the valley was destroyed by their attacks.
 結界なくば、悪しき者どもの侵入を妨げる術はない……百朔前の災厄が再来するかもしれんのう。,1,"Without the barrier, there's nothing to keep those villains out... The calamity from a hundred cycles ago may happen again."
 "村長、偵察に向かわせた民兵が戻った。
 予想通りだ。谷に侵入した連中は、カルマーナ湖の北に向かって移動している。",1,"Chief, the militia scouts are back.
@@ -73400,7 +73400,7 @@ this village wouldn't have stood a chance..."
 "だが、あやつらはそうしなかった……
 とすれば、その目的は村ではなく、禁域にあると考えるべきじゃ。",1,"But they held back...
 Which means their real target is likely in the forbidden zone, somewhere beyond the village."
-じっちゃん、あの禁域にはいったいなにがあるんだ？,1,"Grandpa, what in the world is in that Forbidden Zone?"
+じっちゃん、あの禁域にはいったいなにがあるんだ？,1,"Grandpa, what exactly is in that forbidden zone?"
 "おぬしが見たのは百朔前、この谷に降り注いだ厄災……
 カルマーナの力で封印された災獣の姿じゃろう……",1,"A hundred cycles ago, a calamity descended on this valley...
 You likely saw the calamity beast that the power of the Kalamana sealed away..."
@@ -73510,7 +73510,7 @@ and a giant claw that looked as if it meant to crush the whole world..."
 数はおよそ百。あのあたりは凶獣が多く、接近はできませんでしたが……",1,"Yes! They're camped in the forbidden zone north of Lake Kalamana...
 About a hundred of them. We couldn't get close with so many fiendbeasts around..."
 それから、こちらに戻るとき、奇妙なものを見ました！,1,And I saw something strange on the way back!
-禁域の北側から南の平原にかけて、植物が白く変色していて……,1,"From the north side of the forbidden zone to the southern plains, the plants have turned white..."
+禁域の北側から南の平原にかけて、植物が白く変色していて……,1,"From the north side of the forbidden zone to the southern plains, the plants are turning white..."
 "平原にもそんな場所がぽつぽつありました。なにかはわからなかったけど……
 なんだか禍々しい気配で、近くにいるだけで気分が悪くなります！",1,"There were patches like that scattered across the plains. I don't know what they were...
 But something about them felt wrong. Just getting close made me feel sick!"
@@ -73568,7 +73568,7 @@ so we can see what's happening across the plains."
 そうだな。それなら……ちょうどいい場所があるぞ！,1,Yeah. In that case... I know just the place!
 こっち、こっち！,1,"This way, this way!"
 げぇ、侵蝕がここまで広がってるのか……,1,"Ugh, the erosion's spread all the way here..."
-キボが見当たらないな……こんなに谷が静かなのははじめてだ。,1,I don't see any Kibo... I've never known the valley to be this quiet.
+キボが見当たらないな……こんなに谷が静かなのははじめてだ。,1,I can't find any Kibo... This is the first time the valley has been this quiet.
 "気を引き締めていきましょう。
 スーニヤの侵蝕を浄化するのは容易なことでは――",1,"Stay alert, everyone.
 Cleansing Sunya erosion isn't an easy thing to—"
@@ -73622,7 +73622,7 @@ I-I'm Terara! It's a pleasure to meet you, Goddess!"
 そんなに大した者ではないの。私のことはメーツァと呼んでね。",1,"Oh, calling me a goddess of the forest is a misunderstanding.
 I'm no one so grand. Just call me Metsa."
 メーツァ姉さん、あの……結界のことは……,1,"Metsa-nee, about the barrier..."
-ええ、もう知っているようね。『ドーム』は破壊されてしまったわ……,1,"Yes, it seems you already know. The Dome was destroyed..."
+ええ、もう知っているようね。『ドーム』は破壊されてしまったわ……,1,"Yes, it seems you already know. The Dome has been destroyed..."
 "すぐに修復するつもりだったのだけれど……
 風が教えてくれたの……邪悪な影が谷に侵入したと。",1,"I meant to repair it right away, but...
 the wind told me a sinister presence had entered the valley."
@@ -73646,13 +73646,13 @@ he meant Metsa!"
 She might wake up while we're checking out the valley!"
 もうすこし休んだら、よくなるかも……,1,She might just need a little more rest...
 なあ……そうだろ？,1,That's right... isn't it?
-テララ、落ち着いて。私が診てみるわ。,1,"Terara, calm down. Let me examine her."
+テララ、落ち着いて。私が診てみるわ。,1,"Terara, calm down. I'll examine her."
 ほっほ、メーツァ……来てくれたか。,1,"Ho ho, Metsa... You came."
 おひさしぶりね、村長。,1,"It's been a long time, Chief."
 "昔話に花を咲かせたいところじゃが、急を要することがあるんじゃ。
 いますぐルルカを診てやってくれんかのう。",1,"I'd like to reminisce, but there's something urgent we must see to.
 Could you take a look at Luruka right away?"
-ええ、私にできることならなんでもするわ。,1,Of course. I'll do whatever I can.
+ええ、私にできることならなんでもするわ。,1,"Yes, I'll do anything I can."
 村長、戻ったよ。それに、村の門のまえでメーツァとも会って。,1,"I'm back, Chief. I ran into Metsa at the village gate."
 状況は芳しくないわね……,1,It doesn't look good...
 "もともと新芽のようにか弱い……奇跡が繋いだ儚い命。
@@ -73697,7 +73697,7 @@ Maybe it really is listening to your wish."
 "さあ、まだまだ休んでいられません。一日もはやく村の礎を築いて、
 みなさんが安心して暮らせるようにしなくては。",1,"Come on, there's no time to rest yet. We must lay the village's foundations as soon as we can,
 so everyone has somewhere safe to live."
-なにもかも、わたしのせい……,1,It's all my fault...
+なにもかも、わたしのせい……,1,Everything is my fault...
 "みんな、あんなにも、わたしを信じてくれたのに……
 わたしはただ、みんなを助けたかっただけなのに……",1,"Everyone trusted me so much...
 And all I ever wanted was to help them..."
@@ -73705,11 +73705,11 @@ And all I ever wanted was to help them..."
 あの、おぞましい凶獣を倒すこともできないまま……,1,I couldn't even defeat that monstrous fiendbeast...
 タナまで……わたしのために命を……,1,Even Tana... gave her life for me...
 すべて……わたしが弱く、無力なせいで……,1,All of this... because I was too weak to do anything...
-みんなを失望させてしまった……,1,I let everyone down...
+みんなを失望させてしまった……,1,I've disappointed everyone...
 違う。ルルカはなにも悪くない！,1,"No, Luruka. You haven't done anything wrong!"
 悪夢に惑わされないで！これはルルカの記憶じゃない！,1,"Don't let the nightmare fool you! These aren't your memories, Luruka!"
 自分を責める必要なんてないんだ！みんな、ルルカが目を覚ますのを待ってる！|自分を責める必要なんてないの！みんな、ルルカが目を覚ますのを待ってる！,1,"You don't have to blame yourself! Everyone's waiting for you to wake up, Luruka!|You don't have to blame yourself! Everyone's waiting for you to wake up, Luruka!"
-いいえ……これは悪夢なんかじゃない……,1,No... This is no nightmare...
+いいえ……これは悪夢なんかじゃない……,1,No... This isn't a nightmare...
 ほかのだれかの記憶でもない……,1,"These aren't someone else's memories, either..."
 "思い出した。
 すべてはわたしのせい、これはわたしが受けるべき報い……",1,"I remember now.
@@ -73739,7 +73739,7 @@ yet Charlulu, the shaman from a hundred cycles ago, was there."
 ついに向き合うべき時が来たようじゃな。",1,"We've been looking away from what happened a hundred cycles ago.
 It seems the time has come to face it."
 忘れ去られたはずの百朔前の過去は、まだ彼女の心の底に残っていたのね。,1,"The past from a hundred cycles ago should have been forgotten, but it's still buried deep in her heart."
-なんの話をしてるんだ！？ぜんぜんわからないぞ！,1,What are you talking about?! I don't get any of it!
+なんの話をしてるんだ！？ぜんぜんわからないぞ！,1,What are you talking about?! I have no idea!
 "星臨者、あなたたちはスーニヤに侵蝕された大地と生命を
 さっきその目で見たはずね。",1,"Starborn, you and the others saw what Sunya erosion did
 to the land and the life on it."
@@ -73753,7 +73753,7 @@ so the valley could live in peace."
 それがあの『繭』に封印されている凶神よ。",1,"But all the ""Dome"" could do was contain it. It couldn't deal with the source.
 And what's causing Sunya erosion on this scale...
 is the fiend god sealed in that ""Sealing Cocoon."""
-それが<color=#fed196>『ルダリス』</color>……？,1,"So that's <color=#fed196>""Rudalis""</color>...?"
+それが<color=#fed196>『ルダリス』</color>……？,1,"That's <color=#fed196>""Rudalis""</color>...?"
 谷を襲撃した者たちの真の目的は、禁域に封印された『ルダリス』を解放すること。,1,"The people who attacked the valley were really after ""Rudalis,"" sealed in the forbidden zone."
 凶神を再び解き放つには、繭を破らなければならない……,1,"To release the fiend god again, they have to break the Sealing Cocoon..."
 "そしてあの『繭』が……百朔前からの封印がいまも持ちこたえているのは……
@@ -73762,7 +73762,7 @@ because it draws on Luruka's Karma."
 待ってくれ！百朔前って？封印ってなんだよ？,1,Hold on! A hundred cycles ago? What seal?
 百朔前からの封印？,1,A seal from a hundred cycles ago?
 ルルカが百朔前から芽吹の谷を守ってるわけないだろ！,1,There's no way Luruka's been protecting Sprout Valley for a hundred cycles!
-あの子はアタシよりも年下なんだ……アタシの妹なんだぞ！,1,She's younger than me... she's my little sister!
+あの子はアタシよりも年下なんだ……アタシの妹なんだぞ！,1,That girl is younger than me... She's my little sister!
 なんと伝えたものかのう……,1,How to put this...
 彼女はルルカではないの……本当の名はシャルル。,1,She isn't Luruka... Her real name is Charlulu.
 "シャルルって、あの伝説のシャーマンか……？
@@ -73781,7 +73781,7 @@ We tried to summon the Great Wolf at the fire festival then, too."
 buying us time..."
 たが、そのせいで狼たちはみな犠牲になり……タナも命を落とした。,1,But all the wolves died in the attempt... Tana lost her life as well.
 タナ……シャルルのそばにいた相棒のフィンヴォルフのことだね。,1,"Tana... Charlulu's Luporime companion, right?"
-この谷でなんども見た不思議な白い狼、夢に出てくるタナとそっくりだった……,1,The mysterious white wolf I've seen so many times in this valley looked just like the Tana in the dream...
+この谷でなんども見た不思議な白い狼、夢に出てくるタナとそっくりだった……,1,The mysterious white wolf I've seen countless times in this valley looked just like Tana from my dreams...
 "タナを見たじゃと？ばかな……
 百朔前の戦い以来、谷からフィンヴォルフは姿を消しておるのじゃぞ。",1,"You saw Tana? Impossible...
 The Luporimes vanished from the valley after the battle a hundred cycles ago."
@@ -73840,7 +73840,7 @@ are exactly the same as they were a hundred cycles ago."
 ごめん、なにも思い出せなくて……",1,"Was that a hundred cycles ago, then...?
 I'm sorry. I can't remember a thing..."
 村長！まずい、外が……！,1,Chief! Something's wrong outside...!
-空が……！,1,The sky is...!
+空が……！,1,The sky...!
 "それなら、村に伝わる伝説は全部ウソなのか！？
 じっちゃんは、どうしてホントのことを教えてくれなかったんだよ！",1,"So all the stories we grew up hearing were lies?!
 Grandpa, why didn't you tell me the truth?!"
@@ -73864,7 +73864,7 @@ Holding Luruka in my arms felt far too real..."
 スーニヤがどんどん広がってるぞ！？",1,"By the Fairy King...
 The Sunya's spreading fast!"
 じっちゃん！まさかこれって……,1,Grandpa! Don't tell me that's...
-うむ……進化教団はすでに封印を解きはじめてしまったようじゃ……,1,Yes... It seems the Evolutionary Order has already begun breaking the Seal...
+うむ……進化教団はすでに封印を解きはじめてしまったようじゃ……,1,Hmm... It seems the Evolutionary Order has already begun to break the seal...
 "邪悪なヤツらめ！
 この大妖精の目のまえでこんな悪事を働くとは！",1,"Those rotten villains!
 They dare pull something like this right in front of a great fairy?!"
@@ -73917,7 +73917,7 @@ And less and less energy is flowing through the Star Vessels..."
 "暗く淀んだ死の気配……これほどのスーニヤが集まるなんて……
 進化教団はいったい、ここでなにをしたのでしょう……",1,"The air is thick with death... I've never seen so much Sunya gather in one place...
 What could the Evolutionary Order have done here...?"
-あっ！あそこを見るのだ！,1,Ah! Look over there!
+あっ！あそこを見るのだ！,1,Oh! Look there!
 "あれは……翼人の皆さんです！あの渦のなかで戦闘を……？
 危険すぎます！",1,"Those are... the Wingfolk! They're fighting inside the vortex...?
 It's far too dangerous!"
