@@ -4765,7 +4765,7 @@ Every 6 uses of this skill, also fires 1 charged dark star. It explodes and scat
 はあ……あむ！,5,Ahh... munch!
 テララ＆ルミィ,5,Terara & Lumi
 ピシャアッ！,5,Screee!
-あ……,5,Ah...
+あ……,5,Oh...
 どうかした？,5,What's wrong?
 はい……,5,Yes...
 星臨者さま……,5,Starborn...
@@ -17749,7 +17749,7 @@ None of you can win this fight!"
 Whoa! Did someone set off fireworks?!"
 違う、タナが砕けたんじゃない。これは、結界が……！,2,"No, Tana didn't shatter. It's the barrier...!"
 （シャルル村の緊急招集の角笛が鳴り響く）,2,(I heard Charlulu Village's emergency horn calling everyone to assemble.)
-この角笛は……！村が襲撃を受けています！,2,This horn...! The village is under attack!
+この角笛は……！村が襲撃を受けています！,2,That horn...! The village is under attack!
 戻ろう！,2,Let's go back!
 "うぅ～なんかヘンな匂いがするぞ！？
 まえのほうで、おかしなことが起こってるな！",2,"Ugh! What's that stink?!
@@ -18037,7 +18037,7 @@ It does kick up a huge gust when you play around with it!"
 ブルル！！,2,Snort!!
 そ、それは――,2,Th-that's—
 メェー！,2,Baa!
-しっぽ！,2,Tail!
+しっぽ！,2,Tails!
 はーね！,2,Fea-thers!
 星臨者！どっちがいいと思う？,2,Starborn! Which do you think is better?
 おいおい……,2,Come on...
@@ -66857,7 +66857,7 @@ My sister's right. Finding your friends comes first."
 すこしはわかっていただけたでしょうか？",1,"I've only told you a little of the story...
 Did that help clear things up?"
 なんだか難しかった。,1,Hard to        follow.
-すこし理解できた。,1,I understood a little.
+すこし理解できた。,1,"A little, yeah."
 "ルルカはソザンカさまの話になると止まらなくなる。
 そういうとこ、じっちゃんとそっくりだぞ。",1,"Once Luruka starts talking about Sozanka-sama, she won't stop.
 She's just like Grandpa that way."
@@ -67054,7 +67054,7 @@ Go in unprepared and you're asking for trouble."
 "ちっちゃいは余計なのだ！
 まったく、この大妖精に向かって……",1,"You could have left out the ""tiny"" part!
 Honestly, is that any way to talk to a great fairy...?"
-これは……？,1,This is...?
+これは……？,1,What's this...?
 あぁ、これはな、村を守ってくれてるトーテムだよ。,1,"Oh, that's a totem. It protects the village."
 これの由来については、アタシも詳しくないんだよな。,1,I don't really know where it came from either.
 "チルルなら知ってるはずだ。
@@ -68006,7 +68006,7 @@ Much as I'd rather not."
 "もちろんです！
 みなさんは、はぐれたお友達を探してるんですか？",1,"Of course!
 Did you get separated from your friends? Are you looking for them?"
-うん、そうなんだ。|うん、そうなの。,1,"Yeah, that's right.|Yeah, that's right."
+うん、そうなんだ。|うん、そうなの。,1,"Yeah, I am.|Yeah, I am."
 "それなら、トレジャーハンターの合言葉を贈らせてください。
 「この大地に見つけられない宝などない」！",1,"Then let me pass on the treasure hunters' motto.
 ""There's no treasure in this land you can't find!"""
@@ -68112,7 +68112,7 @@ It's high up and far away. What's the appeal? We've got twice this far left to g
 "いたいけなルミィちゃんを見てくれ……
 もうくたくたで、羽ばたくこともできないのだ。かわいそうだと思わないか？",1,"Just look at poor little Lumi-chan...
 I'm too worn out to even flap my wings. Don't you feel sorry for me?"
-うーん、あまり……|うーん、あまり……,1,"Hmm, not       much...|Hmm, not      much..."
+うーん、あまり……|うーん、あまり……,1,"Hmm, not really...|Hmm, not really..."
 僕も疲れた。|私も疲れた。,1,I'm tired too.|I'm tired     too.
 肩に乗っていいよ。|肩に乗っていいよ。,1,You can sit on my shoulder.|You can sit on my shoulder.
 うえぇーん、冷たいヤツぅ！,1,Waaah! You're so mean!
@@ -68256,11 +68256,11 @@ Of course nobody else could make a noise like that!"
 ふぅん、それじゃあ、アタシの弓が飾りに見えたってわけ？,1,"Hmm. Does my bow look like it's just for show, then?"
 争いを止める。,1,Break up the   fight.
 話題をそらす。,1,Change the     subject.
-いっそここで決闘したら？,1,Why not duel   here instead?
+いっそここで決闘したら？,1,Why not just duel it out here?
 ふたりとも落ち着いて。いまはもっと大事なことがある。,1,"Both of you, calm down. We've got more important things to do."
 ふん、星臨者が言うならしかたないな。あとで覚えてろよ。,1,Hmph. If the Starborn says so. I'll get you for this later.
 その言葉、そっくりそのまま返すわ。,1,Right back at you.
-ところで、お昼にはなにを食べるのが好きかな？,1,"By the way, what do you like to eat for lunch?"
+ところで、お昼にはなにを食べるのが好きかな？,1,"By the way, what do you like for lunch?"
 そんなわざとらしい話題のそらし方じゃ……,1,That's such an obvious change of subject...
 そうね、アタシはエイプル添えの炙り肉が好きよ。,1,Let's see. I like seared meat with Aple.
 "ん～今日はルルカのお手製料理だったけどさ。
@@ -68573,7 +68573,7 @@ and Lumi will blow away!"""
 We've got injured people, and the Starborn still needs a way up...
 Wait, could you carry the Starborn up with you?"
 うーっ……,1,Ugh...
-そんな無茶だって……,1,That's         ridiculous...
+そんな無茶だって……,1,That's way too reckless...
 よっ、力持ち！頼れる～,1,Strong! We can count on you.
 "フン！大妖精にできないことはない！
 いまこそそれを証明するときなのだ！",1,"Hmph! A great fairy can do anything!
@@ -69369,7 +69369,7 @@ In just a few days, you've already found yourself surrounded by friends."
 Perhaps that's the special power of a ""Starborn""."
 星臨者ってなんなのかまだわからない。|星臨者ってなんなのかまだわからない。,1,What's a       Starborn?|What's a       Starborn?
 どうすればいいか迷ってる……|どうすればいいか迷ってる……,1,I'm torn about what to do...|I'm torn about what to do...
-もしかして、それが僕の使命？|もしかして、それが私の使命？,1,Could it be my mission?|Could it be   my mission?
+もしかして、それが僕の使命？|もしかして、それが私の使命？,1,Could that be my mission?|Could that be my mission?
 "星臨者さまの迷いや不安はわかります。
 ですが、私は信じているんです。あなたならきっとみずからの道を見つけられると……",1,"I understand why you feel uncertain, Starborn.
 But I believe in you. I'm sure you'll find your own path..."
@@ -71746,7 +71746,7 @@ Would you mind if we took a little detour?"
 固まると、取り除くのが難しくなる。",1,"Let's rinse off the slime before it dries.
 Once it hardens, it's tough to get off."
 ああ、それなら……,1,"Ah, in that case..."
-手伝おうか？|手伝おうか？,1,Should I help?|Should I      help?
+手伝おうか？|手伝おうか？,1,Want a hand?|Want a hand?
 翼は僕に任せて！|翼は私に任せて！,1,Leave your     wings to me!|Leave your     wings to me!
 それは、どういう意味だ？,1,What do you mean by that?
 "乾くまえになんとかしないとなんだよね。
@@ -72031,7 +72031,7 @@ What if the Hawkguard saw you like this? She'd laugh at you!"
 じゃあこのまま、最強のハンターについて来い！",1,"See? Knew you could do it!
 Now follow the strongest hunter!"
 道はわかってるの？,1,Do you know the way?
-ぜーんぜん！,1,Not at all!
+ぜーんぜん！,1,Not a clue!
 それなのに、なんでそんな自信満々なのよ！？,1,Then how can you be so sure of yourself?!
 まあ、妹が「御霊さまが導いてくれる」って言ってたしな！きっと道はある！,1,"Well, my sister said, ""The Elder Spirit will guide us!"" There's gotta be a way out!"
 "アンタはシャーマンじゃないでしょ。
@@ -72075,7 +72075,7 @@ If there's anything I can do, please tell me."
 ありがとう……うぅ……",1,"Symphoria-sensei...
 Thank you... *sniff*..."
 ちょっ、いきなり泣くなって～！,1,"Hey, don't start crying on me~!"
-アンタには関係ないわ！,1,This has nothing to do with you!
+アンタには関係ないわ！,1,That's none of your business!
 シンフォーリアはミィティを慰めながら、過去の話を聞いた。,1,I later learned that Symphoria had comforted Mitty while listening to what had happened to her.
 "そんなことがあったんですね……
 ミィティ、いままで気づけなくてごめんなさい。",1,"So that's what happened...
@@ -72171,7 +72171,7 @@ Getting back safely is enough."
 羽ばたけ、ミィティ。,1,"Spread your wings, Mitty."
 空は、勇ましき者への贈りものだ――,1,The sky is a gift to the brave—
 凶神……今度こそ、怯んだりしない！,1,Fiend god... This time I won't back down!
-だって……アタシは――,1,Because... I am—
+だって……アタシは――,1,Because... I'm—
 <ruby=ホークガル>鷹主</ruby>の娘なんだから！！,1,I'm the Hawkguard's daughter!!
 倒したか！？,1,Did we get it?!
 待て、あれは……！,1,"Wait, it's...!"
@@ -72795,7 +72795,7 @@ They passed into legend, and their story has been told for a hundred cycles."""
 "これがシャルル村の伝説――
 偉大なるシャーマンとタナが大狼さまを呼び寄せた救世の詩じゃ。",1,"That is the legend of Charlulu Village—
 the song of how the great shaman and Tana called the Great Wolf to save us."
-シャーマン……タナ……,1,Shaman...Tana...
+シャーマン……タナ……,1,Shaman... Tana...
 待って、だめ！タナ！行かないで！,1,"Wait, no! Tana! Don't go!"
 "偉大なる大狼よ……
 この火祭りに顕現せし、カルマーナの光とソザンカの血脈にかけて、ここに誓う。",1,"Great Wolf...
@@ -72822,7 +72822,7 @@ Let's go take them down right now!"
 "ラルの言う通りだ！
 俺も行くぞ！このハンマーの威力を見せてやる！",1,"Ral's right!
 I'm coming, too! I'll show them what this hammer can do!"
-おれもだ！,1,Me too!
+おれもだ！,1,Same here!
 "これ。落ち着かんか。気持ちはわかるが、そのまえに……
 解決せねばならぬ問題がふたつある――",1,"Now, settle down. I know how you feel, but before we set out...
 there are two things we must see to—"
@@ -73021,7 +73021,7 @@ Luporimes usually live farther north, where it's colder..."
 きっともうこの谷での暮らしに慣れたんだろう！",1,"Oh, well. Snowpup's full of energy,
 so she must've gotten used to life in this valley!"
 うん、連れて帰ってあげよう。,1,"Yeah, let's take her home."
-ジュリリ？どうしてここに？,1,Juriri? Why are you here?
+ジュリリ？どうしてここに？,1,Juriri? What are you doing here?
 星臨者さまに妖精さま！それにモフンガも……ふぅ、よかった！,1,"Starborn! And the fairy! Oh, Snowpup's with you... What a relief!"
 "皆さまが行ったあと、この子も姿を消してしまって……
 最初は村のなかで遊んでいるかと思っていたのですが。",1,"Snowpup disappeared right after you left...
@@ -73331,7 +73331,7 @@ I'll go get Grandpa!"
 おお……ソザンカさまに感謝を。やっと目が覚めたのう。,1,Oh... Thank Sozanka-sama. You're finally awake.
 うぅ～ルミィさまも、もうすこしで水の大妖精のとこに、行くとこだったのだぁ……,1,Ugh... Lumi-sama nearly went to join the Great Water Fairy...
 村長、シンフォーリア……ルミィ……,1,"Chief, Symphoria... Lumi..."
-心配かけてごめん。もう大丈夫。,1,Sorry for worrying you. I'm fine now.
+心配かけてごめん。もう大丈夫。,1,Sorry I worried you. I'm fine now.
 ルルカ……ルルカはどうなった？それに、村のみんなは？|ルルカ……ルルカはどうなったの？それに、村のみんなは？,1,Luruka... What happened to Luruka? What about everyone in the village?|Luruka... What happened to Luruka? What about everyone in the village?
 皆さんは……,1,As for the villagers...
 "わしから話そう。昨晩、村は凶獣の大群に襲われた。
@@ -73374,7 +73374,7 @@ gave the village time to prepare. Even so..."
 ルミィとシンフォーリアに聞いてみたほうがいいかも）",1,"(What should I do...?
 Maybe I should ask Lumi and Symphoria.)"
 星臨者……ルルカはどうだ？,1,Starborn... how's Luruka?
-まだ、わからない。,1,I still don't know.
+まだ、わからない。,1,I don't know yet.
 僕のカルマを送ってみたけど、目を覚ます気配がないんだ。|私のカルマを送ってみたけど、目を覚ます気配がないの。,1,"I tried giving her some of my Karma, but she still shows no sign of waking up.|I tried giving her some of my Karma, but she still shows no sign of waking up."
 "でも、カルマを送ったとき、
 なんだかルルカが見てる悪夢を覗き込んだような感覚があって……",1,"But when I shared my Karma,
