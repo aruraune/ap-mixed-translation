@@ -126198,13 +126198,13 @@ Complete 1 order on the Order Board."
 行くよ。,3,Here we go.
 よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,3,"When a close friend is at <color={highlight}>Bond Level 1 or higher</color>, that character may provide <color={highlight}>Bond Support</color>!"
 好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,3,Bond Support gives that session's <color={highlight}>training results</color> a <color={highlight}>big boost</color>!
-『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,3,"The ""Colorful Parade Troupe"" sells <color={highlight}>paints</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
+『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,3,"The ""Colorful Parade Troupe"" sells <color={highlight}>pigments</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
 一緒に参りましょう。,2,Let's go together.
 ラッキー。,2,Lucky!
-神秘の絵具・心眼,2,Mystic Paint: Mind's Eye
-神秘の絵具・制敵,2,Mystic Paint: Subdue Foes
-神秘の絵具・居合,2,Mystic Paint: Quick Draw
-神秘の絵具・返し刀,2,Mystic Paint: Counterstrike
+神秘の絵具・心眼,2,Mystic Pigment: Mind's Eye
+神秘の絵具・制敵,2,Mystic Pigment: Subdue Foes
+神秘の絵具・居合,2,Mystic Pigment: Quick Draw
+神秘の絵具・返し刀,2,Mystic Pigment: Counterstrike
 <color={highlight}>大道芸</color>を押してみて！,2,Try pressing <color={highlight}>Street Performance</color>!
 <color={highlight}>狩猟パス</color>を押して確認！,2,Press <color={highlight}>Hunting Pass</color> to check it!
 ここを押すと<color={highlight}>購入</color>できるにゃ！,2,"Press here to <color={highlight}>buy</color>, meow!"
