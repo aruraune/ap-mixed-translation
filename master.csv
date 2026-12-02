@@ -410,7 +410,7 @@ UI操作,37,UI Controls
 地属性ダメージ増幅,36,Earth DMG Amp
 雷属性ダメージ増幅,36,Lightning DMG Amp
 花火工房の大量仕入れ,36,Bulk Fireworks Workshop Purchase
-ロック,36,Kibo
+ロック,36,Rock
 中,36,Medium
 高,36,High
 「このマスターに文句があるだと！？ならば、かかってくるがいいっ！」,36,"""You have a problem with this master?! Then come at me!"""
@@ -2626,7 +2626,7 @@ TINY HERO,10,TINY HERO
 ニィトール,9,Owlnighter
 フログレーミ,9,Frogremi
 ヘヴィーロ,9,Heavylo
-農園-果樹園,9,Farm-Orchard
+農園-果樹園,9,Farm - Orchard
 無垢な痕跡,9,Untouched Trace
 燐光の霊精,9,Phosphorescent Spirit Essence
 農園本部,9,Farm HQ
@@ -2634,7 +2634,7 @@ TINY HERO,10,TINY HERO
 天道の余塵,9,Heavenly Dust
 農園-元素祭壇,9,Farm - Elemental Altar
 フィールド探索で入手,9,Explore the World
-農園-元素石炉,9,Farm-Elemental Stone Furnace
+農園-元素石炉,9,Farm - Elemental Stone Furnace
 クオウ,9,Kuoh
 20,9,20
 ミステルフ,9,Mistelf
@@ -11394,7 +11394,7 @@ Reason: {0}"
 チャット内容の文字数が上限を超えています。,2,Your chat message is too long.
 該当のチャットセッションは存在しません。,2,This chat session does not exist.
 周回クエストの設定に誤りがあります。,2,Invalid repeat quest configuration.
-オブジェクトが存在しません。,2,The object does not exist.
+オブジェクトが存在しません。,2,Object not found.
 オブジェクト設定が存在しません。,2,The object configuration does not exist.
 このインタラクト対象は現在利用できません。,2,This target is unavailable for interaction right now.
 このアイテムは現在のマップでは使用できません。,2,You can't use this item on the current map.
@@ -18380,7 +18380,7 @@ banner,2,banner
 採集物追跡,2,Resource Tracking
 バッグ-アニマ,2,Bag - Anima
 バッグ-装備,2,Bag - Equipment
-バッグ-素材,2,Bag - Material
+バッグ-素材,2,Bag - Materials
 バッグ-料理,2,Bag - Cooking
 バッグ-クエストアイテム,2,Bag - Quest Items
 バッグ-キボのタマゴ,2,Bag - Kibo Egg
@@ -31013,7 +31013,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 指定されたニックネームのプレイヤーは存在しません。,1,No player has that nickname.
 プレイヤーIDが存在しません。,1,The player ID does not exist.
 不正なロジックです。,1,Invalid logic.
-指定されたチャンネルが存在しません。,1,The specified channel does not exist.
+指定されたチャンネルが存在しません。,1,Specified channel not found.
 不正な時間です。,1,Invalid time.
 不正なリクエストです。,1,Invalid request.
 リクエストの有効期限が切れています。,1,The request has expired.
@@ -31618,7 +31618,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 チーム編成が設定されていません。,1,No Party is set up.
 ポイント報酬は受け取り済みです。,1,Point rewards have already been claimed.
 ポイントが不足しています。,1,Not enough points.
-指定されたポイント報酬が存在しません。,1,The specified point reward does not exist.
+指定されたポイント報酬が存在しません。,1,Specified point reward not found.
 釣り餌のIDに誤りがあります。,1,Invalid bait ID.
 選択されたアイテムは釣り餌ではありません。,1,The selected item is not bait.
 チーム編成データが存在しません。,1,Party setup data does not exist.
@@ -32005,7 +32005,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 変身キボが存在しません。,1,The transformation Kibo does not exist.
 農園の内容が審査を通過しませんでした。,1,The Farm did not pass content review.
 速度範囲の検出に異常があります。,1,An error occurred while checking the speed range.
-チュートリアルステージが存在しません。,1,The tutorial stage does not exist.
+チュートリアルステージが存在しません。,1,Tutorial stage not found.
 チュートリアルステージは未解放です。,1,The tutorial stage is locked.
 進行中のチュートリアルステージがあります。,1,A tutorial stage is already in progress.
 チュートリアルステージタイプが存在しません。,1,Tutorial stage type not found.
@@ -32045,7 +32045,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 チャットの送信頻度が高すぎます。,1,Messages are being sent too often.
 チャットの文字数に誤りがあります。,1,Invalid chat message length.
 チャットタイプに誤りがあります。,1,Invalid chat type.
-チャンネルが存在しません。,1,The channel does not exist.
+チャンネルが存在しません。,1,Channel not found.
 チャンネルが満員になりました。,1,The channel is full.
 チャンネル内にいません。,1,You are not in the channel.
 マルチダンジョン内にいません。,1,You are not in a co-op dungeon.
@@ -32087,7 +32087,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 キボは戦闘中です。,1,The Kibo is in battle.
 召喚のクールタイム中です。,1,Summoning is still on cooldown.
 先発キボは確定済みです。,1,The starting Kibo has already been confirmed.
-現在の状態が一致しません。,1,The current state does not match.
+現在の状態が一致しません。,1,Current state mismatch.
 キボファイト中ではありません。,1,You are not in a Kibo Duel.
 行動値が不足しています。,1,Not enough Action Points.
 召喚できません。,1,Unable to summon.
@@ -32123,7 +32123,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 月額パスの購入可能期間を超えています。,1,The Monthly Pass is no longer available for purchase.
 月パスを購入していません。,1,You haven't purchased the Monthly Pass.
 ショップが存在しません。,1,The shop does not exist.
-商品が存在しません。,1,The product does not exist.
+商品が存在しません。,1,Product not found.
 購入回数が上限に達しました。,1,You've reached the purchase limit.
 購入できる期間に制限があります。,1,This item can only be purchased during a limited period.
 ショップの静的条件を満たしていません（ショップには動的条件タイプの制限がありません）。,1,Static shop requirements were not met (shops have no dynamic requirement type restrictions).
@@ -43580,25 +43580,25 @@ Pauseキー,1,Pause Key
 Spaceキー,1,Space Key
 Enter,1,Enter
 Insertキー,1,Insert Key
-Homeキー,1,Home key
-Endキー,1,End key
+Homeキー,1,Home Key
+Endキー,1,End Key
 PageUpキー,1,Page Up
 PageDownキー,1,Page Down
-F1キー,1,F1 key
-F2キー,1,F2 key
-F3キー,1,F3 key
-F4キー,1,F4 key
-F5キー,1,F5 key
-F6キー,1,F6 key
-F7キー,1,F7 key
-F8キー,1,F8 key
-F9キー,1,F9 key
-F10キー,1,F10 key
-F11キー,1,F11 key
-F12キー,1,F12 key
-F13キー,1,F13 key
-F14キー,1,F14 key
-F15キー,1,F15 key
+F1キー,1,F1 Key
+F2キー,1,F2 Key
+F3キー,1,F3 Key
+F4キー,1,F4 Key
+F5キー,1,F5 Key
+F6キー,1,F6 Key
+F7キー,1,F7 Key
+F8キー,1,F8 Key
+F9キー,1,F9 Key
+F10キー,1,F10 Key
+F11キー,1,F11 Key
+F12キー,1,F12 Key
+F13キー,1,F13 Key
+F14キー,1,F14 Key
+F15キー,1,F15 Key
 Num0,1,Num 0
 Num1,1,Num 1
 Num2,1,Num 2
@@ -49623,7 +49623,7 @@ I saw that your guild was looking for a knight with pale blond hair and a Griffa
 I'm good with a spear and shield, among other close-combat skills, and I'm confident in my Light magic. I hope you'll consider me.
 I've enclosed the Uni required to apply."
 "見習い騎士
-リリィ",1,"Apprentice Knight
+リリィ",1,"Knight in Training
 Lily"
 "星臨者、注意してくれてありがとう！
 近くに隠れてしばらく観察してたら、一団を発見したんだ。その連中、通りすがりのひとたちに目をつけて、その特徴に合わせて貼り紙の内容を書き換えてたんだよ。
@@ -104724,7 +104724,7 @@ WEAK,1,WEAK
 アニマの所持枠がいっぱいです。整理してから再度お試しください。,1,Anima inventory full. Make space and try again.
 一時採集動作中,1,Gathering Animation in Progress
 現在の設置可能設備数：%s/%s,1,Facilities You Can Place: %s/%s
-読み込み中……{0}%,1,Loading...{0}%
+読み込み中……{0}%,1,Loading... {0}%
 左右の矢印を押すとページを切り替えられます。読み終わると閉じられます。,1,Use the left and right arrows to turn pages. You can close this when you're done.
 生成したこれに問題がある　責任者を呼べ,1,There's a problem with what you made. Get whoever's in charge.
 現在のハンターレベルは<color=#e7782d>{0}</color>、今回の出征の推奨レベルは<color=#e7782d>{1}</color>です。狩猟難度は<color=#71a83f>低め</color>です。,1,Hunter Lv. <color=#e7782d>{0}</color>. Recommended for this expedition: Lv. <color=#e7782d>{1}</color>. Hunt difficulty: <color=#71a83f>Low</color>.
@@ -105076,7 +105076,7 @@ The test will determine whether your setup has high or low latency."
 現在のマップでは騎乗できません。,1,You can't mount on this map.
 サーバーリストを取得できませんでした。,1,Couldn't retrieve the server list.
 対象の装備が存在しません。,1,This gear doesn't exist.
-{0}をブロックリストから解除しました。,1,Removed {0} from the block list.
+{0}をブロックリストから解除しました。,1,Removed {0} from your blocklist.
 挑戦済み,1,Attempted
 キボを育てる,1,Raise a Kibo
 {0}以下の品質,1,Quality {0} or Lower

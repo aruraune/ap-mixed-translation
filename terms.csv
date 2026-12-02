@@ -145,7 +145,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ハイディ,45,Heidi's,0.56,,0,0.0,Heidi,make ours consistent
 エヴァーガーデン,44,Evergarden,0.98,Garden of Evergreen,12,1.0,Garden of Evergreen,theirs (reviewed/official)
 迷跡の森,43,Lost,0.88,,0,0.0,Forest of Lost Trails,torikushiii 1.6.6 (reviewed name)
-ロック,43,Kibo,0.35,,0,0.0,,"ambiguous (Rock/Lock), no pin"
+ロック,43,Kibo,0.35,,0,0.0,,"no pin: NPC name = Rock (reviewed lines; label fixed 2026-12-02), elsewhere ""lock"""
 グレナード,43,Grenard,0.3,,0,0.0,Grenard,make ours consistent
 ヘヴィーロ,43,Heviro's,0.47,,0,0.0,Heavylo,torikushiii 1.6.6 (reviewed name)
 カラバード,42,Raise,0.31,,0,0.0,Pepperbird,torikushiii 1.6.6 (reviewed name)
