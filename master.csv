@@ -526,7 +526,7 @@ EX会心率,30,EX CRIT Rate
 書閣の少女,27,Girl in the Library
 回復効果アップ,26,Healing Bonus Up
 モフンガ,26,Snowpup
-調律,26,Attunement
+調律,26,Tuning
 星識レベル20で解放,26,Unlocked at Star Sense Lv. 20
 カイエ,26,Kaie
 ノーマ,26,Norma
@@ -52164,9 +52164,9 @@ Ban - ボス用,1,Ban - Boss Use
 激励Ⅰ,1,Encouragement I
 激励Ⅱ,1,Encouragement II
 激励Ⅲ,1,Encouragement III
-調律Ⅰ,1,Attunement I
-調律Ⅱ,1,Attunement II
-調律Ⅲ,1,Attunement III
+調律Ⅰ,1,Tuning I
+調律Ⅱ,1,Tuning II
+調律Ⅲ,1,Tuning III
 悪辣Ⅰ,1,Malicious I
 悪辣Ⅱ,1,Malicious II
 悪辣Ⅲ,1,Malicious III
@@ -108529,7 +108529,7 @@ GMサーバーにシステムエラーが発生しました。,1,A system error 
 召喚コストの上限を超えています。,1,The summon cost limit has been exceeded.
 人口に関する情報が見つかりません。,1,No population information found.
 担当者は業務を行っています。,1,The person in charge is performing their duties.
-キャラクターの調律が上限に達しています。,1,Character Attunement has reached its limit.
+キャラクターの調律が上限に達しています。,1,Character Tuning has reached its limit.
 農園本部のposに誤りがあります。,1,There is an error in the Farm HQ pos.
 農園設備が見つかりません。GUIDパラメータに誤りがあります。,1,Farm facility not found. The GUID parameter is incorrect.
 ほしい物リストの設定に誤りがあります。,1,There is an error in the wishlist settings.
