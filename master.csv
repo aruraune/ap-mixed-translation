@@ -478,7 +478,7 @@ EX会心率,30,EX CRIT Rate
 採鉱場,30,Mine
 元素祭壇,30,Elemental Altar
 パーヴィス,30,Parvis
-確認する,30,Confirm
+確認する,30,View
 前方へ体当たりし、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらにエネミーの体勢ゲージに大きなダメージを与える。,30,"Rams enemies ahead, dealing {0} of ATK as <color=#d25556>Fire DMG</color> and heavy damage to their Posture Gauges."
 デイブ,30,Dave
 カルロ,30,Carlo
@@ -3352,7 +3352,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 頑固な子ども,6,Stubborn Child
 名前は！,6,Name!
 レアリティ,6,Rarity
-コロコロ商店,6,Cocco Store
+コロコロ商店,6,Cocco's Shop
 序章 はじまりの星の軌跡,6,Prologue: Trail of the First Star
 ルダリスを倒す,6,Defeat Rudalis
 まだこの体に慣れていないものの、すでに凶獣の群れが近付いているため、シンフォーリアの後に続いてひたすら走ることになった。,6,"There was no time to get used to this body. A pack of fiendbeasts was already closing in, and the only choice was to run after Symphoria."
@@ -5539,7 +5539,7 @@ I can't leave this cauldron. Would you gather it for me?"
 芽吹の谷のエリアレベルが2になり、クエスト「『星冠杯』大会」を受注してクリアすると解放,4,"Unlocks after reaching Area Lv. 2 in Sprout Valley and accepting and completing the quest ""Star Crown Cup""."
 キボクイック編成,4,Kibo Quick Formation
 釣り,4,Fishing
-芽吹の谷のキボファイトエリアレベルが3に達すると解放,4,Unlocked when Sprout Valley's Kibo Duel Area Level reaches 3.
+芽吹の谷のキボファイトエリアレベルが3に達すると解放,4,Unlocks at Kibo Duel Area Lv. 3 in Sprout Valley.
 一隻の飛空船がフリス郊外に墜落し、激しく燃え上がっている。すぐに墜落地点へ向かい、被害状況を確認しよう。,4,An airship crashed outside Fleece and burst into flames. Head to the crash site at once and assess the damage.
 舞い散る雪のように,4,Like Snow on the Wind
 ミィティを追跡する,4,Track down Mitty
@@ -8535,10 +8535,10 @@ that she wanted you to sort it out for her."
 チーム名を変更,3,Rename Team
 キボファイト手帳,3,Kibo Duel Handbook
 アニマ図鑑,3,Anima Codex
-ゲーム終了,3,Exit Game
+ゲーム終了,3,Quit Game
 クイック編成,3,Quick Party
 キボ餌やり,3,Kibo Feeding
-星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocked upon reaching Star Sense Level 15 and completing the ""Star Journey Log"" Quest ""Getting Used to the Farm""."
+星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,3,"Unlocks after reaching Star Sense Lv. 15 and completing the ""Star Journey Log"" quest ""Getting Used to the Farm""."
 怪しい者にはキツネのしっぽが生えていた。塗山小玉の変装だ！逃がすわけにはいかない、追いかけよう。,3,The suspicious person had a fox tail. It was Tushan Xiaoyu in disguise! Give chase before Xiaoyu gets away.
 目を覚ますと、すっかり朝になったようだ。みんなの様子を見に行こう。,3,It was already morning upon waking. Go see how everyone is doing.
 ライカウモからはスーニヤの気が感じられる。これ以上の被害を出さないよう、なんとかして阻止しよう。,3,Striyak is giving off traces of Sunya. Find a way to stop it before it does any more harm.
@@ -8720,7 +8720,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 {0}秒以内にすべてのドゥルを連れ戻す,3,Bring Back All Dur Within {0}s
 キボの数が上限に達しました。,3,You've reached the Kibo limit.
 サポート仲間,3,Support Companion
-獲得,3,Obtain
+獲得,3,Obtained
 試練開始,3,Start Trial
 選択中,3,Selected
 チャレンジ終了,3,End Challenge
@@ -12972,9 +12972,9 @@ BGM,2,BGM
 原初の潮 最大回復時,2,Primordial Tide Fully Recovered
 ボイス言語,2,Voice Language
 『アズールプロミリア』利用規約,2,"""Azur Promilia"" Terms of Use"
-ミニマップの回転,2,Rotate Minimap
-方向固定,2,Fixed Direction
-カメラの向き,2,Camera Orientation
+ミニマップの回転,2,Minimap Rotation
+方向固定,2,Fixed
+カメラの向き,2,Follow Camera
 チェックを開始する,2,Start Check
 現在のアカウントからログアウト,2,Log Out of Current Account
 テキスト言語,2,Text Language
@@ -13017,12 +13017,12 @@ DLAA,2,DLAA
 NVIDIA DLSS,2,NVIDIA DLSS
 テクスチャ品質,2,Texture Quality
 追跡用の誘導線,2,Tracking Guide Line
-集中時のみオン,2,On During Focus Only
+集中時のみオン,2,On While Focused
 常時オン,2,Always On
 カスタマーサポート,2,Customer Support
 キボの食堂が空です,2,Kibo Dining Hall Empty
 キャラクターのシャドウ品質,2,Character Shadow Quality
-AO品質,2,Ambient Occlusion
+AO品質,2,Ambient Occlusion Quality
 反射品質,2,Reflection Quality
 スキン精度,2,Skinning Quality
 None,2,None
@@ -13043,25 +13043,25 @@ Para,2,Para
 LensFlare,2,Lens Flare
 UVDistort,2,UVDistort
 Retile,2,Retile
-資金決済法に基づく表示,2,Notice Based on the Payment Services Act
-特定商取引法に基づく表示,2,Notice Under the Specified Commercial Transactions Act
+資金決済法に基づく表示,2,Payment Services Act Disclosure
+特定商取引法に基づく表示,2,Specified Commercial Transactions Act Disclosure
 シャドウタイプ,2,Shadow Type
 ASM,2,ASM
 CSM,2,CSM
-移動方向カメラアシスト,2,Movement Direction Camera Assist
+移動方向カメラアシスト,2,Movement Camera Assist
 リソースダウンロード,2,Resource Download
-新バージョンのリソース事前ダウンロード,2,Pre-download Resources for New Version
-移動方向優先,2,Movement Direction Priority
-カメラ方向優先,2,Camera Direction Priority
-距離優先,2,Distance Priority
+新バージョンのリソース事前ダウンロード,2,Preload New Version Resources
+移動方向優先,2,Movement Direction
+カメラ方向優先,2,Camera Direction
+距離優先,2,Nearest Target
 連続ジャンプ,2,Continuous Jump
 長押しジャンプ,2,Hold to Jump
-1倍で受取,2,Receive at 1x
-2倍で受取,2,Receive at 2x
-3倍で受取,2,Receive at 3x
+1倍で受取,2,Claim 1x
+2倍で受取,2,Claim 2x
+3倍で受取,2,Claim 3x
 音声出力,2,Audio Output
 ヘッドホン,2,Headphones
-スピーカー,2,Speaker
+スピーカー,2,Speakers
 コントロール,2,Controls
 グラフィック,2,Graphics
 音声,2,Audio
@@ -13070,7 +13070,7 @@ CSM,2,CSM
 アカウント,2,Account
 農園へ移動,2,Travel to Farm
 カスタマイズ|低|中|高|最高,2,Custom|Low|Medium|High|Ultra
-方向固定|カメラの向き,2,Fixed Direction|Camera Orientation
+方向固定|カメラの向き,2,Fixed|Follow Camera
 中国語（簡体字）,2,Chinese (Simplified)
 4096×2160|3840×2160|2560×1440|1920×1080|1600×900|1366×768|1280×720|800×600,2,4096×2160|3840×2160|2560×1440|1920×1080|1600×900|1366×768|1280×720|800×600
 明るさ,2,Brightness
@@ -18357,7 +18357,7 @@ You little rascals, no more running off on your own."
 魔法防御,2,Magic DEF
 星ランク順,2,Star Rank
 メインメニュー,2,Main Menu
-キャラクターリスト,2,Characters List
+キャラクターリスト,2,Character List
 農園製作,2,Farm Crafting
 活躍度クエスト,2,Activity Quest
 レーダーマップ,2,Radar Map
@@ -18365,19 +18365,19 @@ You little rascals, no more running off on your own."
 キャラクタープレゼント,2,Character Gift
 願いの家具,2,Wish Furniture
 キャラの寮,2,Character Dorm
-星輝初現,2,Starlight Debut
-パミー通信-キャラクター,2,Pammy Report - Characters
-パミー通信-NPC,2,Pammy Report - NPC
-パミー通信-シナリオ,2,Pammy Report - Scenario
+星輝初現,2,Starglow Debut
+パミー通信-キャラクター,2,Pammy Messages - Characters
+パミー通信-NPC,2,Pammy Messages - NPC
+パミー通信-シナリオ,2,Pammy Messages - Scenario
 ランダムクエスト,2,Random Quest
-アイテム入手方法,2,Item Acquisition Method
+アイテム入手方法,2,Item Sources
 banner,2,banner
 コミュニティ,2,Community
 ワールド採集,2,World Gathering
 集会所ダンジョン,2,Gathering Hall Dungeon
 共通リソース欄,2,Common Resource Slot
 スタミナ購入,2,Stamina Purchase
-採集物追跡,2,Gathering Item Tracking
+採集物追跡,2,Resource Tracking
 バッグ-アニマ,2,Bag - Anima
 バッグ-装備,2,Bag - Equipment
 バッグ-素材,2,Bag - Material
@@ -18388,7 +18388,7 @@ banner,2,banner
 マップワープ,2,Map Warp
 ウミィ謎解き,2,Umi Puzzle
 キボ謎解きホイール,2,Kibo Puzzle Wheel
-農作業-除去,2,Farming - Removal
+農作業-除去,2,Farming - Remove
 農作業-耕作放棄,2,Farming - Abandonment
 輝く星彩キボ,2,Shiny Starlit Kibo
 農園本部-生産施設,2,Farm HQ - Production Facility
@@ -18419,7 +18419,7 @@ banner,2,banner
 キボ好感度,2,Kibo Affinity
 キボファイト・練習試合,2,Kibo Duel - Practice Match
 ショートカットアイテムバー,2,Shortcut Item Bar
-フレンドのメモを編集,2,Edit Friend Memo
+フレンドのメモを編集,2,Edit Friend Note
 写真カスタムテンプレート名,2,Photo Custom Template Name
 エリアレベル報酬受取,2,Claim Area Level Rewards
 サブクエスト『「キボファイトをはじめよう！」』クリア後解放,2,"Unlocks after completing the side quest ""Let's Start Kibo Duel!"""
@@ -18431,12 +18431,12 @@ banner,2,banner
 農園配置アイテム,2,Farm Placement Items
 ワールド採集 斧・ツルハシ,2,World Gathering: Axe & Pickaxe
 メインエリア,2,Main Area
-メインストーリー依頼「1-3 万里を越えて」を達成すると解放,2,"Unlocks after completing the Main Story request ""1-3 Across Ten Thousand Miles"""
-メインストーリー依頼「1-8 星の導き」を達成すると解放,2,"Unlocks after completing the Main Story request ""1-8 Star Guidance"""
-プレイヤーの基本情報,2,Player's basic information
+メインストーリー依頼「1-3 万里を越えて」を達成すると解放,2,"Unlocks after completing Main Story Request ""1-3 Across Ten Thousand Miles""."
+メインストーリー依頼「1-8 星の導き」を達成すると解放,2,"Unlocks after completing Main Story Request ""1-8: Starguide""."
+プレイヤーの基本情報,2,Player's Basic Info
 ESC-more,2,ESC-more
 ESC背景設定,2,ESC Background Settings
-モバイル版事前ダウンロード,2,Mobile Pre-Download
+モバイル版事前ダウンロード,2,Mobile Preload
 基本編成,2,Basic Formation
 キボ基本編成,2,Kibo Basic Formation
 凝結した空晶,2,Condensed Sky Crystal
@@ -30984,7 +30984,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 棺桶,1,Coffin
 剛炎の戦熊,1,Blazefury Warbear
 葉野菜そっくりなキボ。土のなかに潜るのが大好きでいつもご機嫌。怒るとぶつかってくることもあるが、殺傷力は皆無だ。キャベッコの野菜の部分は本体から分離することができない。無理に分離させると、キャベッコは二度と目覚めなくなってしまうという。,1,"A Kibo that looks just like a leafy vegetable. It loves burrowing in the soil and is always in good spirits. It may ram you if angered, but it can't do any serious harm. The leafy part of a Birdling can't be separated from its body. They say that if you forcibly pull it off, the Birdling will never wake again."
-操作が完了しました。,1,Operation completed.
+操作が完了しました。,1,Operation complete.
 不明なチャネルです。,1,Unknown channel.
 タイムアウトしました。,1,The operation timed out.
 利用が停止されています。,1,Access has been suspended.
@@ -31122,7 +31122,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 プレイヤーIDの取得に失敗しました。,1,Failed to retrieve the player ID.
 現在ログイン情報を検証できません。,1,Unable to verify login information right now.
 アカウント制限の確認に失敗しました。,1,Failed to check account restrictions.
-アカウント制限情報の有効期限が切れています。,1,The account restriction information has expired.
+アカウント制限情報の有効期限が切れています。,1,Account restriction information has expired.
 キボのレンタル期限が切れています。,1,The Kibo rental has expired.
 キボが変異していません。,1,The Kibo has not mutated.
 現在入場資格を検証できません。,1,Unable to verify entry eligibility right now.
@@ -31435,7 +31435,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 キャラクターのスキルレベルアップに失敗しました。,1,Couldn't level up the character's skill.
 キャラクターのレベルが上限に達しています。,1,The character has reached the level cap.
 キャラクターの強化素材が不足しています。,1,Not enough character enhancement materials.
-現在、このセットは使用できません。,1,This set cannot be used right now.
+現在、このセットは使用できません。,1,This set is currently unavailable.
 キャラクターの星祝昇臨度データに異常があります。,1,Invalid character Star Blessing Ascension data.
 購入機能は未解放です。,1,Purchasing is locked.
 購入回数に制限があります。,1,Purchase limit applies.
@@ -31526,7 +31526,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 キボオブジェクトが存在しません。,1,This Kibo object does not exist.
 キボオブジェクトが完成済みです。,1,This Kibo object is already complete.
 キボオブジェクトが初期化されていません。,1,This Kibo object has not been initialized.
-シーンへの移動に失敗しました。,1,Failed to transition to the scene.
+シーンへの移動に失敗しました。,1,Failed to enter the scene.
 資源ポイントIDが無効です。,1,Invalid resource point ID.
 キャラクターは資源ポイント内にいます。,1,The character is at the resource point.
 招待したプレイヤーがチャンネルから退出しました。,1,The invited player left the channel.
@@ -31568,7 +31568,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 ワールドボス宝箱の設定が存在しません。,1,The world boss chest configuration does not exist.
 受け取り済みのワールドボス宝箱はありません。,1,No world boss chests have been claimed.
 クエストは受注済みです。,1,This quest has already been accepted.
-クエストが未完了です。,1,The quest is not complete.
+クエストが未完了です。,1,The quest is incomplete.
 クエストの前提条件を満たしていません。,1,The quest prerequisites have not been met.
 該当クエストの設定が存在しません。,1,The quest configuration does not exist.
 関連クエストが見つかりません。,1,The related quest was not found.
@@ -31762,7 +31762,7 @@ HPの回復量が0です。,1,HP recovery amount is 0.
 この牧場にはドロップアイテムは存在しません。,1,This ranch has no item drops.
 所持できるキボのタマゴがいっぱいです。,1,Your Kibo Egg storage is full.
 牧場にこのキボのタマゴが存在しません。,1,This Kibo Egg isn't in the ranch.
-この牧場レベルが存在しません。,1,This ranch level does not exist.
+この牧場レベルが存在しません。,1,Ranch level not found.
 牧場は最大レベルです。,1,The ranch is at max level.
 牧場のレベルアップ条件を満たしていません。,1,Ranch upgrade requirements haven't been met.
 牧場機能は未解放です。,1,The Ranch is locked.
@@ -32008,7 +32008,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 チュートリアルステージが存在しません。,1,The tutorial stage does not exist.
 チュートリアルステージは未解放です。,1,The tutorial stage is locked.
 進行中のチュートリアルステージがあります。,1,A tutorial stage is already in progress.
-チュートリアルステージタイプが存在しません。,1,Tutorial stage type does not exist.
+チュートリアルステージタイプが存在しません。,1,Tutorial stage type not found.
 現在、このシーンではインタラクトできません。,1,You can't interact in this scene right now.
 インタラクト回数が上限に達しました。,1,You've reached the interaction limit.
 変身を開始できませんでした。,1,Failed to start the transformation.
@@ -32058,7 +32058,7 @@ IDによる注文キー取得に失敗しました。,1,Couldn't retrieve the or
 ホイールデータにエラーが発生しました。,1,An error occurred in the wheel data.
 所持品に該当するスタンプデータがありません。,1,No matching stamp data in your inventory.
 ホイールに配置したスタンプが重複しています。,1,The same stamp appears more than once on the wheel.
-クライアントの加速が検出されました。,1,Client acceleration detected.
+クライアントの加速が検出されました。,1,Client acceleration was detected.
 クライアントの不正行為が検出されました。,1,Cheating was detected in the client.
 不正な採集時間です。,1,Invalid gathering time.
 採集攻撃回数に誤りがあります。,1,Invalid gathering strike count.
@@ -48074,15 +48074,15 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 UIレイアウト,1,UI Layout
 マウスカーソル表示,1,Show Mouse Cursor
 メニュー／終了,1,Menu / Quit
-農園へ移動/農園を出る,1,Go to Farm / Leave Farm
+農園へ移動/農園を出る,1,Enter / Leave Farm
 90FPS,1,90 FPS
 120FPS,1,120 FPS
-上限なし,1,No Limit
+上限なし,1,Unlimited
 45FPS,1,45 FPS
 画質,1,Graphics Quality
 SMAA,1,SMAA
 すべてミュート,1,Mute All
-クリックして交換,1,Click to Swap
+クリックして交換,1,Redeem
 リソースの整合性,1,Resource Integrity
 解像度,1,Resolution
 メールボックス,1,Mailbox
@@ -48092,24 +48092,24 @@ SMAA,1,SMAA
 ダメージ表示,1,Damage Numbers
 アクション・エモート,1,Actions & Emotes
 グローバルイルミネーション,1,Global Illumination
-ブルーム効果,1,Bloom Effect
-キボファイトの招待,1,Kibo Duel Invitation
+ブルーム効果,1,Bloom
+キボファイトの招待,1,Kibo Duel Invitations
 同時表示人数,1,Visible Players
 デバイス負荷,1,Device Load
-ダウンロードへ,1,Go to Download
-ダウンロード完了,1,Download Complete
+ダウンロードへ,1,Download
+ダウンロード完了,1,Downloaded
 キャラダメージ表示の不透明度,1,Character Damage Number Opacity
 キボダメージ表示の不透明度,1,Kibo Damage Number Opacity
 味方ダメージ表示の不透明度,1,Ally Damage Number Opacity
 敵ダメージ表示の不透明度,1,Enemy Damage Number Opacity
 キボホイール,1,Kibo Wheel
 キーボード配列,1,Keyboard Layout
-標準キーボード,1,Standard Keyboard
-フランス語キーボード,1,French Keyboard
-ドイツ語キーボード,1,German Keyboard
-スペイン語キーボード,1,Spanish Keyboard
-ロシア語キーボード,1,Russian Keyboard
-自動（システム準拠）,1,Auto (System)
+標準キーボード,1,Standard
+フランス語キーボード,1,French
+ドイツ語キーボード,1,German
+スペイン語キーボード,1,Spanish
+ロシア語キーボード,1,Russian
+自動（システム準拠）,1,Auto (System Default)
 他プレイヤーのキボを非表示,1,Hide Other Players' Kibo
 他のユニットのエフェクトを非表示,1,Hide Others' Effects
 マルチモード時のメインエリア内の群衆密度,1,Crowd Density in Multiplayer Main Areas
@@ -48117,11 +48117,11 @@ SMAA,1,SMAA
 入力操作,1,Input Controls
 ターゲット方式,1,Targeting Mode
 夜間プッシュ通知（原初の潮プッシュ通知オン時に有効）,1,Nighttime Push Notifications (requires Primordial Tide notifications)
-飛行騎乗ショートカット操作,1,Flying Mount Shortcut Controls
+飛行騎乗ショートカット操作,1,Flying Mount Shortcut
 オートプレイ獲得報酬倍率,1,Auto-Play Reward Multiplier
 音声出力デバイス,1,Audio Output Device
 テレビ,1,TV
-携帯,1,Mobile
+携帯,1,Handheld
 画質自動調整,1,Auto Graphics Quality
 星絆エイムモード照準アシスト,1,Star Link Aim Assist
 照準アシスト強度,1,Aim Assist Strength
@@ -48138,15 +48138,15 @@ HUD右側のボタンガイドを非表示,1,Hide HUD Button Hints (Right)
 UIレイアウトの設定,1,UI Layout
 キャラ4に切り替え,1,Switch to Character 4
 現在のクエストを追跡,1,Track Current Quest
-チャットを開く,1,Open chat
+チャットを開く,1,Open Chat
 マウスカーソルを表示,1,Show Mouse Cursor
 所持品画面を開く,1,Open inventory screen
 チーム編成画面を開く,1,Open Party Setup
-マップを開く,1,Open map
-キャラクター画面を開く,1,Open Characters Screen
+マップを開く,1,Open Map
+キャラクター画面を開く,1,Open Character Screen
 メインメニューを開く,1,Open Main Menu
 クエスト画面を開く,1,Open Quest Screen
-キボ画面を開く,1,Open Kibo screen
+キボ画面を開く,1,Open Kibo Screen
 フレームレート設定,1,Frame Rate
 30FPS|60FPS|無制限,1,30FPS|60FPS|Unlimited
 30FPS|45FPS|60FPS,1,30FPS|45FPS|60FPS
@@ -48159,7 +48159,7 @@ OFF|SMAA|TAA,1,OFF|SMAA|TAA
 活躍度クエスト画面を開く,1,Open Activity Quest Screen
 メールボックスを開く,1,Open Mailbox
 心得画面を開く,1,Open Mastery Screen
-星旅の記録を開く,1,Open Star Journey Logs
+星旅の記録を開く,1,Open Star Journey Log
 キボを召喚/呼び戻す,1,Summon/Recall Kibo
 獲得したキボの詳細を表示,1,View Obtained Kibo Details
 OFF|DLSS|FSR|XeSS,1,OFF|DLSS|FSR|XeSS
@@ -48169,7 +48169,7 @@ OFF|DLSS|FSR,1,OFF|DLSS|FSR
 ソーシャルホイールを開く,1,Open Social Wheel
 GI品質,1,GI Quality
 ブルーム,1,Bloom
-ポータブル生産を開く,1,Open Portable Production
+ポータブル生産を開く,1,Open Portable Crafting
 仲間の手紙,1,Companion Letters
 交流の手紙,1,Correspondence
 旅の手紙,1,Travel Letters
@@ -99849,8 +99849,8 @@ Lv.MAX未満,1,Below Max Lv.
 パーティチャット,1,Party Chat
 キボ装飾,1,Kibo Decorations
 キボの属性の実,1,Kibo Attribute Fruit
-小屋を編集,1,Edit Cabin
-星啓のチュートリアルを進めてください。,1,Please proceed with the Star Enlightenment tutorial.
+小屋を編集,1,Edit Hut
+星啓のチュートリアルを進めてください。,1,Please proceed with the Star Revelation tutorial.
 願いの家具ショップ,1,Wish Furniture Shop
 満腹度施設,1,Fullness Facility
 冒険手帳,1,Adventure Notebook
@@ -102422,7 +102422,7 @@ Any excess will be lost."
 数量{0},1,Quantity: {0}
 アカウント：,1,Account:
 保存可能なスロットが不足しています。上書きするエンディングデータを選択してください。,1,No free save slots. Choose an ending to overwrite.
-、{0}×{1},1,", {0}×{1}"
+、{0}×{1},1,", {0} x{1}"
 整理優先度,1,Sort Priority
 餌を与えられるキボがいません。,1,No Kibo can be fed.
 星脈エネルギーが満タンです。後ほどもう一度お試しください。,1,Star Vessel Energy is full. Try again later.
@@ -102517,7 +102517,7 @@ Any excess will be lost."
 何も植えていない土地の方を向いてください。,1,Face an unplanted plot.
 この採集物はまだ見つかっていません。,1,You haven't found this resource yet.
 派遣中のキボの職種評価が不足しているため制作できません。,1,Your dispatched Kibo's job rating is too low to craft this.
-チームレベルが一致しません。,1,Team level does not match.
+チームレベルが一致しません。,1,Team level mismatch.
 「ニャンニャンラッシュ」がある間に星響スキルの2段目を発動する,1,"Use the second stage of the Star Echo Skill while ""Meow Rush"" is active."
 職種・{0},1,Job: {0}
 完結,1,Complete
@@ -102631,7 +102631,7 @@ Crops grown here yield 25% more."
 ホイールの変更を保存しました。,1,Wheel changes saved.
 最初に選んだステラカードはゲーム内ですべて使い切りました。今回の孵化で使うステラカードを変更しますか？,1,You've already used up the Stella Card you initially selected. Choose a different Stella Card for this hatch?
 孵化確率,1,Hatch Rate
-ゲームを終了しますか？,1,Do you want to exit the game?
+ゲームを終了しますか？,1,Quit the game?
 満腹度が不足しているため、スキルを発動できません。,1,Not enough Fullness to use this skill.
 星脈秘話,1,Star Vessel Stories
 火の刻印を獲得した後、通常攻撃の5段目で消費し、火属性のEXダメージを与える {0}/{1},1,"Gain a Fire Mark, then spend it with Normal Attack hit 5 for Fire EX Damage. {0}/{1}"
@@ -102803,7 +102803,7 @@ Check it soon!"
 今回の外見変更の調整をリセットしますか？今回の変更は保存されません。,1,Reset these appearance adjustments? Your changes won't be saved.
 料理レシピ「{0}」を入手しました。料理画面で作成できます。,1,"You learned the ""{0}"" recipe. Make it from the Cooking screen."
 期間限定：{0},1,Limited time: {0}
-わかったぞ、これが鍵なのだ！,1,"I've got it, this is the key!"
+わかったぞ、これが鍵なのだ！,1,Got it! This is the key!
 手がかり,1,Clue
 合計{0}{1}必要です。現在{2}{3}所持しています。{4}{5}を消費して購入しますか？,1,Requires {0}{1} total. You have {2}{3}. Spend {4}{5} to buy it?
 星極スキルを発動し、チーム全体のHPを継続的に回復する {0}/{1},1,Use a Star Apex Ultimate to heal the whole party over time. {0}/{1}
@@ -102994,7 +102994,7 @@ NORMAL,1,NORMAL
 このエリアで追跡機能を使用するには、最低1つの星脈ノードを解放する必要があります。,1,Unlock at least one Star Vessel Node to track targets in this area.
 ネットワークエラーにより、画像のアップロードに失敗しました。,1,Network error. Couldn't upload the image.
 素早くスクロール,1,Scroll Quickly
-ブロックリストに追加しました。,1,Added to blocklist.
+ブロックリストに追加しました。,1,Added to your blocklist.
 採集条件を満たしていません。近づいて採集するか、心得で採集能力を上げてください。,1,Gathering requirements not met. Move closer or improve your Gathering Mastery.
 キボを派遣しないと実行できません。,1,Dispatch a Kibo first.
 {0}キボ牧場,1,{0} Kibo Ranch
@@ -104002,7 +104002,7 @@ WRONG,1,WRONG
 星識レベル{0}に到達すると解放,1,Unlocks at Star Sense Lv. {0}.
 現在のランク上限に達しているため、追加できません。,1,You've reached the current rank cap. You can't add more.
 キボは最終段階まで成長しています。,1,This Kibo is fully grown.
-タップしてホイールを編集,1,Tap to edit wheel
+タップしてホイールを編集,1,Tap to edit the wheel
 前提クエスト[%s]をクリアしてください。,1,Clear the prerequisite quest [%s].
 最高級,1,Top Quality
 配色を保存,1,Save Colors
@@ -104091,7 +104091,7 @@ ENTERを押して入力する,1,Press Enter to type
 成長時間,1,Growth Time
 まもなく上限に到達,1,Nearly at the limit
 地面の上方向補正が上限の{0:F2}mを超えています。,1,Upward ground correction exceeds the {0:F2}m limit.
-{0}に切り替えました,1,Switched to {0}
+{0}に切り替えました,1,Switched to {0}.
 精密派遣中……,1,Targeted Dispatch...
 {language}音声パックのサイズ：{num},1,{language} Voice Pack Size: {num}
 {0}がチームを解散しました。,1,{0} disbanded the team.
@@ -104221,7 +104221,7 @@ NPCの昼夜の出現時間帯に、インタラクト可能な時間帯が含�
 入手時間,1,Time Obtained
 Lv.{0}の決闘者を解放,1,Unlock Lv. {0} Duelist
 今回消費する2倍UP回数：,1,Double Reward Claims to Use:
-{0}をブロックリストに追加しますか？,1,Add {0} to your block list?
+{0}をブロックリストに追加しますか？,1,Add {0} to your blocklist?
 {1}を所持していないため、開けられません。,1,You don't have {1}. You can't open this.
 百万,1,1 Million
 サフィックスを選択,1,Select Suffix
@@ -104339,7 +104339,7 @@ Chiyo has reached the Hunter Level cap!"
 透鏡でキボ情報を取得しました。,1,Kibo info recorded with the Scope.
 リストを展開,1,Expand List
 初期資産,1,Starting Assets
-{0}はぼーっとしている……,1,{0} is daydreaming...
+{0}はぼーっとしている……,1,{0} is spacing out...
 編成1,1,Party 1
 相手のスターリンクの印を破壊して勝利をつかめ！,1,Destroy your opponent's Star Link Mark to win!
 "昇臨するにはキャラレベルの上昇が必要です。
@@ -104368,7 +104368,7 @@ Go to the Level Up screen?"
 マップ選択,1,Select Map
 現在のレベル：,1,Current level:
 「焔火」が付与されたエネミーにチャージ攻撃を命中させ、花火を爆発させる {0}/{1},1,"Hit an enemy affected by ""Blaze"" with a Charged Attack to set off fireworks. {0}/{1}"
-{0}がチームに参加しました。,1,{0} has joined the team.
+{0}がチームに参加しました。,1,{0} joined the team.
 青ボタン,1,Blue Button
 騎乗中はキャラクターの動作を変更できません。,1,You can't change character actions while mounted.
 建設エリアを離れました。あと{0}秒で建設モードを終了します,1,You left the construction area. Build Mode ends in {0}s.
@@ -104424,7 +104424,7 @@ Go to the Level Up screen?"
 リソースのダウンロードが完了しました。,1,Download complete.
 このキャラクターには自己紹介がありません。,1,This character has no bio.
 サポート仲間<cspace=-0.06em><b><color=#ec8b56>「{0}」</color></b></cspace>を解放しました！,1,"Support companion <cspace=-0.06em><b><color=#ec8b56>""{0}""</color></b></cspace> unlocked!"
-ウミィを見つけて写真を撮ろう。,1,Find an Umii and take its photo.
+ウミィを見つけて写真を撮ろう。,1,Find Umi and take a photo.
 以下のすべての報酬を獲得,1,Claim All Rewards Below
 スターリンクできるキボがいません。,1,No Kibo available to Star-Link.
 試練の順位,1,Trial Rankings
@@ -104690,7 +104690,7 @@ WEAK,1,WEAK
 ・未解放・,1,·Locked·
 【T】キーを押して騎乗,1,Press T to mount
 修行効果ボーナス,1,Training Bonus
-{0}はキョロキョロしている……,1,{0} is looking around restlessly...
+{0}はキョロキョロしている……,1,{0} is looking around...
 鉱石と設備が重なっているため、設置できません。,1,Can't place this here. Ore overlaps the facility.
 ［キボアリーナシステム］self.playedStart is true::: return,1,(Kibo Arena System) self.playedStart is true::: return
 購入後、<color=#da9926>レベル{0}</color>までアップし、以下の報酬を受け取れます。,1,Purchasing raises you to <color=#da9926>Lv. {0}</color> and grants the rewards below.
@@ -105214,7 +105214,7 @@ Backend:"
 オブジェクト配置数の上限に達しました。,1,Placement limit reached.
 まもなくゲームが始まります！残り%d秒,1,The game starts in %d seconds!
 より多くのキャラクターを獲得すると解放,1,Obtain more characters to unlock.
-ウィークリークエスト,1,Weekly Quest
+ウィークリークエスト,1,Weekly Quests
 変更する,1,Change
 プレイヤーカプセルが障害物と重なっています。,1,The player capsule overlaps an obstacle.
 以下のノードが検索されました。選択すると素早くジャンプできます。,1,Select a node below to jump to it.
@@ -105442,7 +105442,7 @@ QUEST,1,QUEST
 協力アクションを途中で終了しますか？,1,End the co-op action early?
 報酬リストをスクロール,1,Scroll Rewards
 {0}FPS,1,{0}FPS
-この種類のマーカーを{0}個選択しました。,1,{0} marker(s) of this type selected.
+この種類のマーカーを{0}個選択しました。,1,Selected {0} markers of this type.
 既読メールをすべて削除しますか？,1,Delete all read mail?
 視点{0},1,Viewpoint {0}
 まずお別れしたいキボを選択してください。,1,Select the Kibo you want to release first.
@@ -105508,7 +105508,7 @@ QUEST,1,QUEST
 キボの潜在能力が上限に達しているため、エサを与えられません。,1,This Kibo's potential is maxed out. You can't feed it.
 マッチング開始済みです。チームからの退出に失敗しました。しばらくしてからお試しください,1,Matchmaking has started. Couldn't leave the team. Try again shortly.
 1回観測,1,Pull x1
-[%s]-[%s]に移動してください。,1,Please move to [%s]-[%s].
+[%s]-[%s]に移動してください。,1,Go to [%s]-[%s].
 討伐開始,1,Start Hunt
 ユーザーが存在しません。,1,User not found.
 アップグレード後の外観をプレビュー,1,Preview Upgrade
@@ -105595,7 +105595,7 @@ Training Realm {1} requires {2} more stat points."
 現在、料理を与えられるマウントがいません。,1,No mount available to feed.
 自分の表示がオフになっているため、視点調整は無効になります。,1,Camera adjustment is disabled because your character is hidden.
 上位狩猟,1,Advanced Hunt
-{0} × {1},1,{0} × {1}
+{0} × {1},1,{0} x {1}
 アイテムが不足しているため、源脈の変異段階を昇格できません。,1,Not enough items to advance the Wellspring Mutation stage.
 未星絆,1,No Star Link
 "やっほー、星臨者！
@@ -105628,7 +105628,7 @@ Did you check today's login reward?"
 現在のスターリンク完了数 <color=#fff68E>（{0}/{1}+）</color>,1,Star Links Completed <color=#fff68E>({0}/{1}+)</color>
 これ以上、原初の潮を増やすことはできません。,1,You can't gain any more Primordial Tide.
 キボとのお別れは取り消せません。慎重に操作してください。,1,Parting with a Kibo can't be undone. Proceed with care.
-初期設定に戻す,1,Reset to Default
+初期設定に戻す,1,Restore Defaults
 購入後、以下のアイテムを獲得,1,Purchase grants the items below.
 %sが不足しているため、回復できません。,1,Not enough %s to recover.
 入力可能文字数の上限に達しました。最大{0}文字まで入力可能です。,1,Character limit reached. Enter up to {0} characters.
@@ -105835,7 +105835,7 @@ That lazy Cabbird is waiting, too."
 戦闘統計,1,Combat Stats
 <cspace=-0.06em><b><color=#71a83f>判定成功</color></b></cspace>,1,<cspace=-0.06em><b><color=#71a83f>Check Passed</color></b></cspace>
 評価Aで任意のエンディングを達成すると解放されます。,1,Reach any ending with an A rating to unlock.
-フロントエンド,1,Front End
+フロントエンド,1,Frontend
 左側のリストから交代する乗りものを選択,1,Select a mount to replace from the list on the left
 誕生日,1,Birthday
 エネミーが攻撃する時、タイミングを合わせて回避し、ジャスト回避を発動する {0}/{1},1,Dodge with the right timing as an enemy attacks to trigger a Perfect Dodge. {0}/{1}
@@ -105939,7 +105939,7 @@ What kind of prey are we after this time?"
 提出確定,1,Confirm Submission
 作物を栽培可能。果樹は栽培不可。,1,Supports crops. Fruit trees can't be grown here.
 TRACE,1,TRACE
-瞳,1,Pupil
+瞳,1,Eyes
 旅行団にまだ空きがあります。旅行を開始しますか？,1,Your travel group still has room. Start the trip?
 サーバーを選択してください。,1,Select a server.
 今シーズンの天道の塔の遺跡の進捗,1,Season progress in the Tower of the Heavenly Path ruins
