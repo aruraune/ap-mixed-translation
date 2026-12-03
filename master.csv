@@ -6803,7 +6803,7 @@ Urgent Requests have a <color={highlight}>time limit</color>. Share them with fr
 チームメンバー全員が星極連撃に呼応するか、カウントダウン終了時に2名以上のメンバーが星極連撃に呼応した場合、呼応した人数に応じてそれぞれ<color={highlight}>星輝の審判</color>または<color={highlight}>星界の共鳴</color>が発動します。",3,"During a Star Apex Combo, <color={highlight}>the boss's Posture Gauge doesn't recover over time</color>.
 If every team member joins the combo, or at least two have joined when the countdown ends, you trigger <color={highlight}>Starglow Judgment</color> or <color={highlight}>Astral Resonance</color> depending on how many joined."
 <color={highlight}>農園の産物</color>をティティに売却することは、<color={highlight}>輝くコイン</color>を獲得する重要な手段です。,3,Selling <color={highlight}>farm goods</color> to Tiffy is a major source of <color={highlight}>Shining Coins</color>.
-商品を売却するタイミングによって、<color={highlight}>価格が変動します</color>。行商手記からその日の商品の価格相場を確認できます。,3,<color={highlight}>Prices vary</color> depending on when you sell. Check Peddler's Notes for current prices.
+商品を売却するタイミングによって、<color={highlight}>価格が変動します</color>。行商手記からその日の商品の価格相場を確認できます。,3,<color={highlight}>Prices vary</color> depending on when you sell. Check Merchant Notes for current prices.
 巣に帰るドゥル,3,Herd the Dur Home
 "じっとしていられないドゥルたちは、いつもこっそり抜け出してうろついています。
 ドゥルに近づくと<color={highlight}>反対方向に逃げていく</color>ので、近くのドゥルを見つけて、囲いの中に追い戻しましょう。",3,"Restless Dur often sneak out and wander off.

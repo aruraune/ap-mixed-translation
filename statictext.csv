@@ -913,7 +913,7 @@ Unlocks at Lv. 10"
 1B054B19,クイック選択,Quick Select
 1B0B239B,プラン名,Plan Name
 1B6C7716,整理,Sort
-1B75BBE4,行商ノート,Peddling Log
+1B75BBE4,行商ノート,Merchant Log
 1B9ABF13,Browse,Browse
 1BCF60BE,おすすめ：,Recommended:
 1BDD992D,ウミィの流動性は、どんな隙間にも入り込めることを証明している。空の壺や瓶を長く放置しておくと、いつの間にかウミィが湧いていることもあるらしい。,"Fluid enough to slip through any gap, Umi sometimes appear inside jars or bottles left empty for too long."
@@ -1538,7 +1538,7 @@ Deliver as often as you like each day."
 5A490934,原石,Rough Gem
 5AC1D5B1,電光一閃,Lightning Flash
 5AC2011A,諦める,Give Up
-5AD40B43,行商バッグ,Peddling Bag
+5AD40B43,行商バッグ,Merchant Bag
 5AD7F5A8,結果,Results
 5ADB993A,トークン獲得：,Tokens Earned:
 5AE2655A,フレンド申請：100/100,Friend Requests: 100/100
@@ -2873,7 +2873,7 @@ DD7E6DCE,今日プレゼントできる回数：,Gifts Left Today:
 DD7FF4FF,満員,Full
 DD92F2C4,セット効果（2）：装備者の防御力+15%。装備者の効果命中が1,2-Piece: Wearer DEF +15%. Wearer's Effect Hit Rate is 1...
 DD97B20D,無敵の子グマ,Invincible Bear Cub
-DDE2861D,行商の手記,Peddler's Notes
+DDE2861D,行商の手記,Merchant Notes
 DDF091CF,録画を開始,Start Recording
 DDF20B1A,解釈レベルがLv.5の決闘者,Duelist with Interpretation Lv. 5
 DE199736,"ポール少年は言った。「出場したのは僕じゃなくてピーチィだよ。この子はただ、くしゃみをしただけだけど……この子が焼いた低木を気に入ってくれた？僕にはよくわからなかったけど、審査員さんは喜んでくれたみたいだよ！」 
