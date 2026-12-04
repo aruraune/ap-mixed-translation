@@ -50430,7 +50430,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 フィフィのタマゴ,1,Fifi Egg
 フィフィを孵化できるタマゴ,1,An egg that hatches into Fifi.
 サンディのタマゴ,1,Thundy Egg
-サンディを孵化できるタマゴ,1,Eggs that can hatch Thundy
+サンディを孵化できるタマゴ,1,An egg that hatches into Thundy.
 リーモのタマゴ,1,Reemo Egg
 リーモを孵化できるタマゴ,1,An egg that hatches into Reemo.
 ツーモのタマゴ,1,Tsumo Egg
@@ -50448,11 +50448,11 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 トランゴのタマゴ,1,Trango Egg
 トランゴを孵化できるタマゴ,1,An egg that hatches into Trango.
 ハルウのタマゴ,1,Halu's Egg
-ハルウを孵化できるタマゴ,1,Eggs that can hatch Halu
+ハルウを孵化できるタマゴ,1,An egg that hatches into Halu.
 ロッコロのタマゴ,1,Roccolo Egg
 ロッコロを孵化できるタマゴ,1,An egg that hatches into Roccolo.
 ルビッツのタマゴ,1,Rubitz's Egg
-ルビッツを孵化できるタマゴ,1,Eggs that can hatch Rubitz
+ルビッツを孵化できるタマゴ,1,An egg that hatches into Rubitz.
 モフンガを孵化できるタマゴ,1,An egg that hatches into Snowpup.
 ホークルのタマゴ,1,Hawkle Egg
 ホークルを孵化できるタマゴ,1,An egg that hatches into Hawkle.
@@ -50489,7 +50489,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 風属性のキボが孵化するタマゴ。6回の孵化以内に、必ずグリファを獲得できる。,1,An egg that hatches into a Wind Kibo. Guaranteed to yield Griffa within 6 hatches.
 雷属性のキボが孵化するタマゴ。6回の孵化以内に、必ずエレキリーを獲得できる。,1,An egg that hatches into a Lightning Kibo. Guaranteed to yield Electrily within 6 hatches.
 クックのタマゴ,1,Kuku Egg
-クックを孵化できるタマゴ,1,Eggs that can hatch Kuku
+クックを孵化できるタマゴ,1,An egg that hatches into Kuku.
 恒光の氷鱗のタマゴ,1,Everlight Icescale Egg
 "孵化すると必ずジェイディオンを獲得できる。
 ※輝くキボは孵化しない。",1,"Guaranteed to hatch into Jadeion.
@@ -62809,7 +62809,7 @@ This is what a bond with a Kibo lets you do!"
 あ――！！逃げられたのだ！,1,Ah—!! She got away!
 {playerName}！ケガはないか？,1,{playerName}! Are you hurt?
 一日中走り回ってもうくたくたなのだ～,1,We've been running around all day. I'm wiped out~
-結局、アイオリアンの調査はまったく進まなかったな。,1,And we still haven't learned a thing about the Aiolians.
+結局、アイオリアンの調査はまったく進まなかったな。,1,And we still haven't learned a thing about Aiolian.
 まぁ、領主邸に戻ろう。今夜はしっかり休むのだ！,1,"Come on, let's head back to the manor. We need a good night's sleep!"
 領主はよくこんなふうに客を屋敷に滞在させてくれるの？,1,Does Lady Helwen often let guests stay at the manor like this?
 "うーん、たしかにおばあさまは、よくお客さまを家に泊めるけど……
