@@ -690,21 +690,21 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 星閃スキル,,,,,,,Starflash Switch,user pick 2026-11-30 (triggers on switching in/out)
 天賦スキル,,,,,,,Talent,user pick 2026-11-30 (was Talent Skill)
 刃鳴散る！狩猟の祭典,,,,,,,Blades of the Hunt,event name (user 2026-11-30)
-星海の贈りもの,,,,,,,Gifts from the Stars,event name (user 2026-11-30)
-星降る旅行記,,,,,,,Starfall Travelogue,event name (user 2026-11-30)
-芽吹きの旅路,,,,,,,Journey in Bloom,event name (user 2026-11-30)
+星海の贈りもの,,,,,,,Gifts of Stars,English on the game's own logo / banner (torikushiii 1.7.10)
+星降る旅行記,,,,,,,Star Journal,English on the game's own logo / banner (torikushiii 1.7.10)
+芽吹きの旅路,,,,,,,Wind of Awakening,English on the game's own logo / banner (torikushiii 1.7.10)
 原初の星灯り,,,,,,,First Starlight,event name (user 2026-11-30)
-星旅の記録・旅立ち,,,,,,,Star Journey Log,event name (user 2026-11-30)
+星旅の記録・旅立ち,,,,,,,Lodestar's Guidance,English on the game's own logo / banner (torikushiii 1.7.10)
 美しき秘宝,,,,,,,Dazzling Treasure,event name (user 2026-11-30)
 千糸で繋ぐ桃縁,,,,,,,Peach Blossom Bonds,event name (user 2026-11-30)
 小さな侠客育成,,,,,,,Wanderer in Training,event name (user 2026-11-30)
-夕霞を追いかけて,,,,,,,Chasing the Dusk,event name (user 2026-11-30)
-星影の予兆,,,,,,,Omen in the Stars,event name (user 2026-11-30)
+夕霞を追いかけて,,,,,,,Chasing the Evening Glow,torikushiii 1.7.10 reviewed
+星影の予兆,,,,,,,Brilliant Glow,English on the game's own logo / banner (torikushiii 1.7.10)
 旅立ちの特典ガイド,,,,,,,Starter Reward Guide,event name (user 2026-11-30)
 浮遊する夢幻,,,,,,,Drifting Dreams,event name (user 2026-11-30)
 朝露の贈りもの,,,,,,,Gifts of Morning Dew,event name (user 2026-11-30)
-御霊の戦歌,,,,,,,Elder Spirit Ode,event name (user 2026-11-30)
-キボ偵察隊,,,,,,,Kibo Scouts,event name (user 2026-11-30)
+御霊の戦歌,,,,,,,Elder Spirit Battle Hymn,torikushiii 1.7.10 reviewed
+キボ偵察隊,,,,,,,Kibo Investigator,English on the game's own logo / banner (torikushiii 1.7.10)
 湿気,,,,,,,Soaked,user 2026-11-30 (quoted-name sweep)
 繋がる縁,,,,,,,Interwoven Bonds,user 2026-11-30 (quoted-name sweep)
 燃焼,,,,,,,Burn,user 2026-11-30 (quoted-name sweep)
@@ -818,3 +818,6 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ハーベストホール,,,,,,,Hall of Plenty,tori 1.7 (user 2026-12-03; wiki.gg too)
 固定ダメージ,,,,,,,True DMG,user pick 2026-12-04 (tori mixes Fixed / guaranteed / True)
 確定ダメージ,,,,,,,True DMG,user pick 2026-12-04 (tori mixes Fixed / guaranteed / True)
+天道の余塵,,,,,,,Ashes of Evanescence,torikushiii 1.7.10 reviewed
+恒常観測,,,,,,,Standard Character Pulls,torikushiii 1.7.10 reviewed
+恒序観測,,,,,,,Standard Anima Pulls,torikushiii 1.7.10 reviewed
