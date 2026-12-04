@@ -816,3 +816,5 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 ペラキ,,,,,,,Pelaki,"ours, by sound; a tori-reviewed spelling replaces it (user 2026-12-02)"
 牧場,,,,,,,Ranch,tori majority (user 2026-12-03; was Pasture in 6 lines)
 ハーベストホール,,,,,,,Hall of Plenty,tori 1.7 (user 2026-12-03; wiki.gg too)
+固定ダメージ,,,,,,,True DMG,user pick 2026-12-04 (tori mixes Fixed / guaranteed / True)
+確定ダメージ,,,,,,,True DMG,user pick 2026-12-04 (tori mixes Fixed / guaranteed / True)

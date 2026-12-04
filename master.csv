@@ -1088,7 +1088,7 @@ Skill6 -【落下攻撃】,13,Skill 6 - [Plunging Attack]
 
 [Charged Attack] Deals up to {1} of ATK as <color=#cfb55d>Light DMG</color> to enemies.
 Using a Charged Attack grants ""Meow Rush"" for 10s.
-While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14>Fixed DMG</color> equal to 2% of ATK.
+While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14>True DMG</color> equal to 2% of ATK.
 
 [Dash Attack] Deals {2} of ATK as <color=#cfb55d>Light DMG</color>.
 
@@ -6038,7 +6038,7 @@ This item disappears after a set time."
 キャベッコのぬいぐるみ,3,Birdling Plush
 山盛り果物かご,3,Heaping Fruit Basket
 ブーケ,3,Bouquet
-ルビッツのハンカチ,3,Rubitz handkerchief
+ルビッツのハンカチ,3,Rubitz Handkerchief
 皮革の手帳,3,Leather Notebook
 炙り肉丼の引換券,3,Seared Meat Bowl Voucher
 特製ハーブティー,3,Special Herbal Tea
@@ -6613,7 +6613,7 @@ Shock deals <color=#96f9ff>Lightning EX Damage</color> once in the target area a
 Every 5s, your next attack deals <color=#96f9ff>a small amount of extra Light EX Damage</color> based on your Light Mark count."
 "特定のスキルを使用すると<color=#96f9ff>灼光</color>効果が発動し、対応する刻印を消費します
 灼光効果はターゲットに<color=#96f9ff>光属性EXダメージ</color>を1回与え、同時に追加で<color=#96f9ff>少量の固定ダメージ</color>を1回与えます",3,"Certain skills consume the matching Marks to trigger <color=#96f9ff>Expose</color>.
-Expose deals <color=#96f9ff>Light EX Damage</color> to the target once, plus <color=#96f9ff>a small amount of fixed damage</color>."
+Expose deals <color=#96f9ff>Light EX Damage</color> to the target once, plus <color=#96f9ff>a small amount of True DMG</color>."
 "チームが闇の刻印を獲得すると、<color=#96f9ff>神秘</color>状態になります
 闇の刻印の数に応じて、チームの<color=#96f9ff>全属性ダメージが少し上昇</color>します",3,"Gaining Dark Marks grants <color=#96f9ff>Mystique</color>.
 Each Dark Mark <color=#96f9ff>slightly raises the party's damage with all elements</color>."
@@ -6860,7 +6860,7 @@ Interact when the timing line <color={highlight}>overlaps</color> the unlock zon
 蘭香子が星響スキルまたは星極スキルを発動した後、<color={highlight}>棺</color>を召喚して継続的に攻撃を行うことができます。,3,"After using a Star Echo Skill or Star Apex Ultimate, Lan Xiangzi can summon a <color={highlight}>coffin</color> that attacks repeatedly."
 棺がフィールドにいる間、通常攻撃の4連撃、または星響スキル、星閃スキル、星極スキルを発動するたびに、棺は<color={highlight}>強化</color>を獲得し、最大で<color={highlight}>第3形態</color>までアップグレードします。,3,"While the coffin is on the field, each four-hit Normal Attack combo, Star Echo Skill, Starflash Switch, or Star Apex Ultimate gives it a <color={highlight}>boost</color>. The coffin can upgrade to <color={highlight}>Form III</color>."
 メイプルがチャージ攻撃を発動すると、<color={highlight}>「ニャンニャンラッシュ」</color>効果を獲得します。,3,"Using a Charged Attack grants Maple <color={highlight}>""Meow Rush""</color>."
-「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,3,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
+「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,3,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>True DMG</color> once."
 星響スキル発動時、すでに「ニャンニャンラッシュ」効果を獲得している場合、<color={highlight}>星響スキル2段目の攻撃</color>を発動できます。,3,"If ""Meow Rush"" is already active when you use the Star Echo Skill, you can use the <color={highlight}>second hit of the Star Echo Skill</color>."
 敵が特定の強力な攻撃を繰り出す際、<color={highlight}>赤い光</color>のエフェクトが表示されます。,3,A <color={highlight}>red flash</color> warns you when an enemy is about to use certain powerful attacks.
 赤い光のエフェクトが出た時、<color={highlight}>タイミングよく回避する</color>と、ジャスト回避が発動し攻撃を避けることができます。,3,"When you see a red flash, <color={highlight}>time your dodge</color> to trigger a Perfect Dodge and evade the attack."
@@ -8025,7 +8025,7 @@ If there are no other allied Kibo in the area, grants this Kibo an additional sh
 自身のチャージ攻撃、ジャストガード、または星極スキルによってシールドを獲得した時、チーム全体の星響スキルのクールタイムを1秒短縮する（クールタイム：10秒）。,3,"When gaining a shield from own Charged Attack, Perfect Guard, or Star Apex Ultimate, reduces the party's Star Echo Skill Cooldowns by 1s (Cooldown: 10s)."
 "周囲のエネミーに<color=#7d5bbc>闇属性ダメージ</color>を与える。自身と対象の「腐食」のスタック数に応じてこのキボのHPを回復する。
 「腐食」：対象に1秒ごとに無属性ダメージと固定ダメージを与える（スタック可能）。",3,"Deals <color=#7d5bbc>Dark DMG</color> to nearby enemies. Restores this Kibo's HP based on the ""Corrosion"" stacks on itself and its target.
-""Corrosion"": Deals Non-elemental DMG and Fixed DMG to the target every 1s. Stacks."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every 1s. Stacks."
 "ミィティはついに恐怖を乗り越え、みずからの翼で空を飛んだ。
 星臨者が翼人たちに手を貸したことで、進化教団に対抗する同盟の絆はより強固なものになった。",3,"Mitty finally overcame her fear and flew on her own wings.
 With the Starborn's help to the Wingfolk, the alliance against the Evolutionary Order grew even stronger."
@@ -10832,7 +10832,7 @@ This way is right."
 キャベッコをモデルにしたふわふわのぬいぐるみ。仲間に贈ると好感度がアップする。,2,A fluffy plush modeled on a Birdling. Give it to a companion to raise Bond.
 果物がぎっしり詰まったかご。仲間に贈ると好感度がアップする。,2,A basket filled to the brim with fruit. Give it to a companion to raise Bond.
 摘んだばかりの花で作ったブーケ。仲間に贈ると好感度がアップする。,2,A bouquet of freshly picked flowers. Give it to a companion to raise Bond.
-ルビッツの刺繍があしらわれたハンカチ。仲間に贈ると好感度がアップする。,2,Handkerchiefs with Rubitz embroidery. Give them to a companion to raise Bond.
+ルビッツの刺繍があしらわれたハンカチ。仲間に贈ると好感度がアップする。,2,A handkerchief with Rubitz embroidery. Give it to a companion to raise Bond.
 特盛炙り肉丼と交換できる引換券。仲間に贈ると好感度がアップする。,2,A voucher redeemable for a Hearty Seared Meat Bowl. Give it to a companion to raise Bond.
 心地よい香りのハーブで作った特製ハーブティー。仲間に贈ると好感度がアップする。,2,A special tea brewed with fragrant herbs. Give it to a companion to raise Bond.
 美しく精巧な水晶のアクセサリーがきらめいている。仲間に贈ると好感度がアップする。,2,"Beautiful, intricately worked crystal ornaments that catch the light. Give them to a companion to raise Bond."
@@ -13823,7 +13823,7 @@ EX強度+110,2,EX Power +110
 発動時に騎乗を解除する。力を溜めてから前方へ転がり、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,2,"Dismounts when used. Charges up and rolls forward, dealing up to {0} of ATK as <color=#d25556>Fire DMG</color> to enemies."
 自身の移動速度が20%低下し、会心率が17%上昇する。,2,Reduces this Kibo's Movement Speed by 20% and increases this Kibo's CRIT Rate by 17%.
 自身の防御貫通が21%上昇する。,2,Increases this Kibo's DEF Penetration by 21%.
-範囲内でランダムに選んだ対象の足元に落雷を5本呼び、対象の最大HPの12%分の固定ダメージを与える。,2,"Calls down 5 lightning bolts on randomly selected targets in range, dealing Fixed DMG equal to 12% of the target's Max HP."
+範囲内でランダムに選んだ対象の足元に落雷を5本呼び、対象の最大HPの12%分の固定ダメージを与える。,2,"Calls down 5 lightning bolts on randomly selected targets in range, dealing True DMG equal to 12% of the target's Max HP."
 自身が木属性ダメージを与えた時、15%の確率でエネミーに「毒」を付与する（最大9スタック、効果時間：30秒）。1秒ごとに自身の攻撃力の0.4%分のダメージを与える。このダメージは防御貫通100%となる。,2,"When dealing Wood DMG, has a 15% chance to inflict ""Poison"" on enemies (max 9 stacks, lasts 30s). Deals DMG equal to 0.4% of this Kibo's ATK every 1s. This DMG has 100% DEF Penetration."
 範囲内で継続してHPが減少,2,Continuously loses HP while in range
 自身の防御力が18%上昇する。ダメージを受けた時、10%の確率でエネミーに「燃焼」を付与し、1秒ごとに攻撃力の4%分の火属性ダメージを与える（効果時間：16秒）。,2,"Increases this Kibo's DEF by 18%. When taking DMG, has a 10% chance to inflict ""Burn"" on enemies, dealing Fire DMG equal to 4% of ATK every 1s for 16s."
@@ -13879,7 +13879,7 @@ EX強度+110,2,EX Power +110
 味方全員の攻撃力が1%上昇し、会心率が1%上昇し、会心ダメージが1.5%増加する。,2,"Increases all allies' ATK by 1%, CRIT Rate by 1%, and CRIT DMG by 1.5%."
 "星の光弾を大量に放ってエネミーに<color=#cfb55d>光属性ダメージ</color>を与える。対象の「腐食」のスタック数に応じて追加ダメージを与える。
 「腐食」：対象に1秒ごとに無属性ダメージと固定ダメージを与える。",2,"Fires a barrage of starlight shots, dealing <color=#cfb55d>Light DMG</color> to enemies. Deals additional DMG based on the target's ""Corrosion"" stacks.
-""Corrosion"": Deals Non-elemental DMG and Fixed DMG to the target every 1s."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every 1s."
 自身のHPが100%の時、防御力が75低下し、全属性ダメージが40%増加する。,2,"At 100% HP, reduces this Kibo's DEF by 75 and increases All Elemental DMG by 40%."
 自身のキボ特殊スキルのダメージが7.5%減少し、ブレイク効率が250%上昇する。,2,Reduces this Kibo's Kibo Special Skill DMG by 7.5% and increases Break Efficiency by 250%.
 自身のEX会心率が7%上昇する。,2,Increases own EX CRIT Rate by 7%.
@@ -14025,7 +14025,7 @@ EX強度+110,2,EX Power +110
 自身にシールドを付与した後、雷をまとって前方へ突進し、エネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。突進の終点で爆発を起こし、近くのエネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。同時にゆっくり移動する雷球を数個召喚し、命中したエネミーに<color=#6f75d4>雷属性ダメージ</color>を与える。,2,"Grants this Kibo a shield, then cloaks itself in lightning and charges forward, dealing <color=#6f75d4>Lightning DMG</color> to enemies. It explodes at the end of the charge, dealing <color=#6f75d4>Lightning DMG</color> to nearby enemies. Also summons several slow-moving Lightning Orbs that deal <color=#6f75d4>Lightning DMG</color> on hit."
 自身がスキルを発動した後、エネルギーを0.9%回復する。,2,"After using a skill, restores 0.9% Energy."
 雷属性・ギミック用スキル,2,Lightning Puzzle Skill
-自身のスキルがダメージを与えた時、70%の確率でチャージ攻撃を1回追加で発動する。この攻撃は自身のHP上限の50%分の固定ダメージを与える。,2,"When a skill deals DMG, has a 70% chance to perform 1 additional Charged Attack. That attack deals Fixed DMG equal to 50% of own Max HP."
+自身のスキルがダメージを与えた時、70%の確率でチャージ攻撃を1回追加で発動する。この攻撃は自身のHP上限の50%分の固定ダメージを与える。,2,"When a skill deals DMG, has a 70% chance to perform 1 additional Charged Attack. That attack deals True DMG equal to 50% of own Max HP."
 自身の攻撃力と会心率がそれぞれ1.8%上昇し、会心ダメージが1.8%増加する。,2,"Increases this Kibo's ATK and CRIT Rate by 1.8% each, and CRIT DMG by 1.8%."
 10秒ごとに、自身の攻撃力と防御力がそれぞれ7.5%上昇する（効果時間：5秒）。,2,"Every 10s, increases this Kibo's ATK and DEF by 7.5% each for 5s."
 味方全員の被回復効果が1.6%上昇する。,2,Increases all allies' Healing Received by 1.6%.
@@ -14214,7 +14214,7 @@ HPが80%を超えている時、被ダメージが60%減少する。,2,"While ab
 自身のEX強度が100、会心率が3%上昇する。,2,Increases this Kibo's EX Power by 100 and CRIT Rate by 3%.
 自身の被ダメージが6.3%減少する。,2,Reduces this Kibo's DMG Taken by 6.3%.
 自身の攻撃力が3%上昇し、会心ダメージが8.8%増加する。,2,Increases this Kibo's ATK by 3% and CRIT DMG by 8.8%.
-自身が会心ダメージを与えた時、自身の攻撃力の9.5%分の固定ダメージを追加で与える。,2,Critical hits deal additional Fixed DMG equal to 9.5% of own ATK.
+自身が会心ダメージを与えた時、自身の攻撃力の9.5%分の固定ダメージを追加で与える。,2,Critical hits deal additional True DMG equal to 9.5% of own ATK.
 発動時に騎乗を解除する。前方へ突進して体当たりし、エネミーに最大で攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,2,Dismounts when used. Charges forward and rams enemies for up to {0} of ATK as <color=#02a0e9>Water DMG</color>.
 全身が赤く熱を帯び、命中したエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身の水中移動速度を20%上昇させる（効果時間：20秒）。,2,"Glows red-hot, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to enemies hit. Increases this Kibo's underwater Movement Speed by 20% for 20s."
 操作キャラクターが星極スキルを発動した後、このキボが次にキボ特殊スキルを発動する時、その与ダメージが27%増加する。,2,"After the active character uses a Star Apex Ultimate, increases DMG dealt by this Kibo's next Kibo Special Skill by 27%."
@@ -27996,7 +27996,7 @@ Based on the number of <color=#6f75d4>Lightning Mark</color> consumed, deals 1 h
 <color=#cfb55d>光の刻印</color>,1,<color=#cfb55d>Light Mark</color>
 "保持している<color=#cfb55d>光の刻印</color>の数に応じて、5秒ごとに、その後の最初の攻撃でEXダメージをわずかに追加で与える。
 消費した<color=#cfb55d>光の刻印</color>の数に応じて、ターゲットに光EXダメージを1回与え、さらに固定ダメージをわずかに与える。",1,"Based on the number of <color=#cfb55d>Light Mark</color> held, every 5s, your next attack deals a small amount of extra EX DMG.
-Based on the number of <color=#cfb55d>Light Mark</color> consumed, deals 1 hit of Light EX DMG to the target. Also deals a small amount of Fixed DMG."
+Based on the number of <color=#cfb55d>Light Mark</color> consumed, deals 1 hit of Light EX DMG to the target. Also deals a small amount of True DMG."
 <color=#7d5bbc>闇の刻印</color>,1,<color=#7d5bbc>Dark Mark</color>
 "保持している<color=#7d5bbc>闇の刻印</color>の数に応じて、チーム全体が与える全属性ダメージがわずかに上昇する。
 消費した<color=#7d5bbc>闇の刻印</color>の数に応じて、ターゲットに闇EXダメージを1回与え、ターゲットが受ける全属性ダメージがわずかに増加する（効果時間：15秒）。",1,"Holding <color=#7d5bbc>Dark Mark</color> slightly boosts the party's All Elemental DMG based on the number held.
@@ -37607,14 +37607,14 @@ The Starflash Switch's ATK Amp is now equal to 40% of Katalua's base DEF."
 歓声！旅のはじまり,1,Cheers! The Journey Begins
 "「ニャンニャンラッシュ」の効果時間が24秒に延長され、操作キャラクターを切り替えた時も引き継がれる。
 「ニャンニャンラッシュ」による固定ダメージが50%増加する。",1,"""Meow Rush"" now lasts 24s and carries over when you switch the active character.
-Increases the Fixed DMG dealt by ""Meow Rush"" by 50%."
+Increases the True DMG dealt by ""Meow Rush"" by 50%."
 元気な案内娘,1,Cheery Guide
 『冒険者協会の受付』と『キボファイト組合の案内人』を兼任している。,1,"Works as both the ""Adventurer Guild Receptionist"" and a ""Kibo Duel Guild Guide""."
 お役に立ててうれしいなぁ～,1,I'm so glad I could help!
 躍動！夢幻の舞台,1,Dance! A Stage of Dreams
 "「ニャンニャンラッシュ」を獲得したキャラクターの攻撃力の増幅量はメイプルの攻撃力の8%分となる。
 エネミーが「ニャンニャンラッシュ」による固定ダメージを受けた時、さらにメイプルの攻撃力の250%分の固定ダメージを1回受ける（クールタイム：10秒）。",1,"A character with ""Meow Rush"" gains ATK equal to 8% of Maple's ATK.
-When an enemy takes Fixed DMG from ""Meow Rush"", deals 1 additional instance of Fixed DMG equal to 250% of Maple's ATK (cooldown: 10s)."
+When an enemy takes True DMG from ""Meow Rush"", deals 1 additional instance of True DMG equal to 250% of Maple's ATK (cooldown: 10s)."
 回れ！ファイトのリボン,1,Spin! Ribbon of Resolve
 優しい子猫,1,Kind Kitty
 つらいときは、ひとりで無理しちゃ駄目だよ！,1,"When things get tough, you don't have to handle it all alone!"
@@ -53125,7 +53125,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 このキボ特殊スキルが敵に命中するたび、自身および対象の敵が持つ「腐食」効果1スタックにつき、自身のHPを自身の攻撃力の3%分回復する。
 「腐食」：毎秒、所持者にその最大HPの0.4%の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Charges at enemies and claws them for up to 345% of ATK as <color=#7d5bbc>Dark DMG</color>. Then leaps and dives at the target, dealing up to 146% of ATK as <color=#7d5bbc>Dark DMG</color>.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of own ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 チーム全員がルルカの星閃スキルによる治療を受けるたび、会心ダメージが15%上昇する。ルルカの基礎HP上限1000ごとに、このバフがさらに1%上昇する（24秒間：追加分の上限は15%まで）。,1,"Each time party members are healed by Luruka's Starflash Switch, increases their CRIT DMG by 15% for 24s. The bonus rises by 1% per 1000 of Luruka's base Max HP, up to 15% additional CRIT DMG."
 "自身の攻撃力が20%上昇する。
 待機状態の時、毎秒自身のエネルギーを25回復する。戦闘開始時、毎秒追加で自身のエネルギーを20回復する（10秒間）。",1,"Increases this Kibo's ATK by 20%.
@@ -53137,7 +53137,7 @@ While off-field, restores 25 Energy to this Kibo per second. At the start of com
 待機状態の時、毎秒自身のエネルギーを25回復する。
 「腐食」：毎秒、対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（10秒間：最大20スタック）。",1,"On hit, has a 30% chance to inflict 1 stack of ""Corrosion"" on enemies.
 While off-field, restores 25 own Energy per second.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks)."
 周囲の敵を挑発し、フィールド上の味方キボの防御力を上昇させる。さらにフィールド上の味方キボに強化効果を付与する：待機状態の時、自身のエネルギーを毎秒回復する。,1,Taunts nearby enemies and increases DEF of allied Kibo on the field. Also grants those Kibo a buff that restores their this Kibo's Energy every second while off-field.
 エネミーを踏みつけ、攻撃力の280%分の<color=#d25556>火属性ダメージ</color>を与える。,1,"Stomps on enemies, dealing <color=#d25556>Fire DMG</color> equal to 280% of ATK."
 味方キボがキボ特殊スキルを発動した後、このキボの次のキボ特殊スキルで螺旋風刃を追加で1つ放ち、敵に<color=#d2915d>風属性ダメージ</color>を与える。,1,"After an allied Kibo uses a Kibo Special Skill, this Kibo's next Kibo Special Skill fires 1 additional Spiral Wind Blade, dealing <color=#d2915d>Wind DMG</color> to enemies."
@@ -53248,7 +53248,7 @@ For a short time afterward, dealing DMG to an enemy affected by ""Soaked"" remov
 ""Soaked"": A general Water effect. Some Kibo can use it to trigger stronger effects."
 "自身の周囲でエネルギーを爆発させ、前方にダッシュして敵を斬りつけ、最大で攻撃力の341%の<color=#7d5bbc>闇属性ダメージ</color>を与える。最後に周囲で炎を爆発させ、敵に最大で攻撃力の121%の<color=#7d5bbc>闇属性ダメージ</color>を与え、敵が受ける闇属性ダメージを20%上昇させる（16秒間）。この攻撃が命中した時、敵に付与された「腐食」効果が10スタック以上の場合、「腐食」のスタックをすべて消去し、対象の最大HPの25%分のダメージを与える。
 「腐食」：毎秒、効果保持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Detonates energy around self, dashes forward, and slashes enemies for up to 341% of ATK as <color=#7d5bbc>Dark DMG</color>. Finishes by detonating nearby flames for up to 121% of ATK as <color=#7d5bbc>Dark DMG</color> and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of ""Corrosion"", removes all ""Corrosion"" stacks and deals DMG equal to 25% of the target's Max HP.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 自身が獲得するシールド効果が上昇する。,1,Increases the effectiveness of shields this Kibo receives.
 チャージショット,1,Charged Shot
 ペイペイの侠気は天を衝き、その一挙手一投足に敵は震え上がる！,1,Peipei's heroic spirit reaches the heavens! Her enemies tremble at her slightest move!
@@ -53262,7 +53262,7 @@ While off-field, restores 25 own Energy per second."
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵の「腐食」効果1スタックごとに、このキボは自身の攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージ。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 287% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of own ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 前方へ突進し、命中した敵に最大で攻撃力の251%の<color=#02a0e9>水属性ダメージ</color>を与える。6秒間、範囲内の敵を挑発する。,1,"Charges ahead, dealing up to 251% of ATK as <color=#02a0e9>Water DMG</color> to enemies hit. Taunts enemies in range for 6s."
 悪霊を吸収し、複数回<color=#7d5bbc>闇属性ダメージ</color>を与え、味方のキボのHPを回復する。,1,"Absorbs evil spirits, dealing <color=#7d5bbc>Dark DMG</color> multiple times and healing allied Kibo."
 "自身の最大HPが10%低下し、キボの特殊スキルダメージが20%増加する。
@@ -53397,7 +53397,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 待機状態の時、毎秒自身のエネルギーを25回復する。
 「腐食」：毎秒、付与された対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（最大20スタック、10秒間）。",1,"Each 1 time ""Corrosion"" is removed, increases own ATK by 2% (max 20 stacks).
 While off-field, restores 25 own Energy per second.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 雷オーバードライブ効果、チェーンライトニング,1,Lightning Overdrive: Chain Lightning
 領域を召喚し、領域内の味方キボの防御力と受ける回復効果を上昇させる。同時に、領域内の敵に<color=#02a0e9>水属性ダメージ</color>を与える。,1,Summons a field that increases DEF and Healing Received for allied Kibo inside. Also deals <color=#02a0e9>Water DMG</color> to enemies in the field.
 待機状態の時、自身のエネルギーを継続的に回復する。戦闘開始時、追加で自身のエネルギーを継続的に回復する。配置時、自身の攻撃力が上昇する。,1,"While off-field, continuously restores this Kibo's Energy. At the start of combat, gains additional continuous Energy recovery. Increases this Kibo's ATK when deployed."
@@ -53446,7 +53446,7 @@ While off-field, continuously restores this Kibo's Energy. At the start of comba
 敵に向かって跳躍して3回叩きつけ、毎回攻撃力の208%の<color=#7d5bbc>闇属性ダメージ</color>を与える。,1,"Leaps at enemies and slams them 3 times, dealing <color=#7d5bbc>Dark DMG</color> equal to 208% of ATK each time."
 "蓄えた星光エネルギーをすべて放出し、星光弾を発射して敵を攻撃する。最大で攻撃力の542%の<color=#7d5bbc>闇属性ダメージ</color>を与える。命中した敵に「腐食」が付与されている場合、「腐食」1スタックにつき、追加で攻撃力の24%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 「腐食」：毎秒、対象に対象のHP上限0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタックまで累積し、10秒間持続する。",1,"Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as <color=#7d5bbc>Dark DMG</color>. If an enemy hit has ""Corrosion"", deals additional <color=#7d5bbc>Dark DMG</color> equal to 24% of ATK per 1 stack of ""Corrosion"".
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "周囲の味方キボの攻撃力が上昇する。味方キボが木属性の場合、受ける回復効果がさらに上昇する。
 待機状態の時、自身のエネルギーを継続的に回復する。",1,"Increases nearby allied Kibo's ATK. Allied Wood Kibo also gain Healing Received.
 While off-field, continuously restores this Kibo's Energy."
@@ -53581,13 +53581,13 @@ For a short time afterward, dealing DMG to an enemy affected by ""Soaked"" remov
 待機状態の時、自身のエネルギーを継続的に回復する。
 「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える。",1,"Each time ""Corrosion"" is removed, increases this Kibo's ATK. Can stack.
 While off-field, continuously restores this Kibo's Energy.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second."
 "出場中、HPが最大値の味方キボが回復を受けた際、シールドを獲得する。
 待機状態の時、自身のエネルギーを継続的に回復する。",1,"While on-field, grants a shield when an allied Kibo at full HP receives healing.
 While off-field, continuously restores this Kibo's Energy."
 "花粉を放って攻撃力の130%分の<color=#d2915d>風属性ダメージ</color>を与え、周囲のキボの「腐食」スタックを解除する。「腐食」1スタックにつき敵のキボに攻撃力の20%分の<color=#d2915d>風属性ダメージ</color>を与え、味方キボのHPを攻撃力の8%分回復する。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタック、10秒間持続する。",1,"Releases pollen to deal <color=#d2915d>Wind DMG</color> equal to 130% of ATK and removes ""Corrosion"" stacks from nearby Kibo. Per 1 stack of ""Corrosion"" removed, deals <color=#d2915d>Wind DMG</color> equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 敵に暗星を3個放ち、それぞれ攻撃力の20%の<color=#7d5bbc>闇属性ダメージ</color>を与える。,1,"Fires 3 Dark Stars at enemies, dealing <color=#7d5bbc>Dark DMG</color> equal to 20% of ATK each."
 "自身の最大HPが10%低下し、回復効果が30%上昇する。
 待機状態の時、毎秒自身のエネルギーを25回復する。",1,"Reduces this Kibo's Max HP by 10% and increases Healing Bonus by 30%.
@@ -53623,7 +53623,7 @@ While off-field, continuously restores this Kibo's Energy."
 自身がキボ特殊スキルまたはキボスキルを発動した時、30%の確率で自身のEX強度が55%上昇し、会心ダメージが55%増加する（効果時間：10秒）。,1,"When using a Kibo Special Skill or Kibo Skill, has a 30% chance to increase this Kibo's EX Power by 55% and CRIT DMG by 55% for 10s."
 "蓄積した星光エネルギーをすべて放出し、星光弾を発射して敵を攻撃し、最大で攻撃力の542%の<color=#cfb55d>光属性ダメージ</color>を与える。命中した敵が「腐食」効果を付与されている場合、「腐食」1スタックごとに、さらに攻撃力の24%の<color=#cfb55d>光属性ダメージ</color>を与える。
 「腐食」：毎秒、対象に最大HPの0.4%の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタックまで重ね掛け可能、10秒間持続する。",1,"Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as <color=#cfb55d>Light DMG</color>. If an enemy hit has ""Corrosion"", deals additional <color=#cfb55d>Light DMG</color> equal to 24% of ATK per 1 stack of ""Corrosion"".
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 自身の攻撃力が10%低下し、味方キボの防御力が20%上昇し、与える光属性ダメージが10%増加する。,1,"Reduces this Kibo's ATK by 10%, increases allied Kibo DEF by 20%, and increases their Light DMG dealt by 10%."
 光線を降らせてエネミーに<color=#cfb55d>光属性ダメージ</color>を与え、そのエネミーの光属性被ダメージを増加させる。,1,"Rains beams down on enemies, dealing <color=#cfb55d>Light DMG</color> and increasing their Light DMG Taken."
 "自身のHPが低いほど、攻撃力が上昇する。
@@ -53632,7 +53632,7 @@ While off-field, continuously restores this Kibo's Energy."
 「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える（スタック可）。",1,"The lower its HP, the more its ATK increases.
 While off-field, continuously restores this Kibo's Energy.
 When dealing Dark DMG to an enemy, applies 1 stack of ""Corrosion"" each to this Kibo and the enemy.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Can stack."
 "自身の攻撃力と会心率が上昇し、最大HPが低下する。
 待機状態の時、自身のエネルギーを継続的に回復する。",1,"Increases this Kibo's ATK and CRIT Rate and reduces this Kibo's Max HP.
 Continuously restores this Kibo's Energy while off-field."
@@ -53698,7 +53698,7 @@ Continuously restores this Kibo's Energy while off-field."
 While off-field, restores 25 Energy to this Kibo per second."
 "自身がダメージを受けた時、一定の確率で周囲の敵に「腐食」を付与する。
 「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える（スタック可）。",1,"When taking DMG, has a chance to inflict ""Corrosion"" on nearby enemies.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Can stack."
 "自身のHPが1%減少するごとに、攻撃力が0.3%上昇する。
 待機状態の時、毎秒自身のエネルギーを25回復する。
 敵に闇属性ダメージを与えた時、自身と敵にそれぞれ「腐食」を1スタック付与する。
@@ -53817,7 +53817,7 @@ Continuously restores this Kibo's Energy while off-field."
 木属性の残響最大スタック時の発動効果,1,Wood Reverberation: Max Stack Effect
 "自身がダメージを受けた時、30%の確率で周囲の敵に「腐食」を1スタック付与する。
 「腐食」：毎秒対象にHP上限の0.4%の無属性ダメージを与える。そのうち20%は確定ダメージとなる（10秒間：最大20スタック）。",1,"When taking DMG, has a 30% chance to inflict 1 stack of ""Corrosion"" on nearby enemies.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks)."
 わ、わたくしも……みなさまを守ります！,1,"I-I'll protect you all, too!"
 空中でチャージした後、前方へダッシュし、命中した敵に攻撃力の294%の<color=#74bc74>木属性ダメージ</color>を与える。敵に命中した時、刺激性の煙を残し、煙に触れた敵が受ける木属性ダメージを20%上昇させる。,1,"Charges up in midair, then rushes forward, dealing <color=#74bc74>Wood DMG</color> equal to 294% of ATK to enemies hit. On hit, leaves acrid smoke that increases Wood DMG Taken by 20% for enemies that touch it."
 "地面すれすれを前方へ泳ぎ、飛び出して敵に衝突し、最大で攻撃力204%分の<color=#02a0e9>水属性ダメージ</color>を与える。
@@ -53903,7 +53903,7 @@ While off-field, continuously restores this Kibo's Energy."
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵に付与されている「腐食」効果1スタックにつき、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者にHP上限の0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージ。最大20スタックまで重ね掛け可能、10秒間持続。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 189% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 空中を旋回し、周囲の味方キボのHPを最大3回まで回復する。1回につきこのキボの最大HPの3.8%分回復する。,1,"Circles in the air, healing nearby allied Kibo up to 3 times. Restores 3.8% of this Kibo's Max HP per 1 heal."
 "自身がダメージを与えた時、一定の確率でフィールド上の味方キボのHPを回復する。
 待機状態の時、自身のエネルギーを継続的に回復する。戦闘開始時、追加で自身のエネルギーを継続回復する。",1,"When dealing DMG, has a chance to restore HP to allied Kibo on the field.
@@ -54109,7 +54109,7 @@ While off-field, restores 25 Energy to this Kibo per second."
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵が「腐食」効果を1スタック有するごとに、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者の最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（最大20スタック：10秒間）。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 267% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "自身の最終EXダメージが20%上昇する。
 「煌めき」効果を持つ時、自身のよろけ耐性が1段階上昇する。",1,"Increases own final EX DMG by 20%.
 While ""Glimmer"" is active, increases own Stagger RES by 1 level."
@@ -54184,7 +54184,7 @@ While off-field, restores 25 Energy to this Kibo per second. At the start of com
 「束縛」：所持者を移動不可にする。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる。最大20スタックまで重ね掛け可能（10秒間）。",1,"Releases energy around self, inflicting ""Bind"" on enemies for 5s. Slashes enemies for up to 257% of ATK as <color=#7d5bbc>Dark DMG</color> and increases their Dark DMG Taken by 20% for 16s. Finishes by releasing a blade of energy that deals up to 121% of ATK as <color=#7d5bbc>Dark DMG</color>. On hit, if the enemy has at least 10 stacks of ""Corrosion"", removes all ""Corrosion"" stacks and deals DMG equal to 25% of the enemy's Max HP.
 ""Bind"": The target cannot move.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 すごい,1,Amazing
 ごめんなさい,1,Sorry!
 "大探検家のハンマーの威力にひれ伏せ！
@@ -114489,14 +114489,14 @@ Every 6 times this Skill is activated, releases 1 additional Charged Dark Star. 
 「腐食」：毎秒対象に無属性ダメージと確定ダメージを与える（スタック可）。",1,"The lower this Kibo's HP, the higher its ATK.
 While idle, continuously restores its own energy.
 When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and the enemy.
-""Corrosion"": Deals Neutral DMG and true damage to the target every second (Stackable)."
+""Corrosion"": Deals Neutral DMG and True DMG to the target every second (Stackable)."
 "自身のHPが1%減少するごとに、攻撃力が0.3%上昇する。
 待機状態の時、毎秒自身のエネルギーを25回復する。
 敵にダメージを与えた時、自身と敵にそれぞれ「腐食」を1スタック付与する。
 「腐食」：毎秒、付与対象にそのHP上限の0.4%の無属性ダメージを与え、そのうち20%は確定ダメージとなる。（10秒間：最大20スタック）",1,"For every 1% of HP lost, ATK increases by 0.3%.
 While idle, restores 25 energy per second.
 When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and the enemy respectively.
-""Corrosion"": Every second, deals Neutral DMG equal to 0.4% of the afflicted target's max HP, 20% of which is true damage. (10s: Max 20 stacks)"
+""Corrosion"": Every second, deals Neutral DMG equal to 0.4% of the afflicted target's max HP, 20% of which is True DMG. (10s: Max 20 stacks)"
 周囲に炎の輪を発生させ、近くのエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を3回与える。さらに味方全員が与える火属性ダメージを{1}増加させる。このキボのEX強度が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Creates a ring of flames around itself, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK to nearby enemies 3 times. Additionally increases the Fire DMG dealt by all allies by {1}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
 全身に雷をまとって前方へ突進し、エネミーに最大で攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに味方全員が与える雷属性ダメージを{1}増加させる。このキボのEX強度が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,1,"Cloaks itself in lightning and charges forward, dealing up to <color=#6f75d4>Lightning DMG</color> equal to {0} of ATK to enemies. Additionally increases the Lightning DMG dealt by all allies by {1}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
 味方キャラクタークターの攻撃に反応してエネミーのそばへ瞬間移動し、体当たりして<color=#d25556>火属性ダメージ</color>を与える。,1,"In response to an ally Character's attack, teleports next to the enemy and rams it, dealing <color=#d25556>Fire DMG</color>."
@@ -114619,13 +114619,13 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Armor Break"": The holder's Damage Taken is increased by 1%."
 "エネルギーを蓄積して爆発させ、周囲の敵に攻撃力の189%の<color=#7d5bbc>闇属性ダメージ</color>を与える。自身とターゲットの敵に付与されている「腐食」効果1スタックにつき、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者にHP上限の0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージ。最大20スタックまで重ね掛け可能、10秒間持続。",1,"Accumulates energy and detonates it, dealing 189% of ATK as <color=#7d5bbc>Dark DMG</color> to surrounding enemies. For each stack of ""Corrosion"" applied to yourself and the target enemy, restores HP equal to 3% of this Kibo's ATK.
-""Corrosion"": Every second, deals Non-Attribute DMG equal to 0.4% of the holder's Max HP. 20% of this is true damage. Can stack up to a maximum of 20 stacks, lasting 10s."
+""Corrosion"": Every second, deals Non-Attribute DMG equal to 0.4% of the holder's Max HP. 20% of this is True DMG. Can stack up to a maximum of 20 stacks, lasting 10s."
 "エネルギーを蓄積して爆発させ、周囲の敵に攻撃力の267%の<color=#7d5bbc>闇属性ダメージ</color>を与える。自身とターゲットの敵が「腐食」効果を1スタック有するごとに、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者の最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージとなる（最大20スタック：10秒間）。",1,"Accumulates energy and detonates it, dealing 267% of ATK as <color=#7d5bbc>Dark DMG</color> to surrounding enemies. For each stack of ""Corrosion"" held by yourself and the target enemy, restores HP equal to 3% of this Kibo's ATK.
-""Corrosion"": Every second, deals Non-Attribute DMG equal to 0.4% of the holder's Max HP. 20% of this is true damage (max 20 stacks: 10s)."
+""Corrosion"": Every second, deals Non-Attribute DMG equal to 0.4% of the holder's Max HP. 20% of this is True DMG (max 20 stacks: 10s)."
 "エネルギーを蓄積して爆発させ、周囲の敵に攻撃力の287%の<color=#7d5bbc>闇属性ダメージ</color>を与える。自身とターゲットの敵の「腐食」効果1スタックごとに、このキボは自身の攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージ。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Accumulate energy and detonate it, dealing <color=#7d5bbc>Dark DMG</color> equal to 287% of ATK to surrounding enemies. For each stack of ""Corrosion"" on yourself and the targeted enemy, this Kibo restores HP equal to 3% of its own ATK.
-""Corrosion"": Deals Non-Attribute DMG equal to 0.4% of Max HP to the owner every second. 20% of this is True Damage. Can stack up to 20 times, lasting 10 seconds."
+""Corrosion"": Deals Non-Attribute DMG equal to 0.4% of Max HP to the owner every second. 20% of this is True DMG. Can stack up to 20 times, lasting 10 seconds."
 前方に連続で5発の火の玉を発射し、それぞれ命中した敵に攻撃力の165%の<color=#d25556>火属性ダメージ</color>を与える。,1,"Fires 5 consecutive fireballs forward, each dealing <color=#d25556>Fire DMG</color> equal to 165% of ATK to the enemy hit."
 "自身の周囲の味方に、このキボの防御力の{0}分のシールドを付与する。味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。",1,"Grants nearby allies a Shield equal to {0} of this Kibo's DEF. Grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link>."
 強化チャージ攻撃・地属性ダメージ,1,Enhanced Charged Attack: Earth DMG
@@ -121148,7 +121148,7 @@ Form II boosts the user's interruption resistance and Break efficiency."
 星極連撃に呼応した人数に応じて、<color={highlight}>星輝の審判</color>または<color={highlight}>星界の共鳴</color>が発動する。",3,"During a Star Apex Combo, <color={highlight}>the boss's Posture Gauge doesn't recover over time</color>.
 Depending on how many team members join the combo, <color={highlight}>Starglow Judgment</color> or <color={highlight}>Astral Resonance</color> activates."
 商品を売却するタイミングによって、<color={highlight}>価格が変動します</color>。行商手記からその日の商品の相場を確認できます。,3,<color={highlight}>Prices vary</color> depending on when you sell. Check the Journal for current prices.
-「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>固定ダメージ</color>を1回与えます。,3,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
+「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>固定ダメージ</color>を1回与えます。,3,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>True DMG</color> once."
 各地の星の律動を集めて<color={highlight}>融合</color>させると、<color={highlight}>星の律動レベルが上昇</color>し、対応したレベルの報酬を受け取ることができます。,3,Collect Star Rhythms and <color={highlight}>fuse</color> them to <color={highlight}>raise your Star Rhythm level</color> and claim rewards for each level.
 "フィールドでは時折、豊富な資源ポイントが見つかることがあります。このようなポイントは<color={highlight}>フィールドバフ施設</color>の建設に最適です。
 建設後、農園内の採集設備に<color={highlight}>バフ</color>を付与することができ、一部の施設では<color={highlight}>採集できる資源の種類を増やす</color>ことも可能です。",3,"You may find resource-rich spots in the field. They're ideal for building <color={highlight}>Boost Facilities</color>.
@@ -121663,7 +121663,7 @@ Based on the number of <color=#69c0bd>Ice Mark</color> consumed, deals 1 hit of 
 Based on the number of <color=#6f75d4>Lightning Mark</color> consumed, deals 1 hit of Lightning EX DMG to enemies at the target point. Slightly increases your DEF Penetration for 15s."
 "所持している<color=#cfb55d>光の刻印</color>の数に応じて、5秒ごとに、その後の最初の攻撃でEXダメージをわずかに追加で与える。
 消費した<color=#cfb55d>光の刻印</color>の数に応じて、ターゲットに光EXダメージを1回与え、さらに固定ダメージをわずかに与える。",1,"Based on the number of <color=#cfb55d>Light Mark</color> held, every 5s, your next attack deals a small amount of extra EX DMG.
-Based on the number of <color=#cfb55d>Light Mark</color> consumed, deals 1 hit of Light EX DMG to the target. Also deals a small amount of Fixed DMG."
+Based on the number of <color=#cfb55d>Light Mark</color> consumed, deals 1 hit of Light EX DMG to the target. Also deals a small amount of True DMG."
 "所持している<color=#7d5bbc>闇の刻印</color>の数に応じて、チーム全体が与える全属性ダメージがわずかに上昇する。
 消費した<color=#7d5bbc>闇の刻印</color>の数に応じて、ターゲットに闇EXダメージを1回与え、ターゲットが受ける全属性ダメージがわずかに増加する（効果時間：15秒）。",1,"Holding <color=#7d5bbc>Dark Mark</color> slightly boosts the party's All Elemental DMG based on the number held.
 Based on the number of <color=#7d5bbc>Dark Mark</color> consumed, deals 1 hit of Dark EX DMG to the target. The target also takes slightly more All Elemental DMG for 15s."
@@ -125158,12 +125158,12 @@ When taking DMG, grants ""Soaked"" to nearby allied Kibo. Can trigger up to 1 ti
 待機状態の時、自身のエネルギーを継続的に回復する。
 「腐食」：毎秒対象に無属性ダメージと固定ダメージを与える。",1,"Each time ""Corrosion"" is removed, increases this Kibo's ATK. Can stack.
 While off-field, continuously restores this Kibo's Energy.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second."
 "「腐食」を1回解除するたび、自身の攻撃力が2%上昇する（最大20スタック）。
 待機状態の時、毎秒自身のエネルギーを25回復する。
 「腐食」：毎秒、付与された対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる（最大20スタック、10秒間）。",1,"Each 1 time ""Corrosion"" is removed, increases this Kibo's ATK by 2% (max 20 stacks).
 While off-field, restores 25 Energy to this Kibo per second.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 自身の攻撃力が低下し、味方キボの防御力が上昇し、光属性ダメージが増加する。,1,Reduces this Kibo's ATK and increases allied Kibo's DEF and Light DMG.
 "自身のキボの特殊スキルで与えるダメージが30%増加するが、キボの特殊スキルを発動するたびに、このキボのHP上限の10%分のダメージを受ける。
 配置待機状態の時、毎秒自身のエネルギーを25回復する。戦闘開始時、毎秒追加で自身のエネルギーを20回復する（10秒間）。",1,"Increases this Kibo's Kibo Special Skill DMG by 30%. Each use of a Kibo Special Skill deals damage to this Kibo equal to 10% of its Max HP.
@@ -125191,7 +125191,7 @@ While off-field, restores 25 Energy to this Kibo every second."
 「腐食」：毎秒対象に無属性ダメージと固定ダメージを与える（スタック可）。",1,"The lower its HP, the more its ATK increases.
 While off-field, continuously restores this Kibo's Energy.
 When dealing Dark DMG to an enemy, applies 1 stack of ""Corrosion"" each to this Kibo and the enemy.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Can stack."
 "自身のHPが1%減少するごとに、攻撃力が0.3%上昇する。
 待機状態の時、毎秒自身のエネルギーを25回復する。
 敵に闇属性ダメージを与えた時、自身と敵にそれぞれ「腐食」を1スタック付与する。
@@ -125208,13 +125208,13 @@ Continuously restores this Kibo's Energy while off-field.
 待機状態の時、毎秒自身のエネルギーを25回復する。
 「腐食」：毎秒、対象に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる（10秒間：最大20スタック）。",1,"On hit, has a 30% chance to inflict 1 stack of ""Corrosion"" on enemies.
 While off-field, restores 25 Energy to this Kibo per second.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks)."
 "自身がダメージを受けた時、一定の確率で周囲の敵に「腐食」を付与する。
 「腐食」：毎秒対象に無属性ダメージと固定ダメージを与える（スタック可）。",1,"When taking DMG, has a chance to inflict ""Corrosion"" on nearby enemies.
-""Corrosion"": Deals Non-elemental DMG and guaranteed DMG to the target every second. Can stack."
+""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Can stack."
 "自身がダメージを受けた時、30%の確率で周囲の敵に「腐食」を1スタック付与する。
 「腐食」：毎秒対象にHP上限の0.4%の無属性ダメージを与える。そのうち20%は固定ダメージとなる（10秒間：最大20スタック）。",1,"When taking DMG, has a 30% chance to inflict 1 stack of ""Corrosion"" on nearby enemies.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (lasts 10s, max 20 stacks)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (lasts 10s, max 20 stacks)."
 "キボの特殊スキルを発動するたびに、「蓄風」を1スタック獲得する。この効果はスタック可能。「蓄風」が一定スタックに達すると、そのキボの特殊スキル効果を強化する。
 「蓄風」：1スタックごとに、所持者のキボの特殊スキルで与えるダメージとエネルギー回復量が増加する。",1,"Gains 1 stack of ""Stored Wind"" each time a Kibo Special Skill is used. Can stack. At certain stack counts, ""Stored Wind"" enhances that Kibo Special Skill.
 ""Stored Wind"": Each 1 stack increases the holder's Kibo Special Skill DMG and Energy recovery."
@@ -125282,7 +125282,7 @@ While off-field, restores 25 Energy to this Kibo every second.
 2本の激流を連続で放ち、命中した敵に最大で攻撃力588%分の<color=#02a0e9>水属性ダメージ</color>を与え、敵が受ける水属性ダメージを10%増加させる（6秒間）。自身のHPが80%を超えている時、このキボ特殊スキルの与ダメージが20%増加する。,1,"Fires 2 jets of water in succession, dealing up to 588% of ATK as <color=#02a0e9>Water DMG</color> to enemies hit and increasing the Water DMG they take by 10% for 6s. While above 80% HP, this Kibo Special Skill deals 20% more DMG."
 "花粉を放って攻撃力の130%分の<color=#d2915d>風属性ダメージ</color>を与え、周囲のキボの「腐食」スタックを解除する。「腐食」1スタックにつき敵のキボに攻撃力の20%分の<color=#d2915d>風属性ダメージ</color>を与え、味方キボのHPを攻撃力の8%分回復する。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタック、10秒間持続する。",1,"Releases pollen to deal <color=#d2915d>Wind DMG</color> equal to 130% of ATK and removes ""Corrosion"" stacks from nearby Kibo. Per 1 stack of ""Corrosion"" removed, deals <color=#d2915d>Wind DMG</color> equal to 20% of ATK to enemy Kibo and heals allied Kibo for 8% of ATK.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "花粉を放って攻撃力の162%分の<color=#d2915d>風属性ダメージ</color>を与え、周囲のキボの「腐食」スタックを解除する。「腐食」1スタックにつき敵のキボに攻撃力の22%分の<color=#d2915d>風属性ダメージ</color>を与え、味方キボのHPを攻撃力の10%分回復する。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタック、10秒間持続する。",1,"Releases pollen, dealing <color=#d2915d>Wind DMG</color> equal to 162% of ATK and removing all ""Corrosion"" stacks from nearby Kibo. Per 1 stack removed, deals <color=#d2915d>Wind DMG</color> equal to 22% of ATK to enemy Kibo and restores HP to allied Kibo equal to 10% of ATK.
 ""Corrosion"": Each second, deals Non-elemental DMG equal to 0.4% of the bearer's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks."
@@ -125307,7 +125307,7 @@ After using a Kibo Special Skill, increases this Kibo's Energy Recovery Efficien
 ""Corrosion"": Each second, deals Non-elemental DMG equal to 0.4% of the bearer's Max HP, 20% of which is True DMG. Lasts 10s, max 20 stacks."
 "蓄積した星光エネルギーをすべて放出し、星光弾を発射して敵を攻撃し、最大で攻撃力の542%の<color=#cfb55d>光属性ダメージ</color>を与える。命中した敵が「腐食」効果を付与されている場合、「腐食」1スタックごとに、さらに攻撃力の24%の<color=#cfb55d>光属性ダメージ</color>を与える。
 「腐食」：毎秒、対象に最大HPの0.4%の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで重ね掛け可能、10秒間持続する。",1,"Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as <color=#cfb55d>Light DMG</color>. If an enemy hit has ""Corrosion"", deals additional <color=#cfb55d>Light DMG</color> equal to 24% of ATK per 1 stack of ""Corrosion"".
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 炎晶の欠片を前方に放ち、着地時に爆発して<color=#d25556>火属性ダメージ</color>を与える。さらに一定時間、自身の被ダメージを減少させる。,1,"Fires red crystal shards ahead. They explode on landing, dealing <color=#d25556>Fire DMG</color>. Also reduces this Kibo's DMG Taken for a short time."
 "前方に竜巻を発生させる。竜巻がキボに命中すると爆発し、<color=#d2915d>風属性ダメージ</color>を与え、周囲のキボの「腐食」スタックを解除する。解除したスタック数に応じて敵のキボに<color=#d2915d>風属性ダメージ</color>を与え、味方キボを回復する。
 「腐食」：毎秒、所持者に無属性ダメージと固定ダメージを与える。",1,"Creates a tornado ahead. When it hits a Kibo, it explodes, dealing <color=#d2915d>Wind DMG</color> and removing all ""Corrosion"" stacks from nearby Kibo. Based on the number of stacks removed, deals <color=#d2915d>Wind DMG</color> to enemy Kibo and heals allied Kibo.
@@ -125348,7 +125348,7 @@ If the enemy has ""Burn"", inflicts ""Soaked"". If the enemy has ""Soaked"", inf
 ""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Stacks."
 "自身の周囲でエネルギーを爆発させ、前方にダッシュして敵を斬りつけ、最大で攻撃力の341%の<color=#7d5bbc>闇属性ダメージ</color>を与える。最後に周囲で炎を爆発させ、敵に最大で攻撃力の121%の<color=#7d5bbc>闇属性ダメージ</color>を与え、敵が受ける闇属性ダメージを20%増加させる（16秒間）。この攻撃が命中した時、敵に付与された「腐食」効果が10スタック以上の場合、「腐食」のスタックをすべて消去し、対象の最大HPの25%分のダメージを与える。
 「腐食」：毎秒、効果保持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Detonates energy around itself, dashes forward, and slashes enemies for up to 341% of ATK as <color=#7d5bbc>Dark DMG</color>. Finishes by detonating nearby flames for up to 121% of ATK as <color=#7d5bbc>Dark DMG</color> and increasing enemy Dark DMG Taken by 20% for 16s. On hit, if the enemy has at least 10 stacks of ""Corrosion"", removes all ""Corrosion"" stacks and deals DMG equal to 25% of the target's Max HP.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "霊狐の炎を1つ凝縮して敵を攻撃し、最大で攻撃力の60%分の<color=#d25556>火属性ダメージ</color>を与える。「繋がる縁」を獲得している場合、霊狐の炎をさらに2つ放ち、最大で攻撃力の120%分の<color=#d25556>火属性ダメージ</color>を与える。
 「繋がる縁」：所持者の与える火属性ダメージがさらに20%増加する。",1,"Condenses 1 spiritfox flame to attack enemies, dealing up to 60% of ATK as <color=#d25556>Fire DMG</color>. While ""Interwoven Bonds"" is active, fires 2 additional spiritfox flames for up to 120% of ATK as <color=#d25556>Fire DMG</color>.
 ""Interwoven Bonds"": Further increases Fire DMG dealt by 20%."
@@ -125367,7 +125367,7 @@ If the enemy has ""Burn"", inflicts ""Soaked"". If the enemy has ""Soaked"", inf
 「束縛」：所持者を移動不可にする。
 「腐食」：毎秒、所持者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで重ね掛け可能（10秒間）。",1,"Releases energy around self, inflicting ""Bind"" on enemies for 5s. Slashes enemies for up to 257% of ATK as <color=#7d5bbc>Dark DMG</color> and increases their Dark DMG Taken by 20% for 16s. Finishes by releasing a blade of energy that deals up to 121% of ATK as <color=#7d5bbc>Dark DMG</color>. On hit, if the enemy has at least 10 stacks of ""Corrosion"", removes all ""Corrosion"" stacks and deals DMG equal to 25% of the enemy's Max HP.
 ""Bind"": The target cannot move.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "敵に向かって突進し、連続で爪攻撃を行い、<color=#7d5bbc>闇属性ダメージ</color>を与える。双方が持つ「腐食」のスタック数に応じて、自身のHPを回復する。
 「腐食」：毎秒対象に無属性ダメージと固定ダメージを与える（スタック可）。",1,"Charges at enemies and claws them repeatedly, dealing <color=#7d5bbc>Dark DMG</color>. Restores this Kibo's HP based on the number of ""Corrosion"" stacks on both sides.
 ""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second. Stacks."
@@ -125375,7 +125375,7 @@ If the enemy has ""Burn"", inflicts ""Soaked"". If the enemy has ""Soaked"", inf
 このキボ特殊スキルが敵に命中するたび、自身および対象の敵が持つ「腐食」効果1スタックにつき、自身のHPを自身の攻撃力の3%分回復する。
 「腐食」：毎秒、所持者にその最大HPの0.4%の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Charges at enemies and claws them for up to 345% of ATK as <color=#7d5bbc>Dark DMG</color>. Then leaps and dives at the target, dealing up to 146% of ATK as <color=#7d5bbc>Dark DMG</color>.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "攻撃方法を、敵に向けて種子を3個連続で発射するものに変更する。種子1個につき、命中した敵に攻撃力の39%の<color=#74bc74>木属性ダメージ</color>を与える（9秒間）。さらに対象に「アーマーブレイク」を2スタック付与する。最大150スタックまで重ねがけ可能（15秒間）。
 「アーマーブレイク」：所持者が受けるダメージが1%増加する。",1,"For 9s, changes its attack to firing 3 seeds at enemies in succession. Each 1 seed deals <color=#74bc74>Wood DMG</color> equal to 39% of ATK on hit. Also applies 2 stacks of ""Armor Break"" (max 150 stacks, lasts 15s).
 ""Armor Break"": The target takes 1% more DMG."
@@ -125389,17 +125389,17 @@ Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's A
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵に付与されている「腐食」効果1スタックにつき、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者にHP上限の0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージ。最大20スタックまで重ね掛け可能、10秒間持続。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 189% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "エネルギーを蓄積して爆発させ、周囲の敵に攻撃力の267%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵が「腐食」効果を1スタック有するごとに、このキボの攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者の最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる（最大20スタック：10秒間）。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 267% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "エネルギーを蓄積して爆発させ、周囲の敵に攻撃力の287%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 このキボ特殊スキルが敵に命中するたび、自身とターゲットの敵の「腐食」効果1スタックごとに、このキボは自身の攻撃力の3%分のHPを回復する。
 「腐食」：毎秒、所有者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージ。最大20スタックまで重ねがけ可能、10秒間持続。",1,"Builds up energy and detonates it, dealing <color=#7d5bbc>Dark DMG</color> equal to 287% of ATK to nearby enemies.
 Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's ATK per 1 stack of ""Corrosion"" on itself and the target.
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "前方へ霧を噴き続け、霧の中の敵に最大で攻撃力の164%の<color=#7d5bbc>闇属性ダメージ</color>を与え、敵の受ける闇属性ダメージを20%増加させる。同時に『減速』効果を付与する（10秒間）。霧が消散する時、なお範囲内にいる敵に攻撃力の357%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 『減速』：所持者の移動速度を20%低下させる。",1,"Continuously breathes mist forward, dealing up to 164% of ATK as <color=#7d5bbc>Dark DMG</color> to enemies inside and increasing the Dark DMG they take by 20%. Also inflicts ""Slow"" for 10s. When the mist clears, deals <color=#7d5bbc>Dark DMG</color> equal to 357% of ATK to enemies still inside.
 ""Slow"": Reduces the bearer's Movement Speed by 20%."
@@ -125408,7 +125408,7 @@ Each time this Kibo Special Skill hits, restores HP equal to 3% of this Kibo's A
 ""Corrosion"": Deals Non-elemental DMG and True DMG to the target every second."
 "蓄えた星光エネルギーをすべて放出し、星光弾を発射して敵を攻撃する。最大で攻撃力の542%の<color=#7d5bbc>闇属性ダメージ</color>を与える。命中した敵に「腐食」が付与されている場合、「腐食」1スタックにつき、追加で攻撃力の24%の<color=#7d5bbc>闇属性ダメージ</color>を与える。
 「腐食」：毎秒、対象に対象のHP上限0.4%分の無属性ダメージを与える。そのうち20%は固定ダメージとなる。最大20スタックまで累積し、10秒間持続する。",1,"Releases all stored starlight energy and fires starlight shots at enemies, dealing up to 542% of ATK as <color=#7d5bbc>Dark DMG</color>. If an enemy hit has ""Corrosion"", deals additional <color=#7d5bbc>Dark DMG</color> equal to 24% of ATK per 1 stack of ""Corrosion"".
-""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is guaranteed DMG (max 20 stacks, lasts 10s)."
+""Corrosion"": Deals Non-elemental DMG equal to 0.4% of the target's Max HP every second. Of that, 20% is True DMG (max 20 stacks, lasts 10s)."
 "敵に突進し、最大で攻撃力の316%の<color=#d25556>火属性ダメージ</color>を与え、「燃焼」効果を付与する（16秒間）。
 「燃焼」：1秒ごとに付与者の攻撃力の4%の<color=#d25556>火属性ダメージ</color>を与える。",1,"Charges at enemies, dealing up to 316% of ATK as <color=#d25556>Fire DMG</color> and inflicting ""Burn"" for 16s.
 ""Burn"": Deals <color=#d25556>Fire DMG</color> equal to 4% of the source's ATK every 1s."
