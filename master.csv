@@ -29544,7 +29544,7 @@ Star Apex Ultimate Lv. +2
 HP +40
 DEF +2
 ATK +4"
-普通のアウラのエッセンス。装備強化に使用できる。,1,Ordinary Aura essence. Used to enhance gear.
+普通のアウラのエッセンス。装備強化に使用できる。,1,Plain Aura essence. Used to enhance gear.
 装備をメンテナンスするための液。粗く精製されている。装備の表面に付着し、材質の微細な欠陥を補い、強度をわずかに向上させる。,1,"A roughly refined liquid for maintaining gear. It adheres to the surface, fills tiny flaws in the material, and makes it slightly stronger."
 凝集したアウラのエッセンス。装備強化に使用できる。,1,Crystallized Aura essence. Used to enhance gear.
 装備をメンテナンスするための液。なんども浄化と精製を重ねた。装備の素材に均一に浸透することで、一定の構造強度を向上させる。,1,A liquid for maintaining gear that has been purified and refined many times. It seeps evenly into the material to improve its structural strength.
@@ -106713,10 +106713,10 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-ウィンディ,1,Common Kibo Egg: Windy
 普通のキボのタマゴ-アイシィ,1,Common Kibo Egg: Icy
 普通のキボのタマゴ-ウッディ,1,Common Kibo Egg: Woody
-普通のキボのタマゴ-ハルウ,1,Ordinary Kibo Egg Halu
+普通のキボのタマゴ-ハルウ,1,Common Kibo Egg: Halu
 普通のキボのタマゴ-ドロゲコ,1,Common Kibo Egg: Drogeco
 普通のキボのタマゴ-ピーチィ,1,Common Kibo Egg: Peachy
-普通のキボのタマゴ-ルビッツ,1,Common Kibo Egg - Rubitz
+普通のキボのタマゴ-ルビッツ,1,Common Kibo Egg: Rubitz
 普通のキボのタマゴ-ロッコロ,1,Common Kibo Egg: Roccolo
 普通のキボのタマゴ-グルル,1,Common Kibo Egg: Gururu
 普通のキボのタマゴ-モフンガ,1,Common Kibo Egg: Snowpup
@@ -106727,14 +106727,14 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-フラーメ,1,Common Kibo Egg: Flamme
 普通のキボのタマゴ-グラゴ,1,Common Kibo Egg: Grago
 普通のキボのタマゴ-サラマンド,1,Common Kibo Egg: Salamand
-普通のキボのタマゴ-サンディ,1,Ordinary Kibo Eggs - Thundy
+普通のキボのタマゴ-サンディ,1,Common Kibo Egg: Thundy
 普通のキボのタマゴ-リーモ,1,Common Kibo Egg: Reemo
 普通のキボのタマゴ-ツーモ,1,Common Kibo Egg: Tsumo
 普通のキボのタマゴ-レイニィ,1,Common Kibo Egg: Rainy
-普通のキボのタマゴ-シードロ,1,Common Kibo Egg - Seadro
+普通のキボのタマゴ-シードロ,1,Common Kibo Egg: Seadro
 普通のキボのタマゴ-ピョンルー,1,Common Kibo Egg: Airay
 普通のキボのタマゴ-ブルーダ,1,Common Kibo Egg: Bluda
-普通のキボのタマゴ-クック,1,Common Kibo Egg - Kuku
+普通のキボのタマゴ-クック,1,Common Kibo Egg: Kuku
 普通のキボのタマゴ-アイロ,1,Common Kibo Egg: Airo
 普通のキボのタマゴ-ガドリ,1,Common Kibo Egg: Gadori
 普通のキボのタマゴ-ホーミィ,1,Common Kibo Egg: Homey
@@ -113968,7 +113968,7 @@ Yellowda is a highly enlightened Kibo that may sink into thought, but never into
 星彩の豊壌キボのタマゴ,1,Starlit Fertile Soil Kibo Egg
 希少な豊壌キボのタマゴ,1,Rare Fertile Soil Kibo Egg
 健康な豊壌キボのタマゴ,1,Healthy Fertile Soil Kibo Egg
-普通のキボのタマゴ・土,1,Ordinary Kibo Egg - Earth
+普通のキボのタマゴ・土,1,Common Kibo Egg (Earth)
 寒霜が凝結したように華やかなキボのタマゴ。未知の生命がその内部で育まれている。,1,A Kibo Egg as splendid as condensed frost. An unknown life is growing inside it.
 メーガルム系,1,Megalgrim Line
 暗夜の守望者系,1,Dark Night Watcher Line
