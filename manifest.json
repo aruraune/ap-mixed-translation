@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "repo": "aruraune/ap-mixed-translation",
+ "serial": 1796481750,
+ "label": "2026-12-05 22:42 UTC+8",
+ "game_version": "1.0.2",
+ "files": [
+  {
+   "path": "default_package/BundleFiles/qdfevq5hs3qgubrgdwoyua.r",
+   "size": 5059948,
+   "sha256": "9b1d0b4552fd891daee225d6dc638cbf2159c9e3207bb5b4c9ddad9075fb9693",
+   "parts": [
+    {
+     "path": "res/default_package/BundleFiles/qdfevq5hs3qgubrgdwoyua.r",
+     "size": 5059948,
+     "sha256": "9b1d0b4552fd891daee225d6dc638cbf2159c9e3207bb5b4c9ddad9075fb9693"
+    }
+   ],
+   "original_sha256": "f4f0fc7598c91ee19dcb78db6553374afb9776969182bf3a4369c529e69a8061"
+  },
+  {
+   "path": "raw_base_package/BundleFiles/jyr8qxgmluy9lgtxnza8jw.r",
+   "size": 139608809,
+   "sha256": "db1e19b4e0ff449cf0575057134872e31cc0b1f44bd205ae0e2a5a4542baa097",
+   "parts": [
+    {
+     "path": "res/raw_base_package/BundleFiles/jyr8qxgmluy9lgtxnza8jw.r.part000",
+     "size": 47185920,
+     "sha256": "0b947f78691d39343873cb83754735be7eeaa0a125f333eac1b3cd84dca5c9bf"
+    },
+    {
+     "path": "res/raw_base_package/BundleFiles/jyr8qxgmluy9lgtxnza8jw.r.part001",
+     "size": 47185920,
+     "sha256": "81719b483d0bd23ee0f0a3ef0e0cb7d52a17ddb72a74f93e3a70c913905d2ee6"
+    },
+    {
+     "path": "res/raw_base_package/BundleFiles/jyr8qxgmluy9lgtxnza8jw.r.part002",
+     "size": 45236969,
+     "sha256": "f8ba4f6d4dc8d1ede704a12618427412322b1af7ad6fd9f19177c45a15d2aaf4"
+    }
+   ],
+   "original_sha256": "de108554c38e466ccc9366752f1dc2d5a2e01b0abb60ed4392f1c26835290f0b"
+  }
+ ],
+ "news": {
+  "path": "news/news.csv",
+  "sha256": "d87074059f35be8a9ef4f6dbccf0077c1a70d7db8551a701c01b81dd2ab74122"
+ }
+}
