@@ -237,3 +237,155 @@ Yostar ID連携特典,Yostar ID Link Bonus
 2026年12月3日 5:00（UTC+9） ～ 2026年12月17日 4:59（UTC+9）,"December 3, 2026 5:00 (UTC+9) – December 17, 2026 4:59 (UTC+9)"
 ・期間中、毎日の調査任務をクリアすると、イベント報酬を獲得できます。,"・During the event, complete daily research tasks to earn event rewards."
 「曙光のタマゴ」、「大粒の源脈の実」、「完熟の星満の果実」など,"""Daybreak Egg"", ""Large Wellspring Fruit"", ""Ripe Starfilled Fruit"" and more"
+「塗山小玉・桃色うさぎの宴」の不具合について,"About the Issue with ""Xiaoyu: Pink Bunny Banquet"""
+星臨者の皆さまへ,"Dear Starborn,"
+12月2日のデータ更新で、キャラクタースキン「塗山小玉・桃色うさぎの宴」のモデルの輪郭線がまれに途切れる不具合を修正しました。,"The December 2 data update fixed an issue where the outline of the Character Skin ""Xiaoyu: Pink Bunny Banquet"" model was occasionally broken."
+しかし、この修正作業に誤りがあり、,"However, a mistake was made during that fix,"
+当該スキンの物理演算による動きに新たな不具合が発生しました。,which caused a new issue with the skin's physics-based movement.
+その影響で、見た目に意図しない変化が生じております。,"As a result, the skin currently looks different than intended."
+この不具合は、12月8日のデータ更新で修正する予定です。,We plan to fix this issue in the December 8 data update.
+星臨者の皆さまにはご迷惑をおかけしておりますことを、,We sincerely apologize to all Starborn
+より良いゲーム体験をお届けできるよう、,We will keep working
+引き続き努めてまいります。,to bring you a better game experience.
+12月7日 16:00に、データ更新を実施いたしました。,"On December 7 at 16:00, we released a data update."
+・特定の条件で、「あなたに星の輝きを」のダンジョンから退出できなくなる問題,"・Fixed an issue where, under certain conditions, you could not leave the ""Starlight for You"" dungeon"
+・特定の条件で、メインストーリークエストにおける「ルダリス」との戦闘中の挙動や進行に異常が発生する問題,"・Fixed an issue where, under certain conditions, the battle against Rudalis in the main story quest behaved or progressed incorrectly"
+・特定の条件で、探索チャレンジをすべてクリアした後も、追跡が解除されない問題,"・Fixed an issue where, under certain conditions, tracking was not cleared after completing all Exploration Challenges"
+【ストーリー】,[Story]
+・一部のストーリーで、ボイス再生時に、ルミィの口の動きが正しく表示されない問題,・Fixed an issue where Lumi's mouth movements did not display correctly during voiced lines in some stories
+【キャラクター・キボ】,[Characters & Kibo]
+・キャラクタースキン「塗山小玉・桃色うさぎの宴」の一部効果音が再生されない問題,"・Fixed an issue where some sound effects of the Character Skin ""Xiaoyu: Pink Bunny Banquet"" did not play"
+・キボスキン「クローネック・幽夜の礼節」の待機モーションに異常が発生する問題,"・Fixed an issue with the idle animation of the Kibo Skin ""Corovulpe: Midnight Etiquette"""
+・特定の条件で、キボとお別れした後のメッセージ表示に異常が発生する問題,"・Fixed an issue where, under certain conditions, the message after releasing a Kibo displayed incorrectly"
+・キャベッコを編成した状態で特定の操作を行うと、キャラクターの切り替えに異常が発生する場合がある問題,・Fixed an issue where certain actions with a Birdling in your party could cause character switching to malfunction
+・特定の条件で、畑仕事を自動で行っているキボの状態に異常が発生する問題,"・Fixed an issue where, under certain conditions, Kibo doing farm work automatically ended up in an abnormal state"
+・特定の条件で、モバイル端末上のキャラクターやキボのモーションに異常が発生する問題,"・Fixed an issue where, under certain conditions, character and Kibo animations malfunctioned on mobile devices"
+【マルチプレイ】,[Multiplayer]
+・特定の条件で、マルチモード中に追跡するクエストを切り替えられなくなる、またはバッグを開けなくなる問題,"・Fixed an issue where, under certain conditions, you could not switch the tracked quest or open the Bag in Multiplayer"
+・特定の条件で、パーティを組んでいる際に「依頼」画面を閉じられなくなる問題,"・Fixed an issue where, under certain conditions, the ""Requests"" screen could not be closed while in a party"
+・特定の条件で、コントローラー使用時の操作に異常が発生する問題,"・Fixed an issue where, under certain conditions, controls malfunctioned when using a controller"
+・特定の条件で、ショートカットキーを使用すると、エラーメッセージが表示される問題,"・Fixed an issue where, under certain conditions, using a shortcut key showed an error message"
+・一部の画面表示やテキストに誤りがある問題,・Fixed errors in some screens and text
+・レアなキボを自動追跡する際に表示されるマーカーのアイコンを改善しました。,・Improved the marker icon shown when automatically tracking a rare Kibo.
+『アズールプロミリア』開発チームからのお便り,"A Letter from the ""Azur Promilia"" Development Team"
+『アズールプロミリア』の発表以来、私たちの想像を超えるほど多くの方に関心を寄せていただき、心からうれしく思っています。至らない点も多いなか、温かく見守ってくださっている星臨者の皆さまに、まずはお礼を申し上げます。,"Since ""Azur Promilia"" was announced, far more of you have taken an interest than we ever imagined, and we are truly grateful. First of all, thank you to every Starborn who has kept watching over us so warmly despite our many shortcomings."
+私たちは、SNSやゲーム内アンケートなどを通じて寄せられたご意見を、一つひとつ確認しています。皆さまの声は、これから『アズールプロミリア』をより良い作品にしていくための大切な道しるべです。引き続き、プレイして感じたことや改善してほしいことをお聞かせください。,"We read every piece of feedback you send us through social media, in-game surveys and other channels. Your voices are an important guide as we work to make ""Azur Promilia"" better. Please keep telling us what you think as you play and what you would like us to improve."
+現在、リリース時のバージョンで確認された問題を幅広く調査し、それぞれの対応を進めています。,We are currently investigating a wide range of issues found in the launch version and working on each of them.
+今後も動作の安定性をはじめ、ストーリーの進行、マルチプレイ、キボの管理、農園での遊びなどを改善していきます。このレターでは、特に多くのご意見をいただいた点について、現行バージョンで今後実施する更新と、Ver.1.1で予定している改善をご紹介します。,"We will keep improving stability, story progression, multiplayer, Kibo management, the Farm and more. In this letter, we introduce the updates coming to the current version and the improvements planned for Ver. 1.1 for the points we received the most feedback on."
+■ 現行バージョンで予定している改善,■ Improvements Planned for the Current Version
+【ストーリーと探索】,[Story and Exploration]
+· ストーリーのスキップ機能を見直し、連続する一部のシーンをまとめてスキップできるようにします。,· We will revise the story skip function so that some consecutive scenes can be skipped together.
+· 「カルマーナの礎」と「天道の塔」では、一連の進行をまとめてスキップできるようにします。手間がかかりすぎるステージやストーリーの進行についても、引き続き見直していきます。,"· In ""Kalamana Foundations"" and ""Tower of the Heavenly Path,"" you will be able to skip a whole sequence of progress at once. We will keep reviewing other stages and story sections that take too much effort."
+· 高品質な元素薬材の入手方法について、案内を充実させます。現在の仕様では、元素薬材に、キャラクターまたはキボで適切な元素の攻撃を当てると、より高品質な元素薬材を入手できます。,"· We will add more guidance on how to obtain high-quality Elemental Herbs. Currently, hitting an Elemental Herb with an attack of the right element, from a character or a Kibo, gives you a higher-quality Elemental Herb."
+【その他の改善】,[Other Improvements]
+· キャラクタースキン「塗山小玉・桃色うさぎの宴」では、制作・確認工程でのチェックが不十分だったため、モデルの輪郭線がまれに途切れ、物理演算にも異常が生じる不具合が発生しています。この不具合は、12月8日のデータ更新で修正します。ご迷惑をおかけしていることをお詫び申し上げます。今後は美術リソースの確認体制と制作手順を見直し、再発防止に努めます。,"· Because of insufficient checks during production and review, the Character Skin ""Xiaoyu: Pink Bunny Banquet"" has an issue where its model outline is occasionally broken and its physics behave abnormally. This will be fixed in the December 8 data update. We apologize for the inconvenience. We will review how we check art assets and our production process to prevent this from happening again."
+· マウントホイールに「鞍の製作」への入口を追加し、製作画面を直接開けるようにします。,"· We will add a ""Craft Saddle"" entry to the Mount Wheel so you can open the crafting screen directly."
+· 「メインストーリー依頼」「デイリー依頼」「災厄の残影」「危機討伐」では、現在の編成が全快の状態で戦闘を開始するようにします。,"· In ""Story Requests,"" ""Daily Requests,"" ""Calamity Echoes"" and ""Crisis Hunt,"" your current party will start battles fully healed."
+· メインメニューのスライド表示に、「プロミリア漫遊記」で獲得したアニマを設定できるようにします。,"· You will be able to set Anima obtained from the ""Promilia Travel Log"" in the main menu slideshow."
+· ショップのパック「旅立ちのトランク・軽装」は、購入当日にすべての報酬を受け取れるよう変更します。,"· The shop pack ""Departure Trunk: Travel Light"" will be changed so that you receive all of its rewards on the day of purchase."
+■ Ver.1.1で予定している改善,■ Improvements Planned for Ver. 1.1
+■ 基本プレイ体験,■ Core Experience
+【動作の快適さと安定性】,[Performance and Stability]
+· フィールド探索中や戦闘開始時、ストーリーの切り替え時に行われるリソースの読み込みを見直し、一時的な動作の引っかかりを減らします。,"· We will revise how resources load while exploring the field, when battles start and during story transitions, to reduce momentary stutters."
+· 戦闘画面、ダメージ表示、キャラクターやキボのスキルエフェクトを調整し、連戦時にフレームレートが下がりにくくします。,"· We will adjust the battle screen, damage numbers and character and Kibo skill effects so the frame rate drops less during consecutive battles."
+· キャラクター画面やバッグなどの読み込み方法を見直し、項目が多い一覧でもスムーズにスクロールできるようにします。また、画面を閉じた後は使用していたリソースをより早く解放し、端末への負荷を抑えます。,"· We will revise how screens such as Characters and the Bag load, so even long lists scroll smoothly. Resources used by a screen will also be released sooner after you close it, reducing the load on your device."
+· メモリ容量の少ない端末に合わせて、リソースの読み込みと一時保存の方法を調整し、動作の重さを改善します。,"· We will adjust how resources are loaded and cached on devices with less memory, so the game runs less sluggishly."
+· モバイル版では、対応端末でより効率のよい描画方式を採用し、消費電力と描画処理の負荷を抑えます。あわせて処理の割り当てを調整し、長時間のプレイでも動作が安定するよう改善します。,"· On mobile, supported devices will use a more efficient rendering method to reduce power use and rendering load. We will also adjust how processing is distributed so the game stays stable during long play sessions."
+· PC版で特定の条件下で発生する起動時の強制終了を修正します。描画やリソース管理のエラーへの対策も強化し、場面の切り替えやオブジェクトの表示・非表示をより安定して処理できるようにします。,· We will fix a crash on launch that occurs on PC under certain conditions. We will also strengthen safeguards against rendering and resource-management errors so scene transitions and showing or hiding objects are handled more reliably.
+【起動とアップデート】,[Startup and Updates]
+· 起動後のデータ確認とダウンロードの流れを見直し、iOSでは序章のデータをよりスムーズにダウンロードできるようにします。,· We will revise the data check and download process after startup so the prologue data downloads more smoothly on iOS.
+· インストールに必要なデータの一部を整理し、ダウンロード容量を減らします。ダウンロード時の通信量と、端末のストレージ使用量を抑えます。,"· We will streamline some of the data needed for installation to reduce the download size, cutting both data usage and storage used on your device."
+【画面の表現】,[Visuals]
+· 光の表現を改善し、明るさの変化や照らされ方をより自然にすることで、各地の雰囲気をいっそう豊かにします。,"· We will improve lighting so changes in brightness and the way things are lit look more natural, giving each area a richer atmosphere."
+· 一部の場所で光が不自然に漏れる現象を抑え、画面の質感を高めます。,· We will reduce unnatural light leaks in some places to improve the look of the game.
+· 回避時に残るキャラクターの残像が、着用中のキャラクタースキンに合わせて変わるようにします。,· The afterimage a character leaves when dodging will match the Character Skin they are wearing.
+· キャラクターとキボのドット絵の輪郭を、よりくっきりと表示します。,· The outlines of character and Kibo pixel art will be shown more crisply.
+■ クエストと探索,■ Quests and Exploration
+【クエストとストーリー】,[Quests and Story]
+· 一部のメインストーリーの解放に必要なレベルを引き下げます。また、別のマップにまたがるクエストの追跡や、目的地の表示を改善します。新しいシステムの解放など、重要なクエストには目印を追加します。,"· We will lower the level required to unlock some main story chapters. We will also improve tracking and destination markers for quests that span different maps, and add markers to important quests, such as those that unlock new systems."
+· クエスト中に登場する敵のレベルは、現在のマップ難易度に左右されないよう個別に設定します。所要時間の長いクエスト用エリアに入る際には、事前に案内を表示します。,· Enemy levels in quests will be set individually so they no longer depend on the current Map Difficulty. A notice will appear before you enter a quest area that takes a long time.
+· キャラクターがダッシュしている最中も、NPCにそのまま話しかけられるようにします。,· You will be able to talk to NPCs while your character is dashing.
+· 「星旅の記録」のクエストでは、現在追跡できる目標に応じて案内を表示し、案内の優先順位も見直します。,"· ""Star Journey Log"" quests will show guidance based on the objectives you can currently track, and the priority of that guidance will be revised."
+· 一部の会話では、まだ解放されていない選択肢を表示しないようにし、一度に表示する選択肢の数も調整します。また、会話相手から離れると、会話が終了するようにします。,"· Some conversations will no longer show options that have not been unlocked yet, and the number of options shown at once will be adjusted. Conversations will also end when you move away from the person you are talking to."
+· ストーリー演出中のスキップボタンとマウスポインターの表示方法を調整します。さらに多くの演出を、場面の区切りごとにスキップできるようにします。,"· We will adjust how the skip button and mouse pointer appear during story cutscenes, and more cutscenes will be skippable scene by scene."
+【マップと騎乗】,[Map and Mounts]
+· マップ難易度を変更する際、すべてのマップに同じ設定を適用できるようにします。,"· When changing the Map Difficulty, you will be able to apply the same setting to all maps."
+· 「都市国家フリス」の探索度画面の背景を調整し、一部のアイテムには入手方法として「フィールド探索」の案内を追加します。,"· We will adjust the background of the Exploration Progress screen for ""Fleece City,"" and add ""Explore the World"" as a source for some items."
+· 「キボの謎解き」では、スキャンや謎解きの結果がより分かりやすく伝わるようにします。,"· ""Kibo Puzzle"" will show the results of scans and puzzles more clearly."
+· 「ソザンカのはしご」をコントローラーで操作できるようにします。,"· ""Sozanka's Ladder"" will be playable with a controller."
+· 「キボを救出」では、敵が出現する判定範囲を広げ、進行方向に敵が現れやすくします。後戻りして敵を探す場面を減らします。,"· In ""Rescue Kibo,"" enemies will spawn over a wider range and more often in the direction you are heading, so you will need to backtrack to find them less often."
+· キボに乗るときや騎乗を終えるときのカメラ操作を改善し、視点を固定している場合も操作しやすくします。,"· We will improve the camera when mounting and dismounting a Kibo, making it easier to control even with a locked camera."
+· ダッシュに割り当てるボタンを変更した場合、その設定がマウントや乗りもののダッシュにも反映されるようにします。,"· If you rebind the dash button, the new binding will also apply to dashing on Mounts and Vehicles."
+· 騎乗中に攻撃を受けた際の効果音を追加します。また、乗りものの情報画面も新たに設けます。,"· We will add a sound effect for taking hits while mounted, and add a new information screen for Vehicles."
+· 飛行が未解放のマップでは、飛べる高さの上限が地形に合わせて変わるようになります。これにより、低い障害物を越えやすくなります。上限を超えた場合は探索度に関する案内を表示し、飛行高度を徐々に下げます。,"· On maps where flight is not yet unlocked, the maximum flight height will follow the terrain, making it easier to clear low obstacles. If you go above the limit, a notice about Exploration Progress will appear and your altitude will gradually drop."
+■ 依頼とバトル,■ Requests and Battles
+【依頼と入門訓練】,[Requests and Basic Training]
+· 依頼画面で「原初の潮」の所持数と、「危機討伐」の報酬受け取りに使う「晶鍵石」「異彩の晶鍵石」の所持数を確認できるようにします。,"· The Requests screen will show how many ""Primordial Tide"" you have, and how many ""Crystal Key"" and ""Variant Crystal Key"" you have for claiming ""Crisis Hunt"" rewards."
+· 初回の受け取りにスタミナを消費しない宝箱については、最初の報酬受け取り時に「受け取らない」ボタンを表示しないようにします。以降の受け取りに必要なスタミナのルールは変わりません。,"· Chests that do not use Stamina on the first claim will no longer show the ""Don't Claim"" button the first time. The Stamina rules for later claims stay the same."
+· 開催時間が決まっている「入門訓練」のステージと、対応する★獲得報酬は、解放条件を満たし、開催時間になってから表示します。,"· ""Basic Training"" stages with set hours, and their ★ rewards, will only be shown once you meet the unlock conditions and the stage is open."
+【マルチ挑戦】,[Co-op Challenges]
+· 「デイリー依頼」「災厄の残影」「危機討伐」では、ステージ画面からクイックマッチを利用したり、その場でチームを作成したりできるようにします。,"· In ""Daily Requests,"" ""Calamity Echoes"" and ""Crisis Hunt,"" you will be able to use Quick Match or create a team right from the stage screen."
+· 「危機討伐」では、フレンド以外の星臨者もチームに招待できるようにします。,"· In ""Crisis Hunt,"" you will be able to invite Starborn who are not on your friend list to your team."
+· マッチング成立後、準備中に編成を変更できるようにします。全員の準備が整えば、カウントダウンを待たずにステージへ進めます。,"· You will be able to change your party during preparation after matchmaking. Once everyone is ready, the stage starts without waiting for the countdown."
+· リーダーは初めから準備完了の状態になり、ほかのメンバーは準備完了とその解除を選べます。複数人のチームで全員の準備が整ったら、リーダーがすぐに挑戦を開始できます。,"· The Leader will start out ready, and other members can mark themselves ready or not ready. When everyone in a team of several players is ready, the Leader can start the challenge right away."
+· メンバー募集・準備中にリーダーが抜けても、ほかにメンバーがいれば次のメンバーがリーダーを引き継ぎます。準備中にメンバーが加入・離脱した場合は、その回の準備を自動的に取り消します。,"· If the Leader leaves while recruiting or preparing, the next member takes over as Leader if anyone remains. If a member joins or leaves during preparation, that round's ready states are reset automatically."
+· マルチ挑戦の報酬画面では、全員が受け取り方法を選択し、報酬画面に残っている場合、リーダーが別の依頼を選んだり、再挑戦を開始したりできるようにします。,"· On the Co-op Challenge reward screen, once everyone has chosen how to claim and is still on the screen, the Leader will be able to pick another request or start a retry."
+· 報酬画面の制限時間が過ぎるとフィールドに戻り、直前に挑戦した依頼のステージ画面を開きます。,"· When the reward screen's time limit runs out, you will return to the field and the stage screen of the request you just played will open."
+· マルチ挑戦中のチーム画面で、キャラクターの表示を調整します。,· We will adjust how characters are shown on the team screen during Co-op Challenges.
+· 「危機討伐」に関する案内を通常のポップアップ表示に変更します。また、マルチ挑戦時の敵のHPを引き下げます。,"· ""Crisis Hunt"" notices will become regular pop-ups, and enemy HP in Co-op Challenges will be lowered."
+【ボスとキボファイト】,[Bosses and Kibo Duel]
+· 一部のボスは技を使う間隔を長くし、戦闘の段階が切り替わる際に必ず発動していた一部の技を見直します。また、HPが少なくなったときに「暴走状態」へ移行する確率を下げます。,"· Some bosses will use their moves less often, and we will revise some moves they always used when switching battle phases. They will also be less likely to enter ""Rampage"" when their HP is low."
+· 一部のキボや敵について、スキル説明を整理・修正します。,· We will tidy up and correct the skill descriptions of some Kibo and enemies.
+· マップ上のトレーナーとのキボファイトで勝利した場合、結果画面に「再挑戦」ボタンを表示しないようにします。,"· After winning a Kibo Duel against a trainer on the map, the results screen will no longer show a ""Retry"" button."
+■ キボと農園,■ Kibo and the Farm
+【スターリンクとキボ小屋】,[Star Link and Kibo Huts]
+· 一部の特殊なキボは、HPが少なくなると3秒間の保護が発動し、その旨を表示します。誤って倒してしまうことを防ぐための機能です。そのキボへのスターリンクを試みると、保護時間がリセットされます。,"· Some special Kibo will be protected for 3 seconds when their HP gets low, with a notice shown, so you don't defeat them by accident. Attempting a Star Link with that Kibo resets the protection timer."
+· スターリンクモード中も、キボを呼び戻したり呼び出したりできるようにします。,· You will be able to recall and summon Kibo while in Star Link mode.
+· 「キボ小屋」の上限を20軒から80軒に増やします。解放条件のない小屋は自動で利用できるようになり、それ以外の小屋には解放に必要なユニの数を表示します。,"· The ""Kibo Hut"" limit will increase from 20 to 80. Huts without unlock conditions will be available automatically, and the others will show how many Uni they cost to unlock."
+· 「キボ小屋」に一覧画面を追加します。各小屋の名前、使用中の枠数、ロックや満室の状態を確認でき、一覧を閉じずに小屋を切り替えられます。名前やロックの設定、表示順も変更できます。,"· ""Kibo Hut"" will get a list screen showing each hut's name, how many slots are in use, and whether it is locked or full. You will be able to switch huts without closing the list, and change names, locks and display order."
+· 「キボ小屋」に検索機能を追加し、キボの職種や出陣状態で絞り込めるようにします。,"· ""Kibo Hut"" will get a search function so you can filter Kibo by Job and deployment status."
+· 「キボ小屋」からタグの詳細を確認したり、「キボ図鑑」を開いたりできるようにします。また、キボの入手画面には潜在能力の王冠マークと、最大8個の因子を表示します。,"· From ""Kibo Hut"" you will be able to view tag details and open the ""Kibo Codex."" The screen shown when you obtain a Kibo will also display its Potential crown marks and up to 8 Factors."
+· 各「キボ小屋」に特別な目印を1つ設定できるようにします。新たに手に入れたキボは、目印が一致し、ロックされておらず、空きのある小屋へ優先して入ります。収納先を手動で指定した場合は、その小屋が優先されます。複数の目印に一致する場合は、「輝く」「星彩」「異彩」のタグに一致する小屋を優先します。目印を変更しても、すでに入っているキボは移動しません。,"· You will be able to give each ""Kibo Hut"" one special marker. Newly obtained Kibo will go first to an unlocked hut with a matching marker and free space. If you choose a hut manually, that hut takes priority. If a Kibo matches several markers, huts matching the ""Shiny,"" ""Starlit"" or ""Variant"" tags come first. Changing a marker does not move Kibo already in the hut."
+· 「輝く」「異彩」「星彩」のキボは、キボファイトでそれぞれに対応したアイコンが表示されるようにします。,"· ""Shiny,"" ""Variant"" and ""Starlit"" Kibo will show their own icons in Kibo Duel."
+· キボのプレビュー情報や効果音、キボ図鑑の通知表示を調整します。,"· We will adjust Kibo preview info, sound effects and Kibo Codex notifications."
+· キボの共鳴素材の「一括補充」の動作を見直します。選択式のアイテムを開く必要がある場合は、現在の画面から直接移動できるようにします。,"· We will revise how ""Fill All"" works for Kibo Resonance materials. If an item with a choice needs to be opened, you will be able to go to it directly from the current screen."
+· 編成画面では、キボを評価の高い順に並べます。また、絞り込み項目から「無属性」を削除します。,"· The Party screen will sort Kibo from highest rating down, and ""Non-elemental"" will be removed from the filters."
+【農園と寮】,[Farm and Dorm]
+· フレンドの農園を訪れ、見学や遊びを楽しめるようにします。,· You will be able to visit your friends' Farms to look around and have fun.
+· 農園に見下ろし視点の建築モードを追加し、建物を配置しやすくします。,· The Farm will get a top-down building mode that makes placing buildings easier.
+· 農園に自由に飾り付けられるエリアを追加します。あわせて、新しい装飾用の家具を皆さまにお届けします。,"· We will add an area of the Farm you can decorate freely, along with new decorative furniture."
+· 「畑小屋」に因子の果樹の種を表示し、この種は自動でまけず、手作業で植える必要があることを案内します。,"· The ""Farm Hut"" will show Factor fruit tree seeds and explain that they cannot be sown automatically and must be planted by hand."
+· 「フィンヴォルフ」の鞍の製作レシピに、「心得」を通じた入手方法の案内を追加します。,"· The ""Luporime"" saddle crafting recipe will show that it can be obtained through ""Mastery."""
+· 「孵化ポスト」を確認する際、ほかのポストに置いたキボのタマゴも正しく表示されるようにします。,"· When checking a ""Hatching Station,"" Kibo Eggs placed in other stations will also be shown correctly."
+· モバイル版の寮にメニューへの入口を追加します。また、iOSでも寮内で写真を撮れるようにします。,"· The Dorm on mobile will get a menu button, and you will be able to take photos in the Dorm on iOS too."
+■ 育成と利便性の改善,■ Progression and Convenience
+【キャラクターと育成】,[Characters and Progression]
+· キャラクター画面を開いた際は、一覧を先頭に合わせ、現在操作しているキャラクターを選択した状態にします。編成画面でキャラクターを選ぶと、次の空き枠が自動で選択されます。,"· When you open the Characters screen, the list will start at the top with your current character selected. Choosing a character on the Party screen will automatically select the next empty slot."
+· キャラクターの装備とアニマについて、「強化」と「ランクアップ」の画面を見分けやすくします。,"· The ""Enhance"" and ""Rank Up"" screens for character Equipment and Anima will be easier to tell apart."
+· アニマの「詳細」画面では、UIを非表示にしてアニマだけを鑑賞できるようにします。,"· On the Anima ""Details"" screen, you will be able to hide the UI and view just the Anima."
+· モバイル版の「調律」画面を調整し、一部の画面サイズで文字が重ならないようにします。,"· We will adjust the ""Tuning"" screen on mobile so text no longer overlaps on some screen sizes."
+· キャラクターのプロフィールで好感度をタップすると、プレゼント画面へ直接移動できるようにします。好感度報酬の画面には、スクロールできることを示す案内も追加します。,· Tapping Bond on a character's profile will take you straight to the Gift screen. The Bond rewards screen will also show that it can be scrolled.
+【プロフィールと称号】,[Profile and Titles]
+· 選択中の称号を、フレンド画面、チャット、チーム画面に表示します。「危機討伐」やマルチプレイ中にも確認できるようにします。,"· Your selected Title will appear on the Friends screen, in chat and on the team screen, and can also be seen during ""Crisis Hunt"" and in Multiplayer."
+· プロフィールカードに表示するアイコン、アイコンフレーム、キャラクタースタンドの並び順と通知表示を調整します。また、「外見変更」画面から初期の見た目に戻せるようにします。,"· We will adjust the order and notifications of icons, Icon Frames and character Stands shown on the Profile Card. You will also be able to return to your original look from the ""Edit Appearance"" screen."
+· 誕生日の設定時には確認画面を追加します。一度確定すると変更できません。2月29日を選んだ場合は、誕生日のプレゼントがその年の2月28日または29日に届くこともご案内します。,"· A confirmation screen will be added when setting your birthday, which cannot be changed once confirmed. If you choose February 29, you will be told that your birthday gift arrives on February 28 or 29 of that year."
+【イベント、ショップ、メール】,"[Events, Shop and Mail]"
+· ショップのキボのタマゴに内容確認ボタンを追加し、孵化する可能性のあるキボを見られるようにします。,"· Kibo Eggs in the shop will get a button to check their contents, showing which Kibo can hatch from them."
+· ショップで購入した際の演出は、アイテムの獲得画面を閉じた後に再生するようにします。,· The purchase animation in the shop will play after you close the item obtained screen.
+· ショップ画面について、横長の画面でのレイアウトと背景の明るさを調整します。また、寒悠悠のボイスをランダム再生に変更し、画面内での表示サイズも見直します。,"· We will adjust the shop screen's layout on wide screens and its background brightness. Han Youyou's voice lines will play in random order, and her size on screen will be revised."
+· 期間限定イベント画面のショップ入口に、そのイベントで獲得した通貨の数を表示します。入手数に上限があるイベントでは上限も示し、あとどれだけ獲得できるか分かるようにします。,"· The shop entry on limited-time event screens will show how much of that event's currency you have earned. For events with a cap, the cap will be shown too, so you can see how much more you can earn."
+· 期間限定イベントのショップでは、そのバージョンで獲得したショップ通貨の累計と、現在の所持数を表示します。,· Limited-time event shops will show the total shop currency earned in that version and how much you currently have.
+· 期間限定イベントのショップでは、商品を段階ごとに開閉できるようにします。売り切れた商品には「売り切れ」と表示し、その段階の商品がすべて売り切れると自動で折りたたみます。開閉状態はログアウトするまで保持されます。,"· In limited-time event shops, you will be able to expand and collapse items by tier. Sold-out items will show ""Sold Out,"" and a tier collapses automatically once everything in it is sold out. Expanded and collapsed states are kept until you log out."
+· 画面左側の主な商品には、どの段階の商品かを明記します。右側の商品一覧と左側の表示には、通貨不足や「売り切れ」などの状態を同じように反映します。,"· The featured items on the left will say which tier they belong to. The item list on the right and the display on the left will show states such as insufficient currency and ""Sold Out"" the same way."
+· 再ログイン後は、売り切れた段階を折りたたみ、それ以外を開いた状態で表示します。また、鍵のアイコンが価格に重ならないようにします。,"· After logging in again, sold-out tiers will be collapsed and the others expanded. The lock icon will also no longer overlap prices."
+· イベント一覧に遊び方の説明を追加し、報酬情報と通知表示も見直します。,"· The event list will get a how-to-play explanation, and reward info and notifications will be revised."
+· メールの「一括受け取り」は、古いメールから順に処理します。バッグがいっぱいで受け取れない報酬があっても、そのメールを飛ばしてほかのメールの報酬を受け取ります。その際は「バッグがいっぱいのため、一部の報酬を受け取れませんでした」と表示します。,"· Mail ""Claim All"" will process mail from oldest to newest. If a reward can't be claimed because your Bag is full, that mail is skipped and rewards from the other mail are still claimed, with the message ""Some rewards could not be claimed because your Bag is full."""
+· 各期の「プロミリア漫遊記」が終了する前に、メールでお知らせします。,"· You will be notified by mail before each season of the ""Promilia Travel Log"" ends."
+· カスタマーサポートから新しい返信が届いた場合、ゲーム内の「設定」→「アカウント」→「アカウント設定」に通知を表示します。,"· When Customer Support sends you a new reply, a notification will appear under ""Settings"" → ""Account"" → ""Account Settings"" in the game."
+不正なツールや外部プログラムの使用については、調査と対応を続けています。チートツールやスクリプトなどの使用が確認されたアカウントには、『アズールプロミリア』利用規約に基づき、適切に対処します。こうしたツールは使用しないようお願いいたします。不正行為を見かけた場合は、ゲーム内の「設定」→「アカウント」→「カスタマーサポート」からお知らせください。内容を確認のうえ、対応します。,"We continue to investigate and act against the use of unauthorized tools and external programs. Accounts confirmed to use cheat tools, scripts or similar will be dealt with appropriately under the ""Azur Promilia"" Terms of Service. Please do not use such tools. If you see cheating, please report it through ""Settings"" → ""Account"" → ""Customer Support"" in the game, and we will look into it."
+開発や不具合調査に使う仕組みも整え、問題の発見から修正までをより早く進められるようにしていきます。,"We are also improving the systems we use for development and bug investigation, so we can find and fix problems faster."
+皆さまが『アズールプロミリア』とともに歩んでくださることが、私たちの何よりの力になっています。日頃の応援と、より良い作品にするために寄せていただいた数々のご意見への感謝を込めて、現行バージョン中にいくつかのプレゼント企画を順次お届けする予定です。,"Your journey with ""Azur Promilia"" is our greatest source of strength. To thank you for your support and for all the feedback you have given to help us improve, we plan to hold several gift events during the current version."
+12月14日からの「朝露の贈りもの」では、ゲームにログインすると、キャラクタースキン「シンフォーリア・幽庭の浮き舟」と、星臨者の武器スキン「星降りの剣」、ヘッドアクセサリー「星輝の環」を受け取れます。このほかのキャンペーンも順次お届けしますので、楽しみにお待ちください。,"In ""Gifts of Morning Dew,"" starting December 14, logging in to the game will get you the Character Skin ""Symphoria: A Boat in the Quiet Garden,"" the Starborn weapon skin ""Starfall Sword"" and the head accessory ""Starglow Halo."" More campaigns will follow, so stay tuned."
+プロミリア大陸で冒険を始めてくださったことに、改めて感謝します。これからの旅にも私たちからの感謝の気持ちを添えられたら幸いです。引き続き、遊んで感じたことをお聞かせください。皆さまの声を受け止め、ゲームの内容も遊び心地も磨き続けます。より良い冒険をお届けするため、チーム一同、力を尽くしてまいります。,Thank you again for beginning your adventure on the continent of Promilia. We hope our gratitude can accompany you on the journey ahead. Please keep telling us what you think as you play. We will take your feedback to heart and keep polishing both the content and how the game feels to play. The whole team will do its best to bring you an even better adventure.
+いつも『アズールプロミリア』を応援してくださり、ありがとうございます。皆さまがともに歩んでくださるからこそ、この冒険には意味が生まれます。,"Thank you, as always, for supporting ""Azur Promilia."" This adventure has meaning because you walk it with us."
+『アズールプロミリア』開発チーム,"The ""Azur Promilia"" Development Team"
