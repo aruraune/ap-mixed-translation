@@ -7318,8 +7318,8 @@ They're a bargain, so come back anytime."
 ここでは、小玉さんの現在の<color={highlight}>『修行段階』</color>、<color={highlight}>『修行ステータス』</color>、発動中の<color={highlight}>『奇縁』</color>を確認できるよ。,3,"Here you can see Xiaoyu's current <color={highlight}>""Training Stage""</color>, <color={highlight}>""Training Stats""</color>, and active <color={highlight}>""Rare Bonds""</color>."
 『修行』で、小玉さんのステータスと<color={highlight}>『修行段階』</color>を高められるにゃ。,3,"Training raises Xiaoyu's stats and <color={highlight}>""Training Stage""</color>."
 時間は限られてるし、さっそく小玉さんに今日の修行をはじめてもらおう！,3,"Time's limited, so let's get Xiaoyu started on today's training!"
-修行方針ごとに、対応する修行ステータスが<color={highlight}>上昇</color>するの。,3,Each focus <color={highlight}>raises</color> a different training stat.
-修行方針を選ぶと、右側で今回の修行で上昇する予定のステータスと、修行効果全体のボーナス倍率を確認できるにゃ。,3,Pick a focus to see which stats will increase and the overall training bonus multiplier on the right.
+修行方針ごとに、対応する修行ステータスが<color={highlight}>上昇</color>するの。,3,Each training focus <color={highlight}>raises</color> its corresponding training stats.
+修行方針を選ぶと、右側で今回の修行で上昇する予定のステータスと、修行効果全体のボーナス倍率を確認できるにゃ。,3,Select a training focus to see the projected stat gains and the overall training bonus multiplier on the right.
 修行中は、縁を結んだ仲間やキボも小玉さんに手を貸して、修行を助けてくれるからね！,3,Friends and Kibo Xiaoyu has bonded with can help her train!
 遊歴でたくさんの仲間やキボと縁を結んで、修行が順調に進むように力を貸してもらおう！,3,Build bonds with lots of friends and Kibo on your travels. They'll help keep training on track!
 法力は塗山一族の修行の基礎。法力の修行をすると、小玉さんの総合戦闘力が上昇するから、序盤の修行に適してるよ。,3,"Magic is the foundation of Tushan clan training. Raising it boosts Xiaoyu's overall combat power, so it's a good place to start."
@@ -28059,7 +28059,7 @@ Day Three: ""Rainbow Crystal"" x300, ""Uni"" x30000"
 独特の風味の果物や殻が硬くてなかなか割れない果物もあるけれど、こういった贈りものを喜ぶ者はいるはずだ。,1,"Some of the fruit tastes unusual, and some shells are almost impossible to crack. Still, someone is bound to appreciate a gift like this."
 フリスの花屋の老店主いわく、「美しい花束は、美しい者にこそ相応しい」。,1,"In the words of an old Fleece florist, ""Beautiful flowers belong in beautiful hands."""
 刺繍されているルビッツはいまにも動き出しそうだ――「食べちゃだめだよ！ハンカチもルビッツも！」,1,"The embroidered Rubitz seems to be about to start moving—""Don't eat it! Handkerchiefs and Rubitz!"""
-革張りの手帳。仲間に贈ると好感度がアップする。,1,A leatherbound notebook. Give it to a companion to raise Bond.
+革張りの手帳。仲間に贈ると好感度がアップする。,1,A notebook with a leather cover. Give it to a companion to raise Bond.
 忘れたくないことは、すぐに書き留めておくべきだ。,1,"If there's something you don't want to forget, write it down right away."
 「この引換券を星臨者の農園のリリカのところに持っていけば、特盛炙り肉丼と交換できる。1回につき1枚のみ使用可能で、使用期限なし」,1,"""Take this voucher to Lilica at the Starborn's Farm to redeem it for a Hearty Seared Meat Bowl. Only 1 voucher can be used at a time. It never expires."""
 花草の優しい香りが広がる。お茶好きの仲間が喜ぶだろう。,1,A gentle scent of flowers and herbs fills the air. A companion who enjoys tea would love it.
@@ -56389,20 +56389,20 @@ We have to tell the Village Chief what happened here."
 まずは一番シンプルなところからだ。|まずは一番シンプルなところから。,1,Let's start with the easiest part.|Let's start with the easiest part.
 "凶獣と進化教団が攻めてきそうな道に<color=#fed196>防衛柵</color>を設置する。
 それで陣地の礎を作るんだ。|凶獣と進化教団が攻めてきそうな道に<color=#fed196>防衛柵</color>を設置する。
-それで陣地の礎を作るの。",1,"We'll put up <color=#fed196>barricades</color> on the routes the fiendbeasts and the Evolutionary Order are likely to take.
-That'll give us the beginnings of a defensive position.|We'll put up <color=#fed196>barricades</color> on the routes the fiendbeasts and the Evolutionary Order are likely to take.
+それで陣地の礎を作るの。",1,"We'll put up <color=#fed196>barricades</color> along the road the fiendbeasts and the Evolutionary Order are likely to take.
+That'll give us the beginnings of a defensive position.|We'll put up <color=#fed196>barricades</color> along the road the fiendbeasts and the Evolutionary Order are likely to take.
 That'll give us the beginnings of a defensive position."
 "じっちゃんの若いころの話
 ほんとのことだったりしてな。",1,"Maybe those stories about Grandpa
 when he was young really were true."
 "あたしたちで矢塔を守るのだ！
 後方が襲われたらマズいぞ！",1,"We've got to defend the archer tower!
-We're in trouble if they get behind us!"
+We can't let them hit us from behind!"
 え！？キミまで？,1,What?! You're helping too?
 フォーレ？助けてくれるのですか？,1,Fore? Will you help us?
 フフッ！,1,Fwoosh!
-へ、平気よ！,1,I-I'm fine!
-アタシも行くわ！,1,I'm coming too!
+へ、平気よ！,1,I-I'm all right!
+アタシも行くわ！,1,I'll come too!
 "カタルさん、もうすこし下がって。
 突っ込みすぎると敵に包囲されてしまいます！",1,"Katalua-san, please fall back a little.
 If you charge in too far, the enemy will surround you!"
@@ -56493,8 +56493,8 @@ unless we do something about those flames."
 逃げるしかないじゃないか！",1,"What...
 Then all we can do is run!"
 "凶獣が引き寄せられています……
-気を抜かないでください！",1,"It's drawing in fiendbeasts...
-Stay on your guard!"
+気を抜かないでください！",1,"Fiendbeasts are being drawn here...
+Don't let your guard down!"
 狼の群れはもう逃げません――,1,The wolves are done running—
 はっ――この一撃で貴様らを殲滅してやる！,1,Hah—I'll wipe you all out with this one blow!
 "竜人の悲願……貴様らのような
@@ -61953,7 +61953,7 @@ I will find a way to stop the marauding beasts!"
 （略奪の獣……これがシャルル村の伝説に出てくる、百朔前の災厄）,1,"(Marauding beasts... So this is the calamity from Charlulu Village's legends, a hundred cycles ago.)"
 （メーツァはそのころから、関わっていたんだ……）,1,(Metsa was involved even back then...)
 やめて！戻ってきて！,1,Stop! Come back!
-どうして……どうしてこんなことに……,1,Why... Why did it have to end like this...?
+どうして……どうしてこんなことに……,1,Why... why did this happen...?
 "私たちは村長さまのところに行きましょう。
 メーツァ姉さんに頼まれたことをお伝えしなくては。",1,"We should go see the Village Chief.
 We still need to pass on Metsa-nee's message."
@@ -62001,7 +62001,7 @@ Those cards went zip, zip, zip! She made a fool of me!"
 とにかくあの女を見つけ出さなきゃ。",1,"What she came to do... Was she after Luruka from the start?
 Either way, I have to find her.|What she came to do... Was she after Luruka from the start?
 Either way, I have to find her."
-凶獣！,1,Fiendbeast!
+凶獣！,1,Fiendbeasts!
 スーニヤの侵蝕が広がっています……急ぎましょう！,1,Sunya's Erosion is spreading... We must hurry!
 放っておくと、谷全体が侵蝕されちゃうなんて……,1,"If we leave it alone, the whole valley could end up like this..."
 そんなことが……ホントに起こるのか？,1,Could that really happen?
@@ -116891,7 +116891,7 @@ and meet with the Aiolian."
 領主の孫娘です。コムギって呼んでね！",1,"I'm Komugi Hellwen.
 The lord's granddaughter. Just call me Komugi!"
 あっ、あそこにいるのはーー,1,"Oh, look who's over there—"
-このまえは、アニスに助けられたんだ。|このまえは、アニスに助けられたの。,1,Anais saved me the other day.|Anais saved me the other day.
+このまえは、アニスに助けられたんだ。|このまえは、アニスに助けられたの。,1,Anais helped us out the other day.|Anais helped us out the other day.
 テララ、ここに残るのはどうかな。,1,"Terara, how about you stay here?"
 "ん？コムギちゃんだ！なんかおもしろそうなニオイがする！
 コムギちゃん～！こっちこっち～！",1,"Hm? It's Komugi-chan! I smell something interesting!
@@ -120547,7 +120547,7 @@ By then the berry juice had hardened..."
 "その泣き声を頼りに先代<ruby=ホークガル>鷹主</ruby>がやって来て、
 私たちを里まで連れ帰ってくれた。",1,"Guided by those cries, the previous <ruby=Hawkguard>Hawk Lord</ruby> came and
 carried us back to the village."
-『みんな』でルダリスを倒そう！,1,"Let's defeat Rudalis, ""all of us"" together!"
+『みんな』でルダリスを倒そう！,1,"""All of us"" vs Rudalis!"
 待って——地面を見て！,1,Wait—look at the ground!
 "飛空船の空港はフリスで最も重要な施設のひとつなの。
 プロミリア大陸の各地からやってくる観光客のほとんどは、
