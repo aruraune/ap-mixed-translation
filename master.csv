@@ -2293,7 +2293,7 @@ EX,10,EX
 会心ダメージ増加,10,CRIT DMG Up
 風の囁き,10,Wind's Whisper
 アイロ,10,Airo
-エレキカッター,10,Electrocutter
+エレキカッター,10,Boltantis
 ピーチィ,10,Peachy
 ブラウディ,10,Browdy
 ボールモウ,10,Ballmou
@@ -7856,11 +7856,11 @@ Unlocked by obtaining ""Corovulpe: Midnight Etiquette"""
 "やる気満々、元気いっぱい。運動するのに最適だ。
 装飾「マスティーバ・躍動する活力」獲得で解放",3,"Full of energy and raring to go. Just the thing for a workout.
 Unlocked by obtaining ""Master Beaver: Boundless Energy"""
-装飾「エレキカッター・ピクセルの奇想」獲得で解放,3,"Unlocked by obtaining ""Electrocutter: Pixel Whimsy"""
+装飾「エレキカッター・ピクセルの奇想」獲得で解放,3,"Unlocked by obtaining ""Boltantis: Pixel Whimsy"""
 クラシックなピクセルスタイルの装飾。ユニークでミステリアス。,3,"A classic pixel-style ornament. One of a kind, with a touch of mystery."
 "クラシックなピクセルスタイルの装飾。ユニークでミステリアス。
 装飾「エレキカッター・ピクセルの奇想」獲得で解放",3,"A classic pixel-style ornament. One of a kind, with a touch of mystery.
-Unlocked by obtaining ""Electrocutter: Pixel Whimsy"""
+Unlocked by obtaining ""Boltantis: Pixel Whimsy"""
 装飾「塗山小玉・桃色うさぎの宴」獲得で解放,3,"Unlocked by obtaining ""Xiaoyu: Pink Bunny Banquet"""
 ひとつ、ふたつ、みっつ……うーん、耳がいっぱい。,3,"One, two, three... Ugh, so many ears."
 「アビィ・羽夢の頌歌」の装飾を獲得後に解放,3,"Unlocked by obtaining the ""Abby: Ode to Dreams of Flight"" decoration"
@@ -11160,8 +11160,8 @@ Its dragon blood inspires instinctive awe in Kibo and even in some of the sapien
 このキボについてはほとんど知られておらず、竜人文明の古い遺物とすら考えられていた。だがその後の研究により、ほかのキボが擬態に用いる構造を、無機質な金属に置き換えているにすぎないことが判明した。この独自の進化をたどった具体的な理由については、いまだ謎に包まれたままである。",2,"An unusual Kibo resembling a praying mantis, though its body is built more like a machine.
 So little was known about it that it was once thought to be a relic of the Dragonkin civilization. Later research showed that it simply uses inorganic metal in place of the structures other Kibo use for mimicry. Why it evolved this way remains a mystery."
 "エレキカッターの全身は、頑丈で冷たい外骨格装甲に覆われている。前足はさらにプラズマを操るチェーンソー構造へと進化しており、ひと目で威圧感が伝わってくる。
-「エレキカッターがバイオゼミを捕らえるとき、その裏でメカ黄雀が狙っていることに気づくのだろうか？」かつて、そんな疑問を口にした者もいた。しかしエレキカッターは、有機物の食料にはさほど興味を示さない。物々しく帯電した前足の最大の用途は、自衛を除けば、エネルギー補給用の鉱物を岩層から掘り出すことくらいである。",2,"Electrocutter is encased in rigid, cold exoskeletal armor. Its forelegs have evolved into plasma-wielding chainsaws, an intimidating sight at a glance.
-Someone once asked, ""When Electrocutter catches a Bio Cicada, does it notice the Mecha Siskin stalking it from behind?"" In fact, organic food holds little interest for Electrocutter. Aside from self-defense, its formidable electrified forelegs are mainly for cutting energy-rich minerals out of rock."
+「エレキカッターがバイオゼミを捕らえるとき、その裏でメカ黄雀が狙っていることに気づくのだろうか？」かつて、そんな疑問を口にした者もいた。しかしエレキカッターは、有機物の食料にはさほど興味を示さない。物々しく帯電した前足の最大の用途は、自衛を除けば、エネルギー補給用の鉱物を岩層から掘り出すことくらいである。",2,"Boltantis is encased in rigid, cold exoskeletal armor. Its forelegs have evolved into plasma-wielding chainsaws, an intimidating sight at a glance.
+Someone once asked, ""When Boltantis catches a Bio Cicada, does it notice the Mecha Siskin stalking it from behind?"" In fact, organic food holds little interest for Boltantis. Aside from self-defense, its formidable electrified forelegs are mainly for cutting energy-rich minerals out of rock."
 グリファの翼は小さく柔らかで、硬い角はまだ生えておらず、もふもふとした手触りが心地よい。多くのグリファは明るい性格をしており、根気よく寄り添えばやがて友情を築くことができる。,2,"Griffa has small, soft wings, hasn't yet grown its hard horns, and feels wonderfully fluffy to the touch. Most Griffa are sunny-tempered. Spend time with one patiently and you'll eventually earn its friendship."
 グリフォンの前脚には鋭い爪があり、四肢は力強く、しっぽはしなやかで、風に対する感知力と親和性を備えている。普段はおとなしいが、勝利したときだけ、胸を張るような素振りを見せる。,2,"Griffon has sharp talons on its forelegs, powerful limbs, a supple tail, and an affinity for the wind that lets it sense changes in the air. It is usually docile and only seems to puff out its chest after a victory."
 ウィングリフは豊かで美しい羽根を持ち、力強い両翼で高空を長時間・長距離飛び続けることができる。その性格は穏やかで忠実、気品にあふれている。同行するキボ仲間として、ウィングリフは騎士たちの間で高い人気を誇る。,2,"Wingriffs have rich, beautiful wings, and can fly high for long periods and long distances with their powerful wings. Their personality is gentle, faithful, and elegant. As a fellow Kibo companion, Wingriff is highly popular among knights."
@@ -13374,7 +13374,7 @@ Born from the Star Vessel, this pure life bears the blessing of Dark and waits t
 木霊族,2,Sylvan
 特殊類,2,Special Lifeforms
 シュネルフ系,2,Schnelf Family
-エレキカッター系,2,Electrocutter Family
+エレキカッター系,2,Boltantis Family
 ペガサスノヴァ系,2,Pegasus Nova Family
 ライカウモ系,2,Striyak Family
 フォローグ系,2,Folrog Family
@@ -13398,7 +13398,7 @@ Born from the Star Vessel, this pure life bears the blessing of Dark and waits t
 タウリックが生まれ持った、もともとの姿。,2,Taurick's natural form.
 クローネックが生まれ持った、もともとの姿。,2,Corovulpe's natural form.
 マスティーバが生まれ持った、もともとの姿。,2,Master Beaver's natural form.
-エレキカッターが生まれ持った、もともとの姿。,2,Electrocutter's natural form.
+エレキカッターが生まれ持った、もともとの姿。,2,Boltantis's natural form.
 パラメータ,2,Parameters
 ライティング,2,Lighting
 シーンモード,2,Scene Mode
@@ -29786,7 +29786,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ピョンルーの共鳴,1,Airay Resonance
 ピョンルー、フライリー、メテオールの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Airay, Flyly, or Staray."
 エレキリーの共鳴,1,Electrily Resonance
-エレキリー、エレキカッターの源脈の育成に使用できる。,1,Used to develop the Wellspring of Electrily or Electrocutter.
+エレキリー、エレキカッターの源脈の育成に使用できる。,1,Used to develop the Wellspring of Electrily or Boltantis.
 スノボウの共鳴,1,Snowbow Resonance
 スノボウ、スノウミー、シャルビットの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Snowbow, Snowmy, or Sharbit."
 グラゴの共鳴,1,Grago Resonance
@@ -41081,24 +41081,24 @@ HPのトーテム3,1,HP Totem 3
 エレキリーの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Electrily's Talents to Rank B
 エレキリーの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Electrily's Talents to Rank A
 エレキリーの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Electrily's Talents to Rank S
-エレキカッターのアクティブスキルを3回発動する,1,Use Electrocutter's Active Skill 3 times
-エレキカッターのアクティブスキルを10回発動する,1,Use Electrocutter's Active Skill 10 times
-エレキカッターのアクティブスキルを15回発動する,1,Use Electrocutter's Active Skill 15 times
-エレキカッターのアクティブスキルを25回発動する,1,Use Electrocutter's Active Skill 25 times
-エレキカッターのアクティブスキルを50回発動する,1,Use Electrocutter's Active Skill 50 times
-エレキカッターのレベルを30にする,1,Raise Electrocutter to Lv. 30
-エレキカッターのレベルを50にする,1,Raise Electrocutter to Lv. 50
-エレキカッターのレベルを60にする,1,Raise Electrocutter to Lv. 60
-エレキカッターのレベルを70にする,1,Raise Electrocutter to Lv. 70
-エレキカッターのレベルを80にする,1,Raise Electrocutter to Lv. 80
-エレキカッターのレベルを90にする,1,Raise Electrocutter to Lv. 90
-エレキカッターのレベルを100にする,1,Raise Electrocutter to Lv. 100
-エレキカッターの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Electrocutter's Talents to Rank E
-エレキカッターの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Electrocutter's Talents to Rank D
-エレキカッターの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Electrocutter's Talents to Rank C
-エレキカッターの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Electrocutter's Talents to Rank B
-エレキカッターの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Electrocutter's Talents to Rank A
-エレキカッターの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Electrocutter's Talents to Rank S
+エレキカッターのアクティブスキルを3回発動する,1,Use Boltantis's Active Skill 3 times
+エレキカッターのアクティブスキルを10回発動する,1,Use Boltantis's Active Skill 10 times
+エレキカッターのアクティブスキルを15回発動する,1,Use Boltantis's Active Skill 15 times
+エレキカッターのアクティブスキルを25回発動する,1,Use Boltantis's Active Skill 25 times
+エレキカッターのアクティブスキルを50回発動する,1,Use Boltantis's Active Skill 50 times
+エレキカッターのレベルを30にする,1,Raise Boltantis to Lv. 30
+エレキカッターのレベルを50にする,1,Raise Boltantis to Lv. 50
+エレキカッターのレベルを60にする,1,Raise Boltantis to Lv. 60
+エレキカッターのレベルを70にする,1,Raise Boltantis to Lv. 70
+エレキカッターのレベルを80にする,1,Raise Boltantis to Lv. 80
+エレキカッターのレベルを90にする,1,Raise Boltantis to Lv. 90
+エレキカッターのレベルを100にする,1,Raise Boltantis to Lv. 100
+エレキカッターの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Boltantis's Talents to Rank E
+エレキカッターの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Boltantis's Talents to Rank D
+エレキカッターの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Boltantis's Talents to Rank C
+エレキカッターの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Boltantis's Talents to Rank B
+エレキカッターの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Boltantis's Talents to Rank A
+エレキカッターの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Boltantis's Talents to Rank S
 グレイニーのアクティブスキルを3回発動する,1,Use Grainy's Active Skill 3 times
 グレイニーのアクティブスキルを10回発動する,1,Use Grainy's Active Skill 10 times
 グレイニーのアクティブスキルを15回発動する,1,Use Grainy's Active Skill 15 times
@@ -47919,7 +47919,7 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 障子に月が映り、ほのかに木の香りが漂う。修行と刀の稽古を終えた後、ここは彼女が心を休め、穏やかな日常を取り戻す場所となる。,1,"The moon shines on the paper screens, and a faint scent of wood hangs in the air. After training and sword practice, she comes here to put her mind at ease and find peace in the familiar rhythms of her day."
 期間限定コレクション,1,Limited-Time Collection
 新規乗りもの,1,New Mount
-エレキカッター・ピクセルの奇想,1,Electrocutter: Pixel Whimsy
+エレキカッター・ピクセルの奇想,1,Boltantis: Pixel Whimsy
 プレミアム漫遊記アドバンス,1,Premium Travel Log Plus
 目標地点1,1,Objective 1
 キボスポット1,1,Kibo Spot 1
@@ -50064,7 +50064,7 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 星彩のメテオール,1,Starlit Staray
 このキボはまだ発見されていません。芽吹の谷-影蝕の崖北部で探せます。,1,"You haven't discovered this Kibo yet. Look north of Shadow Cliff, Sprout Valley."
 星彩のエレキリー,1,Starlit Electrily
-星彩のエレキカッター,1,Starlit Electrocutter
+星彩のエレキカッター,1,Starlit Boltantis
 "タナはルルカの一番のパートナーだ。すこし気性が荒いところはあるが、とても賢く、だれよりも忠実である。
 百朔前、タナは北の寒冷地から芽吹の谷へとやってきた。そしてこの地でルルカと出会い、互いに親密なパートナーとなった。
 以来、フィンヴォルフもまたこの地に根を下ろすようになったのだ。",1,"Tana is Luruka's closest partner. A little hot-tempered, but very clever and more loyal than anyone.
@@ -50614,7 +50614,7 @@ Born from the Star Vessel, this pure life holds an unknown power of nature and w
 クローネック用の衣装セット。その優雅さはいつまでも色あせない。,1,"An outfit set for Corovulpe, with an elegance that never fades."
 マスティーバ用の衣装セット――生命は運動にあり！,1,Master Beaver Set: Get Moving!
 クラシックなピクセル風の装い。独特で神秘的。,1,"A classic pixel-art look, distinctive and mysterious."
-エレキカッター用の装い。ピクセル迷彩に、視覚的な煙。,1,"An outfit for Electrocutter, with pixel camouflage and a smoky visual effect."
+エレキカッター用の装い。ピクセル迷彩に、視覚的な煙。,1,"An outfit for Boltantis, with pixel camouflage and a smoky visual effect."
 ふわふわ桜ホイップ,1,Fluffy Sakura Whip
 花吹雪のなか、くるくる舞い上がるそれは、花束？妖精？お菓子？――ちがう、キャバードだ！,1,"What's that twirling up through the shower of petals? A bouquet? A fairy? A sweet? No, it's a Cabbird!"
 キャバード用の装い。うららかな春のように舞う。,1,An outfit for Cabbird that dances like a warm spring breeze.
@@ -52719,7 +52719,7 @@ Can trigger while off-field.[6]"
 スターテール,1,Star Tail
 連潮の激流,1,Tidal Torrent
 エレキリーの突撃,1,Electrily's Charge
-エレキカッターの衝撃,1,Electrocutter's Impact
+エレキカッターの衝撃,1,Boltantis's Impact
 ウルの斬撃,1,Ur's Slash
 フィンヴォルフの突撃,1,Luporime's Charge
 桃花の舞,1,Peach Blossom Dance
@@ -89029,10 +89029,10 @@ I'd better see it for myself."
 あそこを見て、あの丸い目！あれが金属の悪魔だよ！……まだ金属を切り刻んでる！,1,Look! Those round eyes! That's the metal demon! ...It's still slicing up metal!
 "思い出した……あれはエレキカッターだ。
 しかも、隣にいるのはその幼体、エレキリーじゃないか。
-無機のエネルギーを吸収するキボで、かなり珍しいんだ！",1,"I remember now... An Electrocutter!
+無機のエネルギーを吸収するキボで、かなり珍しいんだ！",1,"I remember now... An Boltantis!
 And that's its young form, Electrily, beside it.
 They're rare Kibo that absorb inorganic energy!"
-ちぇ、エレキカッター？いきなり襲ってきたりはしないの……？,1,"An Electrocutter...? It won't suddenly attack us, will it...?"
+ちぇ、エレキカッター？いきなり襲ってきたりはしないの……？,1,"An Boltantis...? It won't suddenly attack us, will it...?"
 そんなことはないと思うよ。,1,I don't think  so.
 こちらには気づいていない。,1,They haven't   seen us.
 ああ、どうやら金属にしか興味がないみたいだな。,1,"Yeah, they only seem interested in metal."
@@ -89066,7 +89066,7 @@ We don't want your territory!"
 Let's hope it tells them we mean no harm."
 "寒悠悠が小さな装置を取り出して操作する。
 すると、すぐにエレキカッターの触角から電気の光が消え、エレキカッターが静止して信号を受信しはじめる。",1,"I watched Han Youyou take out a small device and operate it.
-The sparks on Electrocutter's antennae vanished. It stood still, listening for the signal."
+The sparks on Boltantis's antennae vanished. It stood still, listening for the signal."
 聞いてる……どうやら、ちゃんと意味は伝わってるみたいだね！,1,It's listening... I think it understands!
 お願いだからさ……もう二度と感電はごめんだよ……,1,Please... I never want to get shocked again...
 金属片をまた並べはじめたぞ。ということは、和解できたってことかな。,1,They're arranging the scrap metal again. So we're on good terms now?
@@ -89082,13 +89082,13 @@ This array only gathers it.
 They eat electricity. Think of it as their dining room."
 "空気中のエネルギーだけじゃ、こんな陣で雷になるのは無理よ。
 近くになにか特別なものがあって、それに引き寄せられてエレキカッターが来たんだと思う。",1,"There isn't enough energy in the air to make lightning with an array like this.
-Something unusual nearby must have drawn the Electrocutter here."
+Something unusual nearby must have drawn the Boltantis here."
 "たぶん、だれかがここになにかを隠した可能性が高いと思う。
 メルトレイクの環境じゃ、エレキカッターを呼び寄せるものは自然に生まれたりしないから。",1,"I suspect someone hid something here.
-Melt Lake doesn't naturally produce anything that would attract Electrocutter."
-だから、それを見つけ出せば、エレキカッターが穏便に立ち去る方法も見えるんじゃない？,1,"If we find it, we might find a peaceful way to get the Electrocutter to leave."
-兄貴！エレキカッターをだれかがさきに見つけたみたいだ！,1,Boss! Someone found the Electrocutter before us!
-くそっ、出発が遅くなけりゃいまごろ……ってか、こいつらもエレキカッターを狙ってたのか？,1,"Damn it! If we hadn't set off so late... Wait, are they after the Electrocutter too?"
+Melt Lake doesn't naturally produce anything that would attract Boltantis."
+だから、それを見つけ出せば、エレキカッターが穏便に立ち去る方法も見えるんじゃない？,1,"If we find it, we might find a peaceful way to get the Boltantis to leave."
+兄貴！エレキカッターをだれかがさきに見つけたみたいだ！,1,Boss! Someone found the Boltantis before us!
+くそっ、出発が遅くなけりゃいまごろ……ってか、こいつらもエレキカッターを狙ってたのか？,1,"Damn it! If we hadn't set off so late... Wait, are they after the Boltantis too?"
 密猟者が自分から出てきたね……おとなしく縄につくんだ！|密猟者が自分から出てきたね……おとなしく縄について！,1,"Well, the poachers came to us... Surrender quietly!|Well, the poachers came to us... Surrender quietly!"
 さすが{playerName}！あっという間だったね！,1,That's {playerName} for you! Over before we knew it!
 計画に穴が多すぎ……この人たちって、バカなのかな？,1,That plan's full of holes... Are they stupid?
@@ -89102,23 +89102,23 @@ I'm doing a good deed! Why'd you have to beat me up!?"
 あ、兄貴の言う通りっす！,1,Y-yeah! Just like the boss said!
 そういう詭弁は警備隊に言ってくれる？,1,Save that story for the guards.
 キュキュキュキュオン！,1,Chirr-chirr-chirr!
-警備隊がすぐ駆けつけてきて、エレキカッターに麻痺させられた赤蠍団のメンバーを連行していく,1,"I watched the guards hurry over and take away the Red Scorpion members, still paralyzed by Electrocutter."
+警備隊がすぐ駆けつけてきて、エレキカッターに麻痺させられた赤蠍団のメンバーを連行していく,1,"I watched the guards hurry over and take away the Red Scorpion members, still paralyzed by Boltantis."
 "事件の犯人は、あの密猟者たちだったね。
 あの連中が小型のエネルギー装置を使って、エレキカッターをおびき寄せていたんだ。",1,"So the poachers were behind all this.
-They used a small energy device to lure the Electrocutter here."
-その装置を見つけたら、エレキカッターたちは去ってくれるのかな？,1,Will the Electrocutter leave once we find that device?
+They used a small energy device to lure the Boltantis here."
+その装置を見つけたら、エレキカッターたちは去ってくれるのかな？,1,Will the Boltantis leave once we find that device?
 "うまくいけば、エレキカッターはその装置を住処に持って帰るんじゃないかな。
 食べものを巣に持ち帰るキボみたいにね。",1,"With luck, they'll take it home,
 like Kibo carrying food back to their nests."
 それじゃあ、装置を探しに行こう。,1,Then let's go find that device.
 "なるほど、こんなところに隠してあったんだ。しかも周囲をちゃんと偽装して……
 エレキカッターが見つけられなかったわけだね。",1,"So this is where they hid it. Cleverly camouflaged, too...
-No wonder the Electrocutter couldn't find it."
+No wonder the Boltantis couldn't find it."
 赤蠍団の連中が作ったものとは思えないな。装置自体もカモフラージュも精巧だぞ……,1,I doubt Red Scorpion made this. Both the device and the camouflage are too sophisticated...
 彼らの雇い主が技術を提供したんじゃないかな。本当、ずる賢いね。,1,"Their employers probably supplied the technology. Sneaky, aren't they?"
 密猟者を捕まえ続けるよ。そうすれば、いずれ黒幕もシッポを出すと思う。,1,"I'll keep catching poachers. Sooner or later, whoever's behind them will slip up."
-とにかくいまは、エレキカッターの問題を解決することに専念しようよ。,1,"For now, let's deal with the Electrocutter."
-どうぞ、エレキカッター。これが欲しかったんでしょ？,1,"Here you are, Electrocutter. This is what you wanted, isn't it?"
+とにかくいまは、エレキカッターの問題を解決することに専念しようよ。,1,"For now, let's deal with the Boltantis."
+どうぞ、エレキカッター。これが欲しかったんでしょ？,1,"Here you are, Boltantis. This is what you wanted, isn't it?"
 "どこか静かな場所でゆっくり食事をしてね。
 また悪いやつに騙されないように、気をつけるんだよ？",1,"Find somewhere quiet to enjoy your meal.
 And be careful. Don't let anyone trick you again."
@@ -89136,13 +89136,13 @@ Everyone can sleep soundly now."
 We got to see such a rare Kibo for ourselves."
 無駄だなんてとんでもないよ、しっかり収穫はあったって。,1,Wasted? Not at all. We have something to show for it!
 "さっき、立ち去るまえのエレキカッターが、足元になにかあるって合図をくれたの。
-で、よくよく確認したら、これが落ちてたんだ！",1,"Before Electrocutter left, it pointed out something on the ground.
+で、よくよく確認したら、これが落ちてたんだ！",1,"Before Boltantis left, it pointed out something on the ground.
 I took a closer look, and found this!"
 "エレキカッターが持っていかなかったってことは、私たちへのプレゼントっていう意味だよね？
 それなら、ありがたくもらおうじゃない！",1,"It left this behind for us, didn't it? A present!
 We ought to accept it with thanks!"
 すごい、冒険の記念品だ！,1,Wow! A souvenir of our adventure!
-まるで……エレキカッターからの贈りものだね。,1,A gift from Electrocutter...
+まるで……エレキカッターからの贈りものだね。,1,A gift from Boltantis...
 ふふっ、そうかもしれないね！,1,"Hehe, maybe so!"
 "めずらしいキボに会って、悪党を倒して、
 おもしろい記念品まで手に入って……完璧な冒険だったね！",1,"We met a rare Kibo, beat the bad guys,
@@ -100992,9 +100992,9 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 メルトレイクへ向かい、ウォルフが見たものがいったいなんなのか調査しよう。,1,Head to Melt Lake and find out what Wolf saw.
 メルトレイクに到着した。なんと『金属の悪魔』の正体は――,1,"The party reached Melt Lake. The ""metal demon"" turned out to be..."
 なぜこのキボたちが雷鳴を引き寄せるのか突き止めたいところだが、その前に彼らを落ち着かせなければならない。,1,"It's worth finding out why these Kibo attract thunder, but first, calm them down."
-エレキカッターを狙う密猟者がいるとは。すこし懲らしめてやらなければならない。,1,Poachers are after Electrocutter. Teach them a lesson.
-エレキカッターが欲しがっているエネルギー装置を探し出そう。,1,Find the energy device Electrocutter wants.
-エレキカッターが欲しがっているエネルギー装置を渡せば、メルトレイクの雷鳴の問題もきっと解決できるだろう。,1,Giving Electrocutter the energy device it wants should put an end to the thunder at Melt Lake.
+エレキカッターを狙う密猟者がいるとは。すこし懲らしめてやらなければならない。,1,Poachers are after Boltantis. Teach them a lesson.
+エレキカッターが欲しがっているエネルギー装置を探し出そう。,1,Find the energy device Boltantis wants.
+エレキカッターが欲しがっているエネルギー装置を渡せば、メルトレイクの雷鳴の問題もきっと解決できるだろう。,1,Giving Boltantis the energy device it wants should put an end to the thunder at Melt Lake.
 ゴンドーロの町民たちが噂しあっている。いったいなにが起きたのだろう？,1,The people of Gondoro are talking. What happened?
 ボマークが船の積荷をすべて川に落としてしまった。みんなと一緒に拾い集めよう。,1,Puffershark knocked all the boat's cargo into the river. Help everyone fish it out.
 ボマークの生息地へ向かい、ボマークを探して、習性を調べよう。,1,"Go to Puffershark's habitat, find one, and observe its behavior."
@@ -101868,15 +101868,15 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 メルトレイクについて……,1,About Melt Lake...
 メルトレイクへ向かい、状況を確認する,1,Go to Melt Lake and investigate
 ウォルフが言っていたキボを見つける,1,Find the Kibo Wolf mentioned
-エレキカッターとエレキリーを見つける,1,Find Electrocutter and Electrily
-エレキカッターとエレキリーを倒す,1,Defeat Electrocutter and Electrily
-エレキカッターを倒す,1,Defeat Electrocutter
+エレキカッターとエレキリーを見つける,1,Find Boltantis and Electrily
+エレキカッターとエレキリーを倒す,1,Defeat Boltantis and Electrily
+エレキカッターを倒す,1,Defeat Boltantis
 赤蠍団を一掃する,1,Clear out Red Scorpion
-エレキカッターが求めるエネルギー装置を見つける,1,Find the energy device Electrocutter wants
+エレキカッターが求めるエネルギー装置を見つける,1,Find the energy device Boltantis wants
 エネルギー装置を見つける,1,Find the energy device
-エレキカッターにエネルギー装置を渡す,1,Give Electrocutter the energy device
+エレキカッターにエネルギー装置を渡す,1,Give Boltantis the energy device
 エネルギー装置をプレゼントする,1,Offer the energy device as a gift
-エネルギー装置をエレキカッターに渡す。,1,Give the energy device to Electrocutter
+エネルギー装置をエレキカッターに渡す。,1,Give the energy device to Boltantis
 ロフィと話す,1,Talk to Lofi
 岸の石を調べる,1,Inspect the stones on the bank
 ルビーナに軟木を渡す,1,Give Ruby the Softwood
@@ -113977,12 +113977,12 @@ Yellowda is a highly enlightened Kibo that may sink into thought, but never into
 タウリックの初期スキン,1,Taurick's default skin
 クローネックの初期スキン,1,Corovulpe's default skin
 マスティーバの初期スキン,1,Master Beaver's default skin
-エレキカッターの初期スキン,1,Electrocutter's default skin
+エレキカッターの初期スキン,1,Boltantis's default skin
 キャバード用の衣装セット。空への憧れが込められている。,1,An outfit set for Cabbird. It embodies a longing for the sky.
 モルフォーレ用の衣装セット。美しく幻想的な姿が目の前に広がる。,1,"An outfit set for Phantomfly. A beautiful, fantastical figure unfolds before your eyes."
 タウリック用の衣装セット。沸き立ち、燃え上がり、遮るものはなにもない！,1,"An outfit set for Taurick. Surging, blazing, with nothing in the way!"
 クラシックなピクセル風のスキン。独特で神秘的。,1,A classic pixel-style skin. Unique and mysterious.
-エレキカッター用のスキン。ピクセル迷彩に、視覚的な煙。,1,A skin for the Electrocutter. Pixel camouflage with a visual smoke effect.
+エレキカッター用のスキン。ピクセル迷彩に、視覚的な煙。,1,A skin for the Boltantis. Pixel camouflage with a visual smoke effect.
 花吹雪の中、くるくる舞い上がるそれは、花束？妖精？お菓子？――ちがう、キャバードだ！,1,"Twirling up through the flower petal storm... is it a bouquet? A fairy? A sweet? No, it's Cabbird!"
 キャラクター配置,1,Character Placement
 "気の赴くまま、されどそのこだわりには一分の隙もなく。 
@@ -118570,14 +118570,14 @@ Hey Wolf, won't you take me there?"
 僕もついていくよ。それを放置して周辺の住民に危険が及ぶのは避けたいし。|私ついていくよ。それを放置して周辺の住民に危険が及ぶのは避けたいし。,1,I'll come too. I'd rather not leave that thing alone and put the nearby Residents in danger.|I'll come too. I'd rather not leave that thing alone and put the nearby Residents in danger.
 "空気中のエネルギーだけじゃ、こんな陣で雷になるのは無理よ。
 近くに何か特別なものがあって、それに引き寄せられてエレキカッターが来たんだと思う。",1,"With just the energy in the air, a formation like this couldn't produce lightning.
-I think there's something special nearby, and the Electrocutters were drawn to it."
+I think there's something special nearby, and the Boltantis were drawn to it."
 "たぶん、誰かがここになにかを隠した可能性が高いと思う。
 メルトレイクの環境じゃ、エレキカッターを呼び寄せるものは自然に生まれたりしないから。",1,"Most likely, someone hid something here.
-In Melt Lake's environment, nothing that attracts Electrocutters would occur naturally."
+In Melt Lake's environment, nothing that attracts Boltantis would occur naturally."
 密猟者が自分から出てきたね……大人しく縄につくんだ！|密猟者が自分から出てきたね……大人しく縄について！,1,The poacher came out on his own... Come quietly and let us tie you up!|The poacher came out on his own... Come quietly and let us tie you up!
 そいういう詭弁は警備隊に言ってくれる？,1,Why don't you take that sophistry to the Guard Corps?
 "うまくいけば、エレキカッターはその装置を住処に持って帰るんじゃないかな。
-食べ物を巣に持ち帰るキボみたいにね。",1,"If all goes well, the Electrocutter might carry that device back to its nest.
+食べ物を巣に持ち帰るキボみたいにね。",1,"If all goes well, the Boltantis might carry that device back to its nest.
 Just like Kibo carrying food back to its nest."
 "落ち着きがあるし、なんだか神秘的だし、背中は『孤高』て感じだし……
 なんてカッコいいんだ……",1,"So composed, kind of mysterious, and that back just says ""lone wolf""...
@@ -119012,7 +119012,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 香りがついた包装紙をモーキュンに渡し、次の場所まで案内してくれるよう頼もう。,1,Give the scented wrapping paper to Mokoon and ask it to guide you to the next place.
 包装紙をジョイに渡し、何があったのかを説明した後――,1,After handing the wrapping paper to Joy and explaining what happened—
 メルトレイクへ向かい、ウォルフが見たものが一体何なのか調査しよう。,1,Head to Melt Lake and investigate just what it was that Wolf saw.
-エレキカッターを狙う密猟者がいるとは。少し懲らしめてやらなければならない。,1,Poachers are targeting Electrocutters? They need to be taught a lesson.
+エレキカッターを狙う密猟者がいるとは。少し懲らしめてやらなければならない。,1,Poachers are targeting Boltantis? They need to be taught a lesson.
 共に過ごすうちに、ティーガはしだいに活発な一面を見せるようになった。だが、どうやら少し焦っている様子で……,1,"As they spent time together, Teaga gradually showed a lively side. But she seemed a little impatient..."
 別れの時、ティーガは遠くからふたりの背中をいつまでも見つめていた……,1,"At the moment of parting, Teaga kept watching the two of them from afar, long after they had gone..."
 シンフォーリアが、ブラウディとの接し方を自ら実演して見せた……,1,Symphoria showed how to approach Browdy herself...
@@ -124817,7 +124817,7 @@ You've lost your past, and I've spent all this time living in mine. But now that
 恒光のドラフィのタマゴ,1,Everlight Draphy Egg
 じっと動かない,1,Motionless
 高く飛ぶために、細部までこだわって仕立てられている。,1,Every detail is made for soaring high.
-エレキカッター用の装い。ピクセル迷彩に、煙のような演出が重なる。,1,"An outfit for Electrocutter, with pixel camouflage and a smoky visual effect."
+エレキカッター用の装い。ピクセル迷彩に、煙のような演出が重なる。,1,"An outfit for Boltantis, with pixel camouflage and a smoky visual effect."
 "ホンモノのお宝は、たぶんここにあるのかも。ん？それがなにかわからないって？大丈夫。お宝は逃げたりしないから、じっくり時間をかけて探そうよ！
 寒悠悠の調律「宝物発見！」を解放すると獲得",1,"The real treasure might be right here. Hm? You don't know what it is? That's okay. Treasure doesn't run away, so let's take our time looking for it!
 Obtained by unlocking Han Youyou's Tuning: ""Treasure Found!"""
@@ -126388,9 +126388,9 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 ……いつもきみが口にしてる『武器アート』がすこし理解できた……ような気がするよ。,1,"...I think I get what you mean by ""weapon art"" now. A little, anyway..."
 カスカード湖のほとりへ,1,Go to the shore of Cascade Lake
 エネルギーコアを見つける,1,Find the energy core
-エレキカッターにエネルギーコアを渡す,1,Give Electrocutter the energy core
+エレキカッターにエネルギーコアを渡す,1,Give Boltantis the energy core
 エネルギーコアをプレゼントする,1,Offer the energy core as a gift
-エネルギーコアをエレキカッターに渡す,1,Give the energy core to Electrocutter
+エネルギーコアをエレキカッターに渡す,1,Give the energy core to Boltantis
 マンドラゴンを渡す,1,Hand in a Mandragon
 装備ダンジョン――大気の抱擁 難易度1,1,Skyward Embrace Lv. 1
 装備ダンジョン――大気の抱擁 難易度2,1,Skyward Embrace Lv. 2
