@@ -389,3 +389,10 @@ Yostar ID連携特典,Yostar ID Link Bonus
 プロミリア大陸で冒険を始めてくださったことに、改めて感謝します。これからの旅にも私たちからの感謝の気持ちを添えられたら幸いです。引き続き、遊んで感じたことをお聞かせください。皆さまの声を受け止め、ゲームの内容も遊び心地も磨き続けます。より良い冒険をお届けするため、チーム一同、力を尽くしてまいります。,Thank you again for beginning your adventure on the continent of Promilia. We hope our gratitude can accompany you on the journey ahead. Please keep telling us what you think as you play. We will take your feedback to heart and keep polishing both the content and how the game feels to play. The whole team will do its best to bring you an even better adventure.
 いつも『アズールプロミリア』を応援してくださり、ありがとうございます。皆さまがともに歩んでくださるからこそ、この冒険には意味が生まれます。,"Thank you, as always, for supporting ""Azur Promilia."" This adventure has meaning because you walk it with us."
 『アズールプロミリア』開発チーム,"The ""Azur Promilia"" Development Team"
+12月9日 00:28 に、データ更新を実施いたしました。,"On December 9 at 00:28, we released a data update."
+■ 不具合の修正,■ Bug Fixes
+・特定の条件で、メインストーリークエスト「あなたに星の輝きを」が正常に進行しない問題,"・Fixed an issue where, under certain conditions, the main story quest ""Starlight for You"" did not progress properly"
+・キャラクタースキン「塗山小玉・桃色うさぎの宴」で、輪郭線の修正後、物理演算による動きに異常が生じ、見た目が不自然になっていた問題,"・Fixed an issue where, after its outline fix, the Character Skin ""Xiaoyu: Pink Bunny Banquet"" had abnormal physics-based movement and looked unnatural"
+・一部のストーリーで、源千代の登場時のモーションに異常が発生する問題,・Fixed an issue where Minamoto Chiyo's entrance animation malfunctioned in some stories
+【実績】,[Achievements]
+・特定の条件で、キボをうっかり倒してしまうことに関連する実績が、意図せず達成される問題,"・Fixed an issue where, under certain conditions, an achievement for accidentally defeating a Kibo was unlocked unintentionally"
