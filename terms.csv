@@ -28,7 +28,7 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 コムギ,167,Komugi,0.92,,0,0.0,Komugi,keep (ours consistent)
 キャバード,166,Cabard,0.68,,0,0.0,Cabbird,official (Lani patch official list = SEA site)
 ファランタ,166,Falanta,0.86,Faridah,42,1.0,Faridah,theirs (reviewed/official)
-トランゴ,154,Trango,0.77,,2,0.0,Trango,make ours consistent
+トランゴ,154,Trango,0.77,,2,0.0,Towtow,official (Manjuu video youtube.com/watch?v=oOU5eBRhAd4 0:38; user confirmed 2026-12-18)
 アイオリアン,153,,0.0,,1,0.0,Aiolian,torikushiii reviewed (user 2026-11-29: prefer tori)
 リリカ,145,Ririka,0.79,Lilica,8,1.0,Lilica,theirs (reviewed/official)
 風隠れ岩,144,Rock,0.98,Windbreak Weir,44,0.98,Windbreak Weir,user pick
@@ -133,11 +133,11 @@ jp,lines,ours,ours_cov,theirs_reviewed,their_rev_lines,their_cov,proposed,reason
 源千代,48,Minamoto,1.0,,0,0.0,Minamoto Chiyo,keep (ours consistent)
 ポニーロ,48,Poniro's,0.46,,0,0.0,Ponylo,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
 スキャーク,48,Skyark's,0.54,,0,0.0,Scareclaw,official (Manjuu promo card / site)
-ツリィフ,48,Tsurifu's,0.38,,1,0.0,Tsulief,torikushiii 1.6.6 (reviewed name)
+ツリィフ,48,Tsurifu's,0.38,,1,0.0,Wood Petals,official (Manjuu video youtube.com/watch?v=oOU5eBRhAd4 1:02; user confirmed 2026-12-18)
 観光客,47,Tourist,0.34,,0,0.0,Tourist,make ours consistent
 ファウンディ,47,Faundi's,0.47,,0,0.0,Foundy,torikushiii reviewed (user 2026-11-29; CPDD/KiboTL names were not official)
 ガドリ,47,Gadri's,0.43,,2,0.0,Gadori,theirs (reviewed lines)
-カメレウス,46,Chameleus,0.33,,0,0.0,Camereus,"torikushiii reviewed (make ours consistent → tori, user 2026-11-29)"
+カメレウス,46,Chameleus,0.33,,0,0.0,Folimelus,official (Manjuu video youtube.com/watch?v=oOU5eBRhAd4 0:44; user confirmed 2026-12-18)
 ハーチャ,46,Hacha's,0.46,,0,0.0,Harcha,Lani + torikushiii agree
 アヴィーナ,45,Aveena,0.87,,0,0.0,Avina,torikushiii 1.6.7 (reviewed name)
 ブルル,45,Bururu's,0.47,,2,0.0,Bunbun,official (KiboTL glossary source; user pick 2026-11-27)

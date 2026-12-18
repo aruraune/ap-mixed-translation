@@ -833,7 +833,7 @@ HP回復,17,HP Recovery
 うん！,17,Yeah!
 ハルシヨン,17,Lepidelic
 ぷーちゃん,17,Pu-chan
-トランゴ,17,Trango
+トランゴ,17,Towtow
 星の律動,17,Star Rhythm
 装備,17,Equipment
 120秒以内にクリア,17,Clear Within 120s
@@ -2732,7 +2732,7 @@ HPシールド,8,HP Shield
 えいやあぁっ！,8,Hyaaah!
 そんな……,8,"Oh, no..."
 あたしに任せて！,8,Leave it to me!
-カメレウス,8,Camereus
+カメレウス,8,Folimelus
 ドロゲコ,8,Drogeco
 シードロ,8,Seadro
 グルマンク,8,Gurumonk
@@ -2806,7 +2806,7 @@ HPシールド,8,HP Shield
 カラー設定,8,Color Settings
 透明度,8,Opacity
 このキボはまだ発見されていません。キボの卵を孵化させると入手できます。,8,You haven't discovered this Kibo yet. Obtain it by hatching a Kibo Egg.
-異彩のツリィフ,8,Variant Tsulief
+異彩のツリィフ,8,Variant Wood Petals
 数値1,8,Value 1
 数値2,8,Value 2
 0.09,8,0.09
@@ -2877,7 +2877,7 @@ HPシールド,8,HP Shield
 ボアラーガ,7,Boaraga
 アズドラーン,7,Drazure
 ツーモ,7,Tsumo
-ツリィフ,7,Tsulief
+ツリィフ,7,Wood Petals
 サラマンド,7,Salamand
 ホークル,7,Hawkle
 シーロック,7,Searock
@@ -3362,7 +3362,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 霧隠れの森へ向かう,6,Go to the Mist-Veiled Forest
 守衛を倒す,6,Defeat the guards
 痕跡を調査する,6,Investigate the traces
-トランゴの位置を確認する,6,Pinpoint Trango's location
+トランゴの位置を確認する,6,Pinpoint Towtow's location
 リリィを探す,6,Find Lily
 フリス市街へ出発する,6,Set out for the city of Fleece
 領主邸へ向かう,6,Go to the Fleece Lord's Manor
@@ -5585,8 +5585,8 @@ I can't leave this cauldron. Would you gather it for me?"
 ペニーを村へ送り届ける,4,Escort Penny back to the village
 護送する,4,Escort
 助けを求める声を確認しに向かう,4,Investigate the cry for help
-迷子になったトランゴを探す,4,Find the missing Trango
-トランゴを連れて帰る,4,Bring Trango back
+迷子になったトランゴを探す,4,Find the missing Towtow
+トランゴを連れて帰る,4,Bring Towtow back
 領主邸に到着する,4,Reach the Fleece Lord's Manor
 中央広場を見て回る,4,Look around Central Plaza
 大門を開けに向かう,4,Go open the gate
@@ -7131,8 +7131,8 @@ Try the different camera features to take great photos!"
 風属性に有利な<color={highlight}>木属性</color>のキボ、クローネックとフォーリーを配置しよう！,3,"Send in Corovulpe and Foley! They're <color={highlight}>Wood</color> Kibo, so they've got the edge against Wind."
 <color={highlight}>属性で有利</color>な場合、キボの与えるダメージが大幅にアップするぞ！,3,"When a Kibo has an <color={highlight}>elemental advantage</color>, it deals a lot more damage!"
 相手がこっちのマグマロスにとって<color={highlight}>不利</color>なマスティーバを出撃させたな！,3,Your opponent sent out Master Beaver! That puts our Magmalos at a <color={highlight}>disadvantage</color>.
-<color={highlight}>入れ替え</color>を使って、マグマロスをカメレウスに入れ替えよう！,3,Use <color={highlight}>Swap</color> to replace Magmalos with Camereus!
-木属性のカメレウスは水属性のマスティーバに対して有利だから、受けるダメージが大きく減るんだ。,3,"Camereus is Wood, so it has the advantage against Master Beaver's Water and takes a lot less damage."
+<color={highlight}>入れ替え</color>を使って、マグマロスをカメレウスに入れ替えよう！,3,Use <color={highlight}>Swap</color> to replace Magmalos with Folimelus!
+木属性のカメレウスは水属性のマスティーバに対して有利だから、受けるダメージが大きく減るんだ。,3,"Folimelus is Wood, so it has the advantage against Master Beaver's Water and takes a lot less damage."
 敵のフィーロックは味方のクローネックに対して<color={highlight}>有利</color>,3,The opponent's Firock has the <color={highlight}>advantage</color> against your Corovulpe.
 <color={highlight}>入れ替え</color>を使って、クローネックをメテオールに入れ替えよう,3,Use <color={highlight}>Swap</color> to replace Corovulpe with Staray.
 水属性のメテオールは火属性のフィーロックに対して有利だから、より大きなダメージを与えることができる。,3,"Water has the advantage over Fire, so Staray deals more damage to Firock."
@@ -8573,7 +8573,7 @@ that she wanted you to sort it out for her."
 キボスキルを発動すれば、目の前の物体を変化させられるかもしれない。,3,A Kibo Skill might change the object ahead.
 村長が裏山の入り口で待っている。彼を探そう。,3,Find the Village Chief at the entrance to the hills behind the village.
 先へ進み、つぎの星脈ノードへ向かおう。,3,Keep going to the next Star Vessel node.
-痕跡はどうやらここで途切れているようだ。トランゴはこの近くにいるかもしれない。,3,The trail seems to end here. The Trango may be nearby.
+痕跡はどうやらここで途切れているようだ。トランゴはこの近くにいるかもしれない。,3,The trail seems to end here. The Towtow may be nearby.
 一晩中リリィの姿を見かけなかった気がする。農園のどこにいるか探してみよう。,3,Lily hasn't been seen all night. Look for Lily on the Farm.
 コムギについていき、一緒にフリス市街を見て回ろう。,3,Follow Komugi on a tour of Fleece.
 幽霊騒ぎの真相を突き止めるには、村の奥へ進まなければならない。そのとき、目の前に謎めいた少女の姿が現れた気がした……,3,"Finding the truth behind the haunting meant going deeper into the village. Just then, a mysterious girl seemed to appear ahead..."
@@ -8588,7 +8588,7 @@ that she wanted you to sort it out for her."
 無事に採鉱場の深部にたどり着いた。そこには壮観な鉱床が広がっているだけでなく、サピッツに襲われている鉱員の姿もあった。サピッツを追い払い、鉱員を助け出そう。,3,"The group reached the depths of the mine, where a spectacular ore deposit came into view. A group of Sapitz was attacking a miner there. Drive them off and rescue the miner."
 ポリーは用意していたフルーツを持ってくるのを忘れてしまった。リッチモモをいくつか集めて、ブルーダに食べさせてあげよう。,3,Polly forgot to bring the fruit. Gather some Rich Momo to feed Bluda.
 火をつける準備をしていると、イザベルはためらいはじめる……,3,Isabelle began to have second thoughts as they prepared to light the fire...
-街にいるトランゴの状態を調べる。,3,Check on the Trango in town.
+街にいるトランゴの状態を調べる。,3,Check on the Towtow in town.
 見つけた貝殻は期待していたものとは違うようだ。場所を変えて、もう一度探してみよう。,3,The shell wasn't quite what the group was looking for. Try searching somewhere else.
 引き続きリリカから畑仕事を学ぶためには、もっと『恩恵石』を集めなければならない。,3,"Gather more ""Blessing Stones"" to continue learning how to farm from Lilica."
 ブセラと一緒にガヤックたちの痕跡を探そう。,3,Look for Gayak's trail with Busera.
@@ -11135,7 +11135,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 タイダレストはある意味では、水の意志の化身ともいえる。強大な力を手に入れたタイダレストだが、温厚なところは変わっておらず、性質は優しく和やかな雰囲気を好む。,2,"In a sense, Tidalest embody the will of water. Great power has done nothing to change their gentle disposition. Kindly by nature, they prefer peaceful surroundings."
 活動的で好奇心が強く、にぎやかな雰囲気が好き。怒っているように見えるが、実際はそれほどでもない。,2,"Active and curious, Fifi enjoy lively surroundings. They look angry, but their temper is milder than it appears."
 ツーモは周囲の世界を知り、冒険することに憧れており、その目には好奇心の光がきらきらと輝いている。生まれつき植物との親和性が高く、植物に触れることで生育状況を把握し、必要とするものや状態を判断しながら交流することができる。,2,"Tsumo long to learn about the world around them and set off on adventures, their eyes sparkling with curiosity. They have a natural affinity for plants. By touching one, they can tell how well it's growing and respond to its condition and needs."
-多芸で優雅なツリィフは頭に薄い黄色の花があり、手にはいつも蔓の竪琴を持っている。性格は朗らかかつ友好的で、美しい竪琴の音を奏で、周囲の生きものとの交流を好む。天気がよい日は心地よい音を奏でながら森を散歩するのがお気に入り。,2,"Graceful and gifted, Tsulief wear pale yellow flowers on their heads and always carry harps made from vines. They're cheerful and friendly, and enjoy playing beautiful music to interact with nearby creatures. On a fine day, there's nothing they like more than strolling through the forest and playing a soothing tune."
+多芸で優雅なツリィフは頭に薄い黄色の花があり、手にはいつも蔓の竪琴を持っている。性格は朗らかかつ友好的で、美しい竪琴の音を奏で、周囲の生きものとの交流を好む。天気がよい日は心地よい音を奏でながら森を散歩するのがお気に入り。,2,"Graceful and gifted, Wood Petals wear pale yellow flowers on their heads and always carry harps made from vines. They're cheerful and friendly, and enjoy playing beautiful music to interact with nearby creatures. On a fine day, there's nothing they like more than strolling through the forest and playing a soothing tune."
 ツルネフィの性格は比較的落ち着いている。散歩をしながら音楽を奏でることを好むが、通常は気に入った場所をうろついている程度である。曲を奏でながら風の力を借り、枝についた綿毛から落ちた花粉を運んでいく。ツルネフィの通りすぎたあとにはお気に入りの植物が生えているので、すぐにわかる。,2,"Tsurnefi are fairly laid-back. They like to play music as they walk, though they usually just wander around a spot they like. As they play, they call on the wind to carry pollen shed by the tufts on their branches. You can spot where a Tsurnefi has passed by the plants it favors growing in its wake."
 トリマンダの体には三角錐のような硬い拳が備わっている。その姿はとても威圧的で、並外れた戦闘力を持ち、硬い外殻が攻守を兼ね備える。敵に回せば厄介だが、味方になればとても頼もしい。,2,"Trimanda have hard fists shaped like triangular pyramids. Their imposing appearance matches their exceptional fighting power, and their hard shells are as useful on offense as on defense. They make formidable foes and reliable allies."
 古のキボ『翼竜』に属する。賢く、勘が鋭い。乾燥した場所を好み、縄張りに入ってきた水属性のキボを追い出そうとする。,2,"A member of the ancient ""Winged Dragon"" Kibo lineage. Clever and perceptive, it favors dry places and tries to drive Water Kibo out of its territory."
@@ -11202,7 +11202,7 @@ They are extremely wary in unfamiliar surroundings and may turn aggressive. They
 暗く静かな場所を好む気性の荒い小型キボ。体力は低く、移動速度もはやくない。飛行は完全に魔力に依存していて、背中の小さな翼は戦闘と体勢維持のためだけに使われている。,2,"A small, ill-tempered Kibo that favors dark and quiet places. Cheeky have little stamina and don't move very quickly. They rely entirely on magic to fly, using the little wings on their backs only to fight and keep their balance."
 光や音にとても敏感で短気なキボ。長時間の浮遊飛行ができる。ほかのキボが近づいてくることに気づくと、そっと背後に回り込み、油断している隙にその不気味な『笑顔』で驚かせる。,2,"A short-tempered Kibo, highly sensitive to light and sound. Titterbat can hover for long periods. When one notices another Kibo approaching, it slips behind it and waits for its guard to drop before startling it with an eerie ""smile."""
 薄暗い区域に生息するキボ。長時間の浮遊飛行が可能で、音を立てずに活動できる。ほかのキボの接近に気づくと、まずは威嚇して追い払おうとするが、それが叶わなかった場合は怒り出す。その際は顔から笑みが消え、直接危害を加えるなど荒っぽい手段に訴えてくる。,2,"A Kibo that lives in dimly lit places. Cheshabat can stay aloft for a long time and move without a sound. When one notices another Kibo approaching, it first tries to scare it away. If that fails, it gets angry. The smile vanishes from its face, and it resorts to rougher measures, including attacking outright."
-世界各地に生息する、とても温厚な性格のキボ。荷運びの能力に優れ、見つけた食べものやおもしろいと感じたものを背中に載せるのが好き。しかし、運んでいるうちに落としてしまうので、いつも悩んでいる。,2,"A very gentle Kibo found all over the world. Trango are good at carrying loads and like to pile food or anything interesting on their backs. The trouble is, it always falls off along the way."
+世界各地に生息する、とても温厚な性格のキボ。荷運びの能力に優れ、見つけた食べものやおもしろいと感じたものを背中に載せるのが好き。しかし、運んでいるうちに落としてしまうので、いつも悩んでいる。,2,"A very gentle Kibo found all over the world. Towtow are good at carrying loads and like to pile food or anything interesting on their backs. The trouble is, it always falls off along the way."
 おとなしく優雅な外見に反して、キノカはとても活発だ。その体は俊敏で力強く、森のなかを自由自在に駆け抜ける。よく林の小川のほとりを歩き回っている。,2,"For all their calm grace, Kinoka are remarkably lively. Strong and nimble, they race freely through the forest and are often found wandering along woodland streams."
 ブラウディは一対の巨大で美しい角を持ち、その角は鋭く頑丈だ。体の植物組織は層状になっており、色鮮やかな模様が浮かんでいる。この層構造が、動くときの身を守る盾となっている。,2,"Browdy have a pair of enormous, beautiful horns, both sharp and sturdy. Their bodies are made up of layers of plant tissue with brightly colored patterns. Those layers form a protective shield as the Kibo moves."
 モーニャはすこしやんちゃな性格で、暇なときは遊ぶことを好む。警戒心は弱く攻撃性も低いが、身のこなしは非常に軽やかで、敏感な耳を頼りに大半の危険を察知・回避できる。身を潜めることにも逃げることにも長けている一方で、戦う力はさほど高くない。頭の上の小さな炎は灯りや火種として役立つ程度で殺傷力は低く、戦闘では主に牙と爪に頼ることになる。,2,"Monya has a somewhat mischievous personality and prefers to play when he's free. He's cautious and low-aggressive, but his movements are very light and can detect and avoid most dangers using his sensitive ears. While he excels at hiding and fleeing, his fighting power isn't particularly high. The small flame above his head only serves as a light or spark, but his lethality is low, and in combat, he mainly relies on fangs and claws."
@@ -12870,7 +12870,7 @@ Ooh, this is getting exciting!"
 マスティーバを召喚する,2,Summon Master Beaver
 タウリックを召喚する,2,Summon Taurick
 クローネックを召喚する,2,Summon Corovulpe
-カメレウスを召喚する,2,Summon Camereus
+カメレウスを召喚する,2,Summon Folimelus
 タイダレストを召喚する,2,Summon Tidalest
 その2,2,Part 2
 その3,2,Part 3
@@ -13580,7 +13580,7 @@ EX強度+110,2,EX Power +110
 ハルシィの燐粉,2,Halcy's Phosphorus Powder
 ハルシヨンの燐粉,2,Lepidelic's Wing Dust
 ツーモの芽吹き,2,Tsumo's Sprout
-ツリィフの開花,2,Tsulief's Bloom
+ツリィフの開花,2,Wood Petals's Bloom
 ツルネフィの残響,2,The Reverberation of Tsurnefi
 岩甲の突撃,2,Rock Armor Charge
 貫甲の突撃,2,Armor-Piercing Charge
@@ -14284,7 +14284,7 @@ Continuously restores this Kibo's Energy while waiting to be deployed."
 自身のHPが500増加する。,2,Increases this Kibo's HP by 500.
 自身の防御力が75上昇する。,2,Increases this Kibo's DEF by 75.
 "<img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>水の刻印</color></link>を獲得した時、自身の攻撃力が1%、ブレイク効率が3%上昇する（最大5スタック、効果時間：16秒）。",2,"Gaining <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Mark</color></link> increases this Kibo's ATK by 1% and Break Efficiency by 3% for 16s. Max 5 stacks."
-カメレウスに変身してその場で広範囲を踏みつける。命中した後、エネミーを目まい状態にする（効果時間：5秒）。,2,Transforms into Camereus and stomps a wide area. Inflicts Dizziness on enemies hit for 5s.
+カメレウスに変身してその場で広範囲を踏みつける。命中した後、エネミーを目まい状態にする（効果時間：5秒）。,2,Transforms into Folimelus and stomps a wide area. Inflicts Dizziness on enemies hit for 5s.
 絆心の観測 - 花霞を胸に,2,Heartbond: Blossoms in My Heart
 "私たちは『願った』からまた会えた。
 星の海にあなたの姿が見えたの。",2,"We met again because we both ""wished"" for it.
@@ -15058,7 +15058,7 @@ It all began with one small, wounded Dur..."
 もう、そっちは関係ないのだ！あちこち走り回っちゃだめなのだ！,2,"Oh, forget about that! Stop running off all over the place!"
 ごめん、ノノ、もどる。,2,Sorry. Nono's coming back.
 今度はちゃんとついてくるのだ！,2,And stay with us this time!
-カメレウスがいるね。このキボはとてもおとなしくて、いつもゆっくりと草を食べたり、のんびり散歩したりしているんだ。,2,"Look, Camereus. They're gentle Kibo. They like to graze and stroll around at their own pace."
+カメレウスがいるね。このキボはとてもおとなしくて、いつもゆっくりと草を食べたり、のんびり散歩したりしているんだ。,2,"Look, Folimelus. They're gentle Kibo. They like to graze and stroll around at their own pace."
 それはどうして？,2,Why is that?
 そうだね。あの子たちはかなり巨大な体を持っているから、命にかかわる恐れがある。たとえそれが友好的な挨拶だとしても、ね。,2,"Right. They're so big, even a friendly greeting could get you killed."
 星臨者さん、まさにその通りだよ……,2,"Starborn, that's exactly it..."
@@ -15120,7 +15120,7 @@ We should have a Kibo specialist take a look, just to be safe."
 そうですね。,2,You're right.
 "いま、とても心配なことがあります……
 働かされすぎているトランゴがこの子以外にもいるんじゃないか、ということです……",2,"One thing still worries me...
-What if there are other Trango being worked too hard?"
+What if there are other Towtow being worked too hard?"
 しかし私ひとりの力では、全員を助けることはできません……,2,But I can't save them all on my own...
 それなら、朝、一緒に領主の屋敷へ行って、この件を報告しよう。,2,Then let's go to Fleece Lord's Manor in the morning and tell the lady.
 "正式な条例が出されれば、キボを虐待する人もかなり減ると思う。
@@ -18571,11 +18571,11 @@ CVテキスト表示,2,CV Text Display
 ファランタは星臨者の説明から、一行が遭遇した怪鳥は翼人族の宿敵――『スパイトホーン』に違いないと判断した。彼女は鷹神翼衛の全員に第一級の警戒態勢を敷くよう命じ、みずからは星臨者とともに谷底深くへと入り、行方不明になったふたりを探すのだった……,2,"From the Starborn's description, Faridah concluded that the party had encountered the Wingfolk's sworn enemy, ""Spithorn."" She put all the Wingguard Warriors on high alert and took the Starborn down to the valley floor to look for the two missing companions..."
 十分なマムベリーを採集し、頭に描いた構想どおりに、凶鳥を撃破できる代物――『ベタベタ弾』を製作した。,2,"After gathering enough Mumberries, the Starborn put the idea to the test and made a ""Sticky Shot"" to bring down the fiend god."
 あなたの考案したベタベタ弾のおかげで、スパイトホーンの飛行能力を完全に封じることができた。さあ、凶神を撃破し、ミィティを過去の闇から解放しよう！,2,"Thanks to the sticky shot you devised, Spithorn's flight is completely sealed. Now defeat the fiend god and free Mitty from the darkness of her past!"
-突然、トランゴの大群が一行に向かって突進してきた。直後、だれかが助けを求める声が聞こえた。トランゴにかまっている暇はない。一行はすぐに、声のする方へ助けに向かった。,2,A whole herd of Trango suddenly charged toward the party. A cry for help followed. There was no time to deal with the Trango. The party rushed toward the voice.
-行商のトランゴがすべて逃げ出してしまった。テララが名乗り出たため、彼らを探し出す手伝いをすることになった。すこし前にトランゴの大群が走り去っていくのを見た覚えがある。まずはその場所に戻って様子を見てみよう。,2,The peddler's Trango all ran off. Terara volunteered to help look for them. A herd of Trango was seen running by earlier. Go back to that spot and look around.
-地面に細かな粒が散らばっている。トランゴの荷物からこぼれ落ちたものだろう。痕跡をたどって、引き続きトランゴの行方を探そう。,2,Small grains are scattered on the ground. They probably fell out of the Trango's packs. Follow the trail and keep looking for the herd.
-トランゴの群れについて進み、行商が待つ場所へ戻ろう,2,Follow the herd of Trango back to the waiting peddler.
-トランゴの安全を確認したころには、すっかり遅い時間になっていた。ラビンの誘いを受け、一行はひとまず農園へ向かい、一晩休むことにした。,2,"By the time the Trango were safe, it was already late. At Rabin's invitation, the party headed to the Farm to rest for the night."
+突然、トランゴの大群が一行に向かって突進してきた。直後、だれかが助けを求める声が聞こえた。トランゴにかまっている暇はない。一行はすぐに、声のする方へ助けに向かった。,2,A whole herd of Towtow suddenly charged toward the party. A cry for help followed. There was no time to deal with the Towtow. The party rushed toward the voice.
+行商のトランゴがすべて逃げ出してしまった。テララが名乗り出たため、彼らを探し出す手伝いをすることになった。すこし前にトランゴの大群が走り去っていくのを見た覚えがある。まずはその場所に戻って様子を見てみよう。,2,The peddler's Towtow all ran off. Terara volunteered to help look for them. A herd of Towtow was seen running by earlier. Go back to that spot and look around.
+地面に細かな粒が散らばっている。トランゴの荷物からこぼれ落ちたものだろう。痕跡をたどって、引き続きトランゴの行方を探そう。,2,Small grains are scattered on the ground. They probably fell out of the Towtow's packs. Follow the trail and keep looking for the herd.
+トランゴの群れについて進み、行商が待つ場所へ戻ろう,2,Follow the herd of Towtow back to the waiting peddler.
+トランゴの安全を確認したころには、すっかり遅い時間になっていた。ラビンの誘いを受け、一行はひとまず農園へ向かい、一晩休むことにした。,2,"By the time the Towtow were safe, it was already late. At Rabin's invitation, the party headed to the Farm to rest for the night."
 出発！目指すはフリス市街！,2,"Time to go! Next stop, Fleece!"
 モーキュンの後について、領主邸へ向かおう,2,Follow Mokoon to the Lord's Manor.
 前方に道を塞ぐ石壁があり、そこになにか書かれているようだ。,2,A stone wall blocks the way. Something seems to be written on it.
@@ -18723,7 +18723,7 @@ Head for the tavern and look for anyone suspicious."
 周囲の環境を調べる,2,Search the area
 行商の状況を確認する,2,Check on the peddler
 地面の痕跡を調べる,2,Examine the tracks on the ground
-引き続きトランゴを探す,2,Keep looking for Trango
+引き続きトランゴを探す,2,Keep looking for Towtow
 ウルが見つけた場所へ向かう,2,Go to the spot Ur found
 荘園へ向かう,2,Go to the estate
 農園に入る,2,Enter the Farm
@@ -18836,7 +18836,7 @@ Head for the tavern and look for anyone suspicious."
 万事、整った。,2,Preparations complete
 ローザと話す,2,Talk to Rosa
 観察する,2,Observe
-トランゴをなだめる,2,Calm Trango
+トランゴをなだめる,2,Calm Towtow
 朝まで待つ,2,Wait until morning
 本を買う,2,Buy the book
 モフリーネを追いかける,2,Chase Downybrinny
@@ -19951,7 +19951,7 @@ Why so serious,1,"""Why So Serious?"""
 坑道は我が家にして根本,1,There's No Place Like the Mines
 サブストーリー「秘密基地」をクリアする,1,"Complete the side story ""Secret Base"""
 過剰労働禁止,1,No More Overtime
-サブストーリー「トランゴ大調査」をクリアする,1,"Complete the side story ""The Great Trango Investigation"""
+サブストーリー「トランゴ大調査」をクリアする,1,"Complete the side story ""The Great Towtow Investigation"""
 キボの保護はみんなの責任,1,Kibo Care Is Everyone's Job
 サブストーリー「森の奇縁」をクリアする,1,"Complete the side story ""Rare Bonds in the Forest"""
 絆は賢者の石なり,1,Bonds Are the Philosopher's Stone
@@ -19965,7 +19965,7 @@ Why so serious,1,"""Why So Serious?"""
 サブストーリー「森を守る白い影」をクリアする,1,"Complete the side story ""White Shadow of the Forest"""
 サブストーリー「鹿と友達に」をクリアする,1,"Complete the side story ""A Friend in the Deer"""
 霊木の蘇生,1,The Spirit Tree Reborn
-サブストーリー「ツリィフと巨樹の家」をクリアする,1,"Complete the side story ""Tsulief and the Great Tree"""
+サブストーリー「ツリィフと巨樹の家」をクリアする,1,"Complete the side story ""Wood Petals and the Great Tree"""
 真相は貝殻一枚の価値,1,The Truth Is Worth a Seashell
 恩恵石の利点とは……,1,"""What's a Blessing Stone Good For?"""
 正義はしっぽにあり,1,Justice Is in the Tail
@@ -29763,8 +29763,8 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 フィフィ、ファイエル、イグネストの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Fifi, Firel, or Ignest."
 モフンガ、イースガル、フィンヴォルフの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Snowpup, Ysgar, or Luporime."
 キャベッコ、キャバードの源脈の育成に使用できる。,1,Used to develop the Wellspring of Cabaco or Cabbird.
-カメレウスの共鳴,1,Camereus Resonance
-カメレウスの源脈の育成に使用できる。,1,Used to develop the Wellspring of Camereus.
+カメレウスの共鳴,1,Folimelus Resonance
+カメレウスの源脈の育成に使用できる。,1,Used to develop the Wellspring of Folimelus.
 フラーメの共鳴,1,Flamme Resonance
 フラーメ、イグニープ、ブレイオスの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Flamme, Igneep, or Breios."
 アイロの共鳴,1,Airo Resonance
@@ -29772,7 +29772,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ハルウの共鳴,1,Halu's Resonance
 ハルウ、ハルシィ、ハルシヨン、モルフォーレの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Halu, Halcy, Lepidelic, or Phantomfly."
 ツーモの共鳴,1,Tsumo Resonance
-ツーモ、ツリィフ、ツルネフィの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Tsumo, Tsulief, or Tsurnefi."
+ツーモ、ツリィフ、ツルネフィの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Tsumo, Wood Petals, or Tsurnefi."
 ロッコロの共鳴,1,Roccolo Resonance
 ロッコロ、センザロ、グランザロスの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Roccolo, Senzaro, or Granzalos."
 グリファの共鳴,1,Griffa Resonance
@@ -29835,8 +29835,8 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 チーキィ、ニャバット、チェシャバットの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Cheeky, Titterbat, or Cheshabat."
 ブルーダの共鳴,1,Bluda Resonance
 ブルーダ、ブルーシィグナの源脈の育成に使用できる。,1,Used to develop the Wellspring of Bluda or Blue Signa.
-トランゴの共鳴,1,Trango Resonance
-トランゴの源脈の育成に使用できる。,1,Used to develop the Wellspring of Trango.
+トランゴの共鳴,1,Towtow Resonance
+トランゴの源脈の育成に使用できる。,1,Used to develop the Wellspring of Towtow.
 キノカの共鳴,1,Kinoka Resonance
 キノカ、ブラウディ、ファウンディの源脈の育成に使用できる。,1,"Used to develop the Wellspring of Kinoka, Browdy, or Foundy."
 フィドロの共鳴,1,Fidro Resonance
@@ -34627,13 +34627,13 @@ Early that morning in the forest, he'd seen someone breathtaking. The dance had 
 小玉は一歩進み出ると、諭すように語り聞かせた。,1,Xiaoyu stepped forward and offered some gentle advice.
 女性は頭を上げると、あんぐりと口を開けて小玉を見つめた。,1,"The woman lifted her head and stared at Xiaoyu, mouth hanging open."
 戻れないのは……私の感情ではない。,1,I meant I can't go back home... This isn't about my feelings.
-鏡花州へ荷物を運ぶはずの彼女のトランゴがいなくなったのだ！トランゴがいなければ、荷物も持ち帰れず、彼女自身も帰ることができない……,1,"The Trango that was supposed to carry her goods to Jinghua Cape had vanished! Without it, she couldn't take her goods back or get home herself..."
+鏡花州へ荷物を運ぶはずの彼女のトランゴがいなくなったのだ！トランゴがいなければ、荷物も持ち帰れず、彼女自身も帰ることができない……,1,"The Towtow that was supposed to carry her goods to Jinghua Cape had vanished! Without it, she couldn't take her goods back or get home herself..."
 小玉が女性の『縁』を辿ると、その糸はなんとすぐ近くにあるものに繋がっていた！女性はかつての恋人と復縁するのだろうか？それとも、天が授けた良縁と巡り合うのだろうか？小玉は待ちきれず、女性を連れてその場所へと向かった。,1,"Xiaoyu followed the woman's ""Bond"" and found that it led somewhere nearby! Would the woman reunite with an old love? Find a match made in heaven? Xiaoyu couldn't wait and took her straight there."
-なかに隠れていたのは――トランゴ！小玉は困惑し、女性はひどく興奮している！,1,Out from the bushes came... Trango! Xiaoyu was baffled. The woman was overjoyed!
-トランゴを見つけた！これで鏡花州に戻れる！,1,I found Trango! Now I can go back to Jinghua Cape!
+なかに隠れていたのは――トランゴ！小玉は困惑し、女性はひどく興奮している！,1,Out from the bushes came... Towtow! Xiaoyu was baffled. The woman was overjoyed!
+トランゴを見つけた！これで鏡花州に戻れる！,1,I found Towtow! Now I can go back to Jinghua Cape!
 なるほど、彼女が言っていた「戻れない……」というのは、恋愛の話ではなく、このことだったのか……,1,"So that's what she meant when she said, ""I can't go back..."" It hadn't been about romance at all..."
 小玉が女性の身に纏う『縁』を辿ると、繋がる相手がすぐ近くにいた！女性は昔の恋人と復縁するのだろうか、それとも運命が用意した新しい相手と出会うか。小玉はひとりで先へ向かい、様子をたしかめることにした――,1,"Xiaoyu followed the ""Bond"" around the woman and found that the other end was close by! Would the woman get back together with her old flame, or had fate brought her someone new? Xiaoyu decided to go ahead alone and see..."
-なかに隠れていたのはトランゴだった！小玉は困惑する。どうやら違ったみたいだ……,1,A Trango was hiding inside! That left Xiaoyu stumped. Apparently she'd got it wrong...
+なかに隠れていたのはトランゴだった！小玉は困惑する。どうやら違ったみたいだ……,1,A Towtow was hiding inside! That left Xiaoyu stumped. Apparently she'd got it wrong...
 牧場では、ジュリアンが作物に水やりをしていた。,1,Julian was watering the crops at the Ranch.
 小玉の姿を見つけると、彼女は期待に胸を膨らませて駆け寄ってくる！ジュリアンは友達から小玉の能力である『縁結び』のことを耳にしていた。どうしても縁を結びたい相手がいる彼女は、小玉に助けてほしいと懇願するのだった！,1,"When she spotted Xiaoyu, she ran over eagerly! Julian had heard about Xiaoyu's ""Fate Binding"" from a friend. She knew exactly who she wanted to forge a bond with and begged Xiaoyu to help!"
 <cspace=-0.06em><b><color=#70a7d5>ジュリアン：</color></b></cspace>,1,<cspace=-0.06em><b><color=#70a7d5>Julian:</color></b></cspace>
@@ -35183,19 +35183,19 @@ Starting Bond with ""Anne"" +12."
 『アンネ』の初期絆値を16ポイント獲得する。",1,"A girl who wants to stay in a band with her friends forever. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
 Starting Bond with ""Anne"" +16."
 "迷子になったトランゴと再会できた鏡花州の女性。小玉に助けられたお礼に、修行に力を貸しに来た。
-小翠は未解放。解放後のレベル1効果：『小翠』の初期絆値を4ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. She came to help Xiaoyu train in thanks for her help.
+小翠は未解放。解放後のレベル1効果：『小翠』の初期絆値を4ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. She came to help Xiaoyu train in thanks for her help.
 Xiaocui is locked. Lv. 1 effect after unlocking: Starting Bond with ""Xiaocui"" +4."
 "迷子になったトランゴを再び見つけた鏡花州の女性。小玉に助けられたあと、小玉の修行に力を貸すことにした。
-『小翠』の初期絆値を4ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
+『小翠』の初期絆値を4ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
 Starting Bond with ""Xiaocui"" +4."
 "迷子になったトランゴを再び見つけた鏡花州の女性。小玉に助けられたあと、小玉の修行に力を貸すことにした。
-『小翠』の初期絆値を8ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
+『小翠』の初期絆値を8ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
 Starting Bond with ""Xiaocui"" +8."
 "迷子になったトランゴを再び見つけた鏡花州の女性。小玉に助けられたあと、小玉の修行に力を貸すことにした。
-『小翠』の初期絆値を12ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
+『小翠』の初期絆値を12ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
 Starting Bond with ""Xiaocui"" +12."
 "迷子になったトランゴを再び見つけた鏡花州の女性。小玉に助けられたあと、小玉の修行に力を貸すことにした。
-『小翠』の初期絆値を16ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
+『小翠』の初期絆値を16ポイント獲得する。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. Xiaoyu helped her, so she decided to help with Xiaoyu's training.
 Starting Bond with ""Xiaocui"" +16."
 "休日との縁を願う女性。小玉に助けられたお礼に、修行に力を貸しに来た。
 ジュリアンは未解放。解放後のレベル1効果：『ジュリアン』の初期絆値を4ポイント獲得する。",1,"A woman who wants to bind her fate to a day off. She came to help Xiaoyu train in thanks for her help.
@@ -38579,24 +38579,24 @@ HPのトーテム3,1,HP Totem 3
 アズドラーンの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Drazure's Talents to Rank B
 アズドラーンの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Drazure's Talents to Rank A
 アズドラーンの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Drazure's Talents to Rank S
-カメレウスのアクティブスキルを3回発動する,1,Use Camereus' Active Skill 3 times
-カメレウスのアクティブスキルを10回発動する,1,Use Camereus' Active Skill 10 times
-カメレウスのアクティブスキルを15回発動する,1,Use Camereus' Active Skill 15 times
-カメレウスのアクティブスキルを25回発動する,1,Use Camereus' Active Skill 25 times
-カメレウスのアクティブスキルを50回発動する,1,Use Camereus' Active Skill 50 times
-カメレウスのレベルを30にする,1,Raise Camereus to Lv. 30
-カメレウスのレベルを50にする,1,Raise Camereus to Lv. 50
-カメレウスのレベルを60にする,1,Raise Camereus to Lv. 60
-カメレウスのレベルを70にする,1,Raise Camereus to Lv. 70
-カメレウスのレベルを80にする,1,Raise Camereus to Lv. 80
-カメレウスのレベルを90にする,1,Raise Camereus to Lv. 90
-カメレウスのレベルを100にする,1,Raise Camereus to Lv. 100
-カメレウスの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Camereus' Talents to Rank E
-カメレウスの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Camereus' Talents to Rank D
-カメレウスの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Camereus' Talents to Rank C
-カメレウスの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Camereus' Talents to Rank B
-カメレウスの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Camereus' Talents to Rank A
-カメレウスの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Camereus' Talents to Rank S
+カメレウスのアクティブスキルを3回発動する,1,Use Folimelus' Active Skill 3 times
+カメレウスのアクティブスキルを10回発動する,1,Use Folimelus' Active Skill 10 times
+カメレウスのアクティブスキルを15回発動する,1,Use Folimelus' Active Skill 15 times
+カメレウスのアクティブスキルを25回発動する,1,Use Folimelus' Active Skill 25 times
+カメレウスのアクティブスキルを50回発動する,1,Use Folimelus' Active Skill 50 times
+カメレウスのレベルを30にする,1,Raise Folimelus to Lv. 30
+カメレウスのレベルを50にする,1,Raise Folimelus to Lv. 50
+カメレウスのレベルを60にする,1,Raise Folimelus to Lv. 60
+カメレウスのレベルを70にする,1,Raise Folimelus to Lv. 70
+カメレウスのレベルを80にする,1,Raise Folimelus to Lv. 80
+カメレウスのレベルを90にする,1,Raise Folimelus to Lv. 90
+カメレウスのレベルを100にする,1,Raise Folimelus to Lv. 100
+カメレウスの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Folimelus' Talents to Rank E
+カメレウスの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Folimelus' Talents to Rank D
+カメレウスの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Folimelus' Talents to Rank C
+カメレウスの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Folimelus' Talents to Rank B
+カメレウスの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Folimelus' Talents to Rank A
+カメレウスの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Folimelus' Talents to Rank S
 フラーメのアクティブスキルを3回発動する,1,Use Flamme's Active Skill 3 times
 フラーメのアクティブスキルを10回発動する,1,Use Flamme's Active Skill 10 times
 フラーメのアクティブスキルを15回発動する,1,Use Flamme's Active Skill 15 times
@@ -38777,24 +38777,24 @@ HPのトーテム3,1,HP Totem 3
 ツーモの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Tsumo's Talents to Rank B
 ツーモの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Tsumo's Talents to Rank A
 ツーモの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Tsumo's Talents to Rank S
-ツリィフのアクティブスキルを3回発動する,1,Use Tsulief's Active Skill 3 times
-ツリィフのアクティブスキルを10回発動する,1,Use Tsulief's Active Skill 10 times
-ツリィフのアクティブスキルを15回発動する,1,Use Tsulief's Active Skill 15 times
-ツリィフのアクティブスキルを25回発動する,1,Use Tsulief's Active Skill 25 times
-ツリィフのアクティブスキルを50回発動する,1,Use Tsulief's Active Skill 50 times
-ツリィフのレベルを30にする,1,Raise Tsulief to Lv. 30
-ツリィフのレベルを50にする,1,Raise Tsulief to Lv. 50
-ツリィフのレベルを60にする,1,Raise Tsulief to Lv. 60
-ツリィフのレベルを70にする,1,Raise Tsulief to Lv. 70
-ツリィフのレベルを80にする,1,Raise Tsulief to Lv. 80
-ツリィフのレベルを90にする,1,Raise Tsulief to Lv. 90
-ツリィフのレベルを100にする,1,Raise Tsulief to Lv. 100
-ツリィフの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Tsulief's Talents to Rank E
-ツリィフの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Tsulief's Talents to Rank D
-ツリィフの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Tsulief's Talents to Rank C
-ツリィフの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Tsulief's Talents to Rank B
-ツリィフの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Tsulief's Talents to Rank A
-ツリィフの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Tsulief's Talents to Rank S
+ツリィフのアクティブスキルを3回発動する,1,Use Wood Petals's Active Skill 3 times
+ツリィフのアクティブスキルを10回発動する,1,Use Wood Petals's Active Skill 10 times
+ツリィフのアクティブスキルを15回発動する,1,Use Wood Petals's Active Skill 15 times
+ツリィフのアクティブスキルを25回発動する,1,Use Wood Petals's Active Skill 25 times
+ツリィフのアクティブスキルを50回発動する,1,Use Wood Petals's Active Skill 50 times
+ツリィフのレベルを30にする,1,Raise Wood Petals to Lv. 30
+ツリィフのレベルを50にする,1,Raise Wood Petals to Lv. 50
+ツリィフのレベルを60にする,1,Raise Wood Petals to Lv. 60
+ツリィフのレベルを70にする,1,Raise Wood Petals to Lv. 70
+ツリィフのレベルを80にする,1,Raise Wood Petals to Lv. 80
+ツリィフのレベルを90にする,1,Raise Wood Petals to Lv. 90
+ツリィフのレベルを100にする,1,Raise Wood Petals to Lv. 100
+ツリィフの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Wood Petals's Talents to Rank E
+ツリィフの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Wood Petals's Talents to Rank D
+ツリィフの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Wood Petals's Talents to Rank C
+ツリィフの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Wood Petals's Talents to Rank B
+ツリィフの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Wood Petals's Talents to Rank A
+ツリィフの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Wood Petals's Talents to Rank S
 ツルネフィのアクティブスキルを3回発動する,1,Use Tsurnefi's Active Skill 3 times
 ツルネフィのアクティブスキルを10回発動する,1,Use Tsurnefi's Active Skill 10 times
 ツルネフィのアクティブスキルを15回発動する,1,Use Tsurnefi's Active Skill 15 times
@@ -40109,24 +40109,24 @@ HPのトーテム3,1,HP Totem 3
 ブルーシィグナの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Blue Signa's Talents to Rank B
 ブルーシィグナの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Blue Signa's Talents to Rank A
 ブルーシィグナの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Blue Signa's Talents to Rank S
-トランゴのアクティブスキルを3回発動する,1,Use Trango's Active Skill 3 times
-トランゴのアクティブスキルを10回発動する,1,Use Trango's Active Skill 10 times
-トランゴのアクティブスキルを15回発動する,1,Use Trango's Active Skill 15 times
-トランゴのアクティブスキルを25回発動する,1,Use Trango's Active Skill 25 times
-トランゴのアクティブスキルを50回発動する,1,Use Trango's Active Skill 50 times
-トランゴのレベルを30にする,1,Raise Trango to Lv. 30
-トランゴのレベルを50にする,1,Raise Trango to Lv. 50
-トランゴのレベルを60にする,1,Raise Trango to Lv. 60
-トランゴのレベルを70にする,1,Raise Trango to Lv. 70
-トランゴのレベルを80にする,1,Raise Trango to Lv. 80
-トランゴのレベルを90にする,1,Raise Trango to Lv. 90
-トランゴのレベルを100にする,1,Raise Trango to Lv. 100
-トランゴの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Trango's Talents to Rank E
-トランゴの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Trango's Talents to Rank D
-トランゴの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Trango's Talents to Rank C
-トランゴの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Trango's Talents to Rank B
-トランゴの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Trango's Talents to Rank A
-トランゴの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Trango's Talents to Rank S
+トランゴのアクティブスキルを3回発動する,1,Use Towtow's Active Skill 3 times
+トランゴのアクティブスキルを10回発動する,1,Use Towtow's Active Skill 10 times
+トランゴのアクティブスキルを15回発動する,1,Use Towtow's Active Skill 15 times
+トランゴのアクティブスキルを25回発動する,1,Use Towtow's Active Skill 25 times
+トランゴのアクティブスキルを50回発動する,1,Use Towtow's Active Skill 50 times
+トランゴのレベルを30にする,1,Raise Towtow to Lv. 30
+トランゴのレベルを50にする,1,Raise Towtow to Lv. 50
+トランゴのレベルを60にする,1,Raise Towtow to Lv. 60
+トランゴのレベルを70にする,1,Raise Towtow to Lv. 70
+トランゴのレベルを80にする,1,Raise Towtow to Lv. 80
+トランゴのレベルを90にする,1,Raise Towtow to Lv. 90
+トランゴのレベルを100にする,1,Raise Towtow to Lv. 100
+トランゴの6種の潜在能力をすべてランクEにする,1,Raise all 6 of Towtow's Talents to Rank E
+トランゴの6種の潜在能力をすべてランクDにする,1,Raise all 6 of Towtow's Talents to Rank D
+トランゴの6種の潜在能力をすべてランクCにする,1,Raise all 6 of Towtow's Talents to Rank C
+トランゴの6種の潜在能力をすべてランクBにする,1,Raise all 6 of Towtow's Talents to Rank B
+トランゴの6種の潜在能力をすべてランクAにする,1,Raise all 6 of Towtow's Talents to Rank A
+トランゴの6種の潜在能力をすべてランクSにする,1,Raise all 6 of Towtow's Talents to Rank S
 レオバーンドのアクティブスキルを3回発動する,1,Use Leoburn's Active Skill 3 times
 レオバーンドのアクティブスキルを10回発動する,1,Use Leoburn's Active Skill 10 times
 レオバーンドのアクティブスキルを15回発動する,1,Use Leoburn's Active Skill 15 times
@@ -44886,7 +44886,7 @@ Even if that means sacrificing the life of a noble Furrian."
 ""Chubby Jack""
 Chubby Jack goes smiling by,
 down the lane in clothes so new.
-Trango sways and Mokoon swings,
+Towtow sways and Mokoon swings,
 laughter rings the meadow through.
 
 Radishes red and pumpkins gold,
@@ -45438,8 +45438,8 @@ Bluevine is thus an economically valuable crop. Yet its unusual two-cycle growin
 庭をちゃんと確認したことはないのですか？私はそこで驚くべきものを見つけましたよ。おそらく未発見の木霊族キボでしょう！奇妙なキノコ類から放出された胞子を浴びて倒れてしまってから、私の周りでは不思議な出来事が続いています。長い間、植物たちの不思議な世界に浸かっている私でも、まだたくさんの知らないものと出会えるんだ――
 返答：
 前回の服薬を2回お忘れになっています。3回目の服薬はアニス看護師が直接立ち会います。また、庭園にいる『木霊族のキボ』ですが、実は前回の灌木の剪定コンテストに出した作品です。",1,"Entry:
-I'd like to rest a little longer, but I ought to get outside and track down whoever took a Trango out without a saddle or reins. Thanks to them, the Trango stepped on my little toe! Everyone at the sanatorium has been so kind, though, I almost don't want to go home.
-Ow... The toe the Trango stepped on still hurts...
+I'd like to rest a little longer, but I ought to get outside and track down whoever took a Towtow out without a saddle or reins. Thanks to them, the Towtow stepped on my little toe! Everyone at the sanatorium has been so kind, though, I almost don't want to go home.
+Ow... The toe the Towtow stepped on still hurts...
 Reply:
 If you're still feeling unwell, please postpone your discharge. Your health comes first at Carnon Sanatorium.
 
@@ -45572,7 +45572,7 @@ Whatever happened, we sincerely hope Investigator Rasha found the happiness she 
 7. The Starborn has seen the world be created and destroyed in 3 great cycles. The Starborn could see it a 4th time but doesn't want to risk destroying the world again.
 8. All that glitters isn't gold. It could be a rare Kibo the Starborn Star-Linked with.
 9. The Starborn never wears armor. Armor wears the Starborn to protect itself.
-10. The Starborn never rides a Trango. The Starborn carries it.
+10. The Starborn never rides a Towtow. The Starborn carries it.
 11. The Starborn once divided the circumference of a circle evenly by its diameter. In fact, it happened 2 times.
 12. The Starborn never looks back at explosions because explosions are shy and always hide behind the Starborn.
 ..."
@@ -45613,7 +45613,7 @@ Period: Contemporary
 Dimensions: 30×30×40
 Opening bid: 60 Uni
 Catalogue note: An ordinary cardboard box with a picture of a smiling Kibo. It is slightly smaller than standard and the corners are worn, but to many Kibo this is the bed of their dreams.
-<i>It's just an ordinary cardboard box, and even the salvage shop owner can't explain why it's so popular. No Kibo has ever resisted its charms. One person who attended the auction gave a moving account of the scene. The auctioneer opened the box to find 1 Umi, 1 Bluda, 1 Snowbow, 1 Melomey, and 4 Sugarbirds crammed inside. Nobody knew when they'd got in. At the very end, even a huge Camereus tried to squeeze a foot into it!</i>
+<i>It's just an ordinary cardboard box, and even the salvage shop owner can't explain why it's so popular. No Kibo has ever resisted its charms. One person who attended the auction gave a moving account of the scene. The auctioneer opened the box to find 1 Umi, 1 Bluda, 1 Snowbow, 1 Melomey, and 4 Sugarbirds crammed inside. Nobody knew when they'd got in. At the very end, even a huge Folimelus tried to squeeze a foot into it!</i>
 From the collection of: Salvage shop<lbimg>UI/Texture/ReadingsPic/tex_illustratedbook_readings_bookbanner04.png</lbimg>..."
 "<b>日誌番号10927</b>
 今回の四半期の当直業務は、私エド、ヴォヤット、リヴィの3名が交代で担当する。
@@ -45803,7 +45803,7 @@ May we meet again someday in the sea where all rivers meet."
 3. 'Break Everything with the Otatsuchi' – Acorn Treasure Exploration Team
 4. ""The Mystery of Light and Shadow: Crystal Magic Show"" Anonymous Artist
 5. ""Eldenland vs. Kiun: Fateful Confrontation: Watching the Peak of Swordsmanship"" by Fergut & Unknown
-6. ""Trango Grand Prix"" Toe Attention Travel Group
+6. ""Towtow Grand Prix"" Toe Attention Travel Group
 7. 'Miracle Fortune Teller' ■■
 Note: The order of appearances follows the actual performance.
 
@@ -46491,7 +46491,7 @@ Article 2: Do not fly slower than Rubitz.
 ……
 Chapter 6: Transport.
 Article 1: Flying with passengers is prohibited.
-Article 11: Flying with a Camereus on board is prohibited.
+Article 11: Flying with a Folimelus on board is prohibited.
 Article 16: Flying high with a Cabbird on board is prohibited.
 Article 48: When flying over Windbreak Weir, the carrying of hazardous materials such as Chishiki, Flamur, and Stancia shall be prohibited.
 Article 49, First Amendment: When flying over Charlulu Village, hazardous materials such as Chishiki, Flamur, and Stancia may be carried.
@@ -47247,7 +47247,7 @@ The receipt was eventually folded with care and put away in the deepest drawer o
 自分が自分らしく生きてさえいれば、森の女神はずっと見守ってくれるだろう。
 そして木々の間を抜けるとき、キボたちはいつも、花が木よりも高い場所から、優しい眼差しで静かに見つめてくれているように感じるのだった。",1,"""The Tale of the Forest Goddess, as Told in Charlulu Village""
 An old village hunter said there was a goddess deep in the woods. She lived where the flowers grew taller than the trees.
-If she waved a hand, a blessed rain fell upon the flowers and grass. They say she could speak to Chitchi and make an injured Camereus rise again.
+If she waved a hand, a blessed rain fell upon the flowers and grass. They say she could speak to Chitchi and make an injured Folimelus rise again.
 All the Kibo wanted to meet her and win her favor.
 
 First came a Dur. It thought that if it could run the fastest, the goddess would surely like it best.
@@ -47477,8 +47477,8 @@ Request: Check on a suspicious person in the square
 Details: Someone reported that an older man had spent two days crouched beside a flower bed, talking to himself and taking notes on kraft paper.
 Status: Resolved
 I went straight to the square and found Rosk, the bookseller.
-He was tracking which routes Trango preferred when hauling goods around the square, hoping to spot a pattern. I confirmed he wasn't doing anything dangerous.
-He went on at length about Trango's habits and asked me to help finish his report on its work.
+He was tracking which routes Towtow preferred when hauling goods around the square, hoping to spot a pattern. I confirmed he wasn't doing anything dangerous.
+He went on at length about Towtow's habits and asked me to help finish his report on its work.
 Case closed, but I think I signed myself up for another job...
 
 Job Record No. 1339
@@ -47942,9 +47942,9 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 アズドラーンの鞍,1,Drazure Saddle
 アズドラーンに騎乗するための鞍。,1,A saddle for riding Drazure.
 アズドラーンの体型に合わせて作られた鞍。アズドラーンの背中のラインにフィットし、乗り手とアズドラーンがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Drazure. It follows the curve of its back so rider and Kibo can enjoy the journey together.
-カメレウスの鞍,1,Camereus Saddle
-カメレウスに騎乗するための鞍。,1,A saddle for riding Camereus.
-カメレウスの体型に合わせて作られた鞍。カメレウスの背中のラインにフィットし、乗り手とカメレウスがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Camereus. It follows the curve of its back so rider and Kibo can enjoy the journey together.
+カメレウスの鞍,1,Folimelus Saddle
+カメレウスに騎乗するための鞍。,1,A saddle for riding Folimelus.
+カメレウスの体型に合わせて作られた鞍。カメレウスの背中のラインにフィットし、乗り手とカメレウスがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Folimelus. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ブレイオスの鞍,1,Breios Saddle
 ブレイオスに騎乗するための鞍。,1,A saddle for riding Breios.
 ブレイオスの体型に合わせて作られた鞍。ブレイオスの背中のラインにフィットし、乗り手とブレイオスがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Breios. It follows the curve of its back so rider and Kibo can enjoy the journey together.
@@ -48002,9 +48002,9 @@ Open the cloud-patterned screen and pick spring peaches. Laughter fades into the
 モルフォーレの鞍,1,Phantomfly Saddle
 モルフォーレに騎乗するための鞍。,1,A saddle for riding Phantomfly.
 モルフォーレの体型に合わせて作られた吊り下げ式の鞍。体の下に安定した形で固定でき、同行者が持ち手をしっかりと握ることで、乗り手とモルフォーレが軽やかな空の旅を楽しめるようになっている。,1,A sling saddle shaped for Phantomfly and secured beneath its body. A companion can grip the handle firmly for an easy flight with Phantomfly.
-トランゴの鞍,1,Trango Saddle
-トランゴに騎乗するための鞍。,1,A saddle for riding Trango.
-トランゴの体型に合わせて作られた鞍。トランゴの背中のラインにフィットし、乗り手とトランゴがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Trango. It follows the curve of its back so rider and Kibo can enjoy the journey together.
+トランゴの鞍,1,Towtow Saddle
+トランゴに騎乗するための鞍。,1,A saddle for riding Towtow.
+トランゴの体型に合わせて作られた鞍。トランゴの背中のラインにフィットし、乗り手とトランゴがともに素晴らしい騎乗の旅を楽しめるようにしてくれる。,1,A saddle tailored to Towtow. It follows the curve of its back so rider and Kibo can enjoy the journey together.
 ファウンディの鞍,1,Foundy Saddle
 ファウンディに騎乗するための鞍。,1,A saddle for riding Foundy.
 ファウンディの体型に合わせて作られた鞍。ファウンディの背中のラインにフィットし、乗り手とファウンディが素晴らしい騎乗の旅を楽しめるようになっている。,1,A saddle tailored to Foundy. It follows the curve of its back so rider and Kibo can enjoy the journey together.
@@ -50019,8 +50019,8 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 異彩のボアラーガ,1,Variant Boaraga
 星彩のボアラーガ,1,Starlit Boaraga
 星彩のアズドラーン,1,Starlit Drazure
-異彩のカメレウス,1,Variant Camereus
-星彩のカメレウス,1,Starlit Camereus
+異彩のカメレウス,1,Variant Folimelus
+星彩のカメレウス,1,Starlit Folimelus
 異彩のフラーメ,1,Variant Flamme
 星彩のフラーメ,1,Starlit Flamme
 異彩のイグニープ,1,Variant Igneep
@@ -50039,7 +50039,7 @@ The Adventurer Guild has already prepared roast meat, a campfire (and bandages) 
 星彩のハルシヨン,1,Starlit Lepidelic
 異彩のツーモ,1,Variant Tsumo
 星彩のツーモ,1,Starlit Tsumo
-星彩のツリィフ,1,Starlit Tsulief
+星彩のツリィフ,1,Starlit Wood Petals
 異彩のツルネフィ,1,Variant Tsurnefi
 星彩のツルネフィ,1,Starlit Tsurnefi
 星彩のロッコロ,1,Starlit Roccolo
@@ -50182,8 +50182,8 @@ Their command of lightning is all but perfect. Powerful attacks and lightning-qu
 星彩のブルーダ,1,Starlit Bluda
 異彩のブルーシィグナ,1,Variant Blue Signa
 星彩のブルーシィグナ,1,Starlit Blue Signa
-異彩のトランゴ,1,Variant Trango
-星彩のトランゴ,1,Starlit Trango
+異彩のトランゴ,1,Variant Towtow
+星彩のトランゴ,1,Starlit Towtow
 星彩のキノカ,1,Starlit Kinoka
 星彩のブラウディ,1,Starlit Browdy
 星彩のファウンディ,1,Starlit Foundy
@@ -50441,12 +50441,12 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 ガドリを孵化できるタマゴ,1,An egg that hatches into Gadori.
 ハーチャのタマゴ,1,Harcha Egg
 ハーチャを孵化できるタマゴ,1,An egg that hatches into Harcha.
-カメレウスのタマゴ,1,Camereus Egg
-カメレウスを孵化できるタマゴ,1,An egg that hatches into Camereus.
+カメレウスのタマゴ,1,Folimelus Egg
+カメレウスを孵化できるタマゴ,1,An egg that hatches into Folimelus.
 ドゥルのタマゴ,1,Dur Egg
 ドゥルを孵化できるタマゴ,1,An egg that hatches into Dur.
-トランゴのタマゴ,1,Trango Egg
-トランゴを孵化できるタマゴ,1,An egg that hatches into Trango.
+トランゴのタマゴ,1,Towtow Egg
+トランゴを孵化できるタマゴ,1,An egg that hatches into Towtow.
 ハルウのタマゴ,1,Halu's Egg
 ハルウを孵化できるタマゴ,1,An egg that hatches into Halu.
 ロッコロのタマゴ,1,Roccolo Egg
@@ -50589,12 +50589,12 @@ Born from the Star Vessel, this pure life holds an unknown power of nature and w
 小玉イベント（Lv.80）-スカイホーク,1,Xiaoyu Lv. 80: Skyhawk
 小玉イベント（Lv.80）-フログレーミ,1,Xiaoyu Lv. 80: Frogremi
 ルダリスボス戦 – 大狼ウル,1,Rudalis: Great Wolf Ur
-カメレウス系,1,Camereus Family
+カメレウス系,1,Folimelus Family
 サラマンド系,1,Salamand Family
 メロウミー系,1,Melomey Family
 ハーチャ系,1,Harcha Family
 ドゥル系,1,Dur Family
-トランゴ系,1,Trango Family
+トランゴ系,1,Towtow Family
 グルル系,1,Gururu Family
 ネビュリオン系,1,Nebula Eon Family
 パモーラ系,1,Pamora Family
@@ -52683,9 +52683,9 @@ Can trigger while off-field.[6]"
 激流連珠,1,Raging Current Volley
 アズドラーンの尻尾なぎ払い,1,Drazure's Tail Sweep
 水竜の渦潮,1,Water Dragon Whirlpool
-カメレウスの砕撃,1,Camereus's Crushing Strike
+カメレウスの砕撃,1,Folimelus's Crushing Strike
 森踏の震撃,1,Forest Tremor
-カメレウス-専用伐採,1,Camereus - Exclusive Logging
+カメレウス-専用伐採,1,Folimelus - Exclusive Logging
 フラーメの体当たり,1,Flamme's Ram
 イグニープの突撃,1,Igneep's Charge
 ブレイオスの突進,1,Breios's Charge
@@ -52698,7 +52698,7 @@ Can trigger while off-field.[6]"
 ハルシィの舞,1,Halcy's Dance
 ハルシヨンの舞,1,Lepidelic's Dance
 ツーモの突撃,1,Tsumo's Charge
-ツリィフの突撃,1,Tsulief's Charge
+ツリィフの突撃,1,Wood Petals's Charge
 ツルネフィの突撃,1,Tsurnefi's Charge
 ロッコロの重撃,1,Roccolo's Heavy Strike
 センザロの突撃,1,Senzaro's Charge
@@ -52801,7 +52801,7 @@ Can trigger while off-field.[6]"
 疾走本能,1,Running Instinct
 ブルーダの粉砕,1,Bluda's Crush
 ブルーシィグナの断水刃,1,Blue Signa's Water-Splitting Blade
-トランゴの重圧,1,Trango's Crushing Pressure
+トランゴの重圧,1,Towtow's Crushing Pressure
 省エネ体質,1,Energy Saver
 キノカの角突き,1,Kinoka's Gore
 ブラウディの角突き,1,Browdy's Gore
@@ -55149,19 +55149,19 @@ Amid the blast and deafening roar, the damaged pedestal was miraculously restore
 はじめて谷を離れたテララには、目にするものすべてがとても新鮮だった。空を飛ぶ飛空船について、ルミィがテララに一通り解説した。,1,"It was Terara's first time outside the valley, and everything was new to her. Lumi explained how the airships overhead worked."
 アイオリアンの話題になると、ルミィは思わずその伝説について語りはじめた。それはずっとずっと昔、まだフリスが築かれるまえの物語……,1,"At the mention of Aiolian, Lumi launched into the legend. The story went back a very long way, to before Fleece was founded..."
 ルミィの話が終わるのを待ちきれず、アビィは一足先にフリスへと飛んでいった。一行もすぐに後を追うことにした。,1,Abby couldn't wait for Lumi to finish her story and flew on ahead to Fleece. The group decided to follow at once.
-フリスへ向かう道中、トランゴの群れが慌てて逃げてきて、うっかりテララの荷物を持ち去ってしまった。しかし、トランゴが逃げてきた方向からだれかが助けを求める声が聞こえたため、テララは荷物探しをあと回しにして、ひとまず救助に向かうのだった。,1,"On the way to Fleece, a panicked flock of Trango accidentally carried off Terara's belongings. When she heard someone calling for help from the direction they'd fled, Terara put off looking for her things and went to help."
+フリスへ向かう道中、トランゴの群れが慌てて逃げてきて、うっかりテララの荷物を持ち去ってしまった。しかし、トランゴが逃げてきた方向からだれかが助けを求める声が聞こえたため、テララは荷物探しをあと回しにして、ひとまず救助に向かうのだった。,1,"On the way to Fleece, a panicked flock of Towtow accidentally carried off Terara's belongings. When she heard someone calling for help from the direction they'd fled, Terara put off looking for her things and went to help."
 星臨者たちはリリィとともに赤蠍団を撃退し、無事に行商を救出した。リリィは一行の顔ぶれにとても興味を持っていた。なかでも、ロージア帝国の見習い騎士である彼女が気にかけていたのは、共通語を話せないテララだった。星臨者たちに連れ去られた獣人ではないかと疑ったのだ。幸い、最後には事情を説明でき、誤解を生まずに済んだのだった。,1,"The Starborn and the others helped Lily drive off the Red Scorpion gang and rescue the peddler. Lily, a knight in training from the Rosia Empire, was especially curious about Terara. Since Terara couldn't speak the Common tongue, Lily suspected the group had taken her captive. Fortunately, they explained what had happened and cleared things up."
 "ラベンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
-テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and his Trango, startled by the Red Scorpion Gang's attack, ran off. The party discussed the Red Scorpion Gang's background and learned that they are a loosely organized band of thieves who stir up trouble all over.
-Terara decided to help Raven find his Trango. And to verify the Starborn's identity, Lily promptly joined the search party too."
-最初にトランゴと出会った場所に戻ると、案の定、地面にはいくつか痕跡が残されていた……,1,"The group returned to where they had first met the Trango and found tracks on the ground, just as they had expected..."
+テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and his Towtow, startled by the Red Scorpion Gang's attack, ran off. The party discussed the Red Scorpion Gang's background and learned that they are a loosely organized band of thieves who stir up trouble all over.
+Terara decided to help Raven find his Towtow. And to verify the Starborn's identity, Lily promptly joined the search party too."
+最初にトランゴと出会った場所に戻ると、案の定、地面にはいくつか痕跡が残されていた……,1,"The group returned to where they had first met the Towtow and found tracks on the ground, just as they had expected..."
 一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのグリファのキボ『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the place where the party's trail-following ended, Terara and Lily, in perfect sync, thought of asking Kibo for help. And so Ur and Lily's Griffa Kibo, Heidi, set off on the search together."
-声を頼りにウルのいる場所へやって来ると、一行はあのトランゴの群れと、ひとりの見知らぬ獣人を目撃した……,1,The group followed the sound to Ur and spotted the Trango with a Furrian they didn't recognize...
+声を頼りにウルのいる場所へやって来ると、一行はあのトランゴの群れと、ひとりの見知らぬ獣人を目撃した……,1,The group followed the sound to Ur and spotted the Towtow with a Furrian they didn't recognize...
 "星臨者はウルのそばでトランゴを見つけた。そこにはちょうど、獣人語を話せるアニスも居合わせていた。テララは荷物を取り戻すと、ルルカが調合した秘語の霊薬を飲んだが、効果はあらわれなかった。
-トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",1,"The Starborn found the Trango beside Ur. Anais, who spoke Furrian, happened to be there as well. Terara retrieved the cargo and took the potion Luruka had made to help her understand the Common tongue, but it didn't work.
-The Trango still refused to follow strangers, so Anais led them back to the peddler."
+トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",1,"The Starborn found the Towtow beside Ur. Anais, who spoke Furrian, happened to be there as well. Terara retrieved the cargo and took the potion Luruka had made to help her understand the Common tongue, but it didn't work.
+The Towtow still refused to follow strangers, so Anais led them back to the peddler."
 "トランゴはようやく行商ラベンのもとへと戻った。別れ際、アニスとテララは互いに名乗り合い、久しぶりにソザンカという名を耳にした。この会話を通して、テララは芽吹の谷の外の獣人について認識を新たにした。
-夜が深まるなか、ラベンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Trango finally returned to the merchant Raven. At the parting moment, Anais and Terara introduced themselves to each other, hearing the name Sozanka for the first time in a while. Through this conversation, Terara gained a renewed awareness of the Furrians outside Sprout Valley.
+夜が深まるなか、ラベンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Towtow finally returned to the merchant Raven. At the parting moment, Anais and Terara introduced themselves to each other, hearing the name Sozanka for the first time in a while. Through this conversation, Terara gained a renewed awareness of the Furrians outside Sprout Valley.
 As the night deepened, Raven led the party to a nearby manor and suggested renting a room for the night."
 谷を出たテララは、外の者たちがみんな共通語を話していることに気づいた。言葉が通じないのはとてもつらく、シンフォーリアに教えてもらおうと考えた。,1,"After leaving the valley, Terara realized that everyone outside spoke the Common tongue. Finding it hard to get by without it, she decided to ask Symphoria to teach her."
 リリィはひとり風車塔の下に立ち、遠くを見つめていた。星臨者が話しかけると、ふたりはこの旅について語り合った。みんな、旅の果てになにが待っているのかはわからない。それでも歩みを進めながら、この旅の理由と進むべき道を探していくことにしたのだった。,1,"Lily stood alone beneath the windmill tower, gazing into the distance. The Starborn joined her, and they talked about the journey. They had no idea what awaited them, but decided to press on and find their purpose along the way."
@@ -57681,7 +57681,7 @@ And of all things, it's the most expensive one!"
 あ、もしかして……,1,"Oh, could it be..."
 "フランシスコさん。
 カメレウスが襲ってきたときに、スカイホークが現れたのを覚えてる？",1,"Francisco-san.
-Remember that Skyhawk that appeared when the Camereus attacked?"
+Remember that Skyhawk that appeared when the Folimelus attacked?"
 ぼく、スカイホークがなにをしたのか覚えてないんだけど……,1,I can't remember what the Skyhawk did...
 そいつが、ぼくたちの商品を奪ったのかも！？,1,Could it have stolen our goods!?
 "ありえる、ありえますよ！
@@ -57911,16 +57911,16 @@ a green tie, and glasses!"
 星臨者さん、もしポリーに会ったら、私のところに来てほしいと代わりに伝えてもらえるかしら？,1,"Starborn, if you see Polly, could you ask her to come and see me?"
 うん、もし彼女に会ったら、必ず伝えておくよ。,1,Of course. I'll tell her if I see her.
 "よく食べてよく眠っているね……このトランゴの体調は良いみたい。
-記録しておこう。",1,"This Trango is eating and sleeping well... It seems healthy.
+記録しておこう。",1,"This Towtow is eating and sleeping well... It seems healthy.
 I'll make a note of that."
 "とても元気そう……このトランゴも体調は良いみたい。
-記録しておこう。",1,"This Trango looks full of energy... It seems healthy too.
+記録しておこう。",1,"This Towtow looks full of energy... It seems healthy too.
 I'll make a note of that."
-このトランゴ……なんだか元気がないような……？,1,This Trango... seems a bit listless...?
+このトランゴ……なんだか元気がないような……？,1,This Towtow... seems a bit listless...?
 かわいそうに……どうしたんですか？,1,Poor thing... What's wrong?
 ギュッ……,1,Huff...
 "あまり調子が良さそうには見えないし、飼い主もそばにいないみたい……
-それなら、まずは近所の住民に聞いてみよう。だれか知っているひとがいるかもしれないしね。",1,"This Trango doesn't look well, and its owner doesn't seem to be around...
+それなら、まずは近所の住民に聞いてみよう。だれか知っているひとがいるかもしれないしね。",1,"This Towtow doesn't look well, and its owner doesn't seem to be around...
 Let's ask the neighbors first. Someone might know something."
 お腹いっぱいかな？もうすこし食べるかい？,1,Are you full? Would you like a little more?
 ウッ……パッ！,1,Huff... huff!
@@ -58097,13 +58097,13 @@ Could you take this letter to Pammy Post, po? I'm so busy with the inn..."
 あちゃー、俺がいるから緊張しちまったか。,1,"Ah, did having me here make you nervous?"
 もういっぺんたのむ！,1,"Please, try again!"
 （枝はこれでよし。約束どおり、釣り場にむかおう）,1,(That's the branches sorted. Time to head to the fishing spot.)
-ここがツリィフの生息地か？,1,Is this where Tsulief live?
+ここがツリィフの生息地か？,1,Is this where Wood Petals live?
 一匹も見当たらないけど……奥に進んで探してみようか。,1,There's not a single one here... I'll look farther in.
 ここにも凶暴化したキボがいるか！,1,More Kibo have turned aggressive here too!
 どうやらスーニヤは谷の奥深くまで広がってるようだ……,1,Looks like the Sunya's spread deep into the valley...
 あれは……凶獣！,1,That's... a fiendbeast!
 "まずい！ツリィフが凶獣に襲われてる！
-助けに行かないと！",1,"Oh no! A fiendbeast is attacking Tsulief!
+助けに行かないと！",1,"Oh no! A fiendbeast is attacking Wood Petals!
 I've got to help!"
 まさかこの谷に星輝霊木が……,1,A Starglow Spirit Tree... Here in this valley?
 ふっ、この星輝霊木が集めたカルマがあるおかげで、面倒事が減ったな。,1,Heh. The Karma this Starglow Spirit Tree gathered has saved me some trouble.
@@ -59438,7 +59438,7 @@ how am I supposed to sleep soundly...?"
 幸運を祈る。,1,Good luck.
 ああ、多すぎるほどだ。,1,"Oh, where do I even start?"
 "トランゴの貨物輸送の安全問題、店舗の防火・防犯対策問題、
-それに飛空船の遅延問題……",1,"Keeping the Trango shipments safe, protecting the shops from fires and thieves,
+それに飛空船の遅延問題……",1,"Keeping the Towtow shipments safe, protecting the shops from fires and thieves,
 dealing with airship delays..."
 どれかひとつでも問題が起きれば、休む暇もなくなるんだ！,1,"If any one of those things goes wrong, I won't get a moment's rest!"
 "はあ、ありがとう。でも運が役に立つなら、
@@ -63239,7 +63239,7 @@ When you face your foe, call out your name and boldly declare your intentions!"
 "うう……あらためて考えるとなんか恥ずかしいかも……
 つぎからはべつの登場の仕方を考えるよ……",1,"Ugh... It feels a little embarrassing now that I think about it...
 I'll come up with a different entrance next time."
-トランゴとぶつかったのはこのあたりだったな。,1,We ran into Trango around here.
+トランゴとぶつかったのはこのあたりだったな。,1,We ran into Towtow around here.
 "あたりの痕跡を調べてみよう。
 なにか手がかりがあるかも！",1,"Let's look for tracks around here.
 There might be a clue!"
@@ -63255,7 +63255,7 @@ Follow that trail!"
 "行き止まりだね……
 きっとこの近くにいるはずだよ！",1,"A dead end...
 They've got to be somewhere nearby!"
-すごい……トランゴたちがおとなしくついてくる……,1,Amazing... The Trango are following us without any fuss...
+すごい……トランゴたちがおとなしくついてくる……,1,Amazing... The Towtow are following us without any fuss...
 なにを歌ってるのかわかんないけど、なんかすごく落ち着くな！,1,"I don't know what she's singing, but it's really calming somehow!"
 "こんなきれいな曲を聞きながら、麦畑を歩いてると……
 なんだか風まで優しく感じる。",1,"Walking through the wheat fields with such a lovely song in the air...
@@ -63778,7 +63778,7 @@ That big one's run a long way!"
 食料が水浸しになったらタイヘンだ！",1,"Hope it didn't run into the water.
 We can't have our food getting soaked!"
 "テララはトランゴが水に入っちゃってたら
-どうしようって心配してるんだよ。",1,"Terara's worried the Trango might've
+どうしようって心配してるんだよ。",1,"Terara's worried the Towtow might've
 gone into the water."
 あ、そういうことだったんだ！,1,"Oh, that's what you meant!"
 "おぉ～でっかい風車だな！
@@ -63787,11 +63787,11 @@ Does anyone live nearby?"
 "あ、ダメだダメだ。
 いまはそんなこと気にしてる場合じゃなかった！",1,"No, wait. Focus!
 This isn't the time to get distracted!"
-トランゴ、トランゴ……,1,"Trango, Trango..."
+トランゴ、トランゴ……,1,"Towtow, Towtow..."
 テララ、すごく楽しそうだね！,1,"Looks like you're having fun, Terara!"
 あ、テララさんの声！,1,Oh! That's Terara-san!
 あっちから、聞こえたね！,1,Her voice came from over there!
-きっとトランゴを見つけたんだ。行こう！,1,She must've found Trango. Let's go!
+きっとトランゴを見つけたんだ。行こう！,1,She must've found Towtow. Let's go!
 うーん、風車塔の寝心地は最高だったけど……,1,"That windmill tower was a great place for a nap, but..."
 "この距離なら、ちょっと早足で行けば
 昨日フリスに着いてたかもしれないぞ？",1,"At this distance, if we'd picked up the pace,
@@ -78017,9 +78017,9 @@ Ugh... this dust is awful...!"
 "はっくしょん！
 はあ……さっきのキボ、なんだったんだ……？",1,"Achoo!
 Phew... what was that Kibo just now...?"
-あれは……<color=#fed196>トランゴ</color>です。,1,That was... a <color=#fed196>Trango</color>.
+あれは……<color=#fed196>トランゴ</color>です。,1,That was... a <color=#fed196>Towtow</color>.
 "トランゴ？
-芽吹の谷では見かけないキボだったな！",1,"Trango?
+芽吹の谷では見かけないキボだったな！",1,"Towtow?
 I've never seen that kind of Kibo in Sprout Valley!"
 "フリスでは一般的な、輸送を助けてくれるキボなのだ。
 行商たちがよく荷運びを手伝ってもらってる。",1,"They're common in Fleece. They're pack Kibo.
@@ -78028,14 +78028,14 @@ Peddlers use them to haul goods."
 同行してる行商も、見当たらないし。",1,"They're usually so tame. Why would they come barreling at us like that?
 And there's no sign of their peddler, either."
 あっ！食料とルルカの薬を入れたカバンがなくなってる！,1,Ah! My bag's gone! It had our food and Luruka's medicine in it!
-もしかして、トランゴが持っていってしまったのでしょうか？,1,Do you think the Trango took it?
+もしかして、トランゴが持っていってしまったのでしょうか？,1,Do you think the Towtow took it?
 そうかもな！ウル！追いかけよう！,1,"Maybe! Come on, Ur! Let's go after them!"
 助けてくれ――,1,Help me—
 待ってください。どこかから声が……,1,Wait. I can hear someone...
 だれかぁ――！,1,Anyone—?!
 ああ。でも、どこから……？,1,Yeah. But where's it coming from...?
 "反対側だ！だから、トランゴの主が見当たらなかったのか！
-きっと危険な目に遭っているに違いないのだ！",1,"It's coming from the other way! No wonder the Trango's owner wasn't with them!
+きっと危険な目に遭っているに違いないのだ！",1,"It's coming from the other way! No wonder the Towtow's owner wasn't with them!
 They must be in trouble!"
 "よし、それならまずは助けに行こう！
 カバンはあとで探せばいい！",1,"Right, let's go help!
@@ -78266,21 +78266,21 @@ And it's a knight's duty to teach villains a lesson!"
 I can manage from here. Please, go on ahead."
 行商さんは、フリスへ向かう途中だったんだよね？,1,"You were headed for Fleece, right?"
 "うん。だけど商品もダメになったし、トランゴたちも逃げてしまった……
-もう、引き返すしかなさそうだよ。",1,"Yeah. But my goods are ruined, and the Trango bolted...
+もう、引き返すしかなさそうだよ。",1,"Yeah. But my goods are ruined, and the Towtow bolted...
 Looks like I'll have to turn back."
 "はぁ……トランゴ、どこに行っちゃったのかな。
-探しに行きたいけど、ここにある荷物も放っておけないし……",1,"Ah... Where could those Trango have gone?
+探しに行きたいけど、ここにある荷物も放っておけないし……",1,"Ah... Where could those Towtow have gone?
 I'd look for them, but I can't leave my cargo unattended..."
 まあ……この荷物を片づけたら、探しに行くよ。,1,Well... I'll go look for them once I've sorted out this cargo.
-トランゴですか。そういえばさきほど遭遇しましたね……,1,"Trango? Now that I think of it, we did see some earlier..."
+トランゴですか。そういえばさきほど遭遇しましたね……,1,"Towtow? Now that I think of it, we did see some earlier..."
 あっ！あたしたちに突っかかってきたあの群れか！,1,Oh! That herd that came after us!
 なに？どうしたんだ、急に騒ぎだして……,1,Huh? What's all the fuss about...?
 "この行商はキボを探してるんだよ。
 たぶん、さっき会ったトランゴたち。",1,"This peddler's looking for his Kibo.
-I bet it's the Trango we saw earlier."
+I bet it's the Towtow we saw earlier."
 なるほどな！それなら連れ戻してやればいいじゃないか！,1,Oh! Then let's bring them back!
 アタシも持ってかれた荷物を取り返さなきゃなんないしさ。,1,"Besides, I've got a bag to get back."
-あの、テララがトランゴを探して連れ戻してくれるって。,1,Terara says she'll find your Trango and bring them back.
+あの、テララがトランゴを探して連れ戻してくれるって。,1,Terara says she'll find your Towtow and bring them back.
 本当か！？なんていい方なんだ。ありがとうありがとう！,1,"Really?! That's so kind! Thank you, thank you!"
 ははっ！表情でなにを言ってるかわかるぞ。,1,Ha! I can tell what he's saying just by looking at him.
 わたしにも手伝わせて！,1,Let me help too!
@@ -78300,7 +78300,7 @@ Could they really be the legendary Starborn?"
 They smell like the stuff that peddler took out of his cargo."
 "行商さんの荷物にあったスパイスだね。
 きっとトランゴの積荷からこぼれたんだ！",1,"It's the spice the peddler had!
-It must've spilled from the packs the Trango were carrying."
+It must've spilled from the packs the Towtow were carrying."
 うん、このスパイスの跡を追ってみよう。,1,"Yeah, let's follow the spice trail."
 ウル！行くぞ！,1,Ur! Let's go!
 ハイディ！お願い！,1,Heidi! Help us out!
@@ -78313,7 +78313,7 @@ I knew just what to do."
 いまこそキボを頼るときだろ！,1,Now's when we need our Kibo!
 "おいおい！どこがキボファイトだ！
 トランゴを探しに行くんだってば！",1,"Hold on! Who said anything about a Kibo Duel?
-We're looking for the Trango!"
+We're looking for the Towtow!"
 テララさん、なんだか興奮してる……？,1,Is Terara-san getting worked up...?
 "えっ？キボファイト！？
 ち、違うよ！わたし……キボファイトはまだやったことないし……",1,"Huh? A Kibo Duel?!
@@ -78324,11 +78324,11 @@ This is no time for a Kibo Duel!"
 "いいか、ウル。スパイスの匂いを覚えるんだ……
 あのトランゴはルルカの薬を持ってるかもしれないから、
 その匂いも追ってみてくれ。",1,"Listen, Ur. Get a good whiff of that spice...
-One of the Trango might have Luruka's medicine,
+One of the Towtow might have Luruka's medicine,
 so see if you can pick up that scent, too."
 "ハイディ、空からトランゴの行きそうな場所を
 見てきてもらえるかな？",1,"Heidi, could you take to the sky
-and see if you can spot where the Trango went?"
+and see if you can spot where the Towtow went?"
 不思議なキボだね。,1,What a curious Kibo.
 まだ小さい子だね。大丈夫かな？,1,So young! Will it be okay?
 えへへっ、この子はグリファのハイディ！,1,"Hehe, this is Heidi, my Griffa!"
@@ -78363,7 +78363,7 @@ Do you have a Star Link with these little ones?"
 ウル？なんで拗ねてるんだ？,1,Ur? What are you sulking about?
 "この子、きっと自分を責めているんだわ。
 大きくて立派だから、トランゴたちを怖がらせてしまったって。",1,"I think Ur's blaming themself.
-Being so big and imposing, Ur thinks they scared the Trango."
+Being so big and imposing, Ur thinks they scared the Towtow."
 でも、この白いグリファのおかげで、トランゴも落ち着いたみたいよ。,1,But this white Griffa seems to have calmed them down.
 あー……えっと？,1,Uh... sorry?
 もしかして……共通語はわからないかしら？,1,Oh... Do you speak the Common tongue?
@@ -78377,12 +78377,12 @@ It kinda gets to you, you know?"
 "獣人語はよくわからないけど、
 テララさん、仲間に会えてうれしそう！",1,"I don't understand much Furrian,
 but Terara-san looks happy to have met one of her own!"
-トランゴ探しに思わぬ収穫、だね！,1,"We found more than just Trango today, huh?"
+トランゴ探しに思わぬ収穫、だね！,1,"We found more than just Towtow today, huh?"
 やっぱり、この子たちを探していたのね？,1,"You were looking for these little ones, then?"
 はい！でもわたしたちはこの子の主じゃなくて。,1,Yes! But they don't belong to us.
 "主の行商さんが赤蠍団に襲われていたの。
 それで、驚いて逃げてしまったトランゴを代わりに探してたんだ。",1,"The peddler they belong to was attacked by Red Scorpion.
-The Trango got scared and ran off, so we offered to find them for him."
+The Towtow got scared and ran off, so we offered to find them for him."
 あらあら、そんなことがあったのね。,1,"Oh, the poor dears."
 "だからこの子たちはあんなにも怯えていたのね。
 ほかのキボたちにもびくびくしていたようだったから。",1,"No wonder they were so frightened.
@@ -78422,7 +78422,7 @@ how'd you say you got it down?"
 <shake>だめだよ……</shake>,1,<shake>You must...</shake>
 あっ！ルルカが見えるぞ！まさか、幻覚か！？,1,Ah! I can see Luruka! Am I seeing things?!
 とにかく！話せるようになったか試してみるぞ！,1,Anyway! Let's see if I can speak the language now!
-『トランゴ』,1,Trango
+『トランゴ』,1,Towtow
 <ruby=じっちゃんの頭！>Formadyor kollor!</ruby>,1,<ruby=Gramps's head!>Formadyor kollor!</ruby>
 『ペペアメ』,1,"""Pepe Candy"""
 <ruby=チシキドゥル！>Fraubarg doro!</ruby>,1,<ruby=Brainy Dur!>Fraubarg doro!</ruby>
@@ -78461,7 +78461,7 @@ Do come visit when you have time, won't you?"
 "もう遅い時間だわ。
 はやくこの子たちを連れて帰ってあげて。",1,"It's getting late.
 You'd best get these little ones home soon."
-トランゴを連れ出そうとするが、固まって動かない。,1,"I tried to lead the Trango away, but they froze in place."
+トランゴを連れ出そうとするが、固まって動かない。,1,"I tried to lead the Towtow away, but they froze in place."
 ダメだな、ぜんぜん動いてくれないぞ。,1,No good. They won't budge.
 主じゃないから、ついて来るのが怖いのかも。,1,Maybe they're afraid to follow us because we aren't their owner.
 うーん、困ったなぁ……,1,"Hmm, that's a problem..."
@@ -78475,7 +78475,7 @@ I happen to know a shortcut."
 本当に！？ありがとう！,1,Really?! Thank you!
 おぉ！やっと戻ってきたのだ！もう日が暮れるぞ！,1,There you are at last! The sun's going down!
 "おお！トランゴ！愛しのトランゴが！
-無事で戻ってきてくれた！",1,"Trango! My beloved Trango!
+無事で戻ってきてくれた！",1,"Towtow! My beloved Towtow!
 You're back safe and sound!"
 時間かかったけれど、主さんと再会するお手伝いができてよかったわ。,1,"It took a little while, but I'm glad I could bring you back to your owner."
 この方は……？,1,And who might you be...?
@@ -78484,7 +78484,7 @@ You're back safe and sound!"
 Oh! I never asked your name!"
 わたしはアニス。フリスで看護師をしているの。,1,I'm Anais. I'm a nurse in Fleece.
 "トランゴたちも無事に帰すことができたし、
-わたしもそろそろ失礼するわね。",1,"The Trango are home safe now,
+わたしもそろそろ失礼するわね。",1,"The Towtow are home safe now,
 so I'll be on my way, too."
 "<ruby=あれ？もう帰っちゃうのか！？>Eek, yor warhnug gera latta?</ruby>",1,"<ruby=Huh? You're leaving already?!>Eek, yor warhnug gera latta?</ruby>"
 <ruby=そうだ！アタシはテララっていうんだ！>Erum! Erum i kamnae gera Terara.</ruby>,1,"<ruby=Oh, right! I'm Terara!>Erum! Erum i kamnae gera Terara.</ruby>"
@@ -78525,7 +78525,7 @@ Why don't we ask to spend the night there?"
 "はは、みなさんには命を救ってもらったんだ。
 遠慮なんてしないでおくれよ。",1,"Ha, you saved my life back there.
 Please, don't stand on ceremony."
-ちょうど積荷の整理も終わった。よし、トランゴ！出発だ！,1,"That's the cargo sorted. All right, Trango! Let's go!"
+ちょうど積荷の整理も終わった。よし、トランゴ！出発だ！,1,"That's the cargo sorted. All right, Towtow! Let's go!"
 "では、続けて言ってみてくださいね。
 「こんにちは」",1,"All right, now repeat after me.
 ""Hello."""
@@ -78723,7 +78723,7 @@ The least I can do is pay you back!"
 報酬は弾ませてもらうよ。",1,"Ha ha... well, I do owe you for saving me.
 I'll make it worth your while."
 "積荷を守ってもらったうえに、迷子のトランゴまで探してもらって。
-みなさんがいなければ、今回の商売は大赤字だった。",1,"You guarded my cargo and even found my missing Trango.
+みなさんがいなければ、今回の商売は大赤字だった。",1,"You guarded my cargo and even found my missing Towtow.
 I'd have lost a fortune on this trip without you."
 "そんな、気にしないで。当たり前のことをしただけだから！
 じゃあ、一緒にフリスへ行こう！",1,"Oh, please. We just did what anyone ought to do!
@@ -78905,7 +78905,7 @@ Would you like an audience with the lady?"
 こちらが紹介状です。,1,Here's our letter of introduction.
 "なるほどなるほど……赤蠍団から行商を救い、
 迷子になったトランゴ探しを手伝ってくださった……と。",1,"I see... You rescued a peddler from Red Scorpion
-and helped find the missing Trango."
+and helped find the missing Towtow."
 "わかりました。長旅でお疲れでしょう。
 どうぞこちらへ。邸内でおくつろぎください。",1,"Very well. You must be tired after your journey.
 This way, please. You may rest inside."
@@ -79314,7 +79314,7 @@ And it's home. We all fought to keep it safe!"
 このまえ、アニスに助けられたんだ。|このまえは、アニスに助けられたの。,1,Anais helped us out the other day.|Anais helped us out the other day.
 "診察から戻る途中でたまたまお会いしてね。
 それに、怯えていたトランゴたちも放っておけなかったから。",1,"I ran into them on my way back from seeing a patient.
-I couldn't just leave those poor frightened Trango."
+I couldn't just leave those poor frightened Towtow."
 ふふ、コムギちゃんは？どうしてこの方たちと？,1,"Hehe. What about you, Komugi-chan? How did you end up with them?"
 "おばあさまに街の案内するように頼まれたんだ。
 みんな、フリスの大切なお客さまなの！",1,"Grandma asked me to show them around the city.
@@ -87081,11 +87081,11 @@ With this team, we'll have no trouble with our mission!"
 色も変わってない、ごくふつうのウミィ。",1,"Umi... Not hiding in a pot or a box, not wearing a hat,
 not changing color. Just an ordinary Umi."
 グゥ～～,1,Grrr~
-友好的なカメレウスが突進してきた。星臨者は再び無垢の海へと戻る。,1,"The friendly Camereus charged into me, sending me back to the Sea of Innocence."
+友好的なカメレウスが突進してきた。星臨者は再び無垢の海へと戻る。,1,"The friendly Folimelus charged into me, sending me back to the Sea of Innocence."
 あれ？また会ったね、星臨者。もう、来るまえに声をかけてくれてもいいのに、いつも急に現れるんだから。,1,"Oh? Back again, Starborn? You could let me know before you come, instead of always appearing out of nowhere."
 それで、今回はなにがあったの……？,1,"So, what happened this time...?"
-カメレウスにぶつかられて……,1,Camereus hit   me...
-カメレウスに挨拶されて……,1,Camereus said  hello...
+カメレウスにぶつかられて……,1,Folimelus hit   me...
+カメレウスに挨拶されて……,1,Folimelus said  hello...
 凄まじい力だったよ……たぶん、ただ挨拶をしたかっただけだと思うんだけどね……,1,It hit incredibly hard... Though I think it only wanted to say hello...
 それは危ないね……キボは自分の体の大きさを全然自覚していないし……,1,That's dangerous... Kibo have no idea how big they are...
 とにかく、送り返してあげるね！その様子なら……とくに問題はないでしょ？,1,"Anyway, I'll send you back! You seem... all right, don't you?"
@@ -90182,20 +90182,20 @@ Is that why they could emerge with such confidence and grace!?"
 ポリー、どうしたの？,1,"Polly, what's wrong?"
 {playerName}さま？これは、ちょうどいいところにいらっしゃいました……！,1,{playerName}-sama? You've come at just the right time...!
 "実はこのトランゴの具合が悪そうで……
-きっとあの行商が、食べてはいけないものを与えたからだと思うんです！",1,"This Trango looks ill...
+きっとあの行商が、食べてはいけないものを与えたからだと思うんです！",1,"This Towtow looks ill...
 I'm sure that peddler fed it something it shouldn't eat!"
 "トランゴは魚や野菜、それから果物を食べますが、
-生乳を飲むなんて聞いたことがありません！",1,"Trango eat fish, vegetables, and fruit,
+生乳を飲むなんて聞いたことがありません！",1,"Towtow eat fish, vegetables, and fruit,
 but I've never heard of one drinking raw milk!"
 "ちょっと待ってください、お嬢さん。
 いいですか、生乳を与えたのは、この子が好んでいるからなんです。",1,"Just a moment, miss.
 I gave it raw milk because it likes it."
 "キボの専門家にも相談しました。
 トランゴに害のないものなら、少量与えても問題ないんです。",1,"I consulted a Kibo expert too.
-As long as it's harmless to Trango, a small amount is fine."
+As long as it's harmless to Towtow, a small amount is fine."
 それは本当ですか……？,1,Is that true...?
 "たしかに、あなたが言う通り、トランゴは魚や野菜、果物を主食としています。
-ただ、個体によって好みが異なります。",1,"You're right that Trango mainly eat fish, vegetables, and fruit.
+ただ、個体によって好みが異なります。",1,"You're right that Towtow mainly eat fish, vegetables, and fruit.
 But each one has its own preferences."
 "この子の場合は生乳でした。
 なので、たまにご褒美としてすこしだけあげてるんです。",1,"This one happens to like raw milk.
@@ -90208,7 +90208,7 @@ It just looks full and sleepy."
 "気にしないでください、お嬢さん。キボのことを気にかけている人は、
 ついキボを心配してしまうものです。その気持ちは私もよくわかります。",1,"Don't worry, miss. When you care about Kibo,
 it's only natural to worry about them. I understand how you feel."
-ポリーはトランゴがただ心配だったんだね。,1,Just worried   for Trango.
+ポリーはトランゴがただ心配だったんだね。,1,Just worried   for Towtow.
 誤解が解けてよかったよ。,1,Glad that's    cleared up.
 "ですね！さて、もしほかに用がなければ、
 私は配達に向かいたいので……失礼しますね。",1,"Exactly! Now, if that's everything,
@@ -90226,23 +90226,23 @@ She was worried because she hadn't seen you for days."
 I haven't visited Grandma Rosa for five days..."
 "私が悪いんです。
 最近、トランゴの生息状況に関して調査をしているんですが、とても忙しくて……",1,"It's my fault.
-I've been so busy studying how the Trango live..."
+I've been so busy studying how the Towtow live..."
 "家に帰ったときに、ローザおばあさんの家に行ってないことに気づくこともありました。
 でも、夜遅く行っても迷惑をかけてしまうと思って……",1,"Sometimes I'd get home and realize I hadn't visited Grandma Rosa.
 But I didn't want to disturb her so late at night..."
 "トランゴの生息状況の調査？それって学校の課題なの？
-それともポリー自身が興味があるからやってるのかな？",1,"Studying how the Trango live? Is that a school assignment,
+それともポリー自身が興味があるからやってるのかな？",1,"Studying how the Towtow live? Is that a school assignment,
 or are you doing it out of your own interest?"
 その両方です！,1,Both!
 "{playerName}さまも知っていると思いますが、フリスは農業と貿易を主とする都市国家です。
 そして、そのどちらにとっても重要なことは、物資の輸送です。",1,"As you know, {playerName}-sama, Fleece is a city-state built on farming and trade.
 Both depend on transporting goods."
 "そのため、フリスではトランゴが至るところで見られます。
-この都市国家の象徴のひとつと言っても過言ではありません。",1,"That's why you see Trango everywhere in Fleece.
+この都市国家の象徴のひとつと言っても過言ではありません。",1,"That's why you see Towtow everywhere in Fleece.
 You could even call them one of the city's symbols."
 "しかし、金麦穂カーニバルが近づくにつれ、とても気になることがあり、調査をはじめました。
 街にいるトランゴたちが、適切な生活環境を与えられていないのではないかと……",1,"But with the Golden Wheat Carnival approaching, I noticed something worrying and began investigating.
-I'm concerned that the Trango in town may not have proper living conditions..."
+I'm concerned that the Towtow in town may not have proper living conditions..."
 "つまり、カーニバルが近づいたから、
 過度な労働が強いられている……そういうこと？",1,"You mean they're being overworked
 because the carnival is coming up?"
@@ -90253,13 +90253,13 @@ Their human companions might be too busy to feed them...
 They might neglect their medical care or other needs too..."
 "{playerName}さま、私と一緒に調査をしてくれませんか？
 これは、この都市国家全体のトランゴたちの暮らしに関わるとても大切なことなのです！",1,"{playerName}-sama, would you help me investigate?
-This is important for the well-being of Trango throughout the city-state!"
+This is important for the well-being of Towtow throughout the city-state!"
 "わかったよ。調査がはやく終われば、
 その分はやくローザおばあさんのところにも行けるだろうしね。",1,"All right. The sooner we finish investigating,
 the sooner you can visit Grandma Rosa."
 本当ですか！？ありがとうございます！,1,Really?! Thank you so much!
-こんにちは！あのトランゴのこと、すこしお聞きしてもいいですか？,1,Hello! Could you tell me a little about that Trango?
-あ、あのトランゴ……とてもかわいそうなんだ……,1,Th-that poor Trango...
+こんにちは！あのトランゴのこと、すこしお聞きしてもいいですか？,1,Hello! Could you tell me a little about that Towtow?
+あ、あのトランゴ……とてもかわいそうなんだ……,1,Th-that poor Towtow...
 とても疲れているように見えますが……なにか知っていますか？,1,It looks exhausted... Do you know anything about it?
 "もうすぐ金麦穂カーニバルだから、
 きっといつもよりたくさん働かされてるんだよ……",1,"The Golden Wheat Carnival is coming up,
@@ -90272,7 +90272,7 @@ But it's been hauling goods for the past two days..."
 "あ、あの怖い行商が帰ってきた……
 お姉さん、いま僕が話したことはあのひとに言わないでね！",1,"Th-that scary peddler's back...
 Miss, please don't tell him what I said!"
-トランゴ、本当にかわいそうです……あの行商と話をしないといけませんね。,1,That poor Trango... I have to speak to that peddler.
+トランゴ、本当にかわいそうです……あの行商と話をしないといけませんね。,1,That poor Towtow... I have to speak to that peddler.
 "ポリー、落ち着いて。もうすこし調べてから動こうよ。
 さっきの少年も「とても怖いひとだ」って言っていたしね。",1,"Polly, calm down. Let's find out a little more before we act.
 That boy did say he was ""very scary""."
@@ -90281,23 +90281,23 @@ That boy did say he was ""very scary""."
 I can't just stand by and let this happen!"
 ちょっと待って……！,1,Wait a moment...!
 "ちょっとすみませんが、この子、働かせすぎではありませんか？
-とても具合が悪そうですが。",1,"Excuse me, aren't you working this Trango too hard?
+とても具合が悪そうですが。",1,"Excuse me, aren't you working this Towtow too hard?
 It looks terribly ill."
 "ああ？余計な口出しはするな。だいたい、どうみてもトランゴたちは元気だろ。
-でたらめなことを言ってんじゃねぇぞ？",1,"Huh? Mind your own business. The Trango are perfectly healthy, as anyone can see.
+でたらめなことを言ってんじゃねぇぞ？",1,"Huh? Mind your own business. The Towtow are perfectly healthy, as anyone can see.
 Quit talking nonsense."
 "あの子、目が虚ろで足取りもふらついてます！
 どこをどう見ても元気じゃありませんよ！",1,"Its eyes are glazed over and it's staggering!
 There's no way you can call that healthy!"
 "ふん、お前になにがわかる？トランゴは働くための道具だ。
-それともなにか、ペットだとでも思ってるのか？",1,"Hmph. What would you know? Trango are tools for work.
+それともなにか、ペットだとでも思ってるのか？",1,"Hmph. What would you know? Towtow are tools for work.
 What, do you think they're pets?"
 それは……キボを虐待してるのと同じです！,1,That's... no different from abusing Kibo!
 商売の邪魔だ、どっか行け！お前に構ってる暇はない！,1,You're getting in the way of business. Get lost! I haven't got time for you!
 ポリー、落ち着いて。僕の話を聞いてくれ。|ポリー、落ち着いて。私の話を聞いて。,1,"Polly, calm down. Listen to me.|Polly, calm down. Listen to me."
 "今夜また様子を見にこよう。もしさっきの少年が言った通り、
 トランゴが夜も働いているとしたら、証拠をつかめるでしょ？",1,"Let's come back tonight. If it's as that boy said
-and the Trango is still working, we'll have proof. Right?"
+and the Towtow is still working, we'll have proof. Right?"
 心配なのはよくわかるよ。でも、行動を起こすときは証拠がないと。,1,I know you're worried. But we need evidence before we act.
 "わかりました……
 ですがもし、あの子が夜も働かされていたら、なんと言われようが助けますからね！",1,"All right...
@@ -90305,23 +90305,23 @@ But if they're making it work at night too, I'll help it, no matter what anyone 
 見てください、まだ働いていますよ！これは明らかに虐待です！,1,"Look, it's still working! This is clearly abuse!"
 またお前らか？余計なお世話だよ！,1,You lot again? Mind your own business!
 "トランゴへの虐待を止める……
-それのどこが『余計なお世話』だって言うの？",1,"We're stopping you from abusing that Trango...
+それのどこが『余計なお世話』だって言うの？",1,"We're stopping you from abusing that Towtow...
 How is that ""none of our business""?"
 虐待だと？食事も仕事も用意してやってるのにか？,1,Abuse? When I'm giving it food and work?
 あの子の様子を見れば一目瞭然です！明らかにこれは過労じゃないですか！,1,Just look at it! It's obviously exhausted from overwork!
 "ふん、お前らみたいに城内で生活している連中は、いつも気にしすぎなんだ。
 トランゴは生まれつき働くためにいる、ごく普通のことだろう。",1,"Hmph. You city folk always make a fuss over nothing.
-Trango are born to work. What's wrong with that?"
+Towtow are born to work. What's wrong with that?"
 やめろ！そんなことして、心は痛まないのか？|もうやめなさい！そんなことして、心は痛まないの？,1,"Stop it! Don't you feel any guilt, treating it like that?|Stop it! Don't you feel any guilt, treating it like that?"
 いったい何様のつもりだ？こいつの主は俺なんだぞ！,1,Who do you think you are? I'm its master!
-主？きみのようなやつに、トランゴの主になる資格なんてないよ！,1,Its master? Someone like you has no right to be a Trango's master!
+主？きみのようなやつに、トランゴの主になる資格なんてないよ！,1,Its master? Someone like you has no right to be a Towtow's master!
 {playerName}さま、気をつけてください！,1,"{playerName}-sama, be careful!"
 安心して、ポリー！キボを虐待する者には、必ず代償を払わせるから！,1,"Don't worry, Polly! I'll make sure anyone who abuses Kibo pays for it!"
 ふんっ、ちゃんと準備してきてよかったぜ。,1,Hmph. Good thing I came prepared.
 お前らは見せしめだ！俺にケチをつけようとする連中への、な。,1,I'll make an example of you! A warning to anyone else who tries to find fault with me.
 ついに夜が訪れた……,1,Night finally fell...
 ギュップ……！,1,Groan...!
-かわいそうなトランゴ……でももう大丈夫、大丈夫……いい子ね……,1,Poor Trango... You're safe now. It's all right... Good little one...
+かわいそうなトランゴ……でももう大丈夫、大丈夫……いい子ね……,1,Poor Towtow... You're safe now. It's all right... Good little one...
 "{playerName}さま、なにか食べものを持ってませんか？
 この子、とても衰弱していて、きっとお腹を空かせています……",1,"{playerName}-sama, do you have any food?
 It's so weak, and it must be starving..."
@@ -90331,23 +90331,23 @@ It's so weak, and it must be starving..."
 I've never made a report to the lord before..."
 "もしかして……トランゴの環境に関する問題って、
 領主さまにとっては些細なことだったりしませんかね……？",1,"Do you think... the lord might consider
-the Trango's living conditions a trivial matter...?"
+the Towtow's living conditions a trivial matter...?"
 "些細なことじゃないって。
 フリスの繁栄はトランゴの貢献なしにはあり得ない――ポリーの言う通りだよ。",1,"It isn't trivial.
-Fleece wouldn't prosper without the Trango—you said so yourself."
+Fleece wouldn't prosper without the Towtow—you said so yourself."
 "ですが、領主さまが処理しなければならない業務も、かなり多いはずで……
 あっ、ナナチャさまがお見えです。",1,"But the lord must have so much work to attend to...
 Oh, here's Nanacha-sama."
 おふたりとも、こんにちは。本日はなにかご用でしょうか？,1,Good day to you both. How may I help you today?
 "ポリーは、トランゴの生活環境について――
-そして少数のトランゴが過重労働を強いられているという事実をナナチャに伝えた。",1,"I listened as Polly told Nanacha about the Trango's living conditions—
+そして少数のトランゴが過重労働を強いられているという事実をナナチャに伝えた。",1,"I listened as Polly told Nanacha about the Towtow's living conditions—
 and the fact that some were being forced to work far too hard."
 "そうだったのですね。
 都市の繁栄と調和のために尽力してくださり、心より感謝します。",1,"I see.
 You have my heartfelt thanks for your efforts to keep our city prosperous and harmonious."
 "この件については、ありのまま領主さまに報告いたします。
 必ずや、トランゴの環境を改善するための適切な措置を講じてくださるはずです。",1,"I will report everything you have told me to the lord.
-I am certain the lord will take the necessary steps to improve the Trango's living conditions."
+I am certain the lord will take the necessary steps to improve the Towtow's living conditions."
 それでは、これにて失礼いたします。,1,"Well then, I'll take my leave."
 ポリー、すこしは安心できたかな？,1,"Do you feel a little better now, Polly?"
 "はあ……そうですね、ナナチャさまのお言葉を聞いて、安心しました。
@@ -90842,12 +90842,12 @@ I still have so much to learn."
 あっ、おかえりなさい、ボス！,1,"Oh, welcome back, Boss!"
 "実は、ちょっと困ったことがあって……
 最近、このあたりのツリィフがどんどん増えてる気がするんだ。",1,"Actually, there's a problem...
-More and more Tsulief have been showing up around here lately."
+More and more Wood Petals have been showing up around here lately."
 "ツリィフなら、この谷でよく見かけるキボだよね。
-なにか問題があるの？",1,"Tsulief? They're common in this valley, aren't they?
+なにか問題があるの？",1,"Wood Petals? They're common in this valley, aren't they?
 What's the problem?"
 "ツリィフは大地から養分を汲み取るから、
-数が多すぎると農地の作物にも影響が出るし、侮れないんだよ！",1,"Tsulief draw nutrients from the soil.
+数が多すぎると農地の作物にも影響が出るし、侮れないんだよ！",1,"Wood Petals draw nutrients from the soil.
 Too many can affect our crops. We can't ignore them!"
 "このまえも似たようなことがあったけど、最近は特にひどいんだ！
 なんとか追い払おうとしたんだけど、一度や二度やったくらいじゃ、かえって増えちゃって……",1,"We've had this happen before, but lately it's been much worse!
@@ -90858,23 +90858,23 @@ I tried driving them away a couple of times, but even more came back..."
 ごめんごめん……なにか解決策はあるの？,1,"Sorry, sorry... Any ideas on how to fix it?"
 オイラ、心当たりはあるんだ。,1,I have a hunch.
 "この谷にはツリィフが住む生息地がある。
-そこでなにかが起こったから、ツリィフたちがここまで逃げ込んだかもしれない。",1,"The Tsulief have a habitat in this valley.
+そこでなにかが起こったから、ツリィフたちがここまで逃げ込んだかもしれない。",1,"The Wood Petals have a habitat in this valley.
 Maybe something happened there and drove them all here."
 "ただ、オイラはここの作物の世話で手を離せないんだ。
 代わりにボスがツリィフの家を調査してくれない？",1,"But I can't leave the crops here.
-Could you investigate the Tsulief's home for me, Boss?"
+Could you investigate the Wood Petals's home for me, Boss?"
 ありがとう、ボス！道中気をつけてね！,1,"Thanks, Boss! Stay safe out there!"
 もう大丈夫。安全な場所に避難して。,1,You're safe now. Find somewhere to shelter.
 "ツリィフが不安そうにしてる……
-もしかして、なかにまだ仲間が？",1,"The Tsulief looks worried...
+もしかして、なかにまだ仲間が？",1,"The Wood Petals looks worried...
 Are there still others inside?"
 おかえりなさい、ボス！なにか発見はあった？,1,"Welcome back, Boss! Find anything?"
 調査の過程と結果をリリカに教えた。,1,I told Lilica what I'd found during the investigation.
-ツリィフの生息地に凶獣が現れたうえに、不審な外来者がいたんだ……,1,"A fiendbeast in the Tsulief's habitat, and a suspicious outsider too..."
+ツリィフの生息地に凶獣が現れたうえに、不審な外来者がいたんだ……,1,"A fiendbeast in the Wood Petals's habitat, and a suspicious outsider too..."
 "なるほど……
 よくわからないけど、やはり谷間でよくないことが起きてるね……",1,"I see...
 I don't quite understand, but something's definitely wrong in the valley..."
-つまりツリィフたちは生息地を襲われたから、外に逃げ出した……,1,So the Tsulief fled because something attacked their home...
+つまりツリィフたちは生息地を襲われたから、外に逃げ出した……,1,So the Wood Petals fled because something attacked their home...
 みんなかわいそう……あとで果物を用意して慰めてあげよう。,1,"Poor things... I'll get some fruit for them later, to cheer them up."
 それと、谷の奥でこの種を見つけたんだ。|それと、谷の奥でこの種を見つけたの。,1,"Oh, and I found this seed deep in the valley.|Oh, and I found this seed deep in the valley."
 これは……星輝霊木の種！？,1,Is that... a Starglow Spirit Tree seed!?
@@ -90882,9 +90882,9 @@ I don't quite understand, but something's definitely wrong in the valley..."
 "そうだよ！星輝霊木はカルマを集めて自分の養分にするから、
 その周りの土地はすっごく豊かになるんだ。",1,"Yes! Starglow Spirit Trees gather Karma to feed themselves,
 which makes the soil around them incredibly fertile."
-だからあんなに多くのツリィフがあそこに集まるんだね……,1,That explains why so many Tsulief gathered there...
+だからあんなに多くのツリィフがあそこに集まるんだね……,1,That explains why so many Wood Petals gathered there...
 でも……あそこの霊木はもう破壊されたから……,1,But... the spirit tree there has already been destroyed...
-そっか……じゃあ、ツリィフたちはもう家を失っちゃったんだ……,1,Then... the Tsulief have lost their home...
+そっか……じゃあ、ツリィフたちはもう家を失っちゃったんだ……,1,Then... the Wood Petals have lost their home...
 ……あっ、そうだ！,1,...Oh! That's it!
 この種を農園に植えたら、星輝霊木がまた育つかも！,1,"If we plant this seed on the Farm, we could grow another Starglow Spirit Tree!"
 "実はね、最近土地を整理してたんだけど、
@@ -90904,11 +90904,11 @@ I'll get the soil ready for the seed!"
 土はオイラが整えたから、ボスはそのまま種を植えてね。",1,"Here's the new home I mentioned for the Starglow Spirit Tree.
 I've prepared the soil, Boss. Go ahead and plant the seed."
 "ツーモとツリィフが集まってきたね。
-きっと星輝の種の気配を感じ取ったんだ！",1,"The Tsumo and Tsulief are gathering.
+きっと星輝の種の気配を感じ取ったんだ！",1,"The Tsumo and Wood Petals are gathering.
 They must have sensed the Starglow Seed!"
-このツリィフ……谷間で助けた子だ。,1,This Tsulief... It's the one I rescued in the valley.
+このツリィフ……谷間で助けた子だ。,1,This Wood Petals... It's the one I rescued in the valley.
 ついてきたのか……,1,You followed me here...?
-大切な種を助けてくれてありがとうって、ツリィフがボスに感謝してるみたい。,1,"The Tsulief seems to be thanking you for saving its precious seed, Boss."
+大切な種を助けてくれてありがとうって、ツリィフがボスに感謝してるみたい。,1,"The Wood Petals seems to be thanking you for saving its precious seed, Boss."
 "ボス、見て……
 この子たち、ここに残って星輝霊木のお世話を手伝いたいみたい。",1,"Look, Boss...
 They seem to want to stay and help look after the Starglow Spirit Tree."
@@ -97487,7 +97487,7 @@ Always overlooking her own devotion, she finally heard the praise she had long d
 ふわぁ……ん――むう……うん……,1,Yaaawn... mm—mmh... mm-hm...
 むう……？なんだかふわふわで……くすぐったいような……,1,Mmh...? Something's all fluffy... and kind of ticklish...
 肩掛けが、落ちちゃったんですね……,1,My shawl slipped off...
-ありがとう、ツリィフ……,1,"Thank you, Tsulief..."
+ありがとう、ツリィフ……,1,"Thank you, Wood Petals..."
 （本当に眠そうだな……）|（本当に眠そうね……）,1,(So sleepy...)|(So sleepy...)
 ん……すみません、なんだか……恥ずかしいところを見られてしまいました……,1,"Mm... Sorry... How embarrassing, letting you see me like this..."
 ……クンクン、うん、薬草の苦いにおいがまだしますね。,1,"...Sniff, sniff. Yes, I can still smell the bitter herbs."
@@ -97947,7 +97947,7 @@ I hope the Mandragon has not escaped..."
 "すみません。舞い上がってしまって……ここの薬草をすべて持ち帰れると思ったら、
 うれしくて……つい足元の注意がおろそかに……",1,"Sorry. I got carried away... Thinking I could bring all these herbs home
 made me so happy that I forgot to watch my step..."
-あら、それは、カゴからこぼれたエイプル？ツリィフ、ありがとう……,1,"Oh my, are those Aples that spilled from the basket? Thank you, Tsulief..."
+あら、それは、カゴからこぼれたエイプル？ツリィフ、ありがとう……,1,"Oh my, are those Aples that spilled from the basket? Thank you, Wood Petals..."
 それはあなたにあげます。たくさん採れましたから。,1,Keep it. I've picked plenty.
 あ、フィンヴォルフ！くしゃみは駄目ですよ！,1,"Oh, Luporime! Don't sneeze!"
 いいですか？わたしたちがマンドラゴンを捕まえるまでは、我慢してくださいね……,1,Please hold it in until we have caught the Mandragon...
@@ -99885,8 +99885,8 @@ Lv.MAX未満,1,Below Max Lv.
 パミー郵便局の飛空船に乗ってフリスへとやってきたフログーレが、この地の住民たちに向けて楽しい歌を奏でている。,1,Froglee arrived in Fleece aboard a Pammy Post airship and is playing a cheerful song for the locals.
 リオリオ,1,"Rio, Rio"
 リオ、リオ――奇妙な鳴き声が耳元に響く。その声の正体とは？,1,"""Rio, rio."" A strange call rang out nearby. What could have made it?"
-ツリィフと巨樹の家,1,Tsulief and the Great Tree
-助けて！ものすごい数のツリィフが！谷中のツリィフが押し寄せてきてるようだ！もしかしたらツリィフの生息地になにか起きたのだろうか？,1,Help! There are Tsulief everywhere! It looks like every Tsulief in the valley is headed this way. Could something have happened to their habitat?
+ツリィフと巨樹の家,1,Wood Petals and the Great Tree
+助けて！ものすごい数のツリィフが！谷中のツリィフが押し寄せてきてるようだ！もしかしたらツリィフの生息地になにか起きたのだろうか？,1,Help! There are Wood Petals everywhere! It looks like every Wood Petals in the valley is headed this way. Could something have happened to their habitat?
 メェメェがおがお,1,Bleats and Growls
 昼に出かけたクロディーメの数と、夜に戻ってきたクロディーメの数が違うなんて！？いったいなにが起きているんだ……,1,The number of Clodime that left by day doesn't match the number that came back at night. What could be happening?
 導電のエコー,1,Echoes of Current
@@ -99902,8 +99902,8 @@ Lv.MAX未満,1,Below Max Lv.
 波に乗って飛べ,1,Ride the Wave
 翼人サトゥルはなにか話があるようだ。どんな用か確かめに行こう。,1,"Satul, one of the Wingfolk, seems to have something to say. Go find out what's on Satul's mind."
 夜の農場に、奇妙な『笑顔』が現れた。近所に住むリサ婆さんは、その光景にひどく驚かされたという。調査を進める中で出会った少女イザベルもまた、これらの『笑顔』の動向を追いかけているようだ。,1,"A strange ""smile"" appeared on the farm at night, giving nearby Granny Lisa quite a fright. Isabelle, a girl met during the investigation, also seems to be tracking these ""smiles."""
-トランゴ大調査,1,The Great Trango Investigation
-ポリーが何日もローザ先生の元へ顔を出さない理由、それがまさかトランゴの群れのせいだったとは！,1,Polly hadn't visited Teacher Rosa for days. Who would have guessed a flock of Trango was the reason?
+トランゴ大調査,1,The Great Towtow Investigation
+ポリーが何日もローザ先生の元へ顔を出さない理由、それがまさかトランゴの群れのせいだったとは！,1,Polly hadn't visited Teacher Rosa for days. Who would have guessed a flock of Towtow was the reason?
 神秘のモフモフ,1,Mysterious Fluff
 寝息を立てるピンクの毛玉を偶然にも発見してしまう！もしや――『眠れるぬいぐるみ』が現実に！？,1,"A pink ball of fluff lay there, breathing softly in its sleep! Could ""The Sleeping Plush Toy"" have come to life?"
 ティティとノノは、シャルル村が貝殻を通貨として使用していることに強い好奇心を抱き、なんとも奇妙な調査をはじめた……,1,Tiffy and Nono were fascinated to learn that Charlulu Village uses seashells as currency. They set out on a rather unusual investigation...
@@ -100847,7 +100847,7 @@ Following your plan, she lures Spithorn straight into the gorge..."
 天道の塔の調査も一段落した。そろそろ芽吹の谷へ発ち、シャルル村へ戻るときが来た。,1,The investigation of the Tower of the Heavenly Path is complete for now. It's time to set off for Sprout Valley and return to Charlulu Village.
 赤蠍団の一味が行商を襲撃した。リリィと一緒に彼らを撃退しよう。,1,Members of Red Scorpion attacked a peddler. Drive them off with Lily.
 赤蠍団を追い払った。行商の様子を見に行こう。,1,Red Scorpion has been driven off. Go check on the peddler.
-ウルの鳴き声が聞こえてきた。トランゴを見つけたのかもしれない。ウルのいる場所へ向かい、様子を見よう。,1,Ur called out. Maybe Ur found the Trango. Go and see.
+ウルの鳴き声が聞こえてきた。トランゴを見つけたのかもしれない。ウルのいる場所へ向かい、様子を見よう。,1,Ur called out. Maybe Ur found the Towtow. Go and see.
 一晩の休息を終え、一行は再び出発した。仲間たちに挨拶をして、新たな旅路へ踏み出そう。,1,"After a night's rest, the party set out again. Say goodbye to your companions and head out on the next leg of the journey."
 はじめて訪れたフリス。まずは街の様子を把握してから、つぎの予定に進もう。,1,This is the first time in Fleece. Get your bearings before moving on.
 行商のラビンと話し、フリスについてさらに詳しく知ろう。,1,Talk to Rabin the peddler to learn more about Fleece.
@@ -100975,7 +100975,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 ルビッツたちが再び猛然と突進してきた。これはいったいどういうことなのだろう……,1,The Rubitz charged furiously again. What could be going on?
 真相が明らかになった！まずはほかの鉱石を探してネビュリオンに償おう。,1,The truth is out! Find some other ore to make it up to Nebula Eon.
 集めた鉱石をネビュリオンに渡そう。,1,Give the ore you gathered to Nebula Eon.
-農園のツリィフが増えすぎて、作物が脅かされている。リリカはそのことで頭を抱えていた。,1,"Too many Tsulief have moved onto the Farm, and the crops are at risk. Lilica didn't know what to do."
+農園のツリィフが増えすぎて、作物が脅かされている。リリカはそのことで頭を抱えていた。,1,"Too many Wood Petals have moved onto the Farm, and the crops are at risk. Lilica didn't know what to do."
 巨樹遺跡へ向かい、真相を調べる,1,Go to the Giant Tree Ruins and investigate.
 事の経緯をリリカに伝えると、リリカは湖の真ん中の島に行って種を植え、星輝霊木を蘇らせることにした。,1,"After hearing what happened, Lilica decided to plant the seeds on the island in the middle of the lake to revive the Starglow Spirit Tree."
 サンディアは最近、不思議な出来事に遭遇した。毎日牧場に戻ってくるクロディーメの数が、なんと朝放牧に出した数より多いのだ。しかも、夜の牧場からは時折奇妙な音が聞こえてくるという！,1,"Something strange has been happening to Sandia lately. More Clodime come back to the Ranch each day than were let out that morning. And at night, strange noises sometimes come from the Ranch!"
@@ -101069,14 +101069,14 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 イザベルは自分の秘密基地をニャバットに『譲る』ことにした。,1,"Isabelle decided to ""give"" her secret base to the Titterbat."
 ローザはポリーがなにかトラブルや危険に巻き込まれたのではないかと心配し、星臨者に様子を見に行くよう依頼した。,1,Rosa worried that Polly might be caught up in something dangerous and asked the Starborn to check on Polly.
 ポリーを見つけ、彼女の状況を尋ねる。,1,Find Polly and ask how things are going.
-ポリーを手伝い、フリスのトランゴの生活環境を調査する。,1,Help Polly investigate the living conditions of the Trango in Fleece.
-まさか本当に、ろくに休みもせず働き続けているトランゴがいるとは！,1,Some Trango really were being worked without so much as a break!
-行商を問いただしに行こう。トランゴをこんなふうにいじめてはいけない！,1,Go confront the peddler. No one should treat Trango this way!
+ポリーを手伝い、フリスのトランゴの生活環境を調査する。,1,Help Polly investigate the living conditions of the Towtow in Fleece.
+まさか本当に、ろくに休みもせず働き続けているトランゴがいるとは！,1,Some Towtow really were being worked without so much as a break!
+行商を問いただしに行こう。トランゴをこんなふうにいじめてはいけない！,1,Go confront the peddler. No one should treat Towtow this way!
 夜になるまで待つ。,1,Wait until nightfall.
-夜、案の定トランゴを痛めつけている行商を捕らえた。,1,"Sure enough, the group caught the peddler mistreating a Trango that night."
-トランゴを虐待する者には、多くを語る必要はない。すこし懲らしめてやろう！,1,There's no point talking things through with someone who mistreats Trango. Teach the peddler a lesson!
-トランゴにおいしいポポクッキーをあげて、しっかりなだめよう。,1,Give the Trango some tasty Popo Cookies to calm it down.
-ポリーと話して、トランゴが再び虐待されるのを防ぐ方法がないか聞いてみよう。,1,Talk to Polly and ask if there's a way to stop the Trango from being mistreated again.
+夜、案の定トランゴを痛めつけている行商を捕らえた。,1,"Sure enough, the group caught the peddler mistreating a Towtow that night."
+トランゴを虐待する者には、多くを語る必要はない。すこし懲らしめてやろう！,1,There's no point talking things through with someone who mistreats Towtow. Teach the peddler a lesson!
+トランゴにおいしいポポクッキーをあげて、しっかりなだめよう。,1,Give the Towtow some tasty Popo Cookies to calm it down.
+ポリーと話して、トランゴが再び虐待されるのを防ぐ方法がないか聞いてみよう。,1,Talk to Polly and ask if there's a way to stop the Towtow from being mistreated again.
 朝まで待つ。,1,Wait until morning.
 ポリーと別れる,1,Say goodbye to Polly.
 ハリエットは困り果てていた。空に突然、2色の虹が現れたのだ。さらに視線を下げてみると、なんと干していた果実が半分なくなっている！まさか空の異変が果実の干し物にまで影響を及ぼしたというのだろうか……？,1,"Harriet was at a loss. A rainbow with 2 bands of color had suddenly appeared. Looking down, Harriet noticed half the fruit left out to dry was missing! Could the strange sight in the sky have affected the fruit?"
@@ -101928,16 +101928,16 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 『宝物』をイザベルに渡す。,1,"Give the ""Treasure"" to Isabelle"
 ローザの依頼,1,Rosa's Request
 ポリーを探す,1,Find Polly
-トランゴの生存状況を調べる（0/3）,1,Check on the Trango (0/3)
-トランゴの生存状況を調査する（1/3）,1,Check on the Trango (1/3)
-トランゴの生存状況を調査する（2/3）,1,Check on the Trango (2/3)
+トランゴの生存状況を調べる（0/3）,1,Check on the Towtow (0/3)
+トランゴの生存状況を調査する（1/3）,1,Check on the Towtow (1/3)
+トランゴの生存状況を調査する（2/3）,1,Check on the Towtow (2/3)
 付近の住民に話を聞く,1,Ask the nearby residents
 ポリーを追いかける,1,Follow Polly
 近くで夜になるのを待つ,1,Wait nearby until nightfall
 夜になるのを待つ,1,Wait until nightfall
-トランゴを観察する,1,Observe the Trango
+トランゴを観察する,1,Observe the Towtow
 行商を制圧する,1,Subdue the peddler
-トランゴにポポクッキーを食べさせ、回復を助ける。,1,Feed the Trango Popo Cookies to help it recover
+トランゴにポポクッキーを食べさせ、回復を助ける。,1,Feed the Towtow Popo Cookies to help it recover
 悩みを尋ねる,1,Ask what's wrong
 果樹園の付近を調べる,1,Search near the Orchard
 麦畑の近くを調べる,1,Search near the wheat field
@@ -101972,7 +101972,7 @@ Wait for the long-dormant artifact from the Dragon King's era to awaken."
 荷物を運ぶ,1,Carry the cargo
 ノノを探す,1,Find Nono
 ブルルを探す,1,Find Bunbun
-カメレウスに近づく,1,Approach Camereus
+カメレウスに近づく,1,Approach Folimelus
 挨拶,1,Greet
 ぷーちゃんを守る,1,Protect Pu-chan
 キングラーガに乗って配達する,1,Ride King Raga to make the delivery
@@ -103398,7 +103398,7 @@ The resulting Factor will be lower quality."
 素材を選択してください。,1,Select materials.
 強化済み、かつ高レアリティの装備が選択されています。よろしいですか？,1,"Enhanced, high-rarity gear is selected. Continue?"
 現在のレベルは上限です。限界突破を行いますか？,1,You're at the level cap. Limit Break now?
-ツリィフの生息地に入る,1,Enter the Tsulief habitat
+ツリィフの生息地に入る,1,Enter the Wood Petals habitat
 このエリアの星の律動をすべて収集しました。,1,Collected all Star Rhythms in this area.
 前の段階を未達成です。,1,Complete the previous stage first.
 検索をクリア,1,Clear Search
@@ -106742,9 +106742,9 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-チーキィ,1,Common Kibo Egg: Cheeky
 普通のキボのタマゴ-ニャアホ,1,Common Kibo Egg: Nyahoo
 普通のキボのタマゴ-ハーチャ,1,Common Kibo Egg: Harcha
-普通のキボのタマゴ-カメレウス,1,Common Kibo Egg: Camereus
+普通のキボのタマゴ-カメレウス,1,Common Kibo Egg: Folimelus
 普通のキボのタマゴ-ドゥル,1,Common Kibo Egg: Dur
-普通のキボのタマゴ-トランゴ,1,Common Kibo Egg: Trango
+普通のキボのタマゴ-トランゴ,1,Common Kibo Egg: Towtow
 クエスト-プレート1,1,Quest Plate 1
 クエスト-プレート2,1,Quest Plate 2
 クエスト-プレート3,1,Quest Plate 3
@@ -106980,7 +106980,7 @@ zZZ……,1,zZZ...
 あなたがこれ以上無茶を続けるなら、この生活ももうおしまいよ……,1,"If you keep doing reckless things, this life we've built won't last..."
 レニーまでお父さんの悪い影響を受けちゃって……恥ずかしいよ。,1,Even Lenny's picking up Dad's bad habits... It's so embarrassing.
 お姉ちゃんは、どうしてお父さんの手伝いをしないのかな……,1,Why doesn't my big sister help Dad...?
-トランゴに踏まれてケガをする確率は低いが、決してゼロじゃないんだ！,1,"The chances of getting hurt by a Trango stepping on you are low, but never zero!"
+トランゴに踏まれてケガをする確率は低いが、決してゼロじゃないんだ！,1,"The chances of getting hurt by a Towtow stepping on you are low, but never zero!"
 このレシピ、いったいどうなってるの……,1,What in the world is going on with this recipe...?
 子どもたちがものわかりのよい子に育ってくれて、よかったわ。,1,I'm glad the children grew up so sensible.
 飛空船に乗ったら、お星さまにもっと近づけるんでしょうか？,1,Could I get closer to the stars if I went on an airship?
@@ -107356,8 +107356,8 @@ Have you visited the Harvest Garden? How about the airship landing?"
 こんな事故が起こったんだ……しばらく坑道には入れないだろう。,1,After an accident like this... I doubt we'll be able to get into the tunnels for a while.
 "ああ……積荷が……
 トランゴまでいなくなって。いったいこれからどうすれば……",1,"Oh... the cargo...
-And now the Trango's gone, too. What are we supposed to do...?"
-トランゴまでいなくなって……いったいこれからどうすれば……,1,"Now the Trango's gone, too... What are we supposed to do...?"
+And now the Towtow's gone, too. What are we supposed to do...?"
+トランゴまでいなくなって……いったいこれからどうすれば……,1,"Now the Towtow's gone, too... What are we supposed to do...?"
 アマルテイアの記録は、どこにあるんだろう……,1,Where could the records on Amalteia be...?
 もうこんな時間なのに、どうして来ないんだ……,1,It's so late already. Why aren't they here...?
 {playerName}、こっちこっち！,1,"{playerName}, over here!"
@@ -108338,7 +108338,7 @@ May there always be a road home when you look back, and a new road always stretc
 フィフィの反響,1,Fifi's Echo
 モフンガの反響,1,Snowpup's Echo
 キャベッコの反響,1,Birdling's Echo
-カメレウスの反響,1,Camereus's Echo
+カメレウスの反響,1,Folimelus's Echo
 フラーメの反響,1,Flamme's Echo
 アイロの反響,1,Airo's Echo
 ハルウの反響,1,Halu's Echo
@@ -108375,7 +108375,7 @@ May there always be a road home when you look back, and a new road always stretc
 サンディの反響,1,Thundy's Echo
 チーキィの反響,1,Cheeky's Echo
 ブルーダの反響,1,Bluda's Echo
-トランゴの反響,1,Trango's Echo
+トランゴの反響,1,Towtow's Echo
 キノカの反響,1,Kinoka's Echo
 フィドロの反響,1,Fidro's Echo
 グルルの反響,1,Gururu's Echo
@@ -110056,8 +110056,8 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 こんな状況が続くのも困ったものだニャ……小玉さん、根本的な解決策はないだろうかニャ？,1,"It's such a pain if this keeps up, nya... Xiaoyu, isn't there a fundamental solution, nya?"
 小玉がそのオータミットのもとを訪れ、身振り手振りを交えて説明をすると、オータミットはとても悲しそうな表情を浮かべた。それでも、小玉があの大切な臭い草を片付けることを、しぶしぶながら承諾してくれたようだ……,1,"Xiaoyu visited that Autamit and explained the situation with animated gestures, and the Autamit wore a very sorrowful expression. Even so, it seemed to reluctantly agree to let Xiaoyu clear away that precious stinkgrass..."
 極まる悪臭と極まる芳香が混ざり合い、筆舌にしがたい、さらに恐ろしい臭いへと変貌を遂げた。その場にいた者たちもキボたちも皆、その臭気に当てられ気絶してしまったのだった……,1,"An overpowering stench met an overpowering fragrance. The result was a smell more horrible than words could describe. Everyone there, people and Kibo alike, passed out..."
-中に隠れていたのは――トランゴ！小玉は困惑し、女性はひどく興奮している！,1,"The one hiding inside was—Trango! Xiaoyu is baffled, and the woman is extremely excited!"
-中に隠れていたのはトランゴだった！小玉は困惑する。どうやら違ったみたいだ……,1,The one hiding inside was Trango! Xiaoyu is baffled. It seems this wasn't the right one...
+中に隠れていたのは――トランゴ！小玉は困惑し、女性はひどく興奮している！,1,"The one hiding inside was—Towtow! Xiaoyu is baffled, and the woman is extremely excited!"
+中に隠れていたのはトランゴだった！小玉は困惑する。どうやら違ったみたいだ……,1,The one hiding inside was Towtow! Xiaoyu is baffled. It seems this wasn't the right one...
 「一生休日と一緒！」という理想にはまだ遠いが、それでもジュリアンの夢は少しだけ現実に近づいたはずだ。,1,"It is still far from the ideal of ""spending every day off together!"", but Julian's dream should have come a little closer to reality."
 最近、小玉はいつもメルトレイクで修行に励んでいる。そんな中、今日は珍しく星臨者と一緒に湖畔でピクニックをし、息抜きをしていた。湖風は涼しく、草花の香りが漂い、雰囲気は最高だった。,1,"Lately, Xiaoyu has been training hard at Melt Lake every day. Today, for a change, she was relaxing with a picnic by the lakeside together with the Starborn. The lake breeze was cool, the scent of flowers and grass drifted on the air, and the atmosphere was perfect."
 小玉は元の小さな狐の姿に戻り、星臨者の腕のなかで小さくなっている。さあ、しっかりと小玉を守って、一気に家まで駆け戻るんだ、星臨者！,1,"Xiaoyu has returned to her original form as a tiny fox and is curled up small in the Starborn's arms. Now, protect Xiaoyu firmly and dash all the way home in one go, Starborn!"
@@ -110197,7 +110197,7 @@ Henrietta not yet unlocked. Level 1 effect after unlocking: Gain 4 points of ini
 アンネは未解放。解放後のレベル1効果：『アンネ』の初期絆値を4ポイント獲得。",1,"A girl who wants to keep her band going with her friends for life. She came to lend a hand with training to thank Xiaoyu for helping her.
 Anne not yet unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond value for ""Anne""."
 "迷子になったトランゴと再会できた鏡花州の女性。小玉に助けられたお礼に、修行に力を貸しに来た。
-小翠は未解放。解放後のレベル1効果：『小翠』の初期絆値を4ポイント獲得。",1,"A woman from Jinghua Cape who was reunited with her lost Trango. She came to lend a hand with training to thank Xiaoyu for helping her.
+小翠は未解放。解放後のレベル1効果：『小翠』の初期絆値を4ポイント獲得。",1,"A woman from Jinghua Cape who was reunited with her lost Towtow. She came to lend a hand with training to thank Xiaoyu for helping her.
 Xiaocui not yet unlocked. Level 1 effect after unlocking: Gain 4 points of initial Bond value for ""Xiaocui""."
 "休日との縁を願う女性。小玉に助けられたお礼に、修行に力を貸しに来た。
 ジュリアンは未解放。解放後のレベル1効果：『ジュリアン』の初期絆値を4ポイント獲得。",1,"A woman who wishes for a connection with holidays. To repay Xiaoyu for saving her, she has come to help with training.
@@ -112489,7 +112489,7 @@ Log record: Confirmed that guard Livy is missing. Future duties will be handled 
 3. ""Smash Everything with a Great Hammer"" - Acorn Treasure Expedition
 4. ""Riddle of Light and Shadow: Crystal Magic Show"" - Anonymous Artist
 5. ""Eldenland VS Qiyun ~A Fated Showdown, Beholding the Pinnacle of Swordsmanship"" - Fergut & Nameless
-6. ""The Great Trango Slide"" - Mind-Your-Toes Travel Troupe
+6. ""The Great Towtow Slide"" - Mind-Your-Toes Travel Troupe
 7. ""Miracle Fortune-Telling"" - Grand Fortune-Teller ■■
 Note: The order of appearance is subject to the actual performance
 
@@ -113288,7 +113288,7 @@ In time Zhao Sheng was blessed with children and grandchildren, and each spring 
 自分が自分らしく生きてさえいれば、森の女神はずっと見守ってくれるだろう。
 そして木々の間を抜けるとき、キボたちはいつも、花が木よりも高い場所から、優しい眼差しで静かに見つめてくれているように感じるのだった。",1,"""The Tale of the Forest Goddess Handed Down in Charlulu Village""
 An old hunter of the village said: in the deepest part of the jungle there is a goddess, and she lives in a place where the flowers stand taller than the trees.
-When she gently waves her hand, a blessed rain falls on the grasses and flowers. It is said she talks with the Chitchi and can even make an injured Camereus stand again.
+When she gently waves her hand, a blessed rain falls on the grasses and flowers. It is said she talks with the Chitchi and can even make an injured Folimelus stand again.
 All the Kibo longed to meet her and wished to win her favor.
 
 The first was a Dur. It thought that if it could run fastest of all, the goddess would surely like it best.
@@ -115081,8 +115081,8 @@ Amid the blast and roar, the damaged pedestal was, astonishingly, completely res
 初めて谷を離れたテララには、目にするものすべてがとても新鮮だった。空を飛ぶ飛空船について、ルミィがテララに一通り解説した。,1,"Having left the valley for the first time, Terara found everything she saw utterly fresh. Lumi gave Terara a rundown on the airships flying through the sky."
 アイオリアンの話題になると、ルミィは思わずその伝説について語り始めた。それはずっとずっと昔、まだフリスが築かれる前の物語……,1,"When the topic turned to the Aiolians, Lumi couldn't help but start telling the legend. It was a story from a long, long time ago, before Fleece was even built..."
 "ラベンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
-テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元を確かめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and Trango had fled in fright at the Red Scorpion Gang's attack. The party discussed the Red Scorpion Gang's background and learned they were a loosely organized band of bandits who stir up trouble everywhere.
-Terara decided to help Raven find Trango. Lily, wanting to confirm the Starborn's identity, quickly joined the search party too."
+テララはラベンに協力してトランゴを探し出すことにした。そして星臨者の身元を確かめるため、リリィもすぐに捜索隊に加わった。",1,"Raven's cargo was damaged, and Towtow had fled in fright at the Red Scorpion Gang's attack. The party discussed the Red Scorpion Gang's background and learned they were a loosely organized band of bandits who stir up trouble everywhere.
+Terara decided to help Raven find Towtow. Lily, wanting to confirm the Starborn's identity, quickly joined the search party too."
 谷を出たテララは、外の者たちが皆共通語を話していることに気づいた。言葉が通じないのはとてもつらく、シンフォーリアに教えてもらおうと考えた。,1,"Having left the valley, Terara noticed that everyone outside spoke the common tongue. Being unable to communicate was very hard, so she decided to ask Symphoria to teach her."
 リリィはひとり風車塔の下に立ち、遠くを見つめていた。星臨者が話しかけると、ふたりはこの旅について語り合った。みんな、旅の果てに何が待っているのかはわからない。それでも歩みを進めながら、この旅の理由と進むべき道を探していくことにしたのだった。,1,"Lily stood alone beneath the Windmill Tower, gazing into the distance. When the Starborn spoke to her, the two talked about this journey. None of them knew what awaited at the journey's end. Even so, they decided to keep moving forward, searching for the reason for the journey and the path they should take."
 言葉を交わすうちに、星臨者たちがアイオリアンに会いに行くと知った行商は、領主への紹介状を渡してくれた。その後、一行は行商とリリィに別れを告げ、モーキュンに導かれて領主邸へと向かった。,1,"As they talked, the merchant, upon learning the Starborn were going to meet the Aiolian, gave them a letter of introduction to the lord. Afterward, the party said farewell to the merchant and Lily, and guided by Mokoon, headed for the lord's residence."
@@ -118685,8 +118685,8 @@ But for the past two days, it's been carrying luggage nonstop..."
 この子、とても衰弱していて、きっとお腹を空かせています……",1,"{playerName}, do you have any food on you?
 This little one is very weak, and must be starving..."
 "ポリーは、トランゴの生活に関する環境について――
-そして少数のトランゴが過重労働を強いられているという事実をナナチャに伝えた。",1,"Polly told Nanacha about the living conditions of the Trango—
-and the fact that a small number of Trango are being forced to work excessively."
+そして少数のトランゴが過重労働を強いられているという事実をナナチャに伝えた。",1,"Polly told Nanacha about the living conditions of the Towtow—
+and the fact that a small number of Towtow are being forced to work excessively."
 "え、ああ、そうだったわ！
 ……はあ、だめね、いまちょっと頭の中がぐちゃぐちゃで……",1,"Huh? Oh, that's right!
 ...Ugh, I'm sorry, my head is all in a muddle right now..."
@@ -118725,7 +118725,7 @@ Getting that many Gururu's Tails from fishing is just weird!"
 It seems I still have a lot to learn."
 "実は、ちょっと困ったことがあって……
 最近、このあたりのツリィフがどんどん増えてる気がするの。",1,"Actually, there's a bit of a problem...
-Lately, I feel like the Tsulief around here have been increasing more and more."
+Lately, I feel like the Wood Petals around here have been increasing more and more."
 "この前も似たようなことがあったけど、最近は特にひどいんだ！
 なんとか追い払おうとしたんだけど、一度や二度やったくらいでは、かえって増えてしまって……",1,"Something similar happened before, but lately it's especially bad!
 I tried to drive them off somehow, but doing it once or twice only made more of them..."
@@ -118734,7 +118734,7 @@ I tried to drive them off somehow, but doing it once or twice only made more of 
 これについて、オイラに心当たりがある。,1,I have a hunch about this.
 "ただ、オイラはここで作物の世話で手を離せないんだ。
 代わりにボスがツリィフの家を調査してくれない？",1,"But I can't leave here, I have crops to tend.
-Could you investigate Tsulief's home in my place, Boss?"
+Could you investigate Wood Petals's home in my place, Boss?"
 実はね、最近土地を整理してたんだけど、すこし離れた湖畔に小さな島を見つけたんだ。,1,"I've been clearing the land lately,
 and I found a little island by a lake a short way from here."
 "市場がどうとか知らないよ。
@@ -118935,8 +118935,8 @@ Faridah's homemade red chili sauce. She toned down its once-unmatched heat and a
 ウッダが自ら守護する苗木から摘み取った果実。森の友と認めた証であり、感謝のしるしでもある。,1,"Fruit Udda picked from a sapling under Udda's protection. A sign of recognition as a friend of the forest, and a token of thanks."
 塑流の契り,1,Pact of the Shaping Flow
 日渡影圜を起動するための石板。,1,A stone tablet for activating the Sunferry Shadowring.
-突然、トランゴの大群が一行に向かって突進してきた。直後、誰かが助けを求める声が聞こえた。トランゴにかまっている暇はない。一行はすぐに、声のする方へ助けに向かった。,1,A whole herd of Trango suddenly charged toward the party. A cry for help followed. There was no time to deal with the Trango. The party rushed toward the voice.
-行商のトランゴがすべて逃げ出してしまった。テララが名乗り出たため、彼らを探し出す手伝いをすることになった。少し前にトランゴの大群が走り去っていくのを見た覚えがある。まずはその場所に戻って様子を見てみよう。,1,"The merchant's Trango have all run away. Terara stepped forward, so the party will help search for them. You remember seeing a big herd of Trango running off a little while ago. Let's go back to that spot and take a look first."
+突然、トランゴの大群が一行に向かって突進してきた。直後、誰かが助けを求める声が聞こえた。トランゴにかまっている暇はない。一行はすぐに、声のする方へ助けに向かった。,1,A whole herd of Towtow suddenly charged toward the party. A cry for help followed. There was no time to deal with the Towtow. The party rushed toward the voice.
+行商のトランゴがすべて逃げ出してしまった。テララが名乗り出たため、彼らを探し出す手伝いをすることになった。少し前にトランゴの大群が走り去っていくのを見た覚えがある。まずはその場所に戻って様子を見てみよう。,1,"The merchant's Towtow have all run away. Terara stepped forward, so the party will help search for them. You remember seeing a big herd of Towtow running off a little while ago. Let's go back to that spot and take a look first."
 初めて訪れたフリス。まずは街の様子を把握してから、次の予定に進もう。,1,"Your first visit to Fleece. Let's get a sense of the town first, then move on to the next plan."
 冒険者ギルドを後にして、一行は引き続き次の目的地へ向かう。,1,"Leaving the Adventurer Guild behind, the party continues on to their next destination."
 ミネイヴァの『輪廻』の力を使って、少しずつ村の様子を調べよう。,1,"Let's use Mineiva's power of ""Reincarnation"" to investigate the village little by little."
@@ -119018,7 +119018,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 シンフォーリアが、ブラウディとの接し方を自ら実演して見せた……,1,Symphoria showed how to approach Browdy herself...
 柵を突き破り、皆を連れて果樹園へ入る。,1,Break through the fence and lead everyone into the Orchard.
 秘密基地に入ると、そこは確かにキボに『占拠』されていた。,1,"Upon entering the secret base, it was indeed ""occupied"" by Kibo."
-トランゴを虐待する者には、多くを語る必要はない。少し懲らしめてやろう！,1,There's no need to say much to those who abuse Trango. Let's teach them a lesson!
+トランゴを虐待する者には、多くを語る必要はない。少し懲らしめてやろう！,1,There's no need to say much to those who abuse Towtow. Let's teach them a lesson!
 ティナナとカークの問題解決を手伝った後、ついでに貝殻について尋ねる。,1,"After helping Tinana and Kirk solve their problem, ask about the seashell while at it."
 ノノのヒントを元に方向を改めて確認し、星輝鉱が密集している場所へ向かおう。,1,"Using Nono's hint, confirm the direction again and head to where the Starglow Ore is densely clustered."
 密猟者が逃げようとしたその時、覇気に満ちた姿が彼の行く手を阻んだ！,1,"Just as the poacher tried to flee, a commanding figure blocked his path!"
@@ -119485,8 +119485,8 @@ The reason Fleece's crops yield abundantly every new moon is mainly thanks to Am
 鏡花州の餅はうまい、フリスのパンもうまい、このあいだなんてポポクッキーまで、うまいとか言って……,1,"The cakes of Jinghua Cape are delicious, Fleece's bread is delicious too, and the other day you even said Popo Cookie was delicious..."
 "ああ……積荷が……
 トランゴまでいなくなって……一体これからどうすれば……",1,"Ah... the cargo...
-And Trango is gone too... What on earth am I going to do now..."
-トランゴまでいなくなって……一体これからどうすれば……,1,And Trango is gone too... What on earth am I going to do now...
+And Towtow is gone too... What on earth am I going to do now..."
+トランゴまでいなくなって……一体これからどうすれば……,1,And Towtow is gone too... What on earth am I going to do now...
 いよいよ火祭りが始まる…！,1,The Fire Festival is finally starting...!
 すごい賑わい…,1,What a lively crowd...
 ご先祖様たちはソガタールから私たちを見守ってくれている…,1,Our ancestors watch over us from Sogatar...
@@ -120381,7 +120381,7 @@ The Grainy said to me:
 3. ""Smash Everything with the Great Hammer"" — Acorn Treasure Expedition Team
 4. ""Mystery of Light and Shadow: Crystal Magic Show"" — Anonymous Artist
 5. ""Eldenland VS Qiyun ~ The Fateful Duel, Gazing at the Pinnacle of Swordsmanship"" — Fergut & Nameless
-6. ""Trango Grand Slide"" — Watch Your Toes Travel Troupe
+6. ""Towtow Grand Slide"" — Watch Your Toes Travel Troupe
 7. ""Miracle Fortune-Telling"" — Great Fortune-Teller ■■
 Note: The order of performances follows the actual show.
 
@@ -120583,7 +120583,7 @@ I have no friends to watch the carriage with me, so I can't leave my luggage and
 フリスにきたのははじめてか？豊穫の庭に入ったことは？空港には行ってみた？,1,Is this your first time in Fleece? Have you been inside Harvest Garden? Did you visit the airport?
 "ああ……積荷が……
 トランゴまでいなくなって……いったいこれからどうすれば……",1,"Ah... the cargo...
-Trango's gone too... what am I supposed to do now..."
+Towtow's gone too... what am I supposed to do now..."
 誰も倒れずにクリア,447,Clear with No One Downed
 【手紙】郵便局の手紙×1を解放,110,Letter: Unlock 1 Letter
 農園で因子の果樹を収穫すると獲得,102,Obtained by harvesting Factor Fruit trees on the farm
@@ -124569,7 +124569,7 @@ The receipt was eventually folded with care and put away in the deepest drawer o
 自分が自分らしく生きてさえいれば、森の女神はずっと見守ってくれるだろう。
 そして木々の間を抜けるとき、キボたちはいつも、花が木よりも高い場所から、優しい眼差しで静かに見つめてくれているように感じるのだった。",1,"""The Tale of the Forest Goddess, as Told in Charlulu Village""
 An old village hunter said there was a goddess deep in the woods. She lived where the flowers grew taller than the trees.
-If she waved a hand, a blessed rain fell upon the flowers and grass. They say she could speak to Chitchi and make an injured Camereus rise again.
+If she waved a hand, a blessed rain fell upon the flowers and grass. They say she could speak to Chitchi and make an injured Folimelus rise again.
 All the Kibo wanted to meet her and win her favor.
 
 First came a Dur. It thought that if it could run the fastest, the goddess would surely like it best.
@@ -124727,8 +124727,8 @@ Request: Check on a suspicious person in the square
 Details: Someone reported that an older man had spent two days crouched beside a flower bed, talking to himself and taking notes on kraft paper.
 Status: Resolved
 I went straight to the square and found Rosk, the bookseller.
-He was tracking which routes Trango preferred when hauling goods around the square, hoping to spot a pattern. I confirmed he wasn't doing anything dangerous.
-He went on at length about Trango's habits and asked me to help finish his report on its work.
+He was tracking which routes Towtow preferred when hauling goods around the square, hoping to spot a pattern. I confirmed he wasn't doing anything dangerous.
+He went on at length about Towtow's habits and asked me to help finish his report on its work.
 Case closed, but I think I signed myself up for another job...
 
 Job Record No. 1339
@@ -125456,11 +125456,11 @@ While ""Glimmer"" is active, increases own Stagger RES by 1 level."
 回復効果が20%上昇する,1,Healing Bonus +20%
 カルマドレイナーを壊す計画をみんなに伝えたあと、村長と数名の鷹神翼衛が聖樹の楔を守るために残った。星臨者はほかの仲間とともに、意を決して禁域へ向かった――,1,"After explaining the plan to destroy the Karma Drainers, the Village Chief and several Wingguard Warriors stayed behind to defend the Sacred Tree Wedge. The Starborn set out for the forbidden zone with the rest of the group."
 "ラビンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
-テララはラビンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Rabin's cargo was damaged, and the attack had sent the Trango running. The group learned that the Red Scorpion gang was loosely organized and caused trouble wherever it went.
-Terara offered to help Rabin find the Trango. Lily joined the search to verify the Starborn's identity."
+テララはラビンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",1,"Rabin's cargo was damaged, and the attack had sent the Towtow running. The group learned that the Red Scorpion gang was loosely organized and caused trouble wherever it went.
+Terara offered to help Rabin find the Towtow. Lily joined the search to verify the Starborn's identity."
 一行が痕跡をたどって行き着いた先で、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。こうして、ウルとリリィのキボ、グリファの『ハイディ』は一緒に捜索へと出発したのだった。,1,"At the end of the trail, Terara and Lily both had the same idea: ask their Kibo for help. Ur and Heidi, Lily's Griffa, set off together to search."
 "トランゴはようやく行商ラビンのもとへと戻った。別れ際、アニスとテララは互いに名乗り合い、久しぶりにソザンカという名を耳にした。この会話を通して、テララは芽吹の谷の外の獣人について認識を新たにした。
-夜が深まるなか、ラビンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Trango finally returned to Peddler Rabin. Before parting, Anais and Terara introduced themselves, and the name Sozanka came up for the first time in a long while. The conversation gave Terara a new perspective on Furrians outside Sprout Valley.
+夜が深まるなか、ラビンは一行を近くの荘園へ案内し、一晩宿を借りようと提案した。",1,"The Towtow finally returned to Peddler Rabin. Before parting, Anais and Terara introduced themselves, and the name Sozanka came up for the first time in a long while. The conversation gave Terara a new perspective on Furrians outside Sprout Valley.
 As it grew late, Rabin offered to take the group to a nearby estate to ask for a place to stay."
 一行は領主『鉄輪の貴婦人』の肖像画を目にし、間近に迫った面会を思って、少なからず緊張を覚えるのだった。,1,"The group saw the portrait of Fleece's ruler, the ""Lady of the Iron Wheel,"" and grew nervous at the thought of meeting her soon."
 フリス領主のヤルタ・ヘルウェンは一行と面会し、金麦穂カーニバルの終わりにアイオリアンに会わせると約束した。そして、そのときが来るまで、しばらくフリスに滞在することを勧めた。,1,"Lady Yata Helwen, ruler of Fleece, met with the group and promised to arrange a meeting with Aiolian at the end of the Golden Wheat Carnival. She suggested they stay in Fleece until then."
@@ -127375,8 +127375,8 @@ The story went back a very long way, to before Fleece was founded..."
 The group decided to follow at once."
 "フリスへ向かう道中、なにかから逃げているトランゴの群れに遭遇し、
 テララの荷物が持ち去られてしまった。
-トランゴが逃げてきた方向から助けを求める声が聞こえたため、荷物探しをあと回しにして、ひとまず救助に向かう。",0,"On the way to Fleece, the group encountered a flock of Trango fleeing something,
-and the Trango carried off Terara's belongings.
+トランゴが逃げてきた方向から助けを求める声が聞こえたため、荷物探しをあと回しにして、ひとまず救助に向かう。",0,"On the way to Fleece, the group encountered a flock of Towtow fleeing something,
+and the Towtow carried off Terara's belongings.
 When she heard someone calling for help from the direction they'd fled, Terara put off looking for her things and went to help."
 "星臨者たちはリリィとともに赤蠍団を撃退し、無事に行商を救出した。
 リリィは一行の顔ぶれにとても興味を持っていた。ロージア帝国の見習い騎士である彼女が特に気にかけていたのは、共通語を話せないテララだった。
@@ -127387,23 +127387,23 @@ She suspected Terara was a Furrian the Starborn had taken captive.
 Fortunately, they explained what had happened and cleared things up."
 "ラビンの荷物は破損し、トランゴも赤蠍団の襲撃に驚いて逃げ出してしまった。
 一行は赤蠍団の来歴について話し合い、彼らがあちこちで騒ぎを起こす、統制の緩い盗賊団であることを知った。
-テララはラビンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",0,"Rabin's cargo was damaged, and the attack had sent the Trango running.
+テララはラビンに協力してトランゴを探し出すことにした。そして星臨者の身元をたしかめるため、リリィもすぐに捜索隊に加わった。",0,"Rabin's cargo was damaged, and the attack had sent the Towtow running.
 The group learned that the Red Scorpion gang was loosely organized and caused trouble wherever it went.
-Terara offered to help Rabin find the Trango. Lily joined the search to verify the Starborn's identity."
+Terara offered to help Rabin find the Towtow. Lily joined the search to verify the Starborn's identity."
 "痕跡を追ってたどり着いたさきで、テララとリリィは息ぴったりに、キボに手伝ってもらうことを思いついた。
 こうして、ウルとリリィのキボ、グリファの『ハイディ』は一緒に捜索へと出発したのだった。",0,"At the end of the trail, Terara and Lily both had the same idea: ask their Kibo for help.
 Ur and Heidi, Lily's Griffa, set off together to search."
 "星臨者はウルのそばでトランゴを見つけた。
 そこにはちょうど、獣人語を話せるアニスも居合わせていた。
 テララは荷物を取り戻すと、ルルカが調合した『トキメク言霊ノ秘薬』を飲んだが、効果はあらわれなかった。
-トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",0,"The Starborn found the Trango beside Ur.
+トランゴは相変わらず見知らぬ者についていくことを嫌がったため、アニスが道案内をし、彼らを行商のもとへ送り届けた。",0,"The Starborn found the Towtow beside Ur.
 Anais, who spoke Furrian, happened to be there as well.
 Terara retrieved the cargo and took Luruka's ""Heart-Fluttering Elixir of Magic Words,"" but it didn't work.
-The Trango still refused to follow strangers, so Anais led them back to the peddler."
+The Towtow still refused to follow strangers, so Anais led them back to the peddler."
 "トランゴはようやく行商ラビンのもとへと戻った。
 別れ際、アニスとテララは名乗り合い、会話のなかでアニスはひさしぶりに『ソザンカ』という名を耳にする。
 テララは芽吹の谷の外の獣人について認識を新たにした。
-夜が深まるなか、ラビンは一行を近くの風車塔へ案内し、宿を借りようと提案した。",0,"The Trango finally returned to Peddler Rabin.
+夜が深まるなか、ラビンは一行を近くの風車塔へ案内し、宿を借りようと提案した。",0,"The Towtow finally returned to Peddler Rabin.
 Before parting, Anais and Terara introduced themselves, and Anais heard the name Sozanka for the first time in a long while.
 The conversation gave Terara a new perspective on Furrians outside Sprout Valley.
 As it grew late, Rabin offered to take the group to a nearby windmill tower to ask for a place to stay."
@@ -128646,7 +128646,7 @@ Answer my call and vanquish evil!"""
 朧影が震えている。フリス市街の方向だ！すぐに妖刀の気配がする場所へ向かおう。,2,Oborokage is trembling. It's coming from downtown Fleece! Hurry to the source of the cursed blade's aura.
 禍津丸を撃破し、すべてに終止符を打とう。,2,Defeat Magatsumaru and put an end to all this.
 怨念の痕跡が現れた！痕跡を辿って怨鬼を見つけよう。,2,A trace of resentment! Follow the trail to find the Vengeful Spirit.
-パフォーマンスは順調だったが、突然トランゴが狂化し、道行く者たちは慌てて逃げ出した……,2,"The show was going well until Trango suddenly went berserk, sending passersby running in panic..."
+パフォーマンスは順調だったが、突然トランゴが狂化し、道行く者たちは慌てて逃げ出した……,2,"The show was going well until Towtow suddenly went berserk, sending passersby running in panic..."
 浪人を療養院へ送る,2,Take the ronin to the sanatorium
 カラフルパレード団へ向かう,2,Go to the Colorful Parade Troupe
 千代と話す,2,Talk to Chiyo
@@ -129276,14 +129276,14 @@ With unwavering resolve, Chiyo drew her blade and cut the spirit down!"
 Worried about the danger, the Starborn decided to enlist Lumi's help as a safety precaution."
 "胸の上で大石を割るパフォーマンスはとても順調に進んでいた。
 ところが一体のトランゴが突然狂化し、観客たちは驚いて逃げ出してしまった。",1,"The stone-smashing act was going beautifully.
-Then a Trango suddenly went berserk, sending the audience fleeing in terror."
+Then a Towtow suddenly went berserk, sending the audience fleeing in terror."
 "狂化したトランゴを取り押さえると、悪い雇い主に酷使されて怨念を溜め込んでいたことがわかった。
-その怨念を鎮めるため、まずはトランゴをレストランへ連れていき、おいしいものを食べさせることにした。",1,"After restraining the berserk Trango, the group learned that a cruel employer had worked it to exhaustion, leaving it full of resentment.
-To soothe that resentment, they decided to start by treating Trango to a delicious meal at a restaurant."
+その怨念を鎮めるため、まずはトランゴをレストランへ連れていき、おいしいものを食べさせることにした。",1,"After restraining the berserk Towtow, the group learned that a cruel employer had worked it to exhaustion, leaving it full of resentment.
+To soothe that resentment, they decided to start by treating Towtow to a delicious meal at a restaurant."
 "雇い主はなおもトランゴをこき使おうとし、一行の怒りを買った。
 トランゴはおいしいものを食べ、もっとよい仕事を見つけたことで怨念が晴れた。
-ところが、その体からひとすじの黒い霧が浮かび上がり、逃げ去っていった。",1,"Trango's boss still wanted to work it to the bone, infuriating the group.
-A good meal and a better job dispelled Trango's resentment.
+ところが、その体からひとすじの黒い霧が浮かび上がり、逃げ去っていった。",1,"Towtow's boss still wanted to work it to the bone, infuriating the group.
+A good meal and a better job dispelled Towtow's resentment.
 Then a wisp of black mist rose from its body and fled."
 源千代はひとりで危険に立ち向かおうとしていたが、星臨者は同行して彼女と肩を並べて戦うと言って譲らなかった。,1,"Minamoto Chiyo intended to face the danger alone, but the Starborn insisted on going with her and fighting by her side."
 "怨念を追って迷跡の森へたどり着いた。
@@ -129548,13 +129548,13 @@ but we'd love to see you at the plaza!"
 Let's head back and start the show."
 "星臨者！音程が外れてるのだ！
 トランゴの怨みが膨らんでるぞ！",1,"Starborn! You're off-key!
-Trango's getting even more resentful!"
+Towtow's getting even more resentful!"
 "落ち着いて……
 もう一度、試してみましょう。",1,"Take a breath...
 Let's try again."
 "すこし落ち着いてきたみたいなのだ。
-つぎはおいしいものを食べさせに行こう。",1,"Looks like Trango's calming down a little.
-Let's go get something tasty for Trango next."
+つぎはおいしいものを食べさせに行こう。",1,"Looks like Towtow's calming down a little.
+Let's go get something tasty for Towtow next."
 "痕跡がどんどん薄くなってきたのだ。
 星臨者、どっちへ進めばいいかわかるか？",1,"The trail's fading fast.
 Starborn, can you tell which way to go?"
@@ -130641,7 +130641,7 @@ There's nothing worth learning from him."
 I'll let you in on my secret to winning. Pay attention!"
 ゴホン、ええと……うーん……その……,1,"Ahem, well... Hmm... Uh..."
 "そうだ！だれかが捨てたトランゴのクソでも、
-集めて干せば、ちゃんと火種になる！",1,"Got it! Even Trango crap someone threw out
+集めて干せば、ちゃんと火種になる！",1,"Got it! Even Towtow crap someone threw out
 makes good kindling if you gather it up and dry it!"
 どういう意味だ？,1,What does that mean?
 "アッハハハ！オレさまが教えてやるのはここまでだ！
@@ -130654,7 +130654,7 @@ You can puzzle out the rest yourselves!"
 人の目につかぬ長所や弱みを見いだすことは、
 すなわち相手が落としていった『トランゴの糞』を見つけること……",1,"Perhaps training the ""Mind's Eye"" is much the same.
 To spot strengths and weaknesses others overlook
-is to find the ""Trango droppings"" your opponent left behind..."
+is to find the ""Towtow droppings"" your opponent left behind..."
 "いざというときには、たとえ『チョフコの尻についた土』であっても、
 妙手となり得るのです！",1,"In the right circumstances, even ""dirt off a Chofuko's backside""
 can be a stroke of genius!"
@@ -130669,7 +130669,7 @@ Don't you ever try that weird sword technique on us!"
 Shouting the name of a technique with conviction really does seem to make it stronger."
 "皆さんとともに狩りをすることで、
 多くの尊い『トランゴの糞』を学ぶことができました。",1,"Hunting with all of you
-has taught me so many valuable lessons in ""Trango droppings""."
+has taught me so many valuable lessons in ""Towtow droppings""."
 うえぇ……そんな気持ち悪いもので喩えないでよ！,1,Ewww... Can't you find a less disgusting comparison?!
 "だけどね、忘れるんじゃないわよ。あたしたちは宿命の好敵手――
 手を組むのは、こうやって襲ってくる凶暴なキボを相手にするときだけよ。",1,"But don't forget, we're destined to be rivals—
@@ -130795,7 +130795,7 @@ That was all you?!"
 were all your doing?!"
 "そういうことかよ！
 ここ二日、トランゴのクソを集めに行くたびに噛みつかれるし！",1,"So that's it!
-For two days now, I've been getting bitten every time I go out to gather Trango crap!"
+For two days now, I've been getting bitten every time I go out to gather Towtow crap!"
 ぺぺの種をまこうとしても、草に隠れた罠になんども脚を取られて！,1,"And every time I try to sow Pepe seeds, I get my foot caught in some trap hidden in the grass!"
 "毎晩、ペペアメを配る点呼の時間に、オマエだけいなかったよな。
 言えよ！いったいどこでなにをしてやがった？",1,"Every night at roll call, when I hand out Pepe Candy, you're the only one missing.
@@ -130890,7 +130890,7 @@ is as slow as you lot—waaah!"
 罠だけではない。よく見ろ、草むらには血痕が残っている……,1,It's not just the trap. Look closely. There's blood in the grass...
 "しかも、チョフコのお尻の泥とか、
 トランゴのふんよりもっとひどい匂いまで混ざってるし……",1,"And I smell something even worse than mud off a Chofuko's butt
-or Trango droppings..."
+or Towtow droppings..."
 怪しい物音,1,Suspicious Noise
 "な、なんの音……？
 まさかあんた、脅かそうとしてるんじゃないでしょうね？",1,"Wh-what was that...?
@@ -133162,7 +133162,7 @@ Just leave that little shield to me!"
 今夜のチップはかなり稼げそうだよ。",1,"That went pretty well.
 Looks like we'll make a killing in tips tonight."
 ドゥルルプ！,1,Grrrruff!
-なんだ！？トランゴがおかしくなったぞ！,1,What the...?! What's wrong with that Trango?!
+なんだ！？トランゴがおかしくなったぞ！,1,What the...?! What's wrong with that Towtow?!
 逃げろ！,1,Run!
 "な、なにが起こったのだ？外がすごく騒がしいぞ……
 まさか、あたしたちのイカサマがバレたのか？",1,"Wh-what's going on? It's so noisy out there...
@@ -133173,7 +133173,7 @@ Don't tell me they caught on to our little trick!"
 めまいがしそうだったのだ！",1,"You started fighting out of nowhere! I got tossed around so much inside your shirt
 I nearly got dizzy!"
 "それが、トランゴが急に暴れ出して、
-観客がみんな逃げちゃったんだ。",1,"Well, Trango suddenly went wild
+観客がみんな逃げちゃったんだ。",1,"Well, Towtow suddenly went wild
 and the whole audience ran off."
 "なっ！観客が逃げただと！？
 まだお金をもらってないのに！",1,"What?! They ran off?!
@@ -133181,30 +133181,30 @@ But they haven't paid us yet!"
 不浄なる者の気配……怨念を感じます……,1,There's an unclean presence here... I sense resentment...
 "ああ、よかった。君たちのおかげで、
 トランゴを落ち着かせることができたよ。",1,"Oh, thank goodness. Thanks to you,
-Trango's finally calmed down."
-このトランゴのパートナーかな？,1,Are you this Trango's partner?
+Towtow's finally calmed down."
+このトランゴのパートナーかな？,1,Are you this Towtow's partner?
 "いや、僕は雇い主だ。
 何日かまえ、仕事を手伝ってもらうために雇ったのさ。
 新鮮な魚を報酬にね。",1,"No, I'm the boss.
-I hired Trango a few days ago to help with work.
+I hired Towtow a few days ago to help with work.
 The pay is fresh fish."
 "いままではこんなことなかったのに、
 今日になって急に暴れ出してしまって。",1,"Nothing like this has ever happened before.
-Today Trango just went wild out of the blue."
+Today Towtow just went wild out of the blue."
 "さっき、トランゴに怨念が～って言ってなかったか？
-この子はおとなしいキボなのに怨みを持つなんておかしいぞ。",1,"Didn't you say something about Trango feeling resentful?
+この子はおとなしいキボなのに怨みを持つなんておかしいぞ。",1,"Didn't you say something about Towtow feeling resentful?
 Why would such a gentle Kibo hold a grudge?"
 "うーん、もしかしたら最近忙しくて、
 すこし長く働かせたせいかな？",1,"Hmm, we've been pretty busy lately.
-Maybe it's because I had Trango work a little longer than usual?"
+Maybe it's because I had Towtow work a little longer than usual?"
 「すこし」ってどれくらい？,1,"How long is ""a little""?"
-あー……徹夜でなんどか、残業してもらっただけだよ。,1,"Uh... I just had Trango pull a few all-nighters, that's all."
+あー……徹夜でなんどか、残業してもらっただけだよ。,1,"Uh... I just had Towtow pull a few all-nighters, that's all."
 徹夜！？なんどかって……,1,All night?! A few...?
 "納期が迫ってて、こっちもプレッシャーがあるんだ。
 どうしようもないだろ？",1,"I've got a deadline coming up. I'm under pressure too.
 What choice did I have?"
 "限度があるよ！そんな大変な仕事をさせたなら
-すこしは報酬も弾んでるんだよね？",1,"There's a limit! If you're making Trango work that hard,
+すこしは報酬も弾んでるんだよね？",1,"There's a limit! If you're making Towtow work that hard,
 you're at least paying extra, right?"
 魚をあげてるよ。一日ふたカゴね。,1,I pay in fish. Two baskets a day.
 "だけど、夜遅くまで働かせてたから、道具のほうも傷んじゃってさ。
@@ -133216,12 +133216,12 @@ You... You're the very definition of a ""crooked merchant""!"
 悪徳なんてとんでもない。これは善意の躾だよ！,1,Crooked? Nothing of the sort! It's tough love!
 "極限の苦痛を耐え抜いてこそ、
 トランゴのなかのトランゴになれるんだから！",1,"Only by enduring the worst hardships
-can Trango become the greatest Trango of all!"
+can Towtow become the greatest Towtow of all!"
 ギュップ！ギュップ！,1,Huff! Huff!
 "しまった！こいつ、また発狂しそうだ！
 はやく落ち着かせてくれよ。まだ残業してもらわないと！",1,"Oh no! It's about to go berserk again!
 Hurry up and calm it down. I still need it to work overtime!"
-トランゴどころか、あたしまで殴りたくなってきたのだ！,1,"Forget Trango, now I wanna punch you too!"
+トランゴどころか、あたしまで殴りたくなってきたのだ！,1,"Forget Towtow, now I wanna punch you too!"
 "ひとまず、この子の怨みを鎮めましょう。
 邪な力がこの子の怨みの感情を媒介にして、
 気性と行動に影響を与えているようです。",1,"First, let's soothe this poor thing's resentment.
@@ -133230,7 +133230,7 @@ to influence its temper and behavior."
 "ひとしきり話し合った結果、ルミィの強いおすすめに従って
 トランゴをレストランに連れて行くことにした。
 おいしいものを食べて気分をリフレッシュさせ、怨みを鎮めてもらうために。",1,"After some discussion, we took Lumi's very emphatic advice
-and decided to take Trango to a restaurant.
+and decided to take Towtow to a restaurant.
 We hoped a delicious meal would lift its spirits and ease its resentment."
 "あら、いらっしゃい！
 今日はなにを食べにきたの？",1,"Oh, welcome!
@@ -133244,22 +133244,22 @@ comes out of your pay!"
 ギュギュギュップ！,1,H-h-huff!
 "はあ、聞いてるだけでむかむかしてきた。
 いっそトランゴに代わって懲らしめて、怨みを晴らしてあげよう！",1,"Ugh, just listening to you makes me sick.
-How about I teach you a lesson for Trango and settle the score?"
+How about I teach you a lesson for Towtow and settle the score?"
 やめろやめろ、金なら払うから……,1,"Stop, stop! I'll pay..."
 "それに、トランゴの残業代もね！
-一尾でも欠かしたら許さないよ！",1,"And Trango's overtime too!
+一尾でも欠かしたら許さないよ！",1,"And Towtow's overtime too!
 If you're even one fish short, you'll answer to me!"
 うう……財布が！すっからかんだ！,1,Ugh... My wallet! It's empty!
 "トランゴ、僕のお金を取り戻せるように、
-もっと残業して手伝ってくれよ！",1,"Trango, I need you to work even more overtime
+もっと残業して手伝ってくれよ！",1,"Towtow, I need you to work even more overtime
 to help me earn my money back!"
 "これ以上、その子をいじめたら許さないから！
 トランゴ、これからはメイメイハウスで仕入れの荷運びを手伝って、ね？",1,"Pick on that poor thing again and you'll have me to deal with!
-Trango, how about helping us carry supplies at Mei Mei House instead?"
+Towtow, how about helping us carry supplies at Mei Mei House instead?"
 食事はぜんぶタダだし、残業なんて絶対にさせないよ！,1,"All your meals are free, and I'll never make you work overtime!"
 ギュップギュップ～,1,"Huff, huff~"
 "うれしそうに食べてるのだ！
-怨みもかなり収まったみたいだぞ。",1,"Look how happy Trango is eating all that!
+怨みもかなり収まったみたいだぞ。",1,"Look how happy Towtow is eating all that!
 Most of that resentment seems to be gone!"
 "この黒い霧は……？
 まずい、なにかが逃げようとしてる。捕まえないと！",1,"What's this black mist...?
@@ -133384,13 +133384,13 @@ How could I possibly feel resentment?"
 and we didn't earn a single Uni!"
 "あの悪徳商人が残業代を全額支払ったあと、
 手持ちのお金がなくなってしまったから、トランゴの食事代も僕が出したし！|あの悪徳商人が残業代を全額支払ったあと、
-手持ちのお金がなくなってしまったから、トランゴの食事代も私が出したし！",1,"And once that crook paid Trango all the overtime he owed, he was flat broke,
-so I had to pay for Trango's dinner too!|And once that crook paid Trango all the overtime he owed, he was flat broke,
-so I had to pay for Trango's dinner too!"
+手持ちのお金がなくなってしまったから、トランゴの食事代も私が出したし！",1,"And once that crook paid Towtow all the overtime he owed, he was flat broke,
+so I had to pay for Towtow's dinner too!|And once that crook paid Towtow all the overtime he owed, he was flat broke,
+so I had to pay for Towtow's dinner too!"
 "そーだぞ！この大妖精のケーキを買うお金だったのに！
 ごちそうはトランゴに全部食べられて、
 あたしはひと口も食べられなかったのだ！",1,"Yeah! That money was supposed to buy cake for this great fairy!
-Trango ate the whole feast,
+Towtow ate the whole feast,
 and I didn't even get a bite!"
 "あぁ！やめろ！やめてくれ！
 体がはじけ飛びそうだ！",1,"Aagh! Stop! Please, stop!
@@ -133449,7 +133449,7 @@ We can't end on that note..."
 源千代はなにか手助けを必要としているようだ。どうしたのか様子を見に行こう。,1,Minamoto Chiyo seems to need a hand. Go see what's wrong.
 近くのフリス市民に宣伝し、このあとのパフォーマンスに向けて観客を集める。,1,Spread the word among nearby Fleece residents to draw a crowd for the upcoming show.
 胸の上で大石割り！堂々開演！,1,Smashing rocks on someone's chest! Let the show begin!
-トランゴはすこし落ち着いたようだが、まだ怨念が完全に消えたわけではない。おいしいものを食べに連れて行ってあげよう。,1,"Trango seems a little calmer, but some of the resentment still lingers. Take Trango out for something tasty."
+トランゴはすこし落ち着いたようだが、まだ怨念が完全に消えたわけではない。おいしいものを食べに連れて行ってあげよう。,1,"Towtow seems a little calmer, but some of the resentment still lingers. Take Towtow out for something tasty."
 怨念の痕跡がだんだん薄くなっている……見失ってしまうのだろうか？,1,The trail of resentment is fading... Are we going to lose it?
 元凶である怨鬼を撃破し、みんなを操られた状態から目覚めさせよう。,1,Defeat the Vengeful Spirit behind all this to free everyone from its control.
 冒険者ギルドから離れる,1,Leave the Adventurer Guild
@@ -133486,7 +133486,7 @@ We can't end on that note..."
 客を呼び込む,1,Draw in customers
 戻って公演する,1,Go back and perform
 パフォーマンスを開始する,1,Start the show
-トランゴを食事に連れていく,1,Take Trango out for a meal
+トランゴを食事に連れていく,1,Take Towtow out for a meal
 【集中】を使って怨念の痕跡を探す,1,Use Focus to find traces of resentment
 怨鬼を鎮める,1,Pacify the Vengeful Spirit
 鈴と願いを馳せて,1,Bells and Wishes
