@@ -1,0 +1,63 @@
+{
+ "format": 2,
+ "repo": "aruraune/ap-mixed-translation",
+ "serial": 1798868816,
+ "label": "2027-01-02 13:46 UTC+8",
+ "game_version": "1.0.2",
+ "sheets": {
+  "pool": {
+   "path": "text/pool.csv",
+   "size": 14246749,
+   "sha256": "b0ad228be73a814de1e4ea53168f80aee3a0210b05ba82facf41ddbcec342832"
+  },
+  "statictext": {
+   "path": "text/statictext.csv",
+   "size": 212851,
+   "sha256": "fb17049fe5daa9a2d3b38ed52ae85f70e478267bdfbe91db0d0d4f5b895307da"
+  }
+ },
+ "targets": [
+  {
+   "kind": "pool",
+   "path": "raw_base_package/BundleFiles/x9b7yzhh5iiwkv5v6y2cpq.r",
+   "sheet": "pool",
+   "original": {
+    "size": 137393154,
+    "sha256": "cfaeeb2284edf2bf8b3d75e03578fa184ade6f3858b7267063a53eade2b2b438",
+    "urls": [
+     "https://pjs-static.azurpromilia.jp/project-3/jp/windows/x9b7yzhh5iiwkv5v6y2cpq.r",
+     "https://pjs-static-back.azurpromilia.jp/project-3/jp/windows/x9b7yzhh5iiwkv5v6y2cpq.r"
+    ]
+   },
+   "result": {
+    "sha256": "4fdf62643a82cf74ba1e6e0c901295ac7d7068f10fa0afd768b9cf51512f8790",
+    "size": 143365575
+   }
+  },
+  {
+   "kind": "static",
+   "path": "default_package/BundleFiles/tn6gmjhd75nmmsa0ib5exa.r",
+   "sheet": "statictext",
+   "bundle": {
+    "offset": 420062,
+    "size": 82990
+   },
+   "original": {
+    "size": 5059927,
+    "sha256": "3208ac33b9d5999c31010fc6439e32b3c99ddd1b2c8b5655036c01f8edfbf689",
+    "urls": [
+     "https://pjs-static.azurpromilia.jp/project-3/jp/windows/tn6gmjhd75nmmsa0ib5exa.r",
+     "https://pjs-static-back.azurpromilia.jp/project-3/jp/windows/tn6gmjhd75nmmsa0ib5exa.r"
+    ]
+   },
+   "result": {
+    "sha256": "9c93904475bc09d11605547cd8ad81d4b359ae637a6a2e709eeed4a599e854a2",
+    "size": 5059927
+   }
+  }
+ ],
+ "news": {
+  "path": "news/news.csv",
+  "sha256": "14697bef2ac61fb4ad650da27c262de9e348949564d41aae525b72e49ecb4ab5"
+ }
+}
